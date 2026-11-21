@@ -23,7 +23,7 @@ itself; this packet restates no values.
 - ui.1: ## 1. Feature folders and wiring | sha256:3a4d6de0177450689846d43c0d9181ca007645ea4ed37bce1650a4d25b68ab25
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.13: ## 13. Modal with tabs | sha256:7c0dd035e63ae11aef46b513e3bdc67fd7d79d3bd955f974136f7e39c32c1e78
-- ui.20: ## 20. Report page | sha256:5edd00f097f4f963815e74596766d834cf5bc17a917bb3c0eb3c43ffb15123fe
+- ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
 - ui.21: ## 21. Report print | sha256:f9013f0d3c2398bcc4233daf759fafbeeb38c293335be13444ffeaf988698053
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.28: ## 28. Request cancellation and stale responses | sha256:74ae9fdcdf9daa83fd23f5f6d2c92c906cd9ef0ed7a78f75c01fdf9243fcfa2e

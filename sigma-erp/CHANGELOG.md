@@ -1,5 +1,33 @@
 # Sigma documentation changes
 
+## 2026-11-21 — Common settings by screen
+
+`references/settings/COMMON_SETTINGS_BY_SCREEN.md` maps all 309 Speed Common
+settings to the screens that consume them, with Sigma's control and save/reader
+status; the settings README and the skill route screen reviews to it. Review:
+`reviews/COMMON_SETTINGS_FEATURE_REVIEW.md`.
+
+## 2026-11-21 — Summary and Detail report tabs
+
+UI20 topic `20/04` defines workspace tabs as the standard presentation for new
+or reviewed reports with distinct Summary and Detail result tables. Amortization
+Report uses Summary first and retains the complete Excel workbook.
+
+## 2026-11-20 — Grid heading alignment
+
+UI6 topic `06/01` records logical-end alignment of the heading label itself
+with body and footer values. Shared DataTable puts sort and filter controls
+toward the interior of end-aligned headings. The Revenue by Tariff Card
+follow-up compares the rendered edges in both page directions.
+
+## 2026-11-20 — Grid text direction
+
+UI6 topic `06/01` §Default grid cell direction records inline isolation for
+mixed-language values and LTR numeric runs in the shared grid body and footer.
+It applies to screen and print. UI25 points to the rule. The Revenue by Tariff
+Card follow-up verified the shared rendering path with a mixed-language label
+and signed amount.
+
 ## 2026-11-20 — Sidebar motion
 
 UI1 topic `01/01` §Sidebar motion records the shell's sidebar animations

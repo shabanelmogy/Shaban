@@ -1,5 +1,31 @@
 <!-- Part of UI block 6: see ../06-grid-and-footer.md. Same status and authority as the block. -->
 
+### Default grid cell direction
+
+The page language owns the table's direction, column order and logical
+alignment (UI25). The shared DataTable isolates the displayed value in an inline
+`bdi` for its ordinary body cells and authoritative footer, including print.
+Use `dir="auto"` for names, translated total labels and formatted callbacks so
+the first strong character sets the value's direction. Built-in number, money
+and percentage renderers use `dir="ltr"` on the value to keep signs, separators
+and percentage symbols in reading order. Text direction belongs to the inline
+value. Keep the cell and heading in the table's direction so logical start/end
+alignment and column controls follow the page.
+
+Keep export and sorting/filtering on the existing values. A custom cell
+template owns its own inline isolation when its text can have mixed direction.
+Check a Latin name with a percent suffix and a signed amount in an RTL table,
+its total and its print layout.
+
+For logical-end alignment, set both `headerClass` and `cellClass` to
+`sigma-u-text-end` on the typed column. The heading label itself shares the
+values' end edge. Place sort and filter
+controls toward the cell's interior in the shared heading group. The whole
+group is aligned as one unit, so placing controls at its end would inset the
+label. Start-aligned headings keep their leading label. Verify the rendered
+edges of the label, body value and total in LTR and RTL, including the
+report's prepared print rows.
+
 ### Shared percentage columns
 Use `DataTableColumn.type: 'percentage'` for authoritative numeric percentage
 points, e.g.50 means50%, with null/undefined indicating unavailable. Existing

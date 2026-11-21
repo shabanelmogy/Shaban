@@ -1,0 +1,26 @@
+| Status | Owner verification pending |
+|---|---|
+| Frozen | yes |
+
+# Revenue Analysis report contract
+
+Owner request on 2026-11-20, “راجع التقرير وظبط المطلوب”. `444.PNG` shows the populated English LTR report. Tier L applies because Sigma has a menu placeholder but no implementation. Screen shape UI07 and backend pattern 5. Approved UI references are Statement of Account and Trial Balance, with shared ReportPage, ReportActions, DataTable, print and workbook owners.
+
+| Evidence | Decision |
+|---|---|
+| Screenshot date range, branch and vehicle type, Speed screen 55 / R0523 / C1043 | Inclusive calendar dates, initially the current month under the Sigma owner rule in UI17 and UI20. C1043 initializes to today. Optional branch and vehicle type. Branch follows the assigned vehicle. Type follows the assigned vehicle and then the agreement selection. Untyped sourced vehicles appear as unclassified. |
+| Screenshot vehicle type, charge columns, per-type total, total footer | Group by vehicle type identity. Return the ordered charge keys, exact decimal strings per charge, and server-calculated row and footer totals over the full filtered population. Columns are vehicle type, Rent, Super CDW, Mileage, Delivery, WiFi, PAI, GPS, Baby Seat, Tolls, Driver, Driver Overtime, Collection, VMD, Roof Insurance, TP, Other, Tyre Insurance, Pre-Termination, Extra 2, Attachment, Fines Surcharge, Darb Tolls, Darb Tolls Surcharge, Stamp Duty, Recovery Service, Total. Show Fine Principal when present to reconcile event components. |
+| Screenshot Search, Print and Excel, C1043 search and whole-table Excel | Explicit Search. Complete printed and exported section using the successful search's filters. No CRUD, transactions or data persistence. |
+
+## Reviewer decisions under the standing owner rule
+
+The Speed guide chapter 16 and its explanation catalog have no report-specific accounting definition. The 2026-10-28 controller and template bindings (`raw/application.js` 279205–279411 and template SHA `b18dc57746e61a3582a847fedf2dd60451fbe190331ba09a895109491a036d3a`) show charge-ID grouping, sums, and filter/action binding. They do not expose the server's amount/date basis. The pinned Odoo 19 `sales/rental.rst` and `finance/accounting/customer_invoices.rst` distinguish rental prices and invoicing/confirmation and do not supply a charge matrix formula. The screenshot contains zero rows. Sigma keeps types with qualifying saved zero amounts. Types without any qualifying source do not become synthetic rows.
+
+Use the gross operational charges stored on nonvoid rental contracts (`BookingCharge.TotalCharge`, selected and not included), attributed on the rental start date. `RentalInvoiceSourceService` bundles periodic rent and extras, so the saved period invoice line cannot recover their individual amounts. A gross charge analysis preserves the recorded components without inventing discount or VAT allocations. Complimentary contractual amounts, fuel, tax and discount are excluded. The fuel option is a frontend-only settings form field with no persisted backend counterpart. The screenshot does not show fuel. `RentalBillingCharge` is the source of fines and tolls using the event occurrence date; the contract's deferred fine and toll placeholders are excluded so events are counted once. Salik uses principal plus surcharge in Tolls. Fine and Darb expose principal and surcharge separately. Source records from different currencies are never added; unsupported or inaccessible billing context fails the report. The user guide labels the basis and date attribution. No change to accounting effects, existing role grants or database schema.
+
+## API, integration and verification plan
+
+- GET `RevenueAnalysisReports/Options` → `{branches, vehicleTypes}` with `{id,name}` options from tenant- and branch-scoped reads. GET `Read`, `Print`, `Export` use `fromDate`, `toDate`, optional `branchId` and `vehicleTypeId`. All use the existing `Result<T>` envelope. Report response `{criteria,currencyCode,decimalPlaces,chargeKeys,rows,total}`. Rows `{vehicleTypeId,vehicleTypeName,amounts,total}`. Amounts are exact strings keyed by charge. Every successful response is complete within its documented bound.
+- Use `QueryReport`, tenant/live predicates, readable vehicle and existing report view scope. Register the new operations with the existing ERP catalogue and branch policies; Options reuses Read, Print and Export require Read as a prerequisite. Add the menu route and its guard without changing grants or the placeholder targets for other screens.
+- Use existing Angular report state for one page loader, cancellable applied criteria, errors and output permission checks. Use DataTable for a wide scrollable grid and its footer, ReportPrintSession for complete print, and Excel workbook with result and filter sheets. There is no AutoMapper for shaped report queries. Register the bilingual topic in the existing reports guide. No editor, row action, confirmation or migration phase applies.
+- Add focused tests for filters, tenant/branch scope, event/contract dates, exclusions and exact totals. Build the API and Angular compilation target, lint changed Angular files, review each repository diff and leave runtime, SQL timing and visual print acceptance for the owner.

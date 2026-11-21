@@ -15,6 +15,7 @@ The supplied `1.PNG` shows an English LTR desktop report with populated results.
 | Screenshot, explicit | Date range, Branch, Tariff Card, seven ordered columns, total, Search, Print and Excel. | Accepted. Print and Excel contain the filtered rows and authoritative total. |
 | Provider-side inclusion and money, undemonstrated | Speed backend unavailable. Pinned Odoo 19.0 `applications/sales/rental.rst` distinguishes rental pricing and invoicing but does not establish this report's aggregation. | Sigma's frozen Revenue by Vehicle Type meanings govern. No claim of Speed backend equivalence or historic card attribution. |
 | Row order, inferred | Screenshot examples do not establish a sort rule. | Base order is card name and ID, unassigned last. The user may sort the complete local data. |
+| Picker limits and access declarations | C0997 configures a three-year future picker maximum and declares a location helper. The screenshot shows neither a future boundary nor an access rule. | Use the same date-only bounds as Sigma's existing comparable revenue report. The endpoint and branch scope govern location visibility. |
 
 ## Filters and authorization
 

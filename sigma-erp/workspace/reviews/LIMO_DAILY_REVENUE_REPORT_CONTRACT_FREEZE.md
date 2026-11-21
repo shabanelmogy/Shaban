@@ -31,3 +31,32 @@ The local Speed guide dated 2026-10-27, chapter 13 and original explanation S123
 1. Cover month boundaries, completed trip eligibility and customer isolation in the scoped backend test.
 2. Compose the existing agreement calculation with one SQL-grouped trip read, then add the report controller, access metadata and the Angular route, outputs, translations and in-app guide.
 3. Verify scoped tests, builds, changed-file lint and per-repository diff. Leave interactive and SQL plan acceptance to the owner.
+
+## Source reconciliation
+
+| Concern | Delivered evidence |
+|---|---|
+| Discovery, contract and report read | Phases 0, 1 and 2 trace the legacy sidebar placeholder, freeze the four measures and deliver the customer summary. Phases 3 and 4 do not apply to this read-only report. |
+| Integration | Phase 5 replaces the location placeholder with the lazy Reports route and fallback navigation. The scope-aware report Read grants route and customer options. Print and Export each require Read plus the operation grant. |
+| Columns and data | Customer maps to customerName and the four amount columns map to limoDaily, limoMonthToDate, rentalLeaseDaily and rentalLeaseMonthToDate. The grid uses customerId for row identity, including a reserved key for unassigned trips. Totals are backend-owned and span all available rows. |
+| Access and lifetime | Only individual/company partners can supply customer names or appear in options. The optional filter validates an active accessible customer. Shared report read state owns loading, stale-response cancellation and output. Customer options are an access-context read of id/name pairs. Operational results are fetched directly. |
+| Performance | Trip amounts use one grouped, date-bounded query. Agreement estimates reuse existing bounded reads. The existing trip index leads by tenant, status and StartedAt. FinishedAt is included but is not a range key. Measure actual plans and duration before adding an index on tenant, status and FinishedAt. |
+| Output and guide | The complete dataset and both footer rows feed print and Excel. Excel contains an extra sheet for applied filters, base currency and exclusions. The Reports guide includes a bilingual topic for filters, calculation, outputs and partial data. |
+
+Phase 6 owner acceptance: open Reports → Sales and Revenue → Limo Daily Revenue Report, refresh a known day with an authorized account, compare the same customer across the day and month-to-date columns, then verify printed and exported totals, language and empty states. Use known completed trips and agreements for the comparison. SQL plan/timing acceptance is pending.
+
+### Executed verification
+
+- Isolated API build: `dotnet build SiGma.ServerAPI/SiGma.ServerAPI.csproj --artifacts-path ../.codex-build/limo-daily-revenue --no-restore --verbosity quiet` passed with 0 warnings and 0 errors.
+- Backend specifications: `dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj --artifacts-path ../.codex-build/limo-daily-revenue --no-restore --filter FullyQualifiedName~DailyRevenueReportTests --verbosity quiet` passed 40/40. The new cases cover customer identity, calendar boundaries, branch visibility, customer type, exact JSON amounts and the two output prerequisites. Fixtures use EF InMemory.
+- Targeted Angular compiler: `ngc -p ../.codex-build/limo-daily-revenue-ngc.json` passed with template and type checking. The earlier complete development bundle found the required guide notes field. That field is fixed and included in the passing compiler scope. A complete bundle rerun is pending.
+- Route tests: the Jasmine route-access-policy specification executed through Node and esbuild with 119 passing and two failures in master-agreement and sales-quotation policy. A virtual run excluding the new report route, fallback and test reproduced those same two failures (118 passing). The new route test passed. The Karma attempt was stopped to release memory and was superseded by the Node execution of the same specification.
+- ESLint passed on 12 changed Angular source, template and specification files. The source check matched 23 bilingual keys, four controller routes and two backend limit-message resources. The scoped diff check passed in both application repositories with CRLF recognized.
+- PrimeNG Select and DatePicker component inputs validated against the plugin metadata. The Sigma appDatePicker directive was checked separately by the Angular compiler.
+- One independent reviewer audited the report source for financial and authorization conformance. The root corrected the customer-type lookup, form validation and report-limit feedback, then reviewed integration and verification.
+
+Suggested commits:
+
+- Frontend: `feat(reports): add limo daily revenue report`
+- Backend: `feat(reports): aggregate daily and month-to-date limo revenue`
+- Documentation: `docs(reports): reconcile limo daily revenue report`

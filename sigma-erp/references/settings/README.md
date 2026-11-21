@@ -1,5 +1,8 @@
 # مرجع الإعدادات عند مراجعة شاشات سيجما
 
+Common settings grouped by the screen that consumes them, with their save and
+reader status: [COMMON_SETTINGS_BY_SCREEN.md](COMMON_SETTINGS_BY_SCREEN.md).
+
 تاريخ التحقق المصدري: ١ نوفمبر ٢٠٢٦. هذا المرجع يشرح تقسيم الإعدادات
 ويربطها بمراجعة الشاشات. لا يحوّل خيارًا محفوظًا إلى قاعدة أعمال مفعّلة؛
 الأثر المثبت يحتاج مسار قراءة واستخدام فعليًا في الواجهة أو الخادم.

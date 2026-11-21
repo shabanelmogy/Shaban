@@ -38,6 +38,8 @@ inset-inline-end: 10px;
 text-align: start;
 ```
 
+For inline grid values, see [Default grid cell direction](06/01-columns-filters-money.md#default-grid-cell-direction).
+
 `app-primary-action-button` owns RTL flipping for its directional arrows. Flip
 only remaining directional arrows, never semantic icons, numbers or text:
 

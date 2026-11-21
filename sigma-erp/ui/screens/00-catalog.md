@@ -85,7 +85,7 @@ files name the same topics for their type).
 | 4 | [`04/01`](../04/01-layout-and-spacing.md) | List filter panels: narrow-screen collapse, action/field spacing, stable editing layout |
 | 4 | [`04/02`](../04/02-inline-strips.md) | Compact, validated or intermediate inline filter strips |
 | 4 | [`04/03`](../04/03-paint-and-check-fields.md) | Filter card paint, check or choice filter fields |
-| 6 | [`06/01`](../06/01-columns-filters-money.md) | Money, percentage, frozen-first or advanced-filter columns; grid scroll owner |
+| 6 | [`06/01`](../06/01-columns-filters-money.md) | Cell text direction, money, percentage, frozen-first or advanced-filter columns, and grid scroll owner |
 | 6 | [`06/02`](../06/02-row-presentation.md) | Post-save text rows or row centering |
 | 6 | [`06/03`](../06/03-report-rows-and-trees.md) | Report row width, report hierarchy, tree bulk controls or statement rows |
 | 6 | [`06/04`](../06/04-report-tables-and-variants.md) | Report tables on the shared grid; report variants |

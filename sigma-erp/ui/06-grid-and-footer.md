@@ -2,7 +2,7 @@
 
 **Topic files of this block** (read only the one the task needs; they are part of this block):
 
-- [Percentage columns, first-column freeze, advanced filtering, exact money, scroll owner](06/01-columns-filters-money.md)
+- [Cell text direction, percentage columns, first-column freeze, advanced filtering, exact money, scroll owner](06/01-columns-filters-money.md)
 - [Post-save text rows and row centering](06/02-row-presentation.md)
 - [Report row width, report hierarchy, tree bulk controls, statement rows](06/03-report-rows-and-trees.md)
 - [Report tables on the shared grid and report variants](06/04-report-tables-and-variants.md)

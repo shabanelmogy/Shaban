@@ -3,6 +3,12 @@
 
 ### Tabbed report sections
 
+**Summary and Detail reports.** In new or reviewed reports that already expose
+a distinct aggregate Summary table and a source-row Detail table, present those
+sections as workspace tabs, with Summary first. A totals footer, KPI strip or
+expandable row hierarchy does not create a separate report section. Follow the
+shared tabs, data loading, viewport and output rules below.
+
 **One on-screen section title.**
 In every new or reviewed tabbed report, when the Tab caption identifies the
 table's section, do not repeat that caption as a heading above the table on

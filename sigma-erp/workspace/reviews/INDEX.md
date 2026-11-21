@@ -47,10 +47,17 @@ Newest first. Details and exact status live in the linked file.
 
 | Work | Main file |
 |---|---|
+| Common settings: save gaps and settings-by-screen guide | [Review](COMMON_SETTINGS_FEATURE_REVIEW.md) |
+| Debitor Reconciliation Report | [Implementation and verification](DEBITOR_RECONCILIATION_FEATURE_REVIEW.md) |
+| Point In Time Sales Performance Report | [Implementation and verification](POINT_IN_TIME_SALES_PERFORMANCE_FEATURE_REVIEW.md) |
+| Amortization Report | [Implementation and verification](AMORTIZATION_REPORT_FEATURE_REVIEW.md) |
+| Amortization FY Report | [Read contract](AMORTIZATION_FY_DOMAIN_API_CONTRACT_FREEZE.md) |
+| Revenue Analysis | [Implementation and verification](REVENUE_ANALYSIS_FEATURE_REVIEW.md) |
 | Revenue by Vehicle Type | [Implementation and verification](REVENUE_BY_VEHICLE_TYPE_FEATURE_REVIEW.md) |
 | Due for Sale / De-fleeting Vehicles Report | [Implementation and verification](DUE_FOR_SALE_VEHICLES_REPORT_FEATURE_REVIEW.md) |
 | Rental Vehicles on Service Replacements | [Implementation and verification](RENTAL_SERVICE_REPLACEMENT_REPORT_FEATURE_REVIEW.md) |
 | Idle Vehicle Report by branch | [Implementation and verification](IDLE_VEHICLE_REPORT_FEATURE_REVIEW.md) |
+| Permanent Vehicles Ready to Go Report | [Contract and source reconciliation](PERMANENT_VEHICLES_READY_TO_GO_REPORT_FULL_STACK_CONTRACT_FREEZE.md) |
 | Vehicle Ageing Report by category | [Implementation and verification](VEHICLE_AGEING_REPORT_FEATURE_REVIEW.md) |
 | Documentation audit fixes and completed version-control cutover | [Current state and handoff](SIGMA_DOCUMENTATION_SYSTEM_CURRENT_STATE.md) |
 | Trips With Overtime Report (with Driver↔Staff link & shift-based overtime) | [Review & implementation](TRIPS_WITH_OVERTIME_REPORT_FEATURE_REVIEW.md) |
@@ -72,11 +79,6 @@ Newest first. Details and exact status live in the linked file.
 | Daily Business Report | [Review](DAILY_BUSINESS_REPORT_FEATURE_REVIEW.md) |
 | Customer Wise Collection Report | [Review](CUSTOMER_WISE_COLLECTION_REPORT_FEATURE_REVIEW.md) |
 | Immediate sidebar close | [Review](SIDEBAR_OPEN_LIFETIME_FEATURE_REVIEW.md) |
-| Collection & Refunds Report 2 | [Review](COLLECTION_REFUNDS_2_REPORT_FEATURE_REVIEW.md) |
-| Collection & Refunds Report | [Review](COLLECTION_REFUNDS_REPORT_FEATURE_REVIEW.md) |
-| Collection Report | [Review](COLLECTION_REPORT_FEATURE_REVIEW.md) |
-| Vehicle profit/loss by chassis | [Review](VEHICLE_CHASSIS_PROFIT_LOSS_FEATURE_REVIEW.md) |
-| Rental Sales for Sixt Bahrain report removed | [Review](RENTAL_SALES_FOR_SIXT_BAHRAIN_FEATURE_REVIEW.md) |
 
 ## Maintaining this index
 

@@ -91,6 +91,7 @@ headings first and read only the named or needed sections by line range.
 | Document journal dialog | UI13 §Shared document-journal read dialog; UI22/26/27/28 · DocumentJournal |
 | Presentation, translations, RTL/themes, icons, keyboard/focus | Master5; UI3/4/6/13/14/19/23/24/25/27 · focusField |
 | Settings screens | BE16; UI1/13 · `references/settings/README.md` |
+| Settings a reviewed screen consumes | That screen's section of `references/settings/COMMON_SETTINGS_BY_SCREEN.md` |
 | Migrations for authorized implementation | Master1/7 · companion `workflow/implementation-rules.md` |
 
 ## 4. Reconcile and hand off
