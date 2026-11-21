@@ -69,25 +69,24 @@ checks the expand-step column mapping.
   `InvoicingType` (Advance/Post), the unbound `renalQuotationsValidityDays` control and
   the unused `invoiceType` enum removed.
 
-**Split schema change (owner decision, 2026-11-21).** The experimental database also
-serves builds without this branch, so the migration is the expand step only.
-`CompleteCommonSettingsAndRemoveDeadSettings` adds 145 columns plus
-`PercentageFuelSurchargeRate` (decimal) and drops the eleven tables; it was applied to
-`db_a82a9c_sigmaoperations1` on 2026-11-21 as SQL for this migration alone, because the
-older pending `20261114181258_AddLeaveDeductionHistoricalBranches` stops on Deduction
-rows without a valid branch (data decision outside this task; still pending). Until the
-contract step, `SettingsCommonModelConfig` maps `SeparateMakeAndModelInFleet` to column
-`SeparateMaleAndModelInFleet` and `PercentageFuelSurchargeInvoice` to
-`PercentageFuelSurchargeRate`.
+**Split schema change (owner decision, 2026-11-21).** The expand migration
+`CompleteCommonSettingsAndRemoveDeadSettings` added 145 columns plus
+`PercentageFuelSurchargeRate` and dropped the eleven tables while older builds still read
+the old columns; the contract migration `ContractCommonSettingsColumns` (`1cdc6761`)
+then dropped the old `PercentageFuelSurchargeInvoice` bit column and the three fuel
+posting columns by hand and restored the final names. Both are applied to
+`db_a82a9c_sigmaoperations1`; no migration is pending and the model matches the snapshot.
 
-**Contract migration at merge time:** rename `SeparateMaleAndModelInFleet` to
-`SeparateMakeAndModelInFleet`; drop the old `PercentageFuelSurchargeInvoice` bit column
-and rename `PercentageFuelSurchargeRate` to it; drop `FuelPostExpenseAndRevenueSeparately`,
-`FuelPostNetProfitOrLoss` and `FuelIncludeBuyBack`; remove the two mappings. Write these
-operations by hand: the snapshot no longer knows the three fuel columns or the old bit
-column.
+**Database events, 2026-11-21 (experimental data, owner accepted).** The older
+`AddLeaveDeductionHistoricalBranches` was blocked by one soft-deleted Deduction row
+(Id 2, company 1007) without an employee; that row, with no references, was deleted and
+the migration applied. Applying it with `dotnet ef database update <that migration>`
+first reverted the five later migrations, so their data reset when they were re-applied:
+`CustomerDepositRefund` rows, `Driver.StaffId` links, `RentalAgreement.SourceBookingId`
+and the new Common columns (back to defaults). Use `database update` without a target to
+apply an older pending migration.
 
 Verification: backend Release build, `SettingsCommon*` and `SettingsWorkspaceAdminEndpointTests`
-73/73 passed, `has-pending-model-changes` reports none; frontend `tsc`, ESLint and Angular
+73/73 passed after the contract step, `has-pending-model-changes` reports none; frontend `tsc`, ESLint and Angular
 development build passed. Pending: browser save/reload of the Common page, push and PR.
 Steps 3 and 4 follow screen by screen.
