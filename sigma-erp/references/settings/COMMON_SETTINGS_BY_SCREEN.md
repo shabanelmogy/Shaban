@@ -2,7 +2,8 @@
 
 Owner inventory: Speed **Settings > Common** (owner screenshots, 2026-11-21), compared
 with Sigma's Common page (`Administration/Settings/components/common`) and its saved
-model `SettingsCommonModel` on 2026-11-21. Settings are grouped by the screen that
+model `SettingsCommonModel` on 2026-11-21. Since the same day every Speed option is on the
+page and saved; the work left is each option's reader. Settings are grouped by the screen that
 consumes them, so a screen review starts from its own section. The full review and
 the completion plan are in `reviews/COMMON_SETTINGS_FEATURE_REVIEW.md`.
 
@@ -16,9 +17,9 @@ A label states intent only; trace the actual reader before relying on it
 
 | Status | Meaning | Count |
 |---|---|---|
-| Missing | Not on Sigma's Common page | 78 |
-| Not saved | On the page, but `SettingsCommonModel` has no matching field, so Save drops it | 147 |
-| Saved, no reader | Saved; no backend service or frontend screen outside Settings reads it | 64 |
+| Missing | Not on Sigma's Common page | 0 |
+| Not saved | On the page, but `SettingsCommonModel` has no matching field, so Save drops it | 0 |
+| Saved, no reader | Saved; no backend service or frontend screen outside Settings reads it | 289 |
 | Read | Saved and read outside Settings (reader files listed; the rule itself still needs review) | 20 |
 
 Sigma control names are the form controls of the Common page. "Readers" lists files
@@ -71,9 +72,9 @@ Consumers: All screens; Settings > General.
 | Decimal Currency Name | `decimalCurrencyName` | Read | amount-in-words.ts, deposit.component.ts, details.component.ts … |
 | Auto Calculate Amount In Words | `autoCalculateAmountInWords` | Saved, no reader |  |
 | Currency Decimals | `currencyDecimals` | Read | amount-in-words.ts, deposit.component.ts, details.component.ts … |
-| Auto Fixed Decimal Rounding | `autoFixedDecimalRounding` | Not saved |  |
-| Warning On Changing Branch | `warningOnChangingBranch` | Not saved |  |
-| Do not Add Dash In Voucher No | `doNotAddDashInVoucherNo` | Not saved |  |
+| Auto Fixed Decimal Rounding | `autoFixedDecimalRounding` | Saved, no reader |  |
+| Warning On Changing Branch | `warningOnChangingBranch` | Saved, no reader |  |
+| Do not Add Dash In Voucher No | `doNotAddDashInVoucherNo` | Saved, no reader |  |
 | Enable Cost Center Group 2 | `enableCostCenterGroup2` | Saved, no reader |  |
 
 ## Tax
@@ -84,12 +85,12 @@ Consumers: Tax preview and posting owners; invoices, bills, JV import.
 |---|---|---|---|
 | Tax Percentage | `taxPercentage` | Read | SalesAgreementService.cs, SalesQuotationService.cs, TaxPolicyService.cs … |
 | Tax Inclusive | `taxInclusion` | Read | TaxPolicyService.cs |
-| Post Tax Inclusive | `taxInclusion` | Read | TaxPolicyService.cs |
+| Post Tax Inclusive | `postTaxInclusive` | Read | TaxPolicyService.cs |
 | Is Tax Optional | `isTaxOptional` | Read | ItemRequisitionService.cs, PurchaseRequestService.cs, RentalInvoiceSourceService.cs … |
 | Apply tax on Toll/Fine/Parking surcharge for tax exempted customers | `applyTaxOnTollFineParkingSurchargeForTaxExemptedCustomers` | Saved, no reader |  |
-| Tax Calculation On Bill Import | — | Missing |  |
-| Tax Percentage In Bill And Jv Import | `taxPercentageInBillAndJvImport` | Not saved |  |
-| Import Voucher Lines With Tax | `importVoucherLinesWithTax` | Not saved |  |
+| Tax Calculation On Bill Import | `taxCalculationOnBillImport` | Saved, no reader | |
+| Tax Percentage In Bill And Jv Import | `taxPercentageInBillAndJvImport` | Saved, no reader |  |
+| Import Voucher Lines With Tax | `importVoucherLinesWithTax` | Saved, no reader |  |
 
 ## Rental terms and pricing rules
 
@@ -101,24 +102,24 @@ Consumers: Rental Agreement, Booking, Tariff, invoicing engine.
 | Enable Hourly Rental | `enableHourlyRental` | Saved, no reader |  |
 | Rental Grace Period for Individual (minutes) | `rentalGracePeriodIndividualMinutes` | Saved, no reader |  |
 | Rental grace period in minutes for company | `rentalGracePeriodCompanyMinutes` | Saved, no reader |  |
-| Individual Grace Period (hours) | — | Missing |  |
-| Company Grace Period (hours) | — | Missing |  |
+| Individual Grace Period (hours) | `individualGracePeriodHours` | Saved, no reader | |
+| Company Grace Period (hours) | `companyGracePeriodHours` | Saved, no reader | |
 | Use daily rate if days From | `dailyRateFromDays` | Saved, no reader |  |
 | Use daily rate if days To | `dailyRateToDays` | Saved, no reader |  |
 | Use weekly rate if days From | `weeklyRateFromDays` | Saved, no reader |  |
 | Use weekly rate if days To | `weeklyRateToDays` | Saved, no reader |  |
 | Young driver: If Experience Less Than Years | `youngDriverExperienceYears` | Saved, no reader |  |
-| Young driver: If Age Less Than Years | `ageLessThanYears` | Not saved |  |
-| Half Day Slab1 From | `halfDaySlab1Fom` | Not saved |  |
-| Half Day Slab1 To | `halfDaySlab1To` | Not saved |  |
-| Half Day Slab2 From | `halfDaySlab2Fom` | Not saved |  |
-| Half Day Slab2 To | `halfDaySlab2To` | Not saved |  |
-| WeekEnd Day1 | `weekEndDay1` | Not saved |  |
-| WeekEnd Day2 | `weekEndDay2` | Not saved |  |
-| Mix Weekend With Normal Rental | `mixWeekEnds` | Not saved |  |
-| Weekend KMs Limit | `weekEndKMsLimit` | Not saved |  |
+| Young driver: If Age Less Than Years | `ageLessThanYears` | Saved, no reader |  |
+| Half Day Slab1 From | `halfDaySlab1Fom` | Saved, no reader |  |
+| Half Day Slab1 To | `halfDaySlab1To` | Saved, no reader |  |
+| Half Day Slab2 From | `halfDaySlab2Fom` | Saved, no reader |  |
+| Half Day Slab2 To | `halfDaySlab2To` | Saved, no reader |  |
+| WeekEnd Day1 | `weekEndDay1` | Saved, no reader |  |
+| WeekEnd Day2 | `weekEndDay2` | Saved, no reader |  |
+| Mix Weekend With Normal Rental | `mixWeekEnds` | Saved, no reader |  |
+| Weekend KMs Limit | `weekEndKMsLimit` | Saved, no reader |  |
 | Automatically Split Following Charges For Broker | `autoSplitChargesForBroker` | Saved, no reader |  |
-| Reflect All Charge Types from Settings in Rental Tariff | — | Missing |  |
+| Reflect All Charge Types from Settings in Rental Tariff | `reflectAllChargeTypesFromSettingsInRentalTariff` | Saved, no reader | |
 
 ## Rental agreement: open, extend, close
 
@@ -126,45 +127,45 @@ Consumers: Rental Agreement editor and check-in/check-out.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Enable Manual Agreement No Field | `enableManualAgreementNoField` | Not saved |  |
+| Enable Manual Agreement No Field | `enableManualAgreementNoField` | Saved, no reader |  |
 | Sales Person Is Mandatory In Customer While Opening Rental Agreement | `salesPersonMandatoryInCustomerWhileOpeningRentalAgreement` | Saved, no reader |  |
-| SalesPerson Selection Instead of Searching | `salesPersonSelectionInsteadOfSearching` | Not saved |  |
-| Enable Pick And Drop Location In Agreement | `enablePickAndDropLocationInAgreement` | Not saved |  |
-| Take Signature on Agreement Opening in Mobile App | `takeSignatureOnAgreementOpeningInMobileApp` | Not saved |  |
-| Take Signature On Agreement Opened Web Created | `takeSignatureOnAgreementOpenedWebCreated` | Not saved |  |
+| SalesPerson Selection Instead of Searching | `salesPersonSelectionInsteadOfSearching` | Saved, no reader |  |
+| Enable Pick And Drop Location In Agreement | `enablePickAndDropLocationInAgreement` | Saved, no reader |  |
+| Take Signature on Agreement Opening in Mobile App | `takeSignatureOnAgreementOpeningInMobileApp` | Saved, no reader |  |
+| Take Signature On Agreement Opened Web Created | `takeSignatureOnAgreementOpenedWebCreated` | Saved, no reader |  |
 | Enable Future Agreement CheckOuts | `enableFutureAgreementCheckOut` | Saved, no reader |  |
 | Enable additional notes field | `enableAdditionalNotesField` | Saved, no reader |  |
-| Do Not Rent Multiple Vehicles On Same Driver Check | `doNotRentMultipleVehiclesOnSameDriverCheck` | Not saved |  |
-| Weekly Agreement Charged Minimum One Week | `weeklyAgreementChargedMinimumOneWeek` | Not saved |  |
-| Do not allow agreement creation / extension if Documents are Expired | `doNotAllowAgreementCreationIfDocumentsAreExpired` | Not saved |  |
-| Do not Allow Rental Agreement Creation If No Documents Attached | `doNotAllowRentalAgreementCreationIfNoDocumentsAttached` | Not saved |  |
-| Calculate And Show Agreement Charges Till Now | `calculateAndShowAgreementChargesTillNow` | Not saved |  |
-| Enable Terms & Conditions on Agreement Check-out | `enableTermsAndConditionsOnAgreementCheckOut` | Not saved |  |
-| KMs confirmation popup on check-in | `kmsConfirmationPopupOnCheckIn` | Not saved |  |
-| Don't Allow Check-In with 0 KMs | `dontAllowCheckInWithZeroKms` | Not saved |  |
-| Don't Allow Agreement Extension If Vehicle is on Another Booking | — | Missing |  |
-| Disable KM In/Out And Drivers In Agreement | `disableKmInOutAndDriversInAgreement` | Not saved |  |
-| Include company drivers and staff in additional driver search | — | Missing |  |
-| UpGrade/ DownGrade Agreements | — | Missing |  |
-| Do Not Carry Forward Signature on Agreement Upgrade/Downgrade (Agreement & Movement Log) | — | Missing |  |
-| Agreement Auto End Date | `agreementAutoEndDate` | Not saved |  |
-| Quotation Is Mandatory For All Individual Customers For Weekly And Monthly | `quotationIsMandatoryForAllIndividualCustomersForWeeklyAndMonthly` | Not saved |  |
-| Allow Complimentary Agreement | `allowComplimentaryAgreement` | Not saved |  |
+| Do Not Rent Multiple Vehicles On Same Driver Check | `doNotRentMultipleVehiclesOnSameDriverCheck` | Saved, no reader |  |
+| Weekly Agreement Charged Minimum One Week | `weeklyAgreementChargedMinimumOneWeek` | Saved, no reader |  |
+| Do not allow agreement creation / extension if Documents are Expired | `doNotAllowAgreementCreationIfDocumentsAreExpired` | Saved, no reader |  |
+| Do not Allow Rental Agreement Creation If No Documents Attached | `doNotAllowRentalAgreementCreationIfNoDocumentsAttached` | Saved, no reader |  |
+| Calculate And Show Agreement Charges Till Now | `calculateAndShowAgreementChargesTillNow` | Saved, no reader |  |
+| Enable Terms & Conditions on Agreement Check-out | `enableTermsAndConditionsOnAgreementCheckOut` | Saved, no reader |  |
+| KMs confirmation popup on check-in | `kmsConfirmationPopupOnCheckIn` | Saved, no reader |  |
+| Don't Allow Check-In with 0 KMs | `dontAllowCheckInWithZeroKms` | Saved, no reader |  |
+| Don't Allow Agreement Extension If Vehicle is on Another Booking | `dontAllowAgreementExtensionIfVehicleOnAnotherBooking` | Saved, no reader | |
+| Disable KM In/Out And Drivers In Agreement | `disableKmInOutAndDriversInAgreement` | Saved, no reader |  |
+| Include company drivers and staff in additional driver search | `includeCompanyDriversAndStaffInAdditionalDriverSearch` | Saved, no reader | |
+| UpGrade/ DownGrade Agreements | `upgradeDowngradeAgreements` | Saved, no reader | |
+| Do Not Carry Forward Signature on Agreement Upgrade/Downgrade (Agreement & Movement Log) | `doNotCarryForwardSignatureOnAgreementUpgradeDowngrade` | Saved, no reader | |
+| Agreement Auto End Date | `agreementAutoEndDate` | Saved, no reader |  |
+| Quotation Is Mandatory For All Individual Customers For Weekly And Monthly | `quotationIsMandatoryForAllIndividualCustomersForWeeklyAndMonthly` | Saved, no reader |  |
+| Allow Complimentary Agreement | `allowComplimentaryAgreement` | Saved, no reader |  |
 | Show Black Listed Customer In Agreement | `showBlackListedCustomerInAgreement` | Saved, no reader |  |
-| Agreement and Customer Balance in Rental Agreement | `agreementAndCustomerBalanceInRentalAgreement` | Not saved |  |
-| Carry forward KMs on RA Extension | — | Missing |  |
-| Extend Limit 30 Days | — | Missing |  |
-| Document Must Be Required On Agreement Close | — | Missing |  |
-| Auto Set Vehicle Status Not Ready On Rental Agreement Closing | — | Missing |  |
-| Restrict Vehicle Selection in Agreements by Fleet Type | — | Missing |  |
-| Show Vehicle Replacement Fuel Charges In Agreement | — | Missing |  |
-| Consider Extra Fuel In While Fuel Charges Calculation | `considerExtraFuelInWhileFuelChargesCalculation` | Not saved |  |
-| Show Fuel Percentage Instead of Fraction | `showFuelPercentageInsteadOfFraction` | Not saved |  |
+| Agreement and Customer Balance in Rental Agreement | `agreementAndCustomerBalanceInRentalAgreement` | Saved, no reader |  |
+| Carry forward KMs on RA Extension | `carryForwardKmsOnRentalAgreementExtension` | Saved, no reader | |
+| Extend Limit 30 Days | `extendLimit30Days` | Saved, no reader | |
+| Document Must Be Required On Agreement Close | `documentRequiredOnAgreementClose` | Saved, no reader | |
+| Auto Set Vehicle Status Not Ready On Rental Agreement Closing | `autoSetVehicleStatusNotReadyOnRentalAgreementClosing` | Saved, no reader | |
+| Restrict Vehicle Selection in Agreements by Fleet Type | `restrictVehicleSelectionInAgreementsByFleetType` | Saved, no reader | |
+| Show Vehicle Replacement Fuel Charges In Agreement | `showVehicleReplacementFuelChargesInAgreement` | Saved, no reader | |
+| Consider Extra Fuel In While Fuel Charges Calculation | `considerExtraFuelInWhileFuelChargesCalculation` | Saved, no reader |  |
+| Show Fuel Percentage Instead of Fraction | `showFuelPercentageInsteadOfFraction` | Saved, no reader |  |
 | Is Left Hand Driving | `isLeftHandDriving` | Saved, no reader |  |
 | Show Damages Pictures On CheckCard | `showDamagesPicturesOnCheckCard` | Saved, no reader |  |
-| Do Not Include Replacement Vehicles | `doNotIncludeReplacementVehicles` | Not saved |  |
-| Display Extended Agreement Details in Log and Export (Rental/Lease) | `displayExtendedAgreementDetailsInLogAndExportRentalLease` | Not saved |  |
-| Show Limited Fields For Agreement View In Agreement Dashboard | `showLimitedFieldsForAgreementViewInAgreementDashboard` | Not saved |  |
+| Do Not Include Replacement Vehicles | `doNotIncludeReplacementVehicles` | Saved, no reader |  |
+| Display Extended Agreement Details in Log and Export (Rental/Lease) | `displayExtendedAgreementDetailsInLogAndExportRentalLease` | Saved, no reader |  |
+| Show Limited Fields For Agreement View In Agreement Dashboard | `showLimitedFieldsForAgreementViewInAgreementDashboard` | Saved, no reader |  |
 
 ## Booking and rental quotation
 
@@ -172,19 +173,19 @@ Consumers: Booking, Rental Quotation, Tariff Card.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Rental Quotations Validity Days | `rentalQuotationsValidityDays` | Not saved |  |
-| Vehicle Type Optional In Booking | `vehicleTypeOptionalInBooking` | Not saved |  |
-| Set Vehicle Optional in Booking Confirmation | `setVehicleOptionalInBookingConfirmation` | Not saved |  |
-| Allow Deposit In Booking Without Receiving Amount | `allowDepositInBookingWithoutReceivingAmount` | Not saved |  |
-| Enable Manual Booking No Field | `enableManualBookingNoField` | Not saved |  |
-| Show flight and customer contact details in booking view | — | Missing |  |
-| Manually Confirm Booking | `manuallyConfirmBooking` | Not saved |  |
+| Rental Quotations Validity Days | `rentalQuotationsValidityDays` | Saved, no reader |  |
+| Vehicle Type Optional In Booking | `vehicleTypeOptionalInBooking` | Saved, no reader |  |
+| Set Vehicle Optional in Booking Confirmation | `setVehicleOptionalInBookingConfirmation` | Saved, no reader |  |
+| Allow Deposit In Booking Without Receiving Amount | `allowDepositInBookingWithoutReceivingAmount` | Saved, no reader |  |
+| Enable Manual Booking No Field | `enableManualBookingNoField` | Saved, no reader |  |
+| Show flight and customer contact details in booking view | `showFlightAndCustomerContactDetailsInBookingView` | Saved, no reader | |
+| Manually Confirm Booking | `manuallyConfirmBooking` | Saved, no reader |  |
 | Create new Booking always as Confirmed | `createNewBookingAlwaysAsConfirmed` | Read | BookingService.cs |
-| On Booking Confirmation Vehicle Substatus To Be Changed To Pending Customer Delivery | `onBookingConfirmationVehicleSubstatusToBeChangedToPendingCustomerDelivery` | Not saved |  |
-| Allow tariff rate editing on booking creation (if permitted) | — | Missing |  |
-| Allow Agreement Creation from Booking When Vehicle Is in Another Branch | — | Missing |  |
+| On Booking Confirmation Vehicle Substatus To Be Changed To Pending Customer Delivery | `onBookingConfirmationVehicleSubstatusToBeChangedToPendingCustomerDelivery` | Saved, no reader |  |
+| Allow tariff rate editing on booking creation (if permitted) | `allowTariffRateEditingOnBookingCreation` | Saved, no reader | |
+| Allow Agreement Creation from Booking When Vehicle Is in Another Branch | `allowAgreementCreationFromBookingWhenVehicleInAnotherBranch` | Saved, no reader | |
 | Tariff card explicit selection in booking/agreement | `tariffCardExplicitSelectionInBookingAgreement` | Saved, no reader |  |
-| Make Tariff Card Mandatory In Agreement And Booking | — | Missing |  |
+| Make Tariff Card Mandatory In Agreement And Booking | `makeTariffCardMandatoryInAgreementAndBooking` | Saved, no reader | |
 
 ## Lease agreement and lease invoicing
 
@@ -192,13 +193,13 @@ Consumers: Lease Agreement, lease invoicing.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Create Lease Agreement By Wizard | `createLeaseAgreementByWizard` | Not saved |  |
-| Do not change auto Lease Agreement end date while changing month | — | Missing |  |
-| Lease Invoicing: Individual Customers Invoicing Rule | `leaseInvoicesIndividualsRule` | Not saved |  |
-| Lease Invoicing: Individual Customers Type | `leaseInvoicesIndividualsType` | Not saved |  |
-| Lease Invoicing: Corporate Customers Invoicing Rule | `leaseInvoicesCompaniesRule` | Not saved |  |
-| Lease Invoicing: Corporate Customers Type | `leaseInvoicesCompaniesType` | Not saved |  |
-| Lease Invoicing: Excess KMs Invoicing Rule | — | Missing |  |
+| Create Lease Agreement By Wizard | `createLeaseAgreementByWizard` | Saved, no reader |  |
+| Do not change auto Lease Agreement end date while changing month | `doNotChangeAutoLeaseAgreementEndDateWhileChangingMonth` | Saved, no reader | |
+| Lease Invoicing: Individual Customers Invoicing Rule | `leaseInvoicesIndividualsRule` | Saved, no reader |  |
+| Lease Invoicing: Individual Customers Type | `leaseInvoicesIndividualsType` | Saved, no reader |  |
+| Lease Invoicing: Corporate Customers Invoicing Rule | `leaseInvoicesCompaniesRule` | Saved, no reader |  |
+| Lease Invoicing: Corporate Customers Type | `leaseInvoicesCompaniesType` | Saved, no reader |  |
+| Lease Invoicing: Excess KMs Invoicing Rule | `leaseExcessKmsInvoicingRule` | Saved, no reader | |
 
 ## Rental invoicing engine
 
@@ -208,34 +209,34 @@ Consumers: Invoice generation, merging, credit/debit notes.
 |---|---|---|---|
 | Generate Daily Invoice For Daily Agreement | `generateDailyInvoiceForDailyAgreement` | Saved, no reader |  |
 | Allow invoice merging on To Date without considering From Date | `allowInvoiceMergingOnToDate` | Saved, no reader |  |
-| Allow invoice merging without considering To Date (early case) | — | Missing |  |
-| Allow Invoice Merging On Same Month | — | Missing |  |
-| Monthly Invoicing: Individual Customers Invoicing Rule | `monthlyInvoicesIndividualsRule` | Not saved |  |
-| Monthly Invoicing: Individual Customers Type | `monthlyInvoicesIndividualsType` | Not saved |  |
-| Monthly Invoicing: Corporate Customers Invoicing Rule | `monthlyInvoicesCompaniesRule` | Not saved |  |
-| Monthly Invoicing: Corporate Customers Type | `monthlyInvoicesCompaniesType` | Not saved |  |
-| Monthly Invoicing: Excess KMs Invoicing Rule | — | Missing |  |
+| Allow invoice merging without considering To Date (early case) | `allowInvoiceMergingWithoutToDate` | Saved, no reader | |
+| Allow Invoice Merging On Same Month | `allowInvoiceMergingOnSameMonth` | Saved, no reader | |
+| Monthly Invoicing: Individual Customers Invoicing Rule | `monthlyInvoicesIndividualsRule` | Saved, no reader |  |
+| Monthly Invoicing: Individual Customers Type | `monthlyInvoicesIndividualsType` | Saved, no reader |  |
+| Monthly Invoicing: Corporate Customers Invoicing Rule | `monthlyInvoicesCompaniesRule` | Saved, no reader |  |
+| Monthly Invoicing: Corporate Customers Type | `monthlyInvoicesCompaniesType` | Saved, no reader |  |
+| Monthly Invoicing: Excess KMs Invoicing Rule | `monthlyExcessKmsInvoicingRule` | Saved, no reader | |
 | Generate Weekly Invoices For Weekly Agreements (For Individuals) | `generateWeeklyInvoicesForWeeklyAgreementsIndividuals` | Saved, no reader |  |
 | Generate Weekly Invoices For Weekly Agreements (For Companies) | `generateWeeklyInvoicesForWeeklyAgreementsCompanies` | Saved, no reader |  |
-| Use Rental invoicing rule for weekly invoices instead of default (For Individuals) | `useRentalInvoicingRuleForWeeklyInvoicesIndividuals` | Not saved |  |
-| Use Rental invoicing rule for weekly invoices instead of default (For Companies) | `useRentalInvoicingRuleForWeeklyInvoicesCompanies` | Not saved |  |
+| Use Rental invoicing rule for weekly invoices instead of default (For Individuals) | `useRentalInvoicingRuleForWeeklyInvoicesIndividuals` | Saved, no reader |  |
+| Use Rental invoicing rule for weekly invoices instead of default (For Companies) | `useRentalInvoicingRuleForWeeklyInvoicesCompanies` | Saved, no reader |  |
 | Default Invoicing Rule for Weekly Invoices (For Individuals) | `defaultInvoicingRuleForWeeklyInvoicesIndividuals` | Saved, no reader |  |
 | Default Invoicing Rule for Weekly Invoices (For Companies) | `defaultInvoicingRuleForWeeklyInvoicesCompanies` | Saved, no reader |  |
 | Enable customer wise setting for monthly invoicing | `enableCustomerWiseSettingForMonthlyInvoicing` | Saved, no reader |  |
 | Invoicing Cut-off Date (Start invoicing from this date) | `invoicingCutoffDate` | Saved, no reader |  |
-| Do not Generate Invoice On Agreement Closing | `doNotGenerateInvoiceOnAgreementClosing` | Not saved |  |
-| Add Row In Merge Invoices | — | Missing |  |
-| Generate Daily Invoice For Any Period | `generateDailyInvoiceForAnyPeriod` | Not saved |  |
-| Merge Invoices For All Branches | — | Missing |  |
-| Enable Future Invoicing | `enableFutureInvoicing` | Not saved |  |
-| Branch Wise Invoicing | `branchWiseInvoicing` | Not saved |  |
-| Invoice Fuel Charges on Replacement | `invoiceFuelChargesOnReplacement` | Not saved |  |
-| Show PO No in Invoicing Engine | — | Missing |  |
-| Show Agreement Notes In Invoice Description | — | Missing |  |
+| Do not Generate Invoice On Agreement Closing | `doNotGenerateInvoiceOnAgreementClosing` | Saved, no reader |  |
+| Add Row In Merge Invoices | `addRowInMergeInvoices` | Saved, no reader | |
+| Generate Daily Invoice For Any Period | `generateDailyInvoiceForAnyPeriod` | Saved, no reader |  |
+| Merge Invoices For All Branches | `mergeInvoicesForAllBranches` | Saved, no reader | |
+| Enable Future Invoicing | `enableFutureInvoicing` | Saved, no reader |  |
+| Branch Wise Invoicing | `branchWiseInvoicing` | Saved, no reader |  |
+| Invoice Fuel Charges on Replacement | `invoiceFuelChargesOnReplacement` | Saved, no reader |  |
+| Show PO No in Invoicing Engine | `showPoNoInInvoicingEngine` | Saved, no reader | |
+| Show Agreement Notes In Invoice Description | `showAgreementNotesInInvoiceDescription` | Saved, no reader | |
 | Invoice Date As Generation Date | `invoiceDateAsGenerationDate` | Saved, no reader |  |
 | Invoice Date As Generation Date For All Invoices | `invoiceDateAsGenerationDateForAllInvoices` | Saved, no reader |  |
-| Create Credit Notes For Rental Only | — | Missing |  |
-| Agreement No In Credit And Debit Note | — | Missing |  |
+| Create Credit Notes For Rental Only | `createCreditNotesForRentalOnly` | Saved, no reader | |
+| Agreement No In Credit And Debit Note | `agreementNoInCreditAndDebitNote` | Saved, no reader | |
 
 ## Advance tax receipts and invoices
 
@@ -243,13 +244,13 @@ Consumers: Advance Tax Receipt/Invoice, Booking/Agreement advances.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Make Receipt/Deposit Optional In Advance Tax Invoice | `makeReceiptDepositOptionalInAdvanceTaxInvoice` | Not saved |  |
-| Auto Calculate Tax in Advance Tax Invoice | — | Missing |  |
-| Show description for ATI allocation in Invoice | `showDescriptionForAtiAllocationInInvoice` | Not saved |  |
-| Delete ATI Reversal | — | Missing |  |
-| Generate Advance Tax Invoice From Advance Tax Receipt | `generateAdvanceTaxInvoiceFromAdvanceTaxReceipt` | Not saved |  |
-| Add Advance as ATR and Generate ATI (Booking/Agreement) | `generateAdvanceAsAtrAndGenerateAtiBookingAgreement` | Not saved |  |
-| Agreement Start Date As Advance Receipt And Deposit Date | `agreementStartDateAsAdvanceReceiptAndDepositDate` | Not saved |  |
+| Make Receipt/Deposit Optional In Advance Tax Invoice | `makeReceiptDepositOptionalInAdvanceTaxInvoice` | Saved, no reader |  |
+| Auto Calculate Tax in Advance Tax Invoice | `autoCalculateTaxInAdvanceTaxInvoice` | Saved, no reader | |
+| Show description for ATI allocation in Invoice | `showDescriptionForAtiAllocationInInvoice` | Saved, no reader |  |
+| Delete ATI Reversal | `deleteAtiReversal` | Saved, no reader | |
+| Generate Advance Tax Invoice From Advance Tax Receipt | `generateAdvanceTaxInvoiceFromAdvanceTaxReceipt` | Saved, no reader |  |
+| Add Advance as ATR and Generate ATI (Booking/Agreement) | `generateAdvanceAsAtrAndGenerateAtiBookingAgreement` | Saved, no reader |  |
+| Agreement Start Date As Advance Receipt And Deposit Date | `agreementStartDateAsAdvanceReceiptAndDepositDate` | Saved, no reader |  |
 
 ## Miscellaneous invoice
 
@@ -257,8 +258,8 @@ Consumers: Misc Invoice.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Select Charges Type In Misc Invoice | `selectChargesTypeInMiscInvoice` | Not saved |  |
-| Allow Zero Charges In Misc | `allowZeroChargesInMisc` | Not saved |  |
+| Select Charges Type In Misc Invoice | `selectChargesTypeInMiscInvoice` | Saved, no reader |  |
+| Allow Zero Charges In Misc | `allowZeroChargesInMisc` | Saved, no reader |  |
 | Allow Quantity And Rate Column In Misc Invoice | `allowQuantityAndRateColumnInMiscInvoice` | Saved, no reader |  |
 
 ## Receipts, allocation and card payments
@@ -267,27 +268,27 @@ Consumers: Receipt, Refund, Credit Note allocation.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Receipt On-Screen Allocation with Receivables | `receiptOnScreenAllocationWithReceivables` | Not saved |  |
+| Receipt On-Screen Allocation with Receivables | `receiptOnScreenAllocationWithReceivables` | Saved, no reader |  |
 | Receipt On-Screen Allocation with Types of Charges | `receiptOnScreenAllocationWithTypesOfCharges` | Saved, no reader |  |
-| Agreement Receipt Allocate Only With Agreement Invoices | `agreementReceiptAllocateOnlyWithAgreementInvoices` | Not saved |  |
+| Agreement Receipt Allocate Only With Agreement Invoices | `agreementReceiptAllocateOnlyWithAgreementInvoices` | Saved, no reader |  |
 | Do Not Allow Receipt Creation Without Agreement | `doNotAllowReceiptCreationWithoutAgreement` | Saved, no reader |  |
-| Charges Type Wise Allocation Based On Due Amounts | — | Missing |  |
+| Charges Type Wise Allocation Based On Due Amounts | `chargesTypeWiseAllocationBasedOnDueAmounts` | Saved, no reader | |
 | Allow Receipt On Screen Allocation Partially | `allowReceiptOnScreenAllocationPartially` | Saved, no reader |  |
-| Allow Auto Allocation On Receipts | — | Missing |  |
-| Allow Over Allocation for Credit Notes/Receipts | `allowOverAllocationForCreditNotesReceipts` | Not saved |  |
-| Auto Adjust Rounding Differences in Receipts | — | Missing |  |
+| Allow Auto Allocation On Receipts | `allowAutoAllocationOnReceipts` | Saved, no reader | |
+| Allow Over Allocation for Credit Notes/Receipts | `allowOverAllocationForCreditNotesReceipts` | Saved, no reader |  |
+| Auto Adjust Rounding Differences in Receipts | `autoAdjustRoundingDifferencesInReceipts` | Saved, no reader | |
 | Show Agreement In Receipt | `showAgreementInReceipt` | Saved, no reader |  |
-| Show Bank Detail For Debit Card In Receipt | — | Missing |  |
-| Allow Gate Pass Print Without Receipt | `allowGatePassPrintWithoutReceipt` | Not saved |  |
-| Allow Payments Below 1 | — | Missing |  |
-| Allow Partial Refund | `allowPartialRefund` | Not saved |  |
+| Show Bank Detail For Debit Card In Receipt | `showBankDetailForDebitCardInReceipt` | Saved, no reader | |
+| Allow Gate Pass Print Without Receipt | `allowGatePassPrintWithoutReceipt` | Saved, no reader |  |
+| Allow Payments Below 1 | `allowPaymentsBelowOne` | Saved, no reader | |
+| Allow Partial Refund | `allowPartialRefund` | Saved, no reader |  |
 | Use Customer Branch For Vouchers | `useCustomerBranchForVouchers` | Saved, no reader |  |
-| Fixed Credit Card Commission In Receipt | — | Missing |  |
+| Fixed Credit Card Commission In Receipt | `fixedCreditCardCommissionInReceipt` | Saved, no reader | |
 | Make Credit Card Info Required In Receipt | `makeCreditCardInfoRequiredInReceipt` | Saved, no reader |  |
-| Add VAT amount for Credit Card Commission in Receipt | — | Missing |  |
-| Credit Card Last 4 Digits | `creditCardLast4Digits` | Not saved |  |
-| Auto Credit Card Commission | — | Missing |  |
-| Staff Fine Receipt | — | Missing |  |
+| Add VAT amount for Credit Card Commission in Receipt | `addVatAmountForCreditCardCommissionInReceipt` | Saved, no reader | |
+| Credit Card Last 4 Digits | `creditCardLast4Digits` | Saved, no reader |  |
+| Auto Credit Card Commission | `autoCreditCardCommission` | Saved, no reader | |
+| Staff Fine Receipt | `staffFineReceipt` | Saved, no reader | |
 | DDA Receipts Payment Methods | `ddaReceiptsPaymentMethods` | Saved, no reader |  |
 
 ## Cash deposits and card bank transfers
@@ -296,10 +297,10 @@ Consumers: Cash Deposit, Card Transactions Bank Transfer.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Show All Type Of Payments In Cash Deposits | `showAllTypeOfPaymentsInCashDeposits` | Not saved |  |
-| Allow Auto Allocation On Cash Deposits | — | Missing |  |
-| Add Payment In Credit Card Bank Transfer | `addPaymentInCreditCardBankTransfer` | Not saved |  |
-| Create Card Transactions Bank Transfer based on Date range | — | Missing |  |
+| Show All Type Of Payments In Cash Deposits | `showAllTypeOfPaymentsInCashDeposits` | Saved, no reader |  |
+| Allow Auto Allocation On Cash Deposits | `allowAutoAllocationOnCashDeposits` | Saved, no reader | |
+| Add Payment In Credit Card Bank Transfer | `addPaymentInCreditCardBankTransfer` | Saved, no reader |  |
+| Create Card Transactions Bank Transfer based on Date range | `createCardTransactionsBankTransferByDateRange` | Saved, no reader | |
 
 ## Supplier bills and payments
 
@@ -308,10 +309,10 @@ Consumers: Bill, Fine Bill, Payment.
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
 | Allow Supplier Payment On Screen Allocation Partially | `allowSupplierPaymentOnScreenAllocationPartially` | Saved, no reader |  |
-| Auto Approve All Bills Except Fine Bills | `autoApproveAllBillsExceptFineBills` | Not saved |  |
-| Import And Attach PO In Bill | `importAndAttachPoInBill` | Not saved |  |
-| General bill Quantity/Price based on PO | `generalBillQuantityPriceBasedOnPo` | Not saved |  |
-| Allow General Bill On Customer | `allowGeneralBillOnCustomer` | Not saved |  |
+| Auto Approve All Bills Except Fine Bills | `autoApproveAllBillsExceptFineBills` | Saved, no reader |  |
+| Import And Attach PO In Bill | `importAndAttachPoInBill` | Saved, no reader |  |
+| General bill Quantity/Price based on PO | `generalBillQuantityPriceBasedOnPo` | Saved, no reader |  |
+| Allow General Bill On Customer | `allowGeneralBillOnCustomer` | Saved, no reader |  |
 
 ## Purchasing and inventory
 
@@ -319,14 +320,14 @@ Consumers: Purchase Order, GRN, Items, Job Card issue.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Create Multiple Bills On Purchase Order | `createMultipleBillsOnPurchaseOrder` | Not saved |  |
-| Auto-fetch Unit Price in PO from Last Supplier Purchase Based on GRN | `autoFetchUnitPriceInPoFromLastSupplierPurchaseBasedOnGrn` | Not saved |  |
-| Purchase And Sales History In Purchase Order | `purchaseAndSalesHistoryInPurchaseOrder` | Not saved |  |
-| Auto Issue of Items in JC from GRN | `autoIssueOfItemsInJcFromGrn` | Not saved |  |
-| Grn As Financial Voucher | `grnAsFinancialVoucher` | Not saved |  |
+| Create Multiple Bills On Purchase Order | `createMultipleBillsOnPurchaseOrder` | Saved, no reader |  |
+| Auto-fetch Unit Price in PO from Last Supplier Purchase Based on GRN | `autoFetchUnitPriceInPoFromLastSupplierPurchaseBasedOnGrn` | Saved, no reader |  |
+| Purchase And Sales History In Purchase Order | `purchaseAndSalesHistoryInPurchaseOrder` | Saved, no reader |  |
+| Auto Issue of Items in JC from GRN | `autoIssueOfItemsInJcFromGrn` | Saved, no reader |  |
+| Grn As Financial Voucher | `grnAsFinancialVoucher` | Saved, no reader |  |
 | Do Not Allow Discount In PO | `doNotAllowDiscountInPo` | Saved, no reader |  |
-| Is po no mandatory for company in | `isPoNoMandatoryForComapnyIn` | Not saved |  |
-| Allow Item Details On Barcode | — | Missing |  |
+| Is po no mandatory for company in | `isPoNoMandatoryForComapnyIn` | Saved, no reader |  |
+| Allow Item Details On Barcode | `allowItemDetailsOnBarcode` | Saved, no reader | |
 
 ## Vouchers, journals and period closing
 
@@ -335,16 +336,16 @@ Consumers: Voucher numbering/printing, JV import, month close.
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
 | Allow Printing Of Voided Vouchers | `allowPrintingOfVoidedVouchers` | Saved, no reader |  |
-| Enable Voucher Printing After Approval | `enableVoucherPrintingAfterApproval` | Not saved |  |
-| Require Fiscal Year for Financial Entries | — | Missing |  |
-| Ignore Debit/Credit Equivalence While Closing Month | — | Missing |  |
+| Enable Voucher Printing After Approval | `enableVoucherPrintingAfterApproval` | Saved, no reader |  |
+| Require Fiscal Year for Financial Entries | `requireFiscalYearForFinancialEntries` | Saved, no reader | |
+| Ignore Debit/Credit Equivalence While Closing Month | `ignoreDebitCreditEquivalenceWhileClosingMonth` | Saved, no reader | |
 | Dont Check Depreciation And Amortization In Fiscal Month Closing | `dontCheckDepreciationAndAmortizationInFiscalMonthClosing` | Saved, no reader |  |
-| Auto-assign Branch from Vehicle in Voucher Lines | — | Missing |  |
-| Attach Asset Branch With Voucherlines | — | Missing |  |
-| Allow All Contact Groups In JV Import VoucherLines | — | Missing |  |
-| Customize Revenue Linking For Contact Groups | `customizeRevenueLinkingForContactGroups` | Not saved |  |
-| Show Logo In App Report Print | `showLogoInAppReportPrint` | Not saved |  |
-| Commercial Registration Number In Invoice/Receipt Print | — | Missing |  |
+| Auto-assign Branch from Vehicle in Voucher Lines | `autoAssignBranchFromVehicleInVoucherLines` | Saved, no reader | |
+| Attach Asset Branch With Voucherlines | `attachAssetBranchWithVoucherLines` | Saved, no reader | |
+| Allow All Contact Groups In JV Import VoucherLines | `allowAllContactGroupsInJvImportVoucherLines` | Saved, no reader | |
+| Customize Revenue Linking For Contact Groups | `customizeRevenueLinkingForContactGroups` | Saved, no reader |  |
+| Show Logo In App Report Print | `showLogoInAppReportPrint` | Saved, no reader |  |
+| Commercial Registration Number In Invoice/Receipt Print | `commercialRegistrationNumberInInvoiceReceiptPrint` | Saved, no reader | |
 
 ## Statements of account and receivables
 
@@ -352,20 +353,20 @@ Consumers: Customer/Supplier SOA, Receivable Age Analysis, Credit Note.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Show All Due Vouchers Statement Of Accounts | `showAllDueVouchersStatementOfAccounts` | Not saved |  |
-| Show Allocations In Statement Of Account | `showAllocationsInStatementOfAccount` | Not saved |  |
-| Show Allocations In Credit Note | `showAllocationsInCreditNote` | Not saved |  |
-| Get SOA Of Current Branch Customers Only | `getSoaOfCurrentBranchCustomersOnly` | Not saved |  |
-| Show Booking Reference No In Statement of Account and Receipt Allocation | `showBookingReferenceNoInStatementOfAccountAndReceiptAllocation` | Not saved |  |
-| Show Voucher Detailed Description In SOA | `showVoucherDetailedDescriptionInSoa` | Not saved |  |
-| Show Voucher Description In Supplier OutStanding SOA | `showVoucherDescriptionInSupplierOutstandingSoa` | Not saved |  |
-| Show Plate No For Workshop Invoice In SOA | `showPlateNoForWorkshopInvoiceInSoa` | Not saved |  |
-| Show Description For Limousine Invoice In SOA | `showDescriptionForLimousineInvoiceInSoa` | Not saved |  |
-| Show First Vehicle In Bill SOA | `showFirstVehicleInBillSoa` | Not saved |  |
-| Show UnAllocated Amount In Receivable Age Analysis | `showUnallocatedAmountInReceivableAgeAnalysis` | Not saved |  |
+| Show All Due Vouchers Statement Of Accounts | `showAllDueVouchersStatementOfAccounts` | Saved, no reader |  |
+| Show Allocations In Statement Of Account | `showAllocationsInStatementOfAccount` | Saved, no reader |  |
+| Show Allocations In Credit Note | `showAllocationsInCreditNote` | Saved, no reader |  |
+| Get SOA Of Current Branch Customers Only | `getSoaOfCurrentBranchCustomersOnly` | Saved, no reader |  |
+| Show Booking Reference No In Statement of Account and Receipt Allocation | `showBookingReferenceNoInStatementOfAccountAndReceiptAllocation` | Saved, no reader |  |
+| Show Voucher Detailed Description In SOA | `showVoucherDetailedDescriptionInSoa` | Saved, no reader |  |
+| Show Voucher Description In Supplier OutStanding SOA | `showVoucherDescriptionInSupplierOutstandingSoa` | Saved, no reader |  |
+| Show Plate No For Workshop Invoice In SOA | `showPlateNoForWorkshopInvoiceInSoa` | Saved, no reader |  |
+| Show Description For Limousine Invoice In SOA | `showDescriptionForLimousineInvoiceInSoa` | Saved, no reader |  |
+| Show First Vehicle In Bill SOA | `showFirstVehicleInBillSoa` | Saved, no reader |  |
+| Show UnAllocated Amount In Receivable Age Analysis | `showUnallocatedAmountInReceivableAgeAnalysis` | Saved, no reader |  |
 | Show Fine Invoice Detail In Customer SOA | `showFineInvoiceDetailInCustomerSoa` | Saved, no reader |  |
-| Show Agreement No In SOA from Vouchers | — | Missing |  |
-| Show Only Due Vouchers based on Credit Period | `showOnlyDueVouchersBasedOnCreditPeriod` | Not saved |  |
+| Show Agreement No In SOA from Vouchers | `showAgreementNoInSoaFromVouchers` | Saved, no reader | |
+| Show Only Due Vouchers based on Credit Period | `showOnlyDueVouchersBasedOnCreditPeriod` | Saved, no reader |  |
 | Do Not Show Agreement No In SOA Email | `doNotShowAgreementNoInSOAEmail` | Saved, no reader |  |
 
 ## Operational and financial reports
@@ -374,13 +375,13 @@ Consumers: Reports module.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Estimated Revenue Reports (Generate based on actual closing charges) | `estimatedRevenueReportsGenerateBasedOnActualClosingCharges` | Not saved |  |
-| Include Fuel Charges In Revenue Analysis Report | `includeFuelChargesInRevenueAnalysisReport` | Not saved |  |
-| Exclude Asset Disposal From Reports | — | Missing |  |
-| Show Branch Column In Tax Return Report | — | Missing |  |
-| Show Bill No From Payment Voucherline In Tax Return Report | — | Missing |  |
-| Show Fine Log Detail In Export To Excel | — | Missing |  |
-| Show Tax Column In Toll Print | — | Missing |  |
+| Estimated Revenue Reports (Generate based on actual closing charges) | `estimatedRevenueReportsGenerateBasedOnActualClosingCharges` | Saved, no reader |  |
+| Include Fuel Charges In Revenue Analysis Report | `includeFuelChargesInRevenueAnalysisReport` | Saved, no reader |  |
+| Exclude Asset Disposal From Reports | `excludeAssetDisposalFromReports` | Saved, no reader | |
+| Show Branch Column In Tax Return Report | `showBranchColumnInTaxReturnReport` | Saved, no reader | |
+| Show Bill No From Payment Voucherline In Tax Return Report | `showBillNoFromPaymentVoucherLineInTaxReturnReport` | Saved, no reader | |
+| Show Fine Log Detail In Export To Excel | `showFineLogDetailInExportToExcel` | Saved, no reader | |
+| Show Tax Column In Toll Print | `showTaxColumnInTollPrint` | Saved, no reader | |
 | Vehicle Profit/Loss Report Settings: exclude following accounts | `vehicleProfitLossExcludedAccounts` | Read | VehicleReportsService.ProfitLoss.cs |
 | Due For Sale/De-fleeting: KMs | `dueForSaleKMsThreshold` | Read | DueForSaleVehicleReportService.cs |
 | Due For Sale/De-fleeting: Period (Years) | `dueForSalePeriodYears` | Read | DueForSaleVehicleReportService.cs |
@@ -394,10 +395,10 @@ Consumers: Dashboard widgets.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Show Booked Vehicles In Dashboard | `showBookedVehiclesInDashboard` | Not saved |  |
-| Apply Permission On Dashboard Widgets | — | Missing |  |
-| Show Limo Vehicles In Dashboard | `showLimoVehiclesInDashboard` | Not saved |  |
-| Show Replacement Today Vehicles In Dashboard | `showReplacementTodayVehiclesInDashboard` | Not saved |  |
+| Show Booked Vehicles In Dashboard | `showBookedVehiclesInDashboard` | Saved, no reader |  |
+| Apply Permission On Dashboard Widgets | `applyPermissionOnDashboardWidgets` | Saved, no reader | |
+| Show Limo Vehicles In Dashboard | `showLimoVehiclesInDashboard` | Saved, no reader |  |
+| Show Replacement Today Vehicles In Dashboard | `showReplacementTodayVehiclesInDashboard` | Saved, no reader |  |
 
 ## Customers, contacts, branches and staff
 
@@ -405,14 +406,14 @@ Consumers: Individual/Company Customer, Contacts, Branch, Broker.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Dont Allow To Save Customer With Expiry Doucment | `dontAllowToSaveCustomerWithExpiryDocument` | Not saved |  |
-| Allow Only Numeric Number in Mobile Phone on Customer | `allowOnlyNumericNumberInMobilePhoneOnCustomer` | Not saved |  |
-| Show Advance Phone Number Input In Contacts | `showAdvancePhoneNumberInputInContacts` | Not saved |  |
-| Show Only Staff For User Contact | `showOnlyStaffForUserContact` | Not saved |  |
+| Dont Allow To Save Customer With Expiry Doucment | `dontAllowToSaveCustomerWithExpiryDocument` | Saved, no reader |  |
+| Allow Only Numeric Number in Mobile Phone on Customer | `allowOnlyNumericNumberInMobilePhoneOnCustomer` | Saved, no reader |  |
+| Show Advance Phone Number Input In Contacts | `showAdvancePhoneNumberInputInContacts` | Saved, no reader |  |
+| Show Only Staff For User Contact | `showOnlyStaffForUserContact` | Saved, no reader |  |
 | Allow Duplicate Customer Name While Creating New Customer | `allowDuplicateCustomerNameWhileCreatingNewCustomer` | Saved, no reader |  |
-| State Field Mandatory In Branch | — | Missing |  |
+| State Field Mandatory In Branch | `stateFieldMandatoryInBranch` | Saved, no reader | |
 | Select Customer From List | `selectCustomerFromList` | Saved, no reader |  |
-| Sales Person Designation | `salesPersonDesignation` | Not saved |  |
+| Sales Person Designation | `salesPersonDesignation` | Saved, no reader |  |
 
 ## Fleet and vehicle master
 
@@ -420,21 +421,21 @@ Consumers: Fleet Vehicle, alerts, Tamm download.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Separate Make And Model In Fleet | `separateMakeAndModelInFleet` | Not saved |  |
-| Replacement Of Make And Model In Grid For Vehicles | `replacementOfMakeAndModelInGridForVehicles` | Not saved |  |
-| Vehicle Search By Chassis No besides Plate No | `vehicleSearchByChassisNoBesidesPlateNo` | Not saved |  |
-| Don't allow Chassis No duplication in vehicle (Active+Defleet) | — | Missing |  |
-| Show Expiry Details For Warranty Of Vehicles | `showExpiryDetailsForWarrantyOfVehicles` | Not saved |  |
-| Show Mortgage In Vehicle | — | Missing |  |
-| Alerts For External Vehicle | `alertsForExternalVehicle` | Not saved |  |
-| Alerts For Mortgage Vehicle | `alertsForMortgageVehicle` | Not saved |  |
+| Separate Make And Model In Fleet | `separateMakeAndModelInFleet` | Saved, no reader |  |
+| Replacement Of Make And Model In Grid For Vehicles | `replacementOfMakeAndModelInGridForVehicles` | Saved, no reader |  |
+| Vehicle Search By Chassis No besides Plate No | `vehicleSearchByChassisNoBesidesPlateNo` | Saved, no reader |  |
+| Don't allow Chassis No duplication in vehicle (Active+Defleet) | `dontAllowChassisNoDuplicationInVehicle` | Saved, no reader | |
+| Show Expiry Details For Warranty Of Vehicles | `showExpiryDetailsForWarrantyOfVehicles` | Saved, no reader |  |
+| Show Mortgage In Vehicle | `showMortgageInVehicle` | Saved, no reader | |
+| Alerts For External Vehicle | `alertsForExternalVehicle` | Saved, no reader |  |
+| Alerts For Mortgage Vehicle | `alertsForMortgageVehicle` | Saved, no reader |  |
 | Mileage Update Alert After Months | `mileageUpdateAlertAfterMonths` | Read | FleetAlertsService.cs |
 | Service Alerts Prior Kms | `serviceAlertsPriorKms` | Read | FleetAlertsService.cs |
 | Service Alerts Prior Days | `serviceAlertsPriorDays` | Read | FleetAlertsService.cs |
-| Warranty Type | — | Missing |  |
-| Link CRS Vehicle With Workshop Vehicle On ChassisNo | `linkCrsVehicleWithWorkshopVehicleOnChassisNo` | Not saved |  |
-| Merge English And Arabic Description And Location in Downloading Tamm | `mergeEnglishAndArabicDescriptionAndLocationInDownloadingTamm` | Not saved |  |
-| Vehicle Registration Expiry and Service due Popup On Agreement/Movements Saving | `vehicleRegistrationExpiryAndServiceDuePopupOnAgreementMovementsSaving` | Not saved |  |
+| Warranty Type | `warrantyType` | Saved, no reader | |
+| Link CRS Vehicle With Workshop Vehicle On ChassisNo | `linkCrsVehicleWithWorkshopVehicleOnChassisNo` | Saved, no reader |  |
+| Merge English And Arabic Description And Location in Downloading Tamm | `mergeEnglishAndArabicDescriptionAndLocationInDownloadingTamm` | Saved, no reader |  |
+| Vehicle Registration Expiry and Service due Popup On Agreement/Movements Saving | `vehicleRegistrationExpiryAndServiceDuePopupOnAgreementMovementsSaving` | Saved, no reader |  |
 
 ## Vehicle movements
 
@@ -442,17 +443,17 @@ Consumers: Workshop/NRM/NRT/Custody movements, Service Log.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Enable Location Details In Movements | `enableLocationDetailsInMovements` | Not saved |  |
-| PO Mandatory for Workshop Movement | `poMandatoryForWorkshopMovement` | Not saved |  |
-| Notes Mandatory for Workshop Movement | `notesMandatoryForWorkshopMovement` | Not saved |  |
-| Allow Workshop Movement for External Vehicle In CRS | `allowWorkshopMovementForExternalVehicleInCrs` | Not saved |  |
-| Show Driver Minutes In Movements | — | Missing |  |
-| Allow Workshop PO | — | Missing |  |
-| Don't allow Workshop Movement, when already vehicle status is Workshop | `dontAllowWorkshopMovementWhenAlreadyVehicleStatusIsWorkshop` | Not saved |  |
-| Select To Branch In NRT Movement | `selectToBranchInNrtMovement` | Not saved |  |
-| Show Custom Field for Check-out and Check-in Movement | `showCustomFieldForCheckOutAndCheckInMovement` | Not saved |  |
-| Show Custom Field 3 in Movement | `showCustomField3InMovement` | Not saved |  |
-| Show Mileage In/Fuel In Without Vehicle Change | — | Missing |  |
+| Enable Location Details In Movements | `enableLocationDetailsInMovements` | Saved, no reader |  |
+| PO Mandatory for Workshop Movement | `poMandatoryForWorkshopMovement` | Saved, no reader |  |
+| Notes Mandatory for Workshop Movement | `notesMandatoryForWorkshopMovement` | Saved, no reader |  |
+| Allow Workshop Movement for External Vehicle In CRS | `allowWorkshopMovementForExternalVehicleInCrs` | Saved, no reader |  |
+| Show Driver Minutes In Movements | `showDriverMinutesInMovements` | Saved, no reader | |
+| Allow Workshop PO | `allowWorkshopPo` | Saved, no reader | |
+| Don't allow Workshop Movement, when already vehicle status is Workshop | `dontAllowWorkshopMovementWhenAlreadyVehicleStatusIsWorkshop` | Saved, no reader |  |
+| Select To Branch In NRT Movement | `selectToBranchInNrtMovement` | Saved, no reader |  |
+| Show Custom Field for Check-out and Check-in Movement | `showCustomFieldForCheckOutAndCheckInMovement` | Saved, no reader |  |
+| Show Custom Field 3 in Movement | `showCustomField3InMovement` | Saved, no reader |  |
+| Show Mileage In/Fuel In Without Vehicle Change | `showMileageInFuelInWithoutVehicleChange` | Saved, no reader | |
 | Allow Moments For Sale Vehicle | `allowMovementsForSaleVehicle` | Saved, no reader |  |
 | Do not allow custody movements having due amount greater than | `custodyMovementDueAmountLimit` | Saved, no reader |  |
 | Show All Workshop Movements In Service Log | `showAllWorkshopMovementsInServiceLog` | Read | ServiceLogService.cs |
@@ -463,9 +464,9 @@ Consumers: Job Card, Job Estimation, Job print.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Show Last Job Detail On Job Print | `showLastJobDetailOnJobPrint` | Not saved |  |
-| Don't Allow Print For Un-Approved Job Estimation | `dontAllowPrintForUnApprovedJobEstimation` | Not saved |  |
-| Do Not Generate Job Closing Invoice For Internal Customer | `doNotGenerateJobClosingInvoiceForInternalCustomer` | Not saved |  |
+| Show Last Job Detail On Job Print | `showLastJobDetailOnJobPrint` | Saved, no reader |  |
+| Don't Allow Print For Un-Approved Job Estimation | `dontAllowPrintForUnApprovedJobEstimation` | Saved, no reader |  |
+| Do Not Generate Job Closing Invoice For Internal Customer | `doNotGenerateJobClosingInvoiceForInternalCustomer` | Saved, no reader |  |
 
 ## Assets, depreciation, total loss and accidents
 
@@ -473,15 +474,15 @@ Consumers: Assets, Asset Disposal, Accidents.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Enable TotalLoss In Assets | `enableTotalLossInAssets` | Not saved |  |
-| Add Damage Charges and invoiceable checkbox on Accident Module | `addDamageChargesAndInvoiceableCheckboxOnAccidentModule` | Not saved |  |
-| Claim Charges In TotalLoss | `claimChargesInTotalLoss` | Not saved |  |
-| Tax Inclusive Calculation On Asset Disposal | — | Missing |  |
-| Pending Depreciation Editable On Asset Disposal | — | Missing |  |
-| Allow Asset Sale Invoice Creation Date As Asset Disposal Date | `allowAssetSaleInvoiceCreationDateAsAssetDisposalDate` | Not saved |  |
-| Depreciation Till Of Sale Date Instead Of Disposal Date | `depreciationTillOfSaleDateInsteadOfDisposalDate` | Not saved |  |
-| Do Not Allow Asset Creation/Disposal If Vehicle Does Not Exist | `doNotAllowAssetCreationIfVehicleDoesNotExist` | Not saved |  |
-| Prevent Asset Disposal for Hired Vehicles | — | Missing |  |
+| Enable TotalLoss In Assets | `enableTotalLossInAssets` | Saved, no reader |  |
+| Add Damage Charges and invoiceable checkbox on Accident Module | `addDamageChargesAndInvoiceableCheckboxOnAccidentModule` | Saved, no reader |  |
+| Claim Charges In TotalLoss | `claimChargesInTotalLoss` | Saved, no reader |  |
+| Tax Inclusive Calculation On Asset Disposal | `taxInclusiveCalculationOnAssetDisposal` | Saved, no reader | |
+| Pending Depreciation Editable On Asset Disposal | `pendingDepreciationEditableOnAssetDisposal` | Saved, no reader | |
+| Allow Asset Sale Invoice Creation Date As Asset Disposal Date | `allowAssetSaleInvoiceCreationDateAsAssetDisposalDate` | Saved, no reader |  |
+| Depreciation Till Of Sale Date Instead Of Disposal Date | `depreciationTillOfSaleDateInsteadOfDisposalDate` | Saved, no reader |  |
+| Do Not Allow Asset Creation/Disposal If Vehicle Does Not Exist | `doNotAllowAssetCreationIfVehicleDoesNotExist` | Saved, no reader |  |
+| Prevent Asset Disposal for Hired Vehicles | `preventAssetDisposalForHiredVehicles` | Saved, no reader | |
 | Asset Disposal Expense/Revenue Posting Options | `assetDisposalPostingOption` | Saved, no reader |  |
 | Estimate or Set Asset Sale Price | `estimateOrSetAssetSalePrice` | Saved, no reader |  |
 | Declining Depr On Asset Life Book Value | `decliningDepreciationOnAssetLifeBookValue` | Saved, no reader |  |
@@ -493,12 +494,12 @@ Consumers: Custom Amortization Plan/Voucher.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Calculate Amortization For Last Period Instead Of Passing Pending Amount | `calculateAmortizationForLastPeriodInsteadOfPassingPendingAmount` | Not saved |  |
-| Do Not Club Previous Months If Already Amortized | — | Missing |  |
-| Attach Vehicle with Account to Debit in Custom Amortization Plan | — | Missing |  |
-| Attach Vehicle with Account to Credit in Custom Amortization Plan | — | Missing |  |
-| Mark Custom Amortization Voucher as Non-Financial | — | Missing |  |
-| Post Amortization By Plan Date In Custom Voucher | — | Missing |  |
+| Calculate Amortization For Last Period Instead Of Passing Pending Amount | `calculateAmortizationForLastPeriodInsteadOfPassingPendingAmount` | Saved, no reader |  |
+| Do Not Club Previous Months If Already Amortized | `doNotClubPreviousMonthsIfAlreadyAmortized` | Saved, no reader | |
+| Attach Vehicle with Account to Debit in Custom Amortization Plan | `attachVehicleWithAccountToDebitInCustomAmortizationPlan` | Saved, no reader | |
+| Attach Vehicle with Account to Credit in Custom Amortization Plan | `attachVehicleWithAccountToCreditInCustomAmortizationPlan` | Saved, no reader | |
+| Mark Custom Amortization Voucher as Non-Financial | `markCustomAmortizationVoucherAsNonFinancial` | Saved, no reader | |
+| Post Amortization By Plan Date In Custom Voucher | `postAmortizationByPlanDateInCustomVoucher` | Saved, no reader | |
 
 ## Cheques and PDC
 
@@ -506,14 +507,14 @@ Consumers: Cheque receivables/payables, PDC.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Do Not Show Unapproved PDC | `doNotShowUnapprovedPdc` | Not saved |  |
+| Do Not Show Unapproved PDC | `doNotShowUnapprovedPdc` | Saved, no reader |  |
 | Allow PDC Printing Before Clearance | `allowPdcPrintingBeforeClearance` | Saved, no reader |  |
-| Allow Resubmit On Cheque Receivables | `allowResubmitOnChequeReceivables` | Not saved |  |
-| Enable Current/Previous Dated Cheque Directly To Bank | `enableCurrentPreviousDatedChequeDirectlyToBank` | Not saved |  |
-| Enable Current/Previous Dated Cheque Payable Directly To Bank | `enableCurrentPreviousDatedChequePayableDirectlyToBank` | Not saved |  |
-| Allow to edit RV after cheque mature | — | Missing |  |
+| Allow Resubmit On Cheque Receivables | `allowResubmitOnChequeReceivables` | Saved, no reader |  |
+| Enable Current/Previous Dated Cheque Directly To Bank | `enableCurrentPreviousDatedChequeDirectlyToBank` | Saved, no reader |  |
+| Enable Current/Previous Dated Cheque Payable Directly To Bank | `enableCurrentPreviousDatedChequePayableDirectlyToBank` | Saved, no reader |  |
+| Allow to edit RV after cheque mature | `allowEditRvAfterChequeMature` | Saved, no reader | |
 | Do Not Allow Duplicate Cheque Number In Receipts And Payments | `doNotAllowDuplicateChequeNumberInReceiptsAndPayments` | Saved, no reader |  |
-| Allow Date Selection on PDC to CDC Conversion | — | Missing |  |
+| Allow Date Selection on PDC to CDC Conversion | `allowDateSelectionOnPdcToCdcConversion` | Saved, no reader | |
 
 ## Loan bills
 
@@ -521,12 +522,12 @@ Consumers: Asset Loan Bill, EMI payments.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Allow Non-Bank Financing for Asset Loan Bills | — | Missing |  |
-| Multi Select Loan EMI for Payments | — | Missing |  |
-| Show Loan For General Bill | — | Missing |  |
-| Allow Asset Loan Bill Edit | — | Missing |  |
-| Edit EMI Interest | `editEmiInterest` | Not saved |  |
-| Enter Interest Amount For Asset Loan Payment Plan | — | Missing |  |
+| Allow Non-Bank Financing for Asset Loan Bills | `allowNonBankFinancingForAssetLoanBills` | Saved, no reader | |
+| Multi Select Loan EMI for Payments | `multiSelectLoanEmiForPayments` | Saved, no reader | |
+| Show Loan For General Bill | `showLoanForGeneralBill` | Saved, no reader | |
+| Allow Asset Loan Bill Edit | `allowAssetLoanBillEdit` | Saved, no reader | |
+| Edit EMI Interest | `editEmiInterest` | Saved, no reader |  |
+| Enter Interest Amount For Asset Loan Payment Plan | `enterInterestAmountForAssetLoanPaymentPlan` | Saved, no reader | |
 
 ## Fuel
 
@@ -545,10 +546,10 @@ Consumers: Salik/Darb/Fines download and fine bills.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Disable Tolls And Fines Downloading | `disableTollsAndFinesDownloading` | Not saved |  |
-| Set Fine Bill date as current date | `setBillDateAsCurrentDate` | Not saved |  |
-| Manually Date Change In Fine Bill Generation | `manuallyDateChangeInFineBillGeneration` | Not saved |  |
-| Delete Fine Bills | `deleteFineBills` | Not saved |  |
+| Disable Tolls And Fines Downloading | `disableTollsAndFinesDownloading` | Saved, no reader |  |
+| Set Fine Bill date as current date | `setBillDateAsCurrentDate` | Saved, no reader |  |
+| Manually Date Change In Fine Bill Generation | `manuallyDateChangeInFineBillGeneration` | Saved, no reader |  |
+| Delete Fine Bills | `deleteFineBills` | Saved, no reader |  |
 
 ## Web booking and API keys
 
@@ -567,7 +568,7 @@ Consumers: Trips, limousine invoices.
 
 | Speed setting | Sigma control | Status | Readers |
 |---|---|---|---|
-| Hide Specific Columns In Trip Report (Global Wings) | `hideSpecificColumnsInTripReportGlobalWings` | Not saved |  |
+| Hide Specific Columns In Trip Report (Global Wings) | `hideSpecificColumnsInTripReportGlobalWings` | Saved, no reader |  |
 
 ## Sigma-only controls
 

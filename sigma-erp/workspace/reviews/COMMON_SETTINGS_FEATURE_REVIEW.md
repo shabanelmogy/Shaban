@@ -86,7 +86,19 @@ first reverted the five later migrations, so their data reset when they were re-
 and the new Common columns (back to defaults). Use `database update` without a target to
 apply an older pending migration.
 
+**All Speed options on the page (owner request, 2026-11-21).** Step 3 was done at once
+instead of screen by screen: 79 options (the 77 missing ones, `PostTaxInclusive` as its
+own flag, and the two grace-period hour fields) were added to the page, the model and the
+view models; migration `AddRemainingCommonSettings` adds 79 columns and is applied. The
+page now has 311 controls, all saved. Reviewer assumption: the two Excess KMs Invoicing
+Rule selects use a new `ExcessKmsInvoicingRule` enum (`Monthly`, `AgreementClosing`);
+Speed showed only Monthly, so the owner confirms or corrects the other option.
+
+**Tax Inclusive was inverted.** `TaxInclusionType` is `TaxInclusive = 0`,
+`TaxExclusive = 1`, but the page sent 1 for a ticked Tax Inclusive box, so the tax
+policy read the opposite. The page now sends 0 when ticked and reads 0 as ticked.
+
 Verification: backend Release build, `SettingsCommon*` and `SettingsWorkspaceAdminEndpointTests`
 73/73 passed after the contract step, `has-pending-model-changes` reports none; frontend `tsc`, ESLint and Angular
 development build passed. Pending: browser save/reload of the Common page, push and PR.
-Steps 3 and 4 follow screen by screen.
+Step 4 (readers) follows screen by screen.
