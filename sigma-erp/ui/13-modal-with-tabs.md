@@ -11,6 +11,27 @@
 - [Closing a dirty tabbed modal](13/07-dirty-close.md)
 - [Body padding and nested child draft variant](13/08-body-padding-and-nested-drafts.md)
 
+### Document Allocation dialog
+
+Use the Credit Note and Debit Note Allocation dialogs as the references for
+posted-document settlement. Use the shared `app-editor-dialog` with the
+document reference in the header and summary values for the source amount,
+total allocation and available amount above Open documents. Keep filter and
+Export actions beside the table title, with a wrapping toolbar on narrow
+screens. Expose all eligible open documents by default. A document-type filter
+narrows the view without clearing edits or changing their totals. The document
+owner defines eligible target types and authorizes the save.
+
+With results, use a viewport-bounded wide dialog and a sticky-header
+collection table with its own row scroll. Put Save and Cancel in the fixed
+footer. With no open documents, use a compact empty state with Close and the
+applicable filter, clearing the filter when needed to reach all documents.
+Keep loading and retry available when a read fails. Show type, voucher number,
+booking reference when supplied, date, description, amount, already allocated,
+allocate now and due. Use the exact-money input, stable error placement and
+reserved space specified in [UI14](14/01-bounded-scroll-and-print.md#document-allocation-in-lines).
+Validate each target balance and the source total before Save.
+
 > **Status: Canonical composite** — use `app-editor-dialog` for the modal shell,
 > `app-editor-tabs` for accessible navigation, the shared declarations and snippet below for
 > modal integration, and block 10 for controlled dirty-close behavior

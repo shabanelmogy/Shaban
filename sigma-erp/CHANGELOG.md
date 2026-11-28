@@ -1,5 +1,16 @@
 # Sigma documentation changes
 
+## 2026-11-28 — Currency and document allocation presentation
+
+Owner instruction: use the Credit Note currency field presentation for future
+adoption in comparable financial editors. UI19 owns the shared currency field,
+UI14 owns Allocation in Lines, UI13 owns the posted-document Allocation dialog,
+and UI1 owns full-width routed editor geometry in each tab. Credit Note and
+Debit Note provide the allocation references.
+
+UI24 shows where to apply the totals-to-footer spacing and how to verify it
+in the rendered editor. The UI13 checklist links to that rule.
+
 ## 2026-11-24 — View, create, edit and delete performance review
 
 Owner instruction: apply the screen performance gate to View, Create, Edit and

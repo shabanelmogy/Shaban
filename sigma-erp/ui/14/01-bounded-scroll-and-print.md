@@ -52,6 +52,31 @@ RTL/themes and complete printing. Source-only checks cannot certify a visible
 scrollbar. Purchase Requests supplies the missing-wrapper evidence; existing
 out-of-scope consumers adopt this rule when implemented or reviewed.
 
+### Document allocation in Lines
+
+Credit Note Counter Receivable and Debit Note Counter Payable are the routed
+references. Place the Load sources action and the applicable currency/balance
+hint in one compact bar above the table. Let the action move onto its own row
+on narrow containers. Show loading, an eligible empty result and a retryable
+failure as distinct states. Reload against the currently selected party and
+branch and retain draft amounts for matching source identities. If an entered
+source is no longer eligible, keep its amount visible and let the user clear it.
+
+Use the shared editable collection table with the bounded scroll chain above.
+Order the columns as source reference, date, description, allocation notes,
+currency, source amount, already allocated, allocate now and remaining balance
+where the contract supplies these fields. Use the source currency's precision.
+Place the exact decimal input and its local error in the same cell. Apply
+`appNumericFocus` to select the whole amount on focus. Use shared top-aligned
+cells and the control-height line for static/derived values. Reserve enough
+space for the longest localized validation message under the input and link it
+to the invalid control. A validation error must neither move neighboring
+controls nor cover another row. Check that values over the remaining balance
+block Save and that correcting a value clears the error.
+
+The separate posted-document [Allocation dialog](../13-modal-with-tabs.md#document-allocation-dialog)
+uses the same row conventions within its own bounded dialog.
+
 
 ### Complete report print flow
 Mark a printed EditableCollectionTable host with the existing `sigma-print-flow`

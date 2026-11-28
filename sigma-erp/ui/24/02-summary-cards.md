@@ -166,15 +166,34 @@ the parent's existing gap when it already supplies this separation; otherwise
 place margin-block-end on the component host, not its private card/list
 selectors. DebtCollection and ReceivableAgeAnalysis use this host placement.
 
-For comparable routed document editors whose totals directly precede a fixed
-Save/Close footer, retain a small visible gap below the whole SummaryCards
-region. Use the existing `mb-2` utility on its host, as Purchase Requests does,
-or the parent's existing equivalent gap; do not add both. This footer separation
-is distinct from the12px summary-to-grid rule above. Keep the whole region
-aligned to sibling card edges (UI3), footer outside row scrolling and the
-existing public summary sizing/print behavior. Never reproduce card internals
-or hide overflowing rows to create space. This presentation requirement is
-part of UI13's comparable-editor checklist.
+#### Space between document totals and the footer
+
+When document totals sit directly above a fixed Save/Close footer, keep a
+visible gap between the bottom edge of the entire SummaryCards region and
+the top edge of the footer. Use `sigma-u-mb-2` on the
+`<app-summary-cards>` host. This shared utility sets a `0.5rem`
+`margin-block-end`. If the parent already supplies equivalent separation
+between those siblings, use that gap alone. The summary-to-grid rule above
+covers a different placement.
+
+Credit Note and Debit Note use this structure inside the shared editor form:
+
+```html
+<div class="sigma-editor-body">…</div>
+<app-summary-cards class="sigma-u-mb-2" [cards]="cards()" />
+<footer class="sigma-editor-footer">…</footer>
+```
+
+Keep the totals aligned with the sibling regions (UI3) and the footer outside
+the row scroll. Preserve the shared summary sizing and print behavior.
+
+For rendered review, check the computed block-end margin or the parent's
+equivalent spacing, then measure the visible separation using
+`footer.getBoundingClientRect().top - totals.getBoundingClientRect().bottom`.
+Check each applicable editor tab at narrow and wide widths, including a case
+where the summary cards wrap. The result must be positive and the footer must
+stay visible without overlapping the totals. For source-only review, check the
+placement and sizing owner and record the rendered check as pending.
 
 Selectable cards are native buttons with `aria-pressed`, visible focus, disabled
 busy guard and a stable-id selection output. Static cards have no click affordance

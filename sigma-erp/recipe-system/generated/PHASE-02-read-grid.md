@@ -19,7 +19,7 @@ itself; this packet restates no values.
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
-- ui.1: ## 1. Feature folders and wiring | sha256:ef483dd478b176f8104064e594fb637d9cad217e91e9bb3d38aed8c06a50dd65
+- ui.1: ## 1. Feature folders and wiring | sha256:5cc01bb0046ac37ffc0d8d7121fd7c4e873217f023a40e1307deadc47aefe44b
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.3: ## 3. Header | sha256:4db9c662bd1cae41fba43b7834a5fdfa264f734df1b8fae2e570666762020bde
 - ui.4: ## 4. Filters | sha256:5e342fe503bfd8f4af9ec1b812ba0adeab360ee458c9477880a10f405938aaa3
@@ -31,12 +31,12 @@ itself; this packet restates no values.
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
 - ui.16: ## 16. Dropdowns, lookups, enums | sha256:467408e883c55ec485dd0e6998cf8481cf5c9e660b067ff6eb24acc057a7a102
 - ui.17: ## 17. Dates | sha256:091b41901b811471ba30e616f1bde917b92b48ea65bd4c74de67e351f40a0401
-- ui.19: ## 19. Validation messages | sha256:6479ef1233a6517ec265a9f102b313abc8f626a15e89dca5f5265ffff267c8ac
+- ui.19: ## 19. Validation messages | sha256:1117bde4c8efb76e307fbf7ec9cf9fda82ab8787a32bd2594a0c09742a10564f
 - ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
 - ui.21: ## 21. Report print | sha256:f9013f0d3c2398bcc4233daf759fafbeeb38c293335be13444ffeaf988698053
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771
-- ui.24: ## 24. Colors, icons, buttons | sha256:3e15f07e224a15d55e17bdb8bcb32251012adebe3aaa39b125b714d89543a20c
+- ui.24: ## 24. Colors, icons, buttons | sha256:0442d06c4dfff6f2db3bb2a0662e9f366f0f9894c8df0c00369ceb7a7594af9b
 - ui.25: ## 25. RTL and dark theme | sha256:b450b237e819afdc7067840cc31352f41cdeeb60432239653b2e8c79bfcdf036
 - ui.26: ## 26. Permissions and route access | sha256:c596611d06131eccb93219ef991100aea97a6e054678b78e350983d0c5be627f
 - ui.27: ## 27. Focus and keyboard | sha256:05fab3e975ee897d37f63406d7d61e39ff6b161ae174429a7834ff9a8ab387e6

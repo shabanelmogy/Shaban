@@ -22,6 +22,7 @@
 | 5 | [7](../07-action-button-cycle.md), [9](../09-confirm-delete.md) | Approve/post/void as domain actions; posted cancellation marks the retained source/JV voided without a reversing entry (BE15 owner2026-10-20); no posted deletion — topics: [`07/01-approval-status.md`](../07/01-approval-status.md), [`07/02-action-menu-runtime.md`](../07/02-action-menu-runtime.md), [`07/03-action-log.md`](../07/03-action-log.md) |
 | 6 | [18](../18-documents-and-upload.md) | Attachments through `DocumentUploadTracker` |
 | 7 | Backend [15](../../backend/15-pattern-3-master-detail-with-financial-effect.md), [8](../../backend/08-validation-duplicates-keys-delete.md) | Transaction, posting, VAT, allocations, `AllExistAsync` |
+| 8 | [UI19 currency](../19/01-money-and-tax.md#money-and-tax-in-forms), [UI14 Allocation in Lines](../14/01-bounded-scroll-and-print.md#document-allocation-in-lines), [UI13 Allocation dialog](../13-modal-with-tabs.md#document-allocation-dialog) | Currency field and the allocation surfaces used by the document |
 
 Then the cross-cutting blocks listed in the [catalog](00-catalog.md).
 

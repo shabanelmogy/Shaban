@@ -17,7 +17,7 @@ reason, or a governing exception for every row before handoff.
 | Equal card edges | One shared width/inset for sibling title/type/tabs/content/whole-summary/footer frames in every tab; no extra width100% host margins | UI3 |
 | Row scrolling | Trace every flex host/wrapper to the shared fillHeight/sticky frame; both axes remain in that frame, with fixed section actions; never page scroll | UI14 bounded row scrolling |
 | Type-aware fields | Record feature-specific visibility/requiredness; revalidate retained/new/imported rows immediately and enforce the same rules on server writes | UI16; BE8 |
-| Totals and footer | Existing SummaryCards public sizing, fixed footer and a small host gap below totals; no private card CSS or duplicated gap | UI24 |
+| Totals and footer | Use shared SummaryCards sizing and a fixed footer. Verify the separation between the totals region and the footer. | [UI24 totals-to-footer spacing](../24/02-summary-cards.md#space-between-document-totals-and-the-footer) |
 | Invalid Save | Activate the owning tab before shared field focus; missing required lines opens Details | UI13; UI27 |
 | Pending work | Guard tab/type changes during Save/uploads/cleanup/confirmations, retain controls and draft values, preserve dirty-exit and cleanup-only retry owners | UI10/13/18 |
 | View and print | Same record editor in all modes; read-only View; print all required saved sections independent of active tab, with released height/scroll bounds | UI13/15/21 |

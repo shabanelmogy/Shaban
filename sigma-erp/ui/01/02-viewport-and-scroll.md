@@ -176,6 +176,17 @@ footer SCSS. It uses:
 
 The feature keeps only its workspace layout (for example Job's group list and detail panes).
 
+**Full-width routed document editors.** Create, Edit and View use the available
+route content width in every tab. Keep the shared block-level
+`sigma-route-host` as the outer sizing owner, with no feature-level flex
+display, width or max-width override on that host. The form body and each
+active pane stretch to the panel's content edges. Apply workspace flex rules
+to the inner pane (`flex: 1 1 0` for a bounded tabbed pane) and keep its toolbar
+non-shrinking. Put wide table overflow inside the shared table frame so columns
+can scroll without contracting the outer panel. Verify Create on Basic
+Information and Lines with an empty and a populated table at a desktop and an
+intermediate width, measuring the route and pane bounds per [UI29](../29-verification-expectations.md#full-width-layout-acceptance).
+
 **Preserve working composition during shared adoption.** Replacing feature chrome with shared owners does not authorize
 flattening an existing two-pane workspace, removing semantic field groups,
 changing field spans/column counts or moving charges/totals into the same scroll.
