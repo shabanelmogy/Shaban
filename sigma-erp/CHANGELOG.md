@@ -1,5 +1,49 @@
 # Sigma documentation changes
 
+## 2026-11-24 — View, create, edit and delete performance review
+
+Owner instruction: apply the screen performance gate to View, Create, Edit and
+Delete. Master5 topic `05/02` owns the stage boundaries and comparison evidence.
+Credit Notes is the first application of the expanded review.
+
+## 2026-11-24 — Screen load and save performance review
+
+Owner instruction: review initial screen load and the complete save path for
+every reviewed screen. Master5 topic `05/02` owns the trace and comparable
+timing evidence. The Sigma skill and review packets route to that gate.
+
+## 2026-11-24 — Screen settings, approval and access during review
+
+Owner instruction: every screen review applies Master4 D4-28 to the screen's
+inputs and downstream consumers, approval and operation eligibility, and UI/API
+access. Master1, the Sigma skill and discovery/planning/reconciliation templates
+route to the same check. The settings reference links the producer/consumer
+inventory for discovery. Findings stay in the scoped screen review.
+
+## 2026-11-23 — Payment Gateway settings review
+
+BE19 item 26 records the verified removal of the stored payment gateway key
+from read responses. The settings catalog points to the screen contract for
+the save behavior and the pending experimental database migration.
+
+## 2026-11-22 — Consistent settings section disclosure
+
+UI1 topic `01/02` records the owner's consistent appearance and interaction
+requirement for equivalent settings sections. The shared FormSection heading
+owns collapse and expansion; validation uses the shared field focus path.
+
+## 2026-11-22 — Consistent settings section icons
+
+UI1 topic `01/02` applies the shared compact section heading and its
+decorative icon to settings dialogs and workspace tabs. E-Salik and E-Darb use
+matching icons for billing and processing.
+
+## 2026-11-22 — Compact settings card headings
+
+UI1 topic `01/02` records the shared compact FormSection profile for tabbed
+settings workspaces. Common and Document Number use the same heading icon,
+divider spacing and block padding.
+
 ## 2026-11-21 — Common settings by screen
 
 `references/settings/COMMON_SETTINGS_BY_SCREEN.md` maps all 309 Speed Common

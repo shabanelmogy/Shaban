@@ -340,7 +340,24 @@ for the reviewed Settings unit; it authorizes no backend/API migration.
 use existing compact FormSection for semantic groups rather than loose large
 headings and accumulated legacy column margins. Keep business groups, controls,
 validation and read/save ownership. A title that repeats the active tab uses
-FormSection's existing showTitle=false; distinct subgroups keep their headings.
+FormSection's existing showTitle=false when the heading has no disclosure.
+Use FormSection's shared disclosure for settings content sections in the
+workspace and its editors, including equivalent sections reviewed earlier.
+Keep sections expanded initially. Each translated heading with its icon
+toggles only its own body and remains visible when it repeats a tab label.
+Keep draft controls and table rows mounted while collapsed. For a bounded
+collection within a section, keep the table's existing row-scroll owner.
+Keep tab selection, section actions and Save separate from disclosure.
+When a validation action focuses a field, the shared focus owner first opens
+its collapsed ancestor sections after the feature reveals the correct tab.
+Use the shared `sigma-settings-content--compact-cards` modifier on the content
+viewport of tabbed settings workspaces and on the form in settings editor
+dialogs. It covers inline cards and cards inside SettingsGroupTabs. Give each
+visible FormSection heading a Bootstrap Icon that describes its field group
+through the shared `icon` input. FormSection places the decorative icon at
+inline start beside the translated title in LTR and RTL. The compact on-screen
+style uses a 20px icon badge, 5px on each side of the heading divider, and 8px block
+padding in both surfaces.
 `sigma-settings-fields-grid` owns three equal shrinkable tracks, two when the
 actual content pane is960px or narrower and one at520px or narrower. It uses
 the existing sigma-field controls/34px owner; features do not create a new

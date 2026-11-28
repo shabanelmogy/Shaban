@@ -87,7 +87,7 @@ Report:
 - Possible compile or runtime risks.
 - Shared extraction: what was extracted or adopted, copies left in UI30 item 39,
   or why nothing qualified (Master5 topic `05/03` §Shared-extraction gate).
-- Load-speed/query findings and scoped improvements, reproducible measured
+- View, create, edit and delete performance and query findings, scoped improvements, reproducible measured
   before/after results or pending owner measurement, and evidence-backed index
   proposals (or justified none), costs and migration/application boundaries.
 - Manual owner-verification steps.

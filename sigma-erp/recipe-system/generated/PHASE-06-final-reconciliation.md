@@ -11,16 +11,16 @@ itself; this packet restates no values.
 ## Canonical provenance
 
 - master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:ee76565b87a3e1818f4ae0b77f0d10041f5dcbb4141a72e5bae32d07adedb420
+- master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:fa4216c7eb26b98af29e24c266026c920dafc7d1e8031d06bbd6d803dfc960a5
-- master.5: ## 5. Continuous quality gates | sha256:f33275578ef4b77c78d894dc27e67da870281c9ba228f988c98f055597e026d2
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:72151748eed8cbdbf4467f6f638ecf74e4f7b1034f2b0e5baed7710b9c7b6209
+- master.5: ## 5. Continuous quality gates | sha256:dcd8e281dd9e5801000a5c92d638b40fb50854d06006fe3505da75b790d57d4b
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
-- master.7: ## 7. End-to-end reconciliation and final report | sha256:b6729b22bb633b011bd9115edd1468d600b6fc95c85725b939bd93644d7f35ae
+- master.7: ## 7. End-to-end reconciliation and final report | sha256:0d1d9b8a9f0f0bf0c5bc289c16d80cba6b868698a370130d02be552ee63dd74c
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
-- ui.1: ## 1. Feature folders and wiring | sha256:3a4d6de0177450689846d43c0d9181ca007645ea4ed37bce1650a4d25b68ab25
+- ui.1: ## 1. Feature folders and wiring | sha256:ef483dd478b176f8104064e594fb637d9cad217e91e9bb3d38aed8c06a50dd65
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.13: ## 13. Modal with tabs | sha256:7c0dd035e63ae11aef46b513e3bdc67fd7d79d3bd955f974136f7e39c32c1e78
 - ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
@@ -36,7 +36,7 @@ itself; this packet restates no values.
 - backend.8: ## 8. Validation: duplicates, keys, delete | sha256:25c8c824e257a558545cb1475aa83b0e02ccb83c6cd980bc163c4d0840cfd344
 - backend.9: ## 9. Search model and filters | sha256:1064b113a9c3badecae45e5ea387980d383a30fa398be6353802ced34de04d27
 - backend.18: ## 18. Edge cases | sha256:ca231703f8f3eecb2ba71fb505d7d6960d9c84ae8c2a9f3e3a73847bc553c3b8
-- backend.19: ## 19. Backlog | sha256:18d15f0bff56e89133a305cda566487d6fcf90c96f67656f59976fd7ed112bac
+- backend.19: ## 19. Backlog | sha256:493488c2021b90bff96e5b33c8d5b2ba627b3066395da07b17e395a377ddc953
 
 Approved references used by prior phases:
 
@@ -108,12 +108,13 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 17 | Reports: Phase 2 report evidence ↔ final slicing, counts, totals, print/Excel scope | UI20, UI21 |
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
+| 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
 
 ## Required outputs
 
 - Loading request matrix against the actual route import and rendered owner,
   including the single-visible-indicator cases (UI22 topic `22/01`, Master5).
-- Performance matrix: query budgets, measured or pending timing, index evidence
+- Performance matrix: view, create, edit and delete paths, query budgets, measured or pending timing, index evidence
   (Master5 topic `05/02`, UI29, BE2, BE7).
 - Verification: scoped build, affected tests and changed-file lint (Master5 topic
   `05/01`); authorized migrations (Master7). Browser execution needs its own request.

@@ -21,6 +21,14 @@
 |---|---|---|---|---|
 | SUS-001 / R3 | توقف التحميل العميق عند تكرار نوع علاقة | شرط المصدر مؤكد؛ نقص بيانات مطلوبة في شاشة أخرى غير مثبت | مؤجل بطلب المالك — 2026-10-03 | مسار مستخدم فعليًا + علاقة مطلوبة في DTO/UI + مقارنة المتوقع بالفعلي |
 | SUS-002 / R6 | تحميل علاقات زائدة في استعلامات القوائم العامة | تحميل العلاقات مؤكد؛ بطء قائمة بعينها غير مقاس | متابعة أثناء مراجعة كل قائمة — 2026-10-03 | تتبع endpoint الفعلي + مطابقة الاستعلام مع ListVM وأعمدة القائمة |
+| SUS-003 | Opening-balance allocation across screens | Credit Notes includes eligible customer opening balances. Other allocation entry points need review. | Future cross-screen review requested by owner — 2026-11-24 | Check eligible opening-balance types, access, available amounts, and reversal behavior per screen. |
+| SUS-004 | Credit Notes operation performance | The owner reported slow initial list opening. Stage timings are pending. | Review and optimize view, create, edit and delete — 2026-11-24 | Apply [Master5 topic 05/02](master/05/02-performance-loading-cache-evidence.md#view-create-edit-and-delete-performance) and the [Credit Notes review](workspace/reviews/CREDIT_NOTES_MAINTENANCE_EVOLUTION_PLAN.md#view-create-edit-and-delete-performance). |
+
+## SUS-003 — Opening-balance allocation across screens
+
+The On Account Credit Note action settles an eligible posted customer opening debit on the same control account and in base currency. The allocation links existing journal lines. Company-wide opening balances retain their existing branch ownership. See the [Credit Notes allocation contract](workspace/reviews/CREDIT_NOTES_ON_ACCOUNT_ALLOCATION_CONTRACT_FREEZE.md).
+
+When reviewing other screens, trace their allocation readers and writers, including Receipts, Debit Notes and Journal Vouchers. Check the customer or supplier control account, access to branchless entries, balances after partial settlement, and lifecycle guards for replacement or reversal. Review each screen’s supported direction and opening-balance type against its owning contract.
 
 ## SUS-001 — توقف التحميل العميق عند تكرار النوع
 

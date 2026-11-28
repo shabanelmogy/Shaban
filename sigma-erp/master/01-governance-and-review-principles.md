@@ -162,13 +162,13 @@ The screen-by-screen review of the application follows this order. Each screen i
 2. Review the relevant analysis guide and original screen explanation under
    Master2's mandatory analysis-guide gate, including the applicable sidebar/code
    cycle slice; compare any existing Sigma source, contract and user-guide topic,
-   record accepted/excluded evidence and gaps, then freeze the contracts the type lists.
-   Apply Master2's reference-product functional detail target: map the scoped
-   reference details to actual Sigma coverage and plan missing details rather
-   than treating the current minimal implementation as the target's ceiling.
-3. Adopt every shared piece the type's blocks name (UI backlog 39 and 40, backend backlog 21–24), and remove the feature copies.
-4. Remove the server-owned fields from the payloads (UI block 2).
-5. Record the actual route and operation permission contract and any adoption gaps (UI26, Master4).
+   record accepted/excluded evidence and gaps. Apply Master2's reference-product
+   functional detail target and map the scoped reference details to actual
+   Sigma coverage and remaining work.
+3. Apply Master4's [screen dependencies and workflow check](04-required-decisions-artifacts-and-contract-invariants.md#screen-dependencies-and-workflow-d4-28).
+4. Before authorized implementation, freeze the contracts the screen type and
+   the discovered dependencies require.
+5. Adopt every shared piece the type's blocks name (UI backlog 39 and 40, backend backlog 21–24), remove the feature copies and keep server-owned fields out of payloads (UI2).
 6. Apply *Business correctness first* to every decision.
 7. Record the review, with the owner-run checks.
 

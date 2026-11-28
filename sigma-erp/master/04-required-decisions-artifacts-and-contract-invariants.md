@@ -18,6 +18,7 @@ Create a manifest before detailed review with:
 - endpoints and response wrappers;
 - action inventory;
 - known permission mechanism;
+- the screen dependencies and workflow evidence required by D4-28;
 - applicable phases and packets;
 - explicit exclusions;
 - unresolved requirements and required source of truth.
@@ -82,8 +83,49 @@ Make every applicable decision before writing code. Record its evidence.
 | 23 | Money and VAT | Server totals; VAT per tax rate on the document, rounded once (D4-4) |
 | 24 | Authorization contract | Actual route/action, backend operation and stable permission key or policy, prerequisites, assignability, record/branch scope and source evidence (UI26) |
 | 25 | Business correctness | Every recommended rule states its business reasoning (block 1) |
-| 26 | Approval presentation and policy ownership | For a model with a real approval contract, freeze its steps, state/history source, eligible actions, tab and status-modal surfaces, and future Settings policy boundary (UI blocks 7 and 13). Do not infer approval for a model that lacks it |
+| 26 | Approval presentation and policy ownership | For a model with a real approval contract, freeze its steps, state/history source, eligible actions, tab and status-modal surfaces, and the actual per-model Settings policy boundary (UI blocks 7 and 13). Do not infer approval for a model that lacks it |
 | 27 | Document action log adoption | For a model exposing Log, record tracked/untracked write coverage, semantic action/reason ownership, tenant-checked root and related-child identities, view endpoint, shared read-only viewer, and historical-detail limits (BE18; UI7). The log does not authorize transitions or replace decision history |
+| 28 | Screen dependencies and workflow | Run the applicability check below for each reviewed screen and reconcile the recorded paths at handoff |
+
+### Screen dependencies and workflow (D4-28)
+
+Apply this check in discovery for every screen review, including read-only reviews.
+For tier S, record only the affected dependency or action in the existing review.
+Use the [settings references](../references/settings/README.md) to find candidates.
+Trace both directions from the actual route and operation:
+
+1. **Inputs the screen consumes.** Find applicable Common settings, specialized
+   configuration, numbering, policies and shared defaults. For each applicable
+   setting, record its property, scope/key, source and actual reader, then the
+   resulting UI or server behavior. Record defaults, absent/failed reads, draft
+   and historical behavior, and read/invalidation timing where relevant (UI2).
+2. **Configuration or data the screen supplies.** Trace directly affected
+   consumers of a setting, master record, flag, status, lookup or action result
+   that this screen creates or changes. Record the producer write, the consumer's
+   real read/operation, the effect and any downstream guard. For Individual and
+   Company, check each entity's own Fields, Forms & Fields and numbering paths,
+   plus affected customer selection or linked-document flows. Keep the entities'
+   settings and permissions distinct unless their shared owner is proven.
+3. **Approval and downstream eligibility.** Check the registered document type,
+   policy and actual transition/eligibility path, including approval of an upstream
+   record when it gates a downstream action. Where applicable, trace policy
+   steps/assignees, persisted status/history, authorized transitions and their
+   operational or financial effects using the Action-state contract. Record the
+   difference between configured policy, screens wired to it and confirmed adoption
+   gaps. Use existing model behavior and accepted contracts for each path.
+4. **Access.** Use the Authorization contract for actual route, action and
+   endpoint access, including settings reads/writes, dependent lookups, policy
+   management, approval decisions and consuming operations where applicable.
+   Resolve supporting grants and tenant/branch/record scope against server
+   enforcement. Record public or Not applicable outcomes with evidence.
+
+Reuse the existing review/contract rows. For each path, include its effect,
+source file and symbol/line, and current coverage or unresolved decision.
+Distinguish verified use, partial coverage, saved configuration without a proven
+reader, and missing or uncertain behavior. Record Not applicable with the source
+basis where a category does not apply. Link direct downstream screens and their
+open findings without automatically widening the requested review or edit scope.
+Reconcile these same rows with final source and owner checks at handoff.
 
 ### Grid and ListVM contract
 
@@ -176,9 +218,9 @@ Approval Status modal, when both are requested, must read the same contract and
 apply the same server eligibility to Approve/UnApprove/Reject controls. The modal is a
 status and decision surface, not a second approval policy. Record the exact
 step completion criteria, transition route, refresh behavior and any missing
-legacy provenance. Future configurable approval rules belong to Settings **per
-model**; the current UI must not imply that such a policy already exists. A
-model without a persisted approval lifecycle does not acquire one merely to
+legacy provenance. Configurable approval rules belong to Settings **per
+model**. Verify the policy's adoption by the actual document and transition.
+A model without a persisted approval lifecycle does not acquire one merely to
 match another screen's presentation.
 
 Owner scope update (2026-10-21): target eventual approval coverage is **all ERP
@@ -193,10 +235,9 @@ created a real operational effect that must be canceled with an audit trail;
 otherwise use the model's ordinary reject/cancel lifecycle, with no Void action.
 Neither action invents a journal. Some documents may
 need approval before stock, service, scheduling or downstream writes; determine
-that boundary per model rather than assuming all effects are financial. Per-
-model Settings rules are a future policy source, not a reason to expose unsafe
-actions or change existing posting timing before the model's transition and
-effect contract is complete. A broad rollout requires the PLAN-00 impact map
+that boundary per model rather than assuming all effects are financial. Per-model Settings policy
+adoption depends on the model's complete transition and effect contract. Existing
+posting timing follows that contract. A broad rollout requires the PLAN-00 impact map
 and phased, source-supported migration of each document family.
 
 Owner vocabulary decision (2026-10-22): use Pending, Approved and Rejected
@@ -216,7 +257,7 @@ settlement remains effective. An operational document cannot be unapproved by
 status change alone while its stock or downstream effect remains effective.
 Where undo is impossible, use the frozen Void/Cancel path instead. Approval
 Status modal and tab share the server state and actions; the separate read-only
-Log displays recorded writes. Future Settings policy remains per model.
+Log displays recorded writes. Settings policy ownership remains per model.
 The shared labels do not silently rename legacy persisted enum values;
 each model documents its mapping and historical-row behavior.
 

@@ -50,13 +50,13 @@ splitting dependent work. Run the packet drift check before using a packet.
 - [ ] **Cache** — classify every consumed read (reference cache, singleton
   exception, direct without opt-in, operational/policy, unresolved) and trace its
   lifecycle to the real shared source. Names/imports do not prove adoption. (UI2)
-- [ ] **Speed** — request/query/page scope, serial/duplicate/per-row work, index
-  coverage; measured before/after or explicitly pending. (Master5; UI29; BE2/7)
+- [ ] **Screen operation performance** — apply Master5 topic `05/02` for
+  View, Create, Edit and Delete and record the evidence in the current review.
 - [ ] **Shared owners** — reuse/extend Sigma's PrimeNG-based owners; extract
   genuinely shared behavior; no competing wrappers. (Master5)
 - [ ] **Numbers** — quantities/fractional hours/meters → shared quantity policy;
   counts/identities integer; money → financial policy. (BE18; UI14/19)
-- [ ] **Access** — real route/action keys and endpoint enforcement. (UI26; BE9; Master4/7)
+- [ ] **Screen dependencies and workflow** — Master4 §Screen dependencies and workflow (D4-28).
 - [ ] **Data** — experimental data: correct clean-start model, no compatibility
   paths for old rows. (Master1)
 - [ ] **Verify** — scoped build, affected specs and changed-file lint during
@@ -91,7 +91,7 @@ headings first and read only the named or needed sections by line range.
 | Document journal dialog | UI13 §Shared document-journal read dialog; UI22/26/27/28 · DocumentJournal |
 | Presentation, translations, RTL/themes, icons, keyboard/focus | Master5; UI3/4/6/13/14/19/23/24/25/27 · focusField |
 | Settings screens | BE16; UI1/13 · `references/settings/README.md` |
-| Settings a reviewed screen consumes | That screen's section of `references/settings/COMMON_SETTINGS_BY_SCREEN.md` |
+| Settings inputs and outputs, approvals and access for every reviewed screen | Master4 §Screen dependencies and workflow (D4-28) · `references/settings/README.md` |
 | Migrations for authorized implementation | Master1/7 · companion `workflow/implementation-rules.md` |
 
 ## 4. Reconcile and hand off

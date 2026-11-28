@@ -26,6 +26,7 @@ feature's existing report and keep execution authorization unchanged.
   slices. An older minimal Sigma contract or implementation does not erase a
   target gap. Report bounded fixes separately from reference equivalence;
   never claim the latter while required details remain unaccounted for.
+- Master4's [screen dependencies and workflow rows](04-required-decisions-artifacts-and-contract-invariants.md#screen-dependencies-and-workflow-d4-28) ↔ final source and owner checks.
 - Grid columns and action needs ↔ frontend list model ↔ backend ListVM.
 - Filter controls ↔ serialized keys ↔ server allow-lists for direct filters,
   grid fields and sort ↔ tenant/branch scope, count, aggregates and export (BE9).

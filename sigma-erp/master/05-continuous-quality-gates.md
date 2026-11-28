@@ -3,7 +3,7 @@
 **Topic files of this block** (read only the one the task needs; they are part of this block):
 
 - [Scoped build, test and lint checks and authorization scenario evidence](05/01-build-test-and-scenario-evidence.md)
-- [Load-speed, query and index, loading conformance and cache adoption evidence](05/02-performance-loading-cache-evidence.md)
+- [View, create, edit and delete performance, loading conformance and cache evidence](05/02-performance-loading-cache-evidence.md)
 - [Shared list components, shared pieces and the shared-extraction gate](05/03-shared-owners-and-extraction.md)
 - [Production notes](05/04-production-notes.md)
 

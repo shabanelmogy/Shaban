@@ -1,6 +1,6 @@
 <!-- Part of Master block 5: see ../05-continuous-quality-gates.md. Same status and authority as the block. -->
 
-### Loading performance, query and index evidence
+### View, create, edit and delete performance
 - Every new or reviewed screen includes a proportional performance review in
   its existing artifact: actual route/trigger, HTTP and database boundaries,
   required versus auxiliary reads, serial dependencies, duplicate requests,
@@ -8,15 +8,27 @@
   search/paging, detail, relevant actions and complete report/export paths.
   A correct visible loader is UI22 evidence; actual loading speed is separate
   evidence owned here and in UI29/BE7/BE2.
+- Trace four user paths separately: opening the list or viewing a record until
+  usable data appears, saving a new record, opening Edit and saving changes,
+  and confirming Delete. Follow each write through its result and required
+  refresh. Record the stages that block each outcome.
+  For writes, include client validation and payload preparation, the HTTP
+  request, server validation and database reads/writes, transaction and lock
+  waits, response handling, and subsequent refresh. Identify repeated
+  validation, queries, writes or reloads and separate required work from
+  auxiliary work that can safely finish later. Keep authoritative validation,
+  transaction integrity and duplicate-submission protection.
 - Inspect source first and correct confirmed bottlenecks within authorized
   implementation scope: repeated per-row queries, unnecessary full entities or
   Includes, unbounded premature materialization, duplicate calls and avoidable
   serial waits. Preserve count/filter/order/page, tenant/history/soft-delete,
   ledger/financial/state guards and authoritative write-time checks. Do not
   parallelize EF operations on one DbContext or add a cache for excluded reads.
-- Record a reproducible before/after measurement plan under UI29: environment,
-  data volume, filters/page size, cache state, sample count and timing/SQL/network
-  evidence available. Establish a feature-specific target with its evidence;
+- Record comparable before/after timings for view, create, edit and delete
+  under UI29. Time edit preparation and the update request separately.
+  Record end-to-end and material stage times, environment, representative data
+  and payload sizes, filters/page size, cache state, sample count, and available
+  SQL/network evidence. Establish a feature-specific target with its evidence;
   do not invent a universal duration, timeout or acceptable regression. Without
   authorized runtime evidence, mark timing and SQL-plan acceptance pending for
   the owner, even when a source query count improves. A source-only task still

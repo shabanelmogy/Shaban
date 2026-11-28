@@ -256,6 +256,9 @@
 
 المصدر: [قالب الصفحة](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Administration/Settings/components/profile/profile.component.html>).
 
+See [Profile settings by screen](PROFILE_SETTINGS_BY_SCREEN.md) for Letter Head,
+Logo, and their print consumers.
+
 ## صفحة رقم المستند
 
 المسار:
@@ -431,6 +434,10 @@
 | catalogs | staffNumericPartLength | طول الجزء الرقمي | رقمي — يصنف حسب المجال |
 | catalogs | itemIsManual | إدخال يدوي؟ | منطقي |
 
+See the [document numbering reader register](DOCUMENT_NUMBER_SETTINGS_BY_SCREEN.md)
+for the stored invoice-type keys, receipt types, added payment subtypes and
+service-booking prefix, and the screen that consumes each setting.
+
 ## صفحة إدارة المستخدم
 
 المسار:
@@ -441,10 +448,12 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | allowUserRegistration | السماح للمستخدمين بالتسجيل في النظام. | منطقي |
-| الصفحة | newUsersActiveByDefault | المستخدمون المسجلون حديثًا يكونون نشطين افتراضيًا. | منطقي |
-| الصفحة | useSecurityImageQuestion | استخدام سؤال صورة أمان (كابتشا) عند التسجيل. | منطقي |
-| الصفحة | emailConfirmationRequiredForLogin | يتطلب تأكيد البريد الإلكتروني قبل تسجيل الدخول. | منطقي |
+| التسجيل وتسجيل الدخول | allowUserRegistration | السماح للمستخدمين بالتسجيل الذاتي | منطقي |
+| التسجيل وتسجيل الدخول | newUsersActiveByDefault | تفعيل الحسابات المسجّلة ذاتيًا بشكل افتراضي | منطقي |
+| التسجيل وتسجيل الدخول | useSecurityImageQuestion | طلب التحقق بكابتشا أثناء التسجيل | منطقي |
+| التسجيل وتسجيل الدخول | emailConfirmationRequiredForLogin | اشتراط تأكيد البريد الإلكتروني لتسجيل الدخول | منطقي |
+
+حالة الحفظ والاستهلاك في [مرجع كل شاشة](USER_MANAGEMENT_SETTINGS_BY_SCREEN.md).
 
 ## صفحة E-Salik
 
@@ -456,10 +465,10 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | surchargeType | نوع التكاليف | اختيار |
-| الصفحة | surchargeValue | قيمة التكاليف | رقمي — يصنف حسب المجال |
+| الصفحة | surchargeType | نوع الرسم الإضافي، ثابت أو نسبة مئوية | اختيار |
+| الصفحة | surchargeValue | قيمة الرسم الإضافي، وتقبل الصفر | رقم عشري |
 | الصفحة | invoice | نوع الفاتورة | اختيار |
-| الصفحة | cutOffDate | تاريخ إغلاق الفاتورة | تاريخ/وقت |
+| الصفحة | cutOffDate | تاريخ إغلاق الفاتورة | تاريخ اختياري |
 | الصفحة | enableCompanyCodeInSalikAccount | تفعيل كود الشركة في حساب سالك | منطقي |
 | الصفحة | dontCreateReceivableOnWorkshop | عدم إنشاء ذمم مدينة على الورشة | منطقي |
 | الصفحة | dateAsPostingDate | التاريخ كتاريخ الترحيل | منطقي |
@@ -468,13 +477,27 @@
 | الصفحة | processSalikTollsInSpeedDataSharing | معالجة رسوم سالك في مكون مشاركة البيانات السريع | منطقي |
 | الصفحة | downloadUnchargedSalikTolls | تحميل رسوم سالك غير المحملة | منطقي |
 | الصفحة | autoProcessAfterDownloading | المعالجة التلقائية بعد التحميل | منطقي |
-| الصفحة | authority | الجهة | اختيار |
-| الصفحة | userName | اسم المستخدم | نص/قيمة بحسب العقد |
-| الصفحة | password | كلمة المرور | نص/قيمة بحسب العقد |
-| الصفحة | lastDownloadDate | تاريخ آخر تحميل | تاريخ/وقت |
-| الصفحة | parkingLastDownloadDate | تاريخ آخر تحميل لل موقف | تاريخ/وقت |
-| الصفحة | isRTA | RTA | منطقي |
-| الصفحة | active | نشط | منطقي |
+| الحساب | authority | الجهة، دبي عند الإنشاء | اختيار |
+| الحساب | userName | اسم المستخدم | نص إلزامي |
+| الحساب | password | كلمة المرور، إلزامية عند الإنشاء، وعند التعديل اتركها فارغة للإبقاء عليها | حقل كتابة فقط |
+| الحساب | lastDownloadDate | تاريخ آخر تنزيل | تاريخ اختياري |
+| الحساب | parkingLastDownloadDate | تاريخ آخر تنزيل للمواقف | تاريخ اختياري |
+| الحساب | isRTA | هيئة الطرق والمواصلات، غير مفعّل عند الإنشاء | منطقي |
+| الحساب | active | نشط، مفعّل عند الإنشاء | منطقي |
+
+يفتح تبويب حسابات سالك أولًا. يجمع تبويب إعدادات سالك قسم الرسوم والفوترة
+وقسم خيارات المعالجة. تظهر حقول الرسوم والفوترة الأربعة في صف واحد عندما
+يتّسع التبويب لها. تظل التعديلات في المسودة عند الانتقال إلى الحسابات،
+ويحفظ زر الحفظ أسفل تبويب الإعدادات القسمين معًا.
+
+من جدول الحسابات اختر عرض أو تعديل أو حذف الحساب من قائمة إجراءاته. يتطلب
+الحذف تأكيدًا، ويحفظ زر النافذة سجل الحساب مباشرة. يحفظ زر أسفل الصفحة رسوم
+سالك وخيارات الفوترة والمعالجة للاشتراك الحالي في سجل واحد. تبدأ القيم قبل
+أول حفظ برسم ثابت قيمته صفر، والدمج مع الإيجار، وتاريخ إغلاق فارغ، وكل الخيارات
+غير مفعّلة. يتاح التبويب وإدارة الحسابات لمدير الاشتراك.
+
+يخزن هذا التبويب الإعدادات. تكامل تنزيل الرسوم وربطها بالعقود والفوترة
+والترحيل موثق كعمل لاحق في [خطة تكامل سالك ودرب والمخالفات](../../workspace/reviews/FINES_TOLLS_INTEGRATION_MAINTENANCE_EVOLUTION_PLAN.md).
 
 ## صفحة E-Darb
 
@@ -486,21 +509,22 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | surcharge | قيمة التكاليف | رقمي — يصنف حسب المجال |
-| الصفحة | invoice | نوع الفاتورة | اختيار |
-| الصفحة | cutOffDate | تاريخ إغلاق الفاتورة | تاريخ/وقت |
-| الصفحة | dontCreateReceivableOnWorkshop | عدم إنشاء ذمم مدينة على الورشة | منطقي |
-| الصفحة | dateAsPostingDate | التاريخ كتاريخ الترحيل | منطقي |
-| الصفحة | makeAllPostingGroupsOptional | جعل جميع مجموعات الترحيل اختيارية | منطقي |
-| الصفحة | enableVehicleMappedApplicableDate | مشاركة التعيينات: تفعيل تاريخ التطبيق عند ربط المركبة | منطقي |
-| الصفحة | processDarbTollsInSpeedDataSharing | معالجة رسوم درب ضمن مكون مشاركة البيانات السريعة | منطقي |
-| الصفحة | autoProcessAfterDownloading | المعالجة التلقائية بعد التحميل | منطقي |
-| الصفحة | enableCompanyCodeInDarbAccount | تفعيل كود الشركة في حساب دارب | منطقي |
-| الصفحة | authority | الجهة | اختيار |
-| الصفحة | userName | اسم المستخدم | نص/قيمة بحسب العقد |
-| الصفحة | password | كلمة المرور | نص/قيمة بحسب العقد |
-| الصفحة | lastDownloadDate | تاريخ آخر تحميل | تاريخ/وقت |
-| الصفحة | active | نشط | منطقي |
+| إعدادات درب | surchargeType | نوع الرسم الإضافي | اختيار ثابت أو نسبة مئوية |
+| إعدادات درب | surcharge | قيمة الرسم الإضافي | رقمي — يقبل صفرًا |
+| إعدادات درب | invoice | نوع الفاتورة | اختيار |
+| إعدادات درب | cutOffDate | تاريخ القطع | تاريخ اختياري |
+| إعدادات درب | dontCreateReceivableOnWorkshop | عدم إنشاء ذمم مدينة على الورشة | منطقي |
+| إعدادات درب | dateAsPostingDate | التاريخ كتاريخ الترحيل | منطقي |
+| إعدادات درب | makeAllPostingGroupsOptional | جعل جميع مجموعات الترحيل اختيارية | منطقي |
+| إعدادات درب | enableVehicleMappedApplicableDate | مشاركة التعيينات: تفعيل تاريخ التطبيق عند ربط المركبة | منطقي |
+| إعدادات درب | processDarbTollsInSpeedDataSharing | معالجة رسوم درب ضمن مكون مشاركة البيانات السريعة | منطقي |
+| إعدادات درب | autoProcessAfterDownloading | المعالجة التلقائية بعد التحميل | منطقي |
+| إعدادات درب | enableCompanyCodeInDarbAccount | تفعيل كود الشركة في حساب دارب | منطقي |
+| حوار الحساب | authority | الجهة | اختيار |
+| حوار الحساب | userName | اسم المستخدم | نص/قيمة بحسب العقد |
+| حوار الحساب | password | كلمة المرور | إلزامية عند الإنشاء، وتركها فارغة عند التعديل يحتفظ بالقيمة الحالية |
+| حوار الحساب | lastDownloadDate | تاريخ آخر تنزيل | تاريخ اختياري |
+| حوار الحساب | active | نشط | منطقي |
 
 ## صفحة DDA
 
@@ -531,21 +555,38 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | userDefinedLocations | مواقع معرفة من قبل المستخدم | منطقي |
-| الصفحة | restrictLocationsToTariffLocations | تقييد المواقع بمواقع التعريفة | منطقي |
-| الصفحة | customerSignatureOnFinish | توقيع العميل عند إنهاء الرحلة | منطقي |
-| الصفحة | cancelTripInvoicingCorporateCustomers | إلغاء فوترة الرحلات لعملاء الشركات | منطقي |
-| الصفحة | makeDropOffLocationOptionalIf | جعل موقع النزول اختيارياً | منطقي |
-| الصفحة | limoDiscount | خصم الليموزين | منطقي |
-| الصفحة | limoCustomField1 | حقل مخصص لليموزين 1 | منطقي |
-| الصفحة | selectOnlyAvailableVehicleInLimoTrip | اختيار المركبات المتاحة فقط في رحلة الليموزين | منطقي |
-| الصفحة | createMultipleTripsFromLimoQuotation | إنشاء عدة رحلات من عرض سعر الليموزين | منطقي |
-| الصفحة | assigningStepForLimoTripBeforeDispatching | خطوة التعيين لرحلة الليموزين قبل الإرسال | منطقي |
-| الصفحة | bypassTimeOverlappingValidationDuringDispatching | تجاوز التحقق من تداخل الأوقات أثناء الإرسال | منطقي |
-| الصفحة | showOpenStaffCarNRMVehicleInTrips | عرض مركبات الموظفين/السيارات المفتوحة في الرحلات | منطقي |
-| الصفحة | separateDateAndTimeIncludingTentativeProvision | فصل التاريخ والوقت مع تضمين الحالة المبدئية | منطقي |
-| الصفحة | stopAutoInvoicingForIndividualCustomer | إيقاف الفوترة التلقائية للعملاء الأفراد | منطقي |
-| الصفحة | customerExperienceInTripReport | تجربة العميل في تقرير الرحلة | منطقي |
+| الرحلات / المواقع | userDefinedLocations | مواقع معرفة من قبل المستخدم | منطقي |
+| الرحلات / المواقع | restrictLocationsToTariffLocations | تقييد المواقع بمواقع التعريفة | منطقي |
+| الرحلات / المواقع | makeDropOffLocationOptionalIf | جعل موقع النزول اختيارياً | منطقي |
+| الرحلات / إجراءات الرحلة | customerSignatureOnFinish | توقيع العميل عند إنهاء الرحلة | منطقي |
+| الرحلات / إجراءات الرحلة | trackMileage | تتبع المسافة المقطوعة | منطقي |
+| الرحلات / إجراءات الرحلة | allowStatusChangeInTripEditing | السماح بتغيير الحالة أثناء تعديل الرحلة | منطقي |
+| الرحلات / إجراءات الرحلة | separateDateAndTimeIncludingTentativeProvision | فصل التاريخ والوقت مع تضمين الحالة المبدئية | منطقي |
+| الرحلات / إجراءات الرحلة | manuallySetPickUpAndDropOffDateTime | تعيين تاريخ ووقت الاستلام والتسليم يدوياً | منطقي |
+| الرحلات / إجراءات الرحلة | createMultipleTripsFromLimoQuotation | إنشاء عدة رحلات من عرض سعر الليموزين | منطقي |
+| الرحلات / إجراءات الرحلة | customerExperienceInTripReport | تجربة العميل في تقرير الرحلة | منطقي |
+| التوزيع / التعيين والتوزيع | assigningStepForLimoTripBeforeDispatching | خطوة التعيين لرحلة الليموزين قبل الإرسال | منطقي |
+| التوزيع / التعيين والتوزيع | bypassTimeOverlappingValidationDuringDispatching | تجاوز التحقق من تداخل الأوقات أثناء الإرسال | منطقي |
+| التوزيع / التعيين والتوزيع | allowTripDispatchSubStatus | السماح بحالات فرعية لإرسال الرحلة | منطقي |
+| التوزيع / توافر المركبات | selectOnlyAvailableVehicleInLimoTrip | اختيار المركبات المتاحة فقط في رحلة الليموزين | منطقي |
+| التوزيع / توافر المركبات | showOpenStaffCarNRMVehicleInTrips | عرض مركبات الموظفين/السيارات المفتوحة في الرحلات | منطقي |
+| الفوترة / الفوترة وكشوف الحساب | cancelTripInvoicingCorporateCustomers | إلغاء فوترة الرحلات لعملاء الشركات | منطقي |
+| الفوترة / الفوترة وكشوف الحساب | stopAutoInvoicingForIndividualCustomer | إيقاف الفوترة التلقائية للعملاء الأفراد | منطقي |
+| الفوترة / الفوترة وكشوف الحساب | canSaveLimoInvoiceWithZeroCharges | السماح بحفظ فاتورة الليموزين بدون رسوم | منطقي |
+| الفوترة / الفوترة وكشوف الحساب | showOnlyManualTripNoInSOA | عرض رقم الرحلة اليدوي فقط في كشف الحساب | منطقي |
+| الفوترة / الرسوم والضريبة | limoDiscount | خصم الليموزين | منطقي |
+| الفوترة / الرسوم والضريبة | allowTaxEditingInLimoTrip | السماح بتعديل الضريبة في رحلة الليموزين | منطقي |
+| الفوترة / الرسوم والضريبة | showChargesInTripEditing | عرض الرسوم أثناء تعديل الرحلة | منطقي |
+| الفوترة / الرسوم والضريبة | allowQuantityAndRateColumnInLimoQuotationAndTrip | السماح بأعمدة الكمية والسعر في عرض السعر والرحلة | منطقي |
+| الفوترة / الرسوم والضريبة | descriptionColumnInChargesGrid | عمود الوصف في جدول الرسوم | منطقي |
+| التواصل / بريد الرحلات | showTripNoInEmailSubject | عرض رقم الرحلة في عنوان البريد الإلكتروني | منطقي |
+| التواصل / بريد الرحلات | sendEmailToContactPersonsFromTrip | إرسال بريد إلكتروني لجهات الاتصال من الرحلة | منطقي |
+| التواصل / تطبيق السائق | showTripFinishNotesInMobileApp | عرض ملاحظات إنهاء الرحلة في تطبيق الجوال | منطقي |
+| التواصل / تطبيق السائق | monthlyTripHistoryInLimoApp | سجل الرحلات الشهري في تطبيق الليموزين | منطقي |
+| الحقول الإضافية / الحقول المخصصة | limoCustomField | حقل مخصص لليموزين | منطقي |
+| الحقول الإضافية / الحقول المخصصة | limoCustomField1 | حقل مخصص لليموزين 1 | منطقي |
+
+The five groups save together through `LimousineSettings/Mine`. See the [screen review and contract](../../workspace/reviews/LIMOUSINE_SETTINGS_SCREEN_CONTRACT_FREEZE.md) for the screenshot capabilities and their support status.
 
 ## صفحة الإشعارات
 
@@ -557,14 +598,19 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | emailOnAgreementOpening | إرسال بريد إلكتروني عند فتح العقد | منطقي |
-| الصفحة | emailOnAgreementClosing | إرسال بريد إلكتروني عند إغلاق العقد | منطقي |
-| الصفحة | emailCheckCard | بريد إلكتروني لفحص البطاقة | منطقي |
-| الصفحة | emailAlerts | تنبيهات البريد الإلكتروني | منطقي |
-| الصفحة | whatsAppUtilityTemplates | قوالب واتساب الخدمية | منطقي |
-| الصفحة | emailNotification | راجع التسمية في القالب | منطقي |
-| الصفحة | sendToCustomer | راجع التسمية في القالب | منطقي |
-| الصفحة | sendToAdmin | راجع التسمية في القالب | منطقي |
+| Check Card & WhatsApp / Check Card | checkCardCc | Check Card CC Email | Optional address |
+| Check Card & WhatsApp / Check Card | emailOnAgreementOpening | Email on Agreement Opening | Boolean |
+| Check Card & WhatsApp / Check Card | emailOnAgreementClosing | Email on Agreement Closing | Boolean |
+| Check Card & WhatsApp / Check Card | emailCheckCard | Email Check Card | Boolean |
+| Check Card & WhatsApp / Check Card | emailAlerts | Email Alerts | Boolean |
+| Check Card & WhatsApp / WhatsApp | whatsAppUtilityTemplates | WhatsApp Utility Templates | Boolean |
+| Bookings / Rental Bookings | emailNotification | Email Notifications | Boolean per event |
+| Bookings / Rental Bookings | sendToCustomer | Send to Customer | Boolean per enabled event |
+| Bookings / Rental Bookings | sendToAdmin | Send to Admin | Boolean per enabled event |
+| Bookings / Service Bookings | serviceBookingAdminEmails | Service Booking Admin Emails | Comma-separated addresses |
+| Bookings / Below Service Bookings | rentalBookingCcEmails | Rental Booking CC Emails | Comma-separated addresses |
+
+See the [Notifications settings review](../../workspace/reviews/NOTIFICATIONS_SETTINGS_SCREEN_CONTRACT_FREEZE.md) for the aggregate save, address validation and delivery boundary.
 
 ## صفحة بوابة الدفع
 
@@ -576,10 +622,15 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | bookingPluginPaymentMethod | طريقة الدفع لإضافة الحجز | اختيار |
-| الصفحة | publicKey | المفتاح العام | نص/قيمة بحسب العقد |
-| الصفحة | secretKey | المفتاح السري | نص/قيمة بحسب العقد |
-| الصفحة | paymentLink | رابط الدفع | نص/قيمة بحسب العقد |
+| Payment Gateway | `bookingPluginPaymentMethod` | Booking Plugin Payment Method | Optional tenant payment method. Save sends its decimal ID as a string. The server checks that the choice is still available. |
+| Payment Gateway | `publicKey` | Public Key | Optional text. |
+| Payment Gateway | `secretKey` | Secret Key | Masked replacement input. Read exposes `hasSecretKey`. Blank input keeps the saved key. |
+| Payment Gateway | `paymentLink` | Payment Link | Optional configuration text. |
+
+The tab reads and saves one row for the current subscription through
+`GET /PaymentGateway/Mine` and `PUT /PaymentGateway/Mine`. The payment-method
+lookup uses `PaymentMethod/GetSelect`. Payment execution and confirmation require
+an operational integration. See the [screen contract](../../workspace/reviews/PAYMENT_GATEWAY_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
 
 ## صفحة الاعتمادات
 
@@ -605,13 +656,24 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | selectedJobTypes | تنسيق التاريخ | نص/قيمة بحسب العقد |
-| الصفحة | insteadOfItemsSelectionAllowAnyItemName | السماح بأي اسم صنف بدلاً من اختيار الأصناف | منطقي |
-| الصفحة | externalWorkshopChargesInJC | رسوم الورشة الخارجية في بطاقة العمل | منطقي |
-| الصفحة | allowClosedJobsInBillings | السماح بالمهام المغلقة في الفوترة | منطقي |
-| الصفحة | generateJobInvoiceInRoundedDecimal | إنشاء فاتورة المهمة مع تقريب القيم العشرية | منطقي |
-| الصفحة | allowEditJobType | السماح بتعديل نوع المهمة | منطقي |
-| الصفحة | forwardVehicleDetailsFromStockIRToPR | تمرير تفاصيل المركبة من مستند المخزون IR إلى PR | منطقي |
+| Job Card | `selectedJobTypes` | Show Selected Job Types | Multiselect of existing Sigma JobType IDs |
+| Job Card | `insteadOfItemsSelectionAllowAnyItemName` | Allow Any Item Name Instead of Item Selection | Boolean |
+| Job Card | `externalWorkshopChargesInJC` | External Workshop Charges in Job Card | Boolean |
+| Job Card | `allowClosedJobsInBillings` | Allow Closed Jobs in Billings | Boolean |
+| Job Card | `generateJobInvoiceInRoundedDecimal` | Generate Job Invoice with Rounded Decimal | Boolean |
+| Job Card | `insuranceInvoiceNumberInInsuranceJobDetailReport` | Insurance Invoice Number in Insurance Job Detail Report | Boolean |
+| Job Card | `allowEditJobType` | Allow Edit Job Type | Boolean |
+| Job Card | `forwardVehicleDetailsFromStockIRToPR` | Forward Vehicle Details from Stock IR to PR | Boolean |
+| Job Card | `duplicateChassisNumberAlertOnJobCard` | Duplicate Chassis Number Alert on Job Card | Boolean |
+| Job Card | `attachCostCenterInJournalAndWorkshopInvoiceOnJobClosing` | Attach Cost Center to Journal Voucher and Workshop Invoice on Job Closing | Boolean |
+| Item Price for Job | `itemPriceBasedOnLastPurchase` | Item Price Based on Last Purchase | Boolean |
+| Item Price for Job | `marginPercentage` | Margin Percentage | 0–100, up to two decimal places |
+| Item Price for Job | `reapplyUnitPriceInJobCardWhileIssuingItem` | Re-apply Unit Price in Job Card When Issuing an Item | Boolean |
+| Item Price for Job | `makeItemPriceEditable` | Make Item Price Editable | Boolean |
+
+The tenant administrator saves both groups together through `WorkshopSetting/Mine`.
+Operational use of the saved preferences is tracked in the
+[Workshop settings contract](../../workspace/reviews/WORKSHOP_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
 
 ## صفحة المخالفات
 
@@ -621,10 +683,19 @@
 
 المصدر: [قالب الصفحة](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Administration/Settings/components/fines/fines.component.html>).
 
-| القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
-|---|---|---|---|
-| الصفحة | fileID | معرف الملف | نص/قيمة بحسب العقد |
-| الصفحة | state | الحالة | نص/قيمة بحسب العقد |
+| Area | Control or stored option | UI behavior |
+|---|---|---|
+| Traffic Files | `fileID`, `state`, `rtaUserName`, `rtaPassword`, `companyCode` | File ID and the four-state selection are required. Dubai alone presents RTA sign-in. Company code follows the saved setting. The list shows File ID, State, RTA Username, and conditionally Company Code. Each row supports View, Edit, and confirmed Delete. |
+| Downloading → Download Settings → Download Authorities | `finesDownloadingAuthority`, `mawaqifFinesAuthorities` | EVG or TAMM and Mawaqif authority names. |
+| Downloading → Download Settings → Download Rules | `reDownloadDiscountedAbuDhabiFines`, `reDownloadLateChargesAbuDhabiFines`, `downloadAbuDhabiFineDescriptionInEnglish`, `downloadDubaiFinesDescriptionInEnglish`, `downloadFinesOriginalAmountInsteadOfDiscounted`, `downloadPayableBlackPointsFinesAsUnPayable` | Redownloads, English descriptions, original amounts and payable status. |
+| Downloading → TAMM User Mappings | `userMappings` | Select in the side menu to add or remove mappings. Saved UAE Pass values are write-only. |
+| Billing and Posting → Surcharge and Invoicing | `surchargeType`, `surcharge`, `invoiceType`, `cutOffDate`, `fineAuthoritySupplier`, `adjustKnowledgeFee` | Billing choices, optional cutoff and supplier, and knowledge-fee handling. |
+| Billing and Posting → Month-End Posting | `dontPostIgnoredFines`, `dontCreateReceivableOnStaffForOperationalNRMs`, `dontCreateReceivableOnWorkshop`, `dateAsPostingDate`, `makeAllPostingGroupsOptional` | Saved posting preferences. |
+| Processing Options | `autoProcessAfterDownloading`, `processFinesInSpeedData`, `shareFinesPDFs`, `enableCompanyCodeInTrafficFile` | Saved automation, sharing and traffic-file display options. |
+
+The configuration sections have one tenant-level Save. The traffic-file editor
+has its own save. External download, data sharing, and posting execution have
+separate contracts. See the [Fines settings screen contract](../../workspace/reviews/FINES_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
 
 ## صفحة إعدادات الرسوم
 
@@ -644,6 +715,11 @@
 | الصفحة | taxable | خاضع للضريبة | منطقي |
 | الصفحة | isActive | نشط | منطقي |
 
+Rental opens first. The module selector lists Rental, Lease, Limousine,
+Transportation, Equipment and Sales first, followed by the remaining Sigma
+modules. Use the row actions to change the order, then save the complete
+tenant settings snapshot. See the [Charges settings contract](../../workspace/reviews/CHARGES_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
+
 ## صفحة وسيط
 
 المسار:
@@ -654,9 +730,13 @@
 
 | القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
 |---|---|---|---|
-| الصفحة | brokerContactGroup | مجموعة جهات اتصال الوسيط | اختيار |
-| الصفحة | showDriverNameAndDetailInsteadOfCustomer | عرض اسم السائق وتفاصيله بدلاً من العميل | منطقي |
+| الصفحة | brokerContactGroupId | مجموعة جهات اتصال الوسيط | اختيار |
+| الصفحة | showDriverNameAndDetailInsteadOfCustomer | عرض اسم السائق وتفاصيله بدلًا من العميل (الوسيط) | منطقي |
 | الصفحة | hideRatesIfCustomerIsBroker | إخفاء الأسعار إذا كان العميل وسيطاً | منطقي |
+
+Broker settings load the active customer contact groups for the current tenant.
+The group is optional. The two display preferences are stored with the
+selection. Their application to agreement printouts is pending.
 
 ## صفحة تنسيق رقم الهوية الوطنية
 
@@ -705,11 +785,23 @@
 
 المصدر: [قالب الصفحة](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Administration/Settings/components/agreement-document/agreement-document.component.html>).
 
-| القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
-|---|---|---|---|
-| الصفحة | name | راجع التسمية في القالب | نص/قيمة بحسب العقد |
-| الصفحة | isRequired | راجع التسمية في القالب | منطقي |
-| الصفحة | printWithInvoice | راجع التسمية في القالب | منطقي |
+### Agreement Documents review, 2026-11-24
+
+| Control | Meaning | Default |
+|---|---|---|
+| Name | Required document name, trimmed on save, maximum 250 characters | Empty for a new row |
+| Required | Saved requirement preference for the definition | Off |
+| Print with Invoice | Saved printing preference for the definition | Off |
+| Row order | Move a document with the up and down arrows. The saved positions also order the rental and lease document lists. | Unordered definitions sort by name and then ID |
+| Remove | Stage an explicit removal. Definitions with linked uploads stay available to the agreements that use them. | — |
+
+The screen reads and saves the signed-in subscription's definitions through
+`AgreementDocument/Mine`. Save commits the ordered draft and its explicit
+removals as one operation. Read failures offer Retry and save failures keep
+the draft. The Required and Print with Invoice flags are stored here. Their
+agreement validation and invoice output effects require their consuming
+workflows.
+[Agreement Documents contract](../../workspace/reviews/AGREEMENT_DOCUMENT_SETTINGS_SCREEN_CONTRACT_FREEZE.md)
 
 ## صفحة النماذج والحقول
 
@@ -719,11 +811,41 @@
 
 المصدر: [قالب الصفحة](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Administration/Settings/components/forms-and-fields/forms-and-fields.component.html>).
 
-تتولد قائمتا الحقول الإلزامية والإضافية من نوع النموذج المختار؛ القيم والمستندات ديناميكية، ولا ينشئ هذا الجرد قائمة ثابتة بديلة عنها.
+### Forms & Fields review, 2026-11-23
 
-| القسم | مفتاح التحكم | الوصف المعروض | نوع الواجهة |
+The Form selector opens Individual Customer first. Each read and save is
+scoped to the selected form and the signed-in subscription. The first read
+returns editable settings without inserting a row. Save submits changed
+values and explicit document removal keys. Switching forms or leaving with
+unsaved changes prompts for confirmation.
+
+| Form | Documents | Mandatory settings | Additional and other settings |
 |---|---|---|---|
-| الصفحة | form | راجع التسمية في القالب | اختيار |
+| Individual Customer | Passport, National ID, Driving License, Other, Visa, Other Documents 2–4 | — | Check Duplicate Driving License |
+| Company Customer | Trade License, Passport, National ID, Other, Visa, Credit Application, Other Documents 2–4 | Company Name and Code are always required in the configuration. Email, VAT, Website, Phone 1, Phone 2, Address, City, State, Zip Code, Country, Sales Person, Contact Group, Manual Code, External Code and Other Details are configurable. Enabled company additional fields can also be made required. | Industry, Referral Name, Referral Contact No., Custom Fields 1–3 (Input), and Check Duplicate Trade License. Required contact designations come from Sigma’s company contact choices: Manager, Assistant Manager, Senior Executive, Executive and Trainee. |
+| Supplier | Trade License, Passport, National ID, Other, Visa, Credit Application, Other Documents 2–4 | — | — |
+| Company Driver | Passport, National ID, Driving License, Other, Visa, Other Documents 2–4 | First Name is always required in the configuration. Middle Name, Last Name, Gender, Email, Nationality, Mobile No., Home Phone, Work Phone, Address, City, State, Zip Code, Country, Date of Birth and Notes are configurable. | — |
+| Vehicle | — | Each of its five additional fields can be required while enabled. | Tyre Size, Spare Key No., Spare Key Location, Insurance Company and Chassis Type |
+| Job | — | — | Fields 1–3 |
+
+Documents start optional. Add inserts a row for a document type outside the
+current list. The Required switch and explicit removal take effect on the
+next successful save. Use the row arrows to set the document order. The
+catalogue order applies when the form has no saved positions. Extra field
+switches and duplicate-check flags default to off. Disabling a field also
+clears its linked required switch.
+
+Read uses `GET FormConfiguration/GetByType/{type}`. Save uses tenant-admin
+`PUT FormConfiguration/Mine/{type}`. The save accepts only keys allowed for
+that form and retains omitted settings. The workspace owns configuration
+storage. Use the consuming editor's contract to verify business validation
+or display effects. A document order save covers the active set after
+additions and removals. If the set changed in another session, reload before
+saving the new order.
+
+Reference evidence is screenshots 1–7, Speed S070 and the 2026-10-28
+Administration → Settings capture (R0103, C0431).
+[Forms & Fields contract](../../workspace/reviews/FORMS_AND_FIELDS_SETTINGS_SCREEN_CONTRACT_FREEZE.md)
 
 ## صفحة الحقول
 
@@ -733,7 +855,32 @@
 
 المصدر: [قالب الصفحة](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Administration/Settings/components/fields/fields.component.html>).
 
-تتولد الحقول من قوائم الكيانات الموجودة في رد الإعدادات؛ يبين القسم التالي خصائص عقودها.
+### Fields review, 2026-11-23
+
+`GET FieldsSettings` returns the subscription's saved section or an editable
+default when there is no row. Opening the tab performs no insert. Save submits
+only modified sections through `POST FieldsSettings`. The settings service
+upserts each supplied section and commits once. Saved options and business
+screen enforcement are tracked separately.
+
+| Evidence | Coverage in Sigma |
+|---|---|
+| Fields1, Individual Customers and Company Customer | Existing individual required and additional settings and the four company fields are represented below. Minimum Age now belongs to Mandatory. Date of Birth and Age are one choice. Business Source/Broker exposes the persisted `Input` enum. The separate broker enable switch and the creation-date column for both customer lists need a saved flag and a consuming screen contract. |
+| Fields2, Vehicle and Agreement | Existing mandatory and additional options are represented below. Vehicle Cost, Accident Images, Fewer Details for Vehicle, Mark Sale Vehicle as Legal and Purchase Price have no matching Fields settings property. Fewer Details for Vehicle Type is a separate existing option. Fleet Manager Mail needs an owner for address storage and notification routing. |
+| Fields3, Credit Notes, JV, Bill, Payment, PO, Supplier, Staff, Invoice | Current options are represented below. PO now exposes ten stored options. Agreement/manual agreement number in JV, General Bill, and General/Petty Cash Payments, Paid To in Bills and Payments, and PO Hide Description and Add Custom Fields need separate field/consumer contracts. |
+| Fields4, Other, Item, Account, Jobs, Item Return, Purchase Request, Rental Quotation, Lease Inquiry, Limo Quotation, Cheques | Current groups are represented below, including the seven persisted Rental Quotation switches. Expected Return Date has no confirmed section owner and differs from Agreement Expected End Date. Payable and receivable cheque batch-number display and requiredness need independent owner contracts. |
+| Fields5, Receipt, Deposits, Booking | Bank transfer commission needs an approved financial rule. Payment-method details in the deposits Excel export needs an export contract. Duplicate manual booking numbers need a numbering/uniqueness decision. |
+
+The checked boxes, the displayed age of 18 and the empty expiry and email
+inputs are captured values. New subscriptions use Sigma defaults. The
+opening-balance deposit service applies its existing 30-day fallback when the
+expiry setting is unset. This tab does not collect card details. The saved
+CVV and last-four options are configuration flags.
+
+Reference evidence is Speed S070 (2026-10-27) and the 2026-10-28
+Administration → Settings capture (R0103, C0431), plus Fields1–Fields5.
+See the [Fields contract](../../workspace/reviews/FIELDS_SETTINGS_SCREEN_CONTRACT_FREEZE.md)
+for the scope and acceptance checks.
 
 ### مجموعة إعدادات العملاء الأفراد
 
@@ -770,14 +917,14 @@
 | `doNotAllowDuplicateNationalId` | عدم السماح بتكرار رقم الهوية | اختيار منطقي |
 | `residenceStatusRequiredForCustomers` | حالة الإقامة مطلوبة للعملاء | اختيار منطقي |
 | `dateOfBirthMandatory` | تاريخ الميلاد — إلزام الحقل | اختيار منطقي |
-| `minimumAge` | الحد الأدنى للعمر | رقمي — يحتاج تصنيف مجال |
-| `dateOfBirth` | تاريخ الميلاد | اختيار منطقي |
-| `age` | العمر | اختيار منطقي |
+| `minimumAge` | الحد الأدنى للعمر | Non-negative integer in years. Zero is the unset default. |
+| `dateOfBirth` | تاريخ الميلاد | Date of Birth/Age radio, backed by the two Boolean flags |
+| `age` | العمر | Date of Birth/Age radio, backed by the two Boolean flags |
 | `vipCustomer` | عميل VIP | اختيار منطقي |
 | `loyaltyNumber` | رقم الولاء | اختيار منطقي |
 | `referral` | اسم المرجع | اختيار منطقي |
 | `individualCustomerCustomField4` | حقل مخصص للعميل الفردي 4 | اختيار منطقي |
-| `businessSourceBroker` | وسيط مصدر الأعمال | رقمي — يحتاج تصنيف مجال |
+| `businessSourceBroker` | وسيط مصدر الأعمال | `CustomFieldType.Input = 0` |
 | `creditCardLast4DigitsOnly` | آخر 4 أرقام من بطاقة الائتمان فقط | اختيار منطقي |
 | `creditCardCvv` | رمز التحقق للبطاقة (CVV) | اختيار منطقي |
 | `residenceStatus` | حالة الإقامة | اختيار منطقي |
@@ -858,7 +1005,7 @@
 | `depositIndividualCustomer` | التأمين (عميل فردي) | اختيار منطقي |
 | `insuranceCompanyAndClaimNo` | شركة التأمين ورقم المطالبة | اختيار منطقي |
 | `expectedEndDate` | تاريخ الانتهاء المتوقع | اختيار منطقي |
-| `securityDepositDefaultExpiryDays` | الأيام الافتراضية لانتهاء صلاحية التأمين | رقمي — يحتاج تصنيف مجال |
+| `securityDepositDefaultExpiryDays` | الأيام الافتراضية لانتهاء صلاحية التأمين | Nullable non-negative integer days |
 | `isClosed` | مغلق | اختيار منطقي |
 
 ### مجموعة إعدادات الإشعار الدائن
@@ -903,6 +1050,23 @@
 | الخاصية | الشرح المعروض | المجال المعلن |
 |---|---|---|
 | `costCenterRequired` | مركز التكلفة مطلوب | اختيار منطقي |
+
+### Purchase Order settings
+
+Section key `poSettings`. These options are saved in `POSettings`.
+
+| Property | Setting | Type |
+|---|---|---|
+| `makePONotesUnique` | Make PO Notes Unique | Boolean |
+| `paymentTerms` | Payment Terms | Boolean |
+| `deliveryTerms` | Delivery Terms | Boolean |
+| `warrantyTerms` | Warranty Terms | Boolean |
+| `otherTerms` | Other Terms | Boolean |
+| `referenceDate` | Reference Date | Boolean |
+| `referenceNo` | Reference No | Boolean |
+| `contactPerson` | Contact Person | Boolean |
+| `paymentTermsNew` | Payment Terms New | Boolean |
+| `customFieldInPOVoucherLines` | Custom Field in PO Voucher Lines | Boolean |
 
 ### مجموعة إعدادات الموردين
 
@@ -988,30 +1152,21 @@
 |---|---|---|
 | `simplePurchaseRequest` | [طلب شراء بسيط] | اختيار منطقي |
 
-### مجموعة إعدادات عروض أسعار التأجير
+### Rental Quotation settings
 
-المفتاح:
+Section key `rentalQuotationSettings`. The workspace maps the stored
+`QuotaionValidity` property to `quotationValidity`. The number of default
+validity days belongs to [Common settings](COMMON_SETTINGS_BY_SCREEN.md).
 
-`rentalQuotationSettings`
-
-| الخاصية | الشرح المعروض | المجال المعلن |
+| Property | Setting | Type |
 |---|---|---|
-| `rentalQuotationsValidityDays` | أيام صلاحية عروض أسعار التأجير | اختيار منطقي |
-| `linkCrsVehicleWithWorkshopVehicleOnChassisNo` | ربط مركبة CRS بمركبة الورشة برقم الشاسيه | اختيار منطقي |
-| `mergeEnglishAndArabicDescriptionAndLocationInDownloadingTamm` | دمج الوصف الإنجليزي والعربي والموقع في تحميل Tamm | اختيار منطقي |
-| `enableManualAgreementNo` | تمكين رقم الاتفاقية اليدوي | اختيار منطقي |
-| `vehicleTypeOptionalInBooking` | نوع المركبة اختياري في الحجز | اختيار منطقي |
-| `setVehicleOptionalInBookingConfirmation` | تعيين المركبة اختياري في تأكيد الحجز | اختيار منطقي |
-| `allowDepositInBookingWithoutReceivingAmount` | السماح بالتأمين في الحجز دون استلام المبلغ | اختيار منطقي |
-| `warningOnChangingBranch` | تحذير عند تغيير الفرع | اختيار منطقي |
-| `hideSpecificColumnsInTripReport` | إخفاء أعمدة محددة في تقرير الرحلة | اختيار منطقي |
-| `enableTotalLossInAssets` | تمكين الخسارة الكلية في الأصول | اختيار منطقي |
-| `makeReceiptOrDepositOptionalInAdvanceTaxInvoice` | جعل الإيصال أو الإيداع اختياريًا في الفاتورة الضريبية المقدمة | اختيار منطقي |
-| `showDescriptionForAtiAllocationInInvoice` | عرض الوصف لتخصيص ATI في الفاتورة | اختيار منطقي |
-| `addDamageChargesAndInvoiceOnCheckboxOnAccidentModule` | إضافة رسوم الأضرار والفاتورة عند تحديد مربع الاختيار في وحدة الحوادث | اختيار منطقي |
-| `generateAdvanceTaxInvoiceFromAdvanceTaxReceipt` | إنشاء فاتورة ضريبية مقدمة من إيصال ضريبي مقدم | اختيار منطقي |
-| `addAdvanceAsAtrAndGenerateAti` | إضافة المقدم كـ ATR وإنشاء ATI | اختيار منطقي |
-| `claimChargesInTotalLoss` | مطالبة بالرسوم في الخسارة الكلية | اختيار منطقي |
+| `quotationValidity` | Quotation Validity | Boolean |
+| `enquiryRef` | Enquiry Ref. | Boolean |
+| `projectName` | Project Name | Boolean |
+| `projectLocation` | Project Location | Boolean |
+| `enquiryDate` | Enquiry Date | Boolean |
+| `onHireDate` | On Hire Date | Boolean |
+| `offHireDate` | Off Hire Date | Boolean |
 
 ### مجموعة إعدادات استفسار التأجير
 

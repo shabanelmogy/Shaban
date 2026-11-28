@@ -44,6 +44,7 @@ Delete inapplicable empty sections instead of filling repetitive N/A tables.
 | Endpoints | |
 | Actions | |
 | Permission mechanism | Link the actual session/route policy and backend authorization contract (UI26, Master4) |
+| Screen dependencies and workflow (D4-28) | Link the applicable evidence rows or supported Not applicable outcomes |
 | Applicable phases | |
 | Skipped phases and reason | |
 | Explicit exclusions | |

@@ -1,0 +1,192 @@
+# Credit Notes maintenance and evolution plan
+
+| Item | Value |
+|---|---|
+| Status | Draft |
+| Owner verification pending | yes |
+| Date | 2026-11-24 |
+| Scope | Tier M. Existing Credit Notes screen, its direct API and financial readers |
+| Mode | Source review and discussion plan, PLAN-00 |
+
+## Outcome and sources
+
+Complete the list, reading and outputs around the three existing credit paths. Retain the frozen calculation and source-document contracts. Screenshots 1–9 are evidence of visible fields, actions and outputs. Labels inside the images do not authorize any operation.
+
+- Sigma shape UI08 Financial Document with a shared routed editor and paged list. BE15 Pattern 3 owns the document. A distinct report view uses UI07/BE17. The current lazy route is `pages/routing.ts:1376` → `creditnote.routes.ts`. Preserve `/CreditNote`, `create?type=0|1|2`, and `details/:id`, including dirty-exit handling.
+- Speed explanation, 2026-10-27, guide §11 on invoicing and finance. Original S231, *How to define the Credit Note Number*, locates numbering in administration settings. Keep Sigma's server-owned number.
+- Speed code, 2026-10-28, Vouchers → Credit Notes, `18-vouchers/screens/02-credit-notes.md`, R0321 `tenant.crs_creditNotes`. C1263:317–337 opens three editors, :458–524 passes filters to report viewers, :527–579 covers delete/void/list, :853–962 covers approval/allocation/journal. C1260:165 and :540 cover allocation entry and save, C1261:755 tax preview, C1262:220–251 source rate and save. These are client declarations. Reference-only bulk creation, standalone allocations, rejection and outbound messaging need a separate scope decision.
+- Complementary Odoo 19, local collection 2026-11-02, pinned `0cc05c25b7614d4d448982fa7d12754ce6462c88`, `customer_invoices/credit_notes.rst`. The sections *Issue a customer credit note* and *Journal entries* clarify partial invoice correction, standalone credit and separate payment for cash refunds. Sigma owns posting, void, numbering and tax output.
+- Frozen inputs: [note currencies and sources](CURRENCY_NOTES_SELECTION_CONTRACT_FREEZE.md), [journal reads](CURRENCY_JOURNAL_READS_CONTRACT_FREEZE.md), [Tax Collection](TAX_COLLECTION_REPORT_CONTRACT_FREEZE.md), [journal source links](Accounts/JOURNAL_STATUS_SOURCE_DOMAIN_API_CONTRACT_FREEZE.md) and the equipment evidence indexed in [Equipment Rental current state](EQUIPMENT_RENTAL_CURRENT_STATE.md). No standalone Credit Notes current-state or plan was found by filename. Historical F3/F8 findings about generic revenue and missing VAT reversal are superseded by the current allocation-only journal builder. BE15's later owner instruction supersedes the reversing-journal recommendation for Void in the historical decision sheet.
+
+## Screenshot coverage and gaps
+
+| Images | Visible evidence | Sigma source coverage and proposed work |
+|---|---|---|
+| 1 | Number, type, agreement number, date range, customer, branch, Voided Only. Search, Report, Tax Report and Excel. Grid includes customer code, description and amount. | Partial. Number/type/customer/branch exist. Date reads and filters the record's `createdAt` although `CreditNoteDate` is available. Agreement/date-range/void filters and several grid columns are absent. Frontend pages only loaded rows and ignores the count returned by the inherited backend reader. Add server paging, exact list values and whole-result Excel. Confirm the two report forms. The sample date range demonstrates period filtering and leaves the default unspecified. |
+| 2 | View, Print, Edit, UnApprove, Delete, Void, Journal. | Partial. View uses the ID link, and detail has print/edit/delete. The list exposes the shared approval-status dialog. The API exposes approval/void transitions and journal read. Establish state and permission eligibility for menu entries. |
+| 3 | Read-only header, reason/notes, allocation detail, allocated total in words, documents. | Partial. Header and balances exist. The allocation grid lacks visible voucher date/description/row notes. Number, date, description and notes already exist in allocation read types. Plan source-detail display, a clear due definition, amount in words on print where required, and attachment ownership. |
+| 4 | Journal lines for original accounts and debit/credit totals. | Partial. Existing journal endpoint and shared UI owner are available. Credit Notes has no Angular journal consumer. Match persisted lines and totals. Use the sample allocation of 52.50 as a regression fixture with a suitable source invoice. |
+| 5 | Three create types. | Matched. Keep the three typed routes and permissions. Group entry choices in the shared menu where the pattern supports it. |
+| 6–7 | Invoice allocation grid, prior/current allocation, due, row notes, total, attachments. Speed shows two negative due values. | Partial. Sigma excludes non-positive due from its candidate read and protects source and target capacity. Preserve positive eligibility. Review the distinction between posted settlement and reserved draft capacity. Negative source balances, if required, are diagnostic rows with a separate meaning. |
+| 8 | On Account account, vehicle/job, description, amount, VAT/gross, Add Row, Import Rows and attachments. | Partial. Core line entry and server VAT exist. Import and attachments lack UI. Incomplete values should render blank or zero per field meaning. The reference shows `NaN` for an incomplete row. |
+| 9 | Invoice and delivery note, source rate, hours, amounts, VAT, totals and attachments. | Core matched. Retain Sigma's exact invoice/delivery relationship and original unit (hour/day/week/month), rate, currency and remaining capacity. Extend selection feedback and attachments if agreed. |
+
+## Inventory and impact map
+
+| Owner / evidence | Current behavior and impact | Proposal |
+|---|---|---|
+| Angular CreditNote list, models and service. `CreditNoteController.GetListAsync`, `CreditNoteListVM`, `CreditNoteProfiler`, shared `GetManyWithNavigationsAsync`, `ReviewedListFields` | Audit date and local generic status filters. Backend pages and counts. Angular pages loaded results. List DTO brings nested details and agreement information. Branch/customer lookups subscribe to reference-cache refresh and access changes. | Refactor the list/query/projection with matching filters and count. Verify consumers before removing payload fields. Keep lookup, route and access owners. |
+| CreditNote details template/service. `CreditNoteService.Currency.cs`, `CreditNoteConfig` and Add/Update/Detail DTOs | Save creates an unapproved note with its generated draft journal. Update keeps the same owned journal and uses existing currency/period/settlement guards. `canEdit` gates details. Print exists. Documents are passed through from detail. No upload UI is wired. | Keep write and currency contracts. Extend read-only presentation, verified private attachment lifecycle and approval actions. |
+| `CreditNoteService.cs:337,623,766`, `JournalVoucherResolver`, Receipt allocation readers | `GetInvoices` materializes eligible customer invoices and sums allocations by invoice journal. Save checks target-line reservations and approval checks ledger-effective allocations. Counter Receivable is base-currency only and already debits original invoice revenue/output VAT proportionally and credits A/R. Receipt links can lock notes. | Keep accounting. Refactor only the source query/eligibility and explicit calculation display where verified. Reconcile reservation vs ledger-effective amounts and avoid loading all sources when volume warrants paging. |
+| `CreditNoteService.DeliverySources.cs` and equipment invoice finance reader | Posted eligible equipment invoice and its exact delivery note supply rate, original billing unit, remaining quantity/amount/VAT, and currency. Live draft and posted credit can reserve source capacity. Last part consumes residual saved net and VAT. Existing scoped search rejects excessive result sets. | Keep the frozen checks, current bounds and transaction lock. Credit is a financial effect. No stock, delivery or hours changes are proposed. |
+| `ToggleApprovalCoreAsync`, `ToggleVoidCoreAsync`, `RemoveCoreAsync` and `HasActiveAllocationsAsync` | Approval posts. Unapproval/void guard related allocations, receipts and the fiscal period. The allocation predicate includes the credit's own rows via its journal detail, so a Counter Receivable note can be blocked before the void cleanup branch. Where void removes allocations, the restore branch checks delivery eligibility and flips status but does not reconstruct those allocations. | Refactor the transition after choosing the treatment of own vs external links and restore semantics. Keep posted history and flag-only void per BE15. Require explicit action identity and a transactional result. |
+| Journal endpoint, reviewed permission and branch-operation metadata, shared `DocumentJournal` | Existing `GetVoucherDetails/{id}` returns shared journal rows. Journal status links resolve to the owning note route. Existing permission prerequisite includes Credit Note View. | Extend the shared journal UI around the existing read. Verify draft/void visibility, permission, tenant and branch. |
+| `SalesReportsService.TaxCollection.cs`, `SalesReportsService.TaxReturnSources.cs` | Tax Collection reads eligible posted credits, shows saved tax as a negative amount, and returns a blank exception for allocation-only notes without trusted saved VAT attribution. An original VAT journal line does not establish a saved report component by tax rate. Receivable/receipt/equipment readers can change if allocation or state semantics change. | Reuse reporting ownership and preserve the documented exception until a shared attribution rule is approved. |
+| `CreditNoteSettings`, tax/link-account policy, working branch, `UserGuide/content/note-documents-topics.ts` | Settings expose reason/reason-notes flags. No consumption of these flags was found in the inspected note editor/writer. Current reason uses a typed enum. The bilingual guide documents all three paths. | Confirm mandatory reasons/settings, reuse existing financial owners and extend the guide when work is implemented. |
+
+## Proposed list contract
+
+The filter header uses the UI4 shared FilterPanel with the Workshop Job list as
+its reference. Credit Notes places the seven filters in the main grid using ten
+desktop tracks. The note number and agreement number each use one track. The
+date range, customer and branch each span two tracks. The Voided Only filter
+uses the native checkbox and label arrangement prescribed by UI4 topic 04/03.
+The list and its visible reference options start in parallel. The existing
+shared breakpoints wrap the fields on narrower screens.
+The one-row layout supersedes the earlier More Filters disclosure and its
+on-open lookup schedule.
+
+| Column or action input | Angular projection | Backend ListVM | Evidence / decision |
+|---|---|---|---|
+| Number, type, document date | `creditNoteNo`, `type`, `creditNoteDate` | `CreditNoteNo`, `Type`, `CreditNoteDate` | Map server-owned `No`. Display document date. |
+| Customer, code, branch | `customer`, `customerCode`, `branch` | `Customer`, `CustomerCode`, `Branch` | Match the actual customer. Keep contact separate. |
+| Description | `description` | `Description` | Proposed header Notes. Confirm business meaning. |
+| Gross amount and currency | `amount`, `currencyCode`, `moneyDecimalPlaces` | `Amount`, `CurrencyCode`, `MoneyDecimalPlaces` | Exact text. Saved active line gross for On Account/Delivery, saved allocation total for Counter Receivable. No mixed-currency total. |
+| Identity and actions | `id`, `approvalStatus`, `isVoided`, server eligibility | `Id`, `ApprovalStatus`, `IsVoided`, server eligibility | Name eligible actions in the frozen transition contract. |
+
+Proposed filters: note number, type including enum zero, agreement number, inclusive document-date range, customer, permitted branch, Voided Only. Use half-open date bounds in the query. Keep the working branch as the starting selection. Propose stable ordering by credit date then ID, descending, with backend count and paging. List and Excel share authorized scope, filters and ordering. Use the displayed note number as a detail link. Keep the applied search on return from the editor.
+
+## Open decisions and options
+
+| Decision | Status | Recommended direction and consequence | Required input |
+|---|---|---|---|
+| Own allocations vs external allocations on Void/Unapprove | Missing | Keep external settlement and closed periods as blockers. Consider releasing or reverting the note's own allocation atomically with the approved action, preserving audit history. Keeping all dependent notes blocked is safer but leaves the correction workflow unresolved. | Finance/owner to distinguish own reservations and active settlement, external receipts, and whether unapproval returns to a reserved draft. |
+| Restore of a voided note | Missing | Recommend final posted Void. If Restore is needed, require explicit eligibility and rebuild every relevant reservation/settlement atomically. The current status flip leaves allocation reconstruction unspecified. | Owner to select final void or an explicit audited restore workflow. |
+| List defaults and labels | Uncertain | Use header Notes as description and header agreement for the filter initially. Matching agreements on underlying invoices changes the result scope. Date and status defaults affect day-one results. | Owner to agree meaning, default period and normal inclusion/exclusion of voided rows. |
+| Report and Tax Report | Uncertain | Provide full-result Excel and keep existing single-note print. Reuse Tax Collection's financial definition for a Credit Notes tax output. Add a distinct printable management report if the owner needs it. Keep the allocation-only tax exception unless a reliable per-rate contract is accepted. | Owner to confirm report columns and filter behavior. Finance to approve any new tax attribution. |
+| Attachments, import and reason settings | Missing | Use the shared private document lifecycle. Stage On Account import with a typed template, per-row validation and preview before Save if needed. Keep calculation server-owned. | Owner to prioritize and confirm file lifecycle, import format and required reasons/notes. |
+| Existing accounting and equipment semantics | Confirmed | Keep proportional invoice reversal, base-only allocation, original-source pricing and VAT, and the draft-on-Save flow. | Frozen contracts and current source govern. |
+
+## Implementation sequence after discussion
+
+1. Phase 1. Freeze the list/filter/export, detail/write, action-state, authorization and route contracts that each slice consumes. Resolve open decisions by slice. Retain existing API routes until consumer review justifies changing them.
+2. Phase 2. Build the minimal list projection, document-date/other filters, server paging/count and shared grid. Wire Excel to all applied matches. Verify authorization parity and exact currency display.
+3. Phases 3 and 5. Improve read-only detail and source rows, wire the shared journal dialog, and add private attachments if agreed. Bind to the existing request cancellation and loader owners. Treat invoices, delivery sources, journal, tax/account policy and conversion previews as scoped reads and keep reference-owner lookup lifetimes. Preserve editor routes and in-flight permission/context handling.
+4. Phase 4. Implement only agreed financial actions with explicit state checks, confirmations and appropriate reason, period, branch and settlement guards under the existing writer lock. Reconcile receipt and equipment consumers. Extend the existing source-owned accounting service.
+5. Phases 2/5. Add report actions and import only as agreed. Reuse shared report/print/export and CSV facilities where the contracts match.
+6. Phase 6. Compare source and scoped diffs with screenshots, list/DTO fields, canonical patterns and frozen rules. Update the existing Credit Notes user guide in Arabic and English.
+
+## Migration, speed and verification
+
+### View, create, edit and delete performance
+
+The owner authorized equivalent performance changes across the routed financial document (UI08, backend pattern 3). The existing Credit Notes contracts govern display, draft writes, source-owned deletion and branch access.
+
+| Path | Source evidence and accepted change |
+| --- | --- |
+| View | Start the list request on entry and defer customer and branch option reads until Advanced Filters opens. Load the editor bundle on its route. The page allocation check uses up to two database reads instead of three. The detail projection also supplies the header evidence needed by the currency and draft guards. |
+| Create and update | Batch account, vehicle and job validation by reference type. Batch invoice identity and header reservation checks, journal sources for proportional reversal, and target-line reservations during the write. Load editor lookups for the selected type and add allocation controls as a batch. Source identity, financial precision, database transaction, and write-time capacity checks govern the result. |
+| Delete | Load the note and linked draft journal lines in one read. The receipt, journal, allocation, fiscal period and currency guards still apply. The return to the list uses the same deferred filter options as first entry. |
+
+Measure list first usable rows, View detail render, Create and Update from Save through result and list refresh, and Delete from confirmation through list refresh. Use the same tenant, branch, page and line counts, settings, server, network, and cache state for each comparison. Record client rendering, HTTP, SQL query count and time, and transaction/lock time where available. Runtime timings and execution plans are pending. Existing FK/index coverage supports the scoped lookups, with index changes dependent on measured query plans.
+
+Local verification
+
+- The Visual Studio MSBuild Debug build of `SiGma.ServerAPI.csproj` completed with zero errors.
+- Angular development build completed. The emitted `creditnote.routes` JavaScript file was 223,425 bytes in the previous development build and 95,747 bytes in the new build. The new file defers the details editor through a dynamic import. These byte counts describe that file's build output.
+- The isolated ChromeHeadless run passed four list and allocation dialog tests, including the advanced-filter lookup regression. ESLint passed on the five changed Angular files.
+- The scoped BranchAccess test run passed 13 tests with filter `FullyQualifiedName~CreditNote|FullyQualifiedName~OpeningBalanceBatchAdministratorAuthorizationTests`.
+- Both the generated recipe drift check and the document reference check passed. Source review traced the existing bilingual Credit Notes guide to the same view, edit, save and delete controls.
+
+Suggested commits are `perf(credit-notes): batch reads and write validation` for
+the backend, `perf(credit-notes): defer list and editor preparation` for the
+frontend, and `docs: review view create edit and delete performance` for the
+documentation. The same workstream covers the coupled screen lifecycle and
+service guards.
+
+#### Journal display performance
+
+The Journal action invokes `GET /CreditNote/GetVoucherDetails/{id}` through the
+shared document-journal dialog. The service now projects journal lines from
+the scoped Credit Note in one read. Previously it materialized the document
+and then read the journal lines separately. Scoped joins retain the difference
+between an unavailable note and an available note with an empty journal.
+The endpoint passes request cancellation through to the database read.
+
+The SQLite regression counted two read commands on the previous code and one
+after the change. It covered the original amounts and labels, deleted lines,
+empty journals, and restrictions by branch and tenant. The isolated API and test
+build passed with 14 tests using the Credit Notes and Opening Balance
+authorization filter. Suggested commit messages are
+`perf(credit-notes): read journal in one query` and
+`docs: record Credit Notes journal read evidence`.
+
+Measure click to visible journal lines for the same authorized note before
+and after the change on the application environment. Separate request,
+database and rendering time where available. The query uses the note key and
+the journal foreign key. Review the actual SQL Server plan before considering
+an index change.
+
+The initial list, journal and existing-print slice proposes no schema change. Check attachment/audit/tax persistence only after approval of those slices. Use a clean-start model and target a verified Sigma experimental database for any later authorized migration. Choose indexes only after inspecting actual tenant/branch/date predicates and a query plan. The current list/count split and unbounded invoice-candidate read are observable source findings. No timings were measured.
+
+| Check | Acceptance evidence |
+|---|---|
+| List and permissions | Date differs from creation timestamp. Inclusive range boundary, enum zero, branch/tenant access, active/voided states, missing optional IDs, stable counts, full-result export, route/context changes. |
+| Counter Receivable | Source invoice 105.00 gross, 100.00 revenue and 5.00 VAT, credit 52.50. Actual journal is Dr original revenue 50.00, Dr original VAT 2.50, Cr customer A/R 52.50. Draft does not reduce ledger balance. Posting/void update only the agreed financial effect. Concurrent writes cannot exceed capacity. |
+| Account and equipment types | Empty rows have valid preview states. Tax and rates remain source-owned. Partial/final equipment credit reconciles with saved source net/VAT and rejects duplicate, stale, out-of-scope or excessive source quantity. |
+| State changes and output | Verify direct API access, closed period, live receipt locks, own reservations, repeat requests, rollback, retained history and tax exceptions. Compare saved journal totals and output rows. Check Arabic/English, RTL, keyboard, focus, dark theme and progress only on an authorized runtime pass. |
+
+Packet check passed PLAN-00 and Phases 0–6. This work used source/reference review and planning. No Angular, .NET, user guide, settings or data were changed. Build, tests, lint, migration, browser, database and measured performance checks were not run. No subagents were used for this pre-freeze review.
+
+#### Editor totals spacing and notes labels
+
+| Concern | Book block | Reference and shared owner | Credit Notes decision |
+| --- | --- | --- | --- |
+| Separation before the fixed footer | UI13, UI24 | Purchase Request editor uses `sigma-u-mb-2` on the `app-summary-cards` host above `sigma-editor-footer`. | Adopt the same host gap in the Credit Note editor. |
+| Notes labels in Arabic and English | UI23 | Purchase Request editor uses a feature-scoped Notes key. The shared translation pipe reads the English and Arabic vocabularies. | Bind the header Notes field to a bilingual `CREDITNOTS.notes` key and align the Arabic Reason Notes label with its English meaning. |
+| Rate badge beside the original currency selector | UI13, UI19 and UI25 | `DocumentCurrencyComponent` owns the existing selector and preview and confirmation flow. The routed header grid owns field widths. | Preserve the selector and its track width and actions. Use the neighboring grid track for the accepted rate badge, with a label-row position on single-column screens. Omit the rate and date detail rows in Credit Notes. |
+
+#### New On Account editor readiness
+
+| Stage | Owner | Change and verification boundary |
+| --- | --- | --- |
+| Open Create | UI22 and Master5, `DetailsComponent.loadLookups` | Start up to four header reads without waiting for account, job, vehicle, or VAT reads. Create has no detail request. The shared page lookup status tracks the required reads. |
+| Open Lines | UI2 and UI22, `DetailsComponent.readAccountLookups`, `ReferenceLookupBindings` and `TaxSettingsService` | Load account data and required VAT on first Lines entry. Save waits for a successful lookup batch. The same-context revision cancels and re-arms the reads, and first-time VAT initialization retains header edits. |
+| Choose currency | UI19, `DocumentCurrencyComponent` and the frozen Notes currency contract | A new independent On Account draft can accept an explicit currency before choosing its customer. Automatic initialization still waits for the customer default. The accepted quote drives the adjacent rate badge and source-linked currency rules still apply. |
+| Rate badge and automatic preview | UI19 and UI22, `DocumentCurrencyComponent` and `CurrencyService.GetRateAsync` | Credit Notes request the latest eligible rate automatically after a currency or valid date change. Keep confirmation for conversions and the existing rate-date cutoff. Show the rate and its actual effective date inside a badge sized with the editor control-height token. |
+
+Measure cold and warm open-to-usable-header and first Lines entry in the same tenant. Use network traces to separate lazy bundle time, header lookup time and deferred Lines reads. Application timing is pending.
+
+#### Rental Agreement selector cache
+
+| Source | Owning rule and reference | Scope and decision |
+| --- | --- | --- |
+| `GET RentalAgreement/GetSelect`, `Results<DropDownSelect>` | UI2, `BaseService` and the shared Job/Vehicle reference cache pattern | The owner approved this exact endpoint. Share five-minute in-memory results per existing cache scope. Preserve the server filter for open, uninvoiced and non-voided agreements, its order and permissions. Credit Notes already uses the finite initial read and once-bound watch with matching feedback mode. |
+| Committed eligibility changes | UI2, `invalidateSelectOnSuccess` and the tracked-entity realtime publisher | Invalidate after successful create, update, delete, void, reopen and positive open-agreement import outcomes. Bind the exact selector to a tenant topic for tracked RentalAgreement writes, including indirect changes. Closed-only imports create rows outside the selector. Separate movement eligibility reads and write-time checks remain authoritative. |
+
+#### Customer selection and in-editor readiness
+
+| Path | Owning rule and reference | Decision and evidence |
+| --- | --- | --- |
+| Credit Note Create/Edit currency field | UI19, UI22 and `DocumentCurrencyComponent` | Keep the cached customer default and direct, date-specific conversion preview. Render pending customer/rate work next to the rate badge in the opted-in field, keeping the rest of the header usable. Keep quote-dependent controls gated and preserve the request identity, explicit conversion confirmation, accepted snapshot and save-time currency checks. The routed editor reference `Workshop/Job/components/editor` still owns required header bootstrap through the shared page indicator. |
+| Credit Note Create/Edit source lines | UI22, UI28, Master5 and `DetailsComponent.readSources` | Show one loading state in Lines while loading invoice or delivery sources. Switch to the latest customer/branch request and release loading in its finalizer. For Counter Receivable, load the fixed base-currency quote independently of invoice eligibility and retain the quote when the customer changes. Keep line mutations and Save gated during the source read. Keep failure and Retry available and continue to use the direct operational reads. |
+
+Compare selection-to-currency and selection-to-rate-badge timings on the same tenant and recognition date, with cold and warm customer defaults. For source-linked notes compare header usability and time until eligible rows appear. Application timing remains pending.
+
+#### Credit Note save round trips
+
+| Path | Owning rule and reference | Decision |
+| --- | --- | --- |
+| Create and update draft | Master5 and BE15, `CreditNoteService` and `JournalVoucherResolver.SaveCurrencyDraftJVAsync` | Keep source, journal and reservations in one serializable transaction with the existing writer locks. Source persistence and generated-journal evidence require separate stages. Resolve the Sales link only when constructing a Sales fallback line, and resolve VAT links only where journal composition uses them. |
+| Counter Receivable and On Delivery Note | BE8/15 and the frozen source contracts | Reuse the invoice and posted-journal evidence materialized within the same write after customer and source checks. Keep header and target-line reservation queries authoritative, including the refresh after removing a draft's prior allocations. Reuse the VAT link already resolved for the delivery source validation. |
+| Return to Credit Notes | UI22 and `DetailsComponent.save` / `ListComponent.connectList` | The editor navigates after the API confirms the committed write. The list reads a fresh page separately. Measure the write response, lock wait and list refresh independently using the same tenant and line counts. SQL Server and end-to-end timing remain pending. |

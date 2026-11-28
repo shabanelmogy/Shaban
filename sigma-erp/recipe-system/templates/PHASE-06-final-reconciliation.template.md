@@ -79,12 +79,13 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 17 | Reports: Phase 2 report evidence ↔ final slicing, counts, totals, print/Excel scope | UI20, UI21 |
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
+| 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
 
 ## Required outputs
 
 - Loading request matrix against the actual route import and rendered owner,
   including the single-visible-indicator cases (UI22 topic `22/01`, Master5).
-- Performance matrix: query budgets, measured or pending timing, index evidence
+- Performance matrix: view, create, edit and delete paths, query budgets, measured or pending timing, index evidence
   (Master5 topic `05/02`, UI29, BE2, BE7).
 - Verification: scoped build, affected tests and changed-file lint (Master5 topic
   `05/01`); authorized migrations (Master7). Browser execution needs its own request.

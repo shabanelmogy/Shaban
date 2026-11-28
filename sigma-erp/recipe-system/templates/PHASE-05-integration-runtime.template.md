@@ -93,7 +93,7 @@ finite bootstrap, live binding teardown and no per-screen activity indicator.
 
 ## Required outputs
 
-- Loading-speed path: duplicate or serial requests, payload scope, measured or
+- Screen operation performance: review View, Create, Edit and Delete and record measured or
   pending results (Master5 topic `05/02`, UI29).
 - Loading matrix against the single shell host, route reuse and query-only
   navigation; single visible indicator; page-host bootstrap (UI22 topic `22/01`).

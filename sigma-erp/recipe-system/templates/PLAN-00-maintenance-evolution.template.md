@@ -76,6 +76,8 @@ behavior is not the target ceiling.
    to resolve each non-confirmed rule.
 4. Build the impact map across producers, consumers, shared contracts, persisted
    data, calculations, reports, integrations, and deployment/migration behavior.
+   Apply Master4's screen dependencies and workflow check (D4-28) to in-scope
+   screens and reference its evidence rows in the map.
 5. Classify every affected area as `Keep`, `Extend`, `Refactor`, `Replace`,
    `Create`, or `Remove`, with evidence and reason.
 6. Compare materially different viable options. Evaluate business correctness,

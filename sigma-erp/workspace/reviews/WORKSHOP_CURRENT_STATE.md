@@ -19,6 +19,7 @@ Read this first, then open only the needed section of the full review by heading
 
 - [Maintenance plan](WORKSHOP_MAINTENANCE_EVOLUTION_PLAN.md).
 - [Frontend contract](WORKSHOP_20261009_FRONTEND_CONTRACT_FREEZE.md).
+- [Workshop settings contract and verification](WORKSHOP_SETTINGS_SCREEN_CONTRACT_FREEZE.md) covers the Administration tab, saved preferences and open workflow decisions.
 - The 2026-10-31 contracts are "عقد …" sections inside the full review, each before its implementation section.
 
 ## Pending

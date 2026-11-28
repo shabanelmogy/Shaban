@@ -3,7 +3,9 @@
 Owner inventory: Speed **Settings > Common** (owner screenshots, 2026-11-21), compared
 with Sigma's Common page (`Administration/Settings/components/common`) and its saved
 model `SettingsCommonModel` on 2026-11-21. Since the same day every Speed option is on the
-page and saved; the work left is each option's reader. Settings are grouped by the screen that
+page and saved; the work left is each option's reader.
+The Common page's sections and groups follow this guide's families
+(`common-settings-layout.ts`), and its search finds an option by name. Settings are grouped by the screen that
 consumes them, so a screen review starts from its own section. The full review and
 the completion plan are in `reviews/COMMON_SETTINGS_FEATURE_REVIEW.md`.
 

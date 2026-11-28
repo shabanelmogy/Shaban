@@ -1,7 +1,17 @@
 # مرجع الإعدادات عند مراجعة شاشات سيجما
 
+Use the [settings producer and consumer inventory](../../workspace/reviews/SETTINGS_CONSUMPTION_IMPACT_ANALYSIS.md)
+for screen-level entry points. The mandatory review check is owned by
+[Master4 D4-28](../../master/04-required-decisions-artifacts-and-contract-invariants.md#screen-dependencies-and-workflow-d4-28).
+
 Common settings grouped by the screen that consumes them, with their save and
 reader status: [COMMON_SETTINGS_BY_SCREEN.md](COMMON_SETTINGS_BY_SCREEN.md).
+For Letter Head and Logo, use [PROFILE_SETTINGS_BY_SCREEN.md](PROFILE_SETTINGS_BY_SCREEN.md)
+to find the print consumers and the evidence required for each screen review.
+For prefixes, formats and manual numbering, see
+[Document number settings by screen](DOCUMENT_NUMBER_SETTINGS_BY_SCREEN.md).
+لاختيارات التسجيل وتسجيل الدخول وحالة الربط، راجع
+[إعدادات إدارة المستخدمين حسب الشاشة](USER_MANAGEMENT_SETTINGS_BY_SCREEN.md).
 
 تاريخ التحقق المصدري: ١ نوفمبر ٢٠٢٦. هذا المرجع يشرح تقسيم الإعدادات
 ويربطها بمراجعة الشاشات. لا يحوّل خيارًا محفوظًا إلى قاعدة أعمال مفعّلة؛
@@ -56,16 +66,16 @@ reader status: [COMMON_SETTINGS_BY_SCREEN.md](COMMON_SETTINGS_BY_SCREEN.md).
 | العامة | `common` | `SettingsCommonModel` | إعدادات عامة متعددة المجالات؛ راجع القسم والحقل والمستهلك، وليس الصفحة كلها كقاعدة واحدة |
 | الملف التعريفي | `profile` | `SettingsProfileModel` | ترويسة وشعار؛ اربطهما بمخرجات الطباعة الفعلية |
 | الترقيم | `documentNumber` | `SettingsDocumentNumberModel` | البادئات والأجزاء والأطوال واليدوي؛ لا تفترض استخدام كل خيار لكل مستند |
-| إدارة المستخدمين | `userManagement` | `RegistrationSettings` | خيارات التسجيل الحالية؛ لا تمنح آلية صلاحيات جديدة |
-| سالك | `eSalik` | حسابات سالك وإعداداتها الرئيسية | صفوف الحسابات وإعدادات المعالجة؛ بيانات الجهة ليست جدول إعدادات فرديًا موحدًا |
+| إدارة المستخدمين | `userManagement` | `RegistrationSettings/Mine` | خيارات التسجيل وتسجيل الدخول محفوظة؛ استهلاكها معلق في مسارات الحسابات |
+| سالك | `eSalik` | حسابات سالك وإعداداتها الرئيسية | إدارة الحسابات وحفظ إعدادات المعالجة للاشتراك الحالي. راجع [حقول سالك وطريقة الحفظ](FIELD_CATALOG.md#صفحة-e-salik) |
 | درب | `eDarb` | حسابات درب وإعداداتها الرئيسية | تميّز حسابات الجهة عن إعدادات الفوترة الرئيسية |
 | الخصم المباشر | `directDebitAuthorizationSetting` | `DirectDebitAuthorizationSetting` | حقول تهيئة الخصم؛ لا تثبت عملية بنكية منفذة |
 | الليموزين | `limousineSettings` | `LimousineSettings` | خيارات الرحلات والتوزيع والفوترة؛ توجد أمثلة استهلاك خلفي مثبتة أدناه |
 | الإشعارات | `notificationsSettingsModel` | `NotificationsSettingsModel` | إعدادات بطاقة الفحص وواتساب وصفوف أحداث الحجز؛ الحفظ لا يساوي الإرسال |
-| بوابة الدفع | `paymentGatewaySetting` | `PaymentGateway` | طريقة الدفع والمفاتيح والرابط؛ لا تعتمد نجاح الدفع من إعداد الرابط |
+| بوابة الدفع | `paymentGatewaySetting` | `PaymentGateway/Mine` | [Booking payment method, public key, write-only secret and payment link](FIELD_CATALOG.md#صفحة-بوابة-الدفع). Provider execution and confirmation are separate workflows. |
 | مستويات الاعتماد | `approvalLevel` | `ApprovalLevel` | ضبط الصفوف؛ لا يثبت أن كل مستند يستهلك هذه السياسة أو يطبق صلاحيات |
 | الورشة | `workshopSetting` | `WorkshopSetting` | خيارات الورشة؛ راجع المستهلك الخلفي، لا مجرد نموذج الحفظ |
-| المخالفات | `finesSettings` | `fines` | صفوف ملفات المرور وحواراتها؛ إجراءات الصف مستقلة عن حفظ إعدادات عامة |
+| المخالفات | `finesSettings` | `TrafficFile` and `SettingsFinesModel/Mine` | [Traffic files and tenant fines configuration](FIELD_CATALOG.md#صفحة-المخالفات) are saved independently. |
 | الرسوم | `chargeSettings` | `ChargeSettings` | مفتاح الوحدة/نوع الرسم/نوع المعدل؛ لا تنشئ حلقة حفظ لكل صف |
 | الوسيط | `brokerSetting` | `BrokerSetting` | خيارات الوساطة؛ افصل التهيئة عن الحساب والأثر المالي |
 | تنسيق الهوية | `nationIDFormat` | `NationalIdFormatSettingModel` | صفوف بلد/صيغة؛ تحتاج الشاشة المستهلكة إلى تطبيقها وتحققها |

@@ -74,7 +74,8 @@ is invented.
    and whether it is current or historical.
 4. Extract only functional and content requirements.
 5. Classify every item as Explicit, Strong inference, or Uncertain.
-6. Inventory direct source producers and consumers.
+6. Inventory direct source producers and consumers and apply Master4's screen
+   dependencies and workflow check (D4-28).
 7. Select the simplest applicable UI shapes and backend pattern.
 8. Select one approved reference per shape.
 9. Create the initial column, filter, detail/write, action, and route contracts.
@@ -104,9 +105,10 @@ empty matrix needs an explicit reason.
 | Endpoints | |
 | Actions | |
 | Permission mechanism | |
+| Screen dependencies and workflow (D4-28) | Source evidence rows or supported Not applicable outcomes |
 | Screen cache gate (UI2 / Master5) | Source matrix location, or explicit not-applicable evidence |
 | Loading conformance (UI22 / Master5) | Actual route/component, per-operation global/local/silent owner, request lifecycle/visibility evidence |
-| Load-speed/query/index gate (Master5; UI29; BE7/2) | Actual request/query/volume inventory, baseline evidence or pending owner plan, candidate index coverage/risks |
+| Screen operation performance and index gate (Master5 topic `05/02`; UI29; BE7/2) | View, create, edit and delete paths, baseline evidence or pending owner plan, candidate index coverage/risks |
 | Applicable phases | |
 | Explicit exclusions | |
 | Unresolved requirements | |
@@ -126,7 +128,7 @@ declarations, inferred sequence and unknown server rules distinct (Master2).
 |---|---|---|---|---|---|---|---|
 | | | | | | | | |
 
-### Load-speed, query and index evidence (Master5; UI29; BE7/2)
+### Screen operation performance, query and index evidence (Master5; UI29; BE7/2)
 
 | Route/trigger and actual producer/consumer | Requests/query boundaries, volume and suspected bottleneck | Confirmed fix or preserved contract | Comparable baseline/after evidence or pending measurement plan | Existing index coverage and supported proposal/cost or justified none | Status, acceptance target/evidence and owner follow-up |
 |---|---|---|---|---|---|

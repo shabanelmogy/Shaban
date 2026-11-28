@@ -491,3 +491,74 @@ docs: describe settings tab search and draft behavior
 الإدخال وحالة تركيب النص. اجتاز الملفان والقالبان تحليل المصدر، وفحص
 الربط وتوقيع الحدث وفروق الفراغات. قبول مترجم Angular في وضع المراقبة
 متبقٍ. سلوك البحث ودليل الاستخدام وعقود الإعدادات السابقة سارية.
+
+## Main Settings navigation appearance (2026-11-21)
+
+| Item | Value |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+| Scope | Tier S. Main routed Settings links. |
+
+The owner's request is to align the main Settings navigation with the rest of
+Sigma. UI06 and UI13's workspace appearance own the visual reference. Link
+Accounts uses the shared EditorTabs workspace strip. The Settings destinations
+are independent routes, so the Settings strip adopts the same Sass rules
+through the shared workspace partial and keeps native navigation anchors with
+`aria-current="page"`. The existing editor-tab Sass compiles to identical
+CSS after extracting its common presentation.
+
+The 25 translated destinations wrap within the bounded navigation region to
+keep their text readable. The body remains the only content scroll region.
+The active style follows the exact route path even with query or fragment
+changes. Link activation still passes through the Angular route guards.
+The bilingual Administration guide describes where the strip sits and how to
+reach links outside its visible area.
+
+Source and regression checks cover shared Sass output, the dark and active
+rules on Settings, and the active link on navigation with a query parameter.
+The Angular development build completed. Scoped Karma passed 1/1 after the
+original exact URL match failed the query-parameter case. Changed-file ESLint
+passed for four files. Live appearance remains pending for narrow and short
+viewports, both themes, Arabic and English, keyboard focus, and navigation
+with a dirty editor.
+
+Suggested commits
+
+- Frontend — `refactor(settings): share workspace tab appearance for page links`
+- Documentation — `docs(settings): record main navigation appearance`
+
+## Settings card spacing and alignment (2026-11-22)
+
+The owner requested less space above cards and matching edges with the tabs.
+The existing UI06 settings workspace and FormSection continue to own layout.
+
+| Concern | Owning block and shared source | Settings behavior |
+|---|---|---|
+| Space below the tabs | UI13, `_workspace-tabs.scss` and SettingsLayout | The routed strip and internal group strips remove the shared 16px trailing margin. The application shell keeps its existing gap. |
+| Card spacing and alignment | UI1 and UI13, `styles.scss` and SettingsGroupTabs | The gap from an internal tab strip to its card is 6px. The strip and card use the same scrollbar gutter to align both edges in LTR and RTL. Stacked FormSection cards under the shared content rule are separated by 8px. |
+
+The existing bilingual guide still describes the same tab order, content scroll
+region and Save action.
+
+The layout assertions failed before the change on the routed Settings strip
+and on the internal System strip in English and Arabic. All seven CommonComponent
+and SettingsLayoutComponent tests then passed. The System checks compared both
+card edges with the tab strip at 520px and again at 190px of workspace height,
+where the card pane overflowed. The test command used ChromeHeadless with both
+specs selected and a temporary TypeScript config that includes those specs and
+the project declarations.
+
+```powershell
+$base = 'src/app/modules/Administration/Settings/components'
+npm run ng -- test --watch=false --browsers=ChromeHeadless "--include=$base/common/common.component.spec.ts" "--include=$base/settings-layout/settings-layout.component.spec.ts" "--ts-config=$testConfig"
+& .\node_modules\.bin\eslint.cmd "$base/common/common.component.spec.ts" "$base/settings-layout/settings-layout.component.spec.ts"
+```
+
+ESLint passed for both TypeScript specs. The Angular development build
+(`npm run build -- --configuration=development` with a temporary output path)
+and the scoped diff checks passed. Live visual acceptance in the application
+remains pending.
+
+Suggested commits are "Align Settings cards with their tabs" (Angular) and
+"Record Settings card spacing and alignment" (documentation).

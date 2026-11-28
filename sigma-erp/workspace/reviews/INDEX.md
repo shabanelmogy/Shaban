@@ -47,6 +47,10 @@ Newest first. Details and exact status live in the linked file.
 
 | Work | Main file |
 |---|---|
+| Broker settings | [Contract and reconciliation](BROKER_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
+| National ID format settings | [Contract and reconciliation](NATIONAL_ID_FORMAT_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
+| Enterprise Dashboard settings | [Screen contract](ENTERPRISE_DASHBOARD_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
+| E-Darb accounts and two-tab settings | [Contract and reconciliation](E_DARB_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
 | Common settings: save gaps and settings-by-screen guide | [Review](COMMON_SETTINGS_FEATURE_REVIEW.md) |
 | Debitor Reconciliation Report | [Implementation and verification](DEBITOR_RECONCILIATION_FEATURE_REVIEW.md) |
 | Point In Time Sales Performance Report | [Implementation and verification](POINT_IN_TIME_SALES_PERFORMANCE_FEATURE_REVIEW.md) |
@@ -75,10 +79,6 @@ Newest first. Details and exact status live in the linked file.
 | Vehicles Purchase Report | [Review](VEHICLES_PURCHASE_REPORT_FEATURE_REVIEW.md) |
 | Salesperson Invoices Report | [Review](SALESPERSON_INVOICES_FEATURE_REVIEW.md) |
 | Sale Report based on invoice | [Review](SALE_REPORT_BASE_ON_INVOICE_FEATURE_REVIEW.md) |
-| Sale Report | [Review](SALE_REPORT_FEATURE_REVIEW.md) |
-| Daily Business Report | [Review](DAILY_BUSINESS_REPORT_FEATURE_REVIEW.md) |
-| Customer Wise Collection Report | [Review](CUSTOMER_WISE_COLLECTION_REPORT_FEATURE_REVIEW.md) |
-| Immediate sidebar close | [Review](SIDEBAR_OPEN_LIFETIME_FEATURE_REVIEW.md) |
 
 ## Maintaining this index
 
