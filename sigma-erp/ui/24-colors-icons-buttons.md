@@ -102,6 +102,12 @@ template. Use `app-primary-action-button` for solid primary actions. Destructive
 actions use their approved confirmation or action pattern; they are not primary
 actions.
 
+For an approved feature-header dropdown, provide the translated key as
+`primaryLabel` to the shared `app-action-button`. This renders a standalone
+primary trigger and reuses the same popup behavior as row actions and the same
+appearance and compact title dimensions as the shared primary button. The
+Invoices type menu uses this option.
+
 ### Shared primary action — canonical
 
 In every UI3 FeatureTitle context, at <=650px the
@@ -112,6 +118,13 @@ The owner's generalization on2026-10-11 supersedes the earlier Leave/Holiday-onl
 opt-in. Every primary button projected into app-feature-title inherits it;
 buttons outside titles retain their existing sizing. Never copy this into
 feature CSS.
+
+A title with an approved compact layout can set `compactActions` on
+`app-feature-title`. The title supplies the same 32px height, 10px inline
+padding, 10px font and 4px icon gap to shared primary and secondary actions at
+all widths. A shared icon-only Back action is 32px square in this layout.
+The invoice list titles use this option for their creation and navigation
+actions.
 
 `shared/components/primary-action-button` is the single owner of solid primary
 action markup and styling. Import its standalone component in each direct

@@ -7,6 +7,26 @@
 
 Owner authorizes implementation2026-10-12. This handoff freezes the independent UI/API/grouping/persistence boundary below. Period pricing/timing is a separate root-owned gate pending the owner's response; no generation may use placeholder pricing. Historical plan remains recorded; selected OptionB is authorized. Fines/Darb/Salik deferred. No builds/tests/lint/database/browser/migrations/commits.
 
+### Lookup recovery — 2026-11-28
+
+| Concern | Reference | Decision |
+|---|---|---|
+| Customer and optional sales person | UI2 / UI22 and the shared reference lookup status/bindings | Handle Customer and Staff results independently. Customer is required for the screen's lookup readiness. A failed or unauthorized sales person lookup cannot block a search with the customer choices. Keep successful options and retry failed sources only. Identify each failed selector and its available HTTP status. |
+
+The experimental error log contained no matching lookup 5xx event in the
+previous day. The live response behind the user's report remains unconfirmed.
+
+The scoped HTTP fixtures reproduce the old error behavior and verify optional
+Staff failure with successful Customer choices, candidate search, targeted
+retry and denied Staff access. All ten scoped invoice and rental tests and
+changed-file ESLint passed. Authenticated visual verification remains pending.
+
+The owner also requested removal of the summary cards above the generation
+table. The rental generation template no longer renders that summary region,
+and its dedicated SummaryCards import and computed model were removed. The
+Staff controller now declares its `/Staff` route explicitly so the inherited
+`GetSelect` endpoint is addressable by the existing frontend service.
+
 Canonical closure: Master4/5; UI1/3/4/6/10/13/14/19/22/23/28; BE2/5/8/9/14/15/18; phase01/02/03/05/06 after recipe-Check(all8current). Shape: source-based financial generation workspace with shared Job list shell/FilterPanel/DataTable selection, SummaryCards, and fixed shared footer, not copied legacy ms-lib. Backend financial aggregate pattern3 uses focused service behind existing IInvoiceService facade and InvoiceController; existing routes/callers retained. Shared DataTable has showSelection/selection/selectionChange/selectionDisabled; use actual public declarations. Dedicated /Invoice/rental/create generation route; saved detail/edit routes preserved.
 
 ## Public transport

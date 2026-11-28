@@ -40,6 +40,24 @@ Scope exclusions: creation/workflow routes/actions unchanged from previous froze
 
 Final owner2026-10-12 placement: Number Range checkbox and enabled From/To boxes share the same last advanced row; existing flex-wrap/align-items-end/gap-2 utilities place the checkbox at intrinsic width and the conditional boxes directly beside it; narrow widths wrap. No feature CSS.
 
+## Advanced lookup bootstrap — 2026-11-28
+
+| Concern | Owner and reference | Decision |
+|---|---|---|
+| Entry and lazy filters | UI4 shared `FilterPanelComponent` advanced disclosure and `InvoicesComponent` | All five remote selectors belong to advanced filters. Load them on first disclosure or when an open disclosure is restored, independently of the invoice list query. Preserve entered values and reuse successful choices. |
+| Failure and retry | UI22 topics 01/04, `ReferenceLookupStatusComponent` and `apiErrorMessage` | Identify the failed selector, preserve its declared message and HTTP status when available, and retry unresolved selectors. Cached selectors keep their existing watch and refresh ownership. |
+| Source ownership | UI2 topic 02/02 and `BaseService` | Customer, Branch and Vehicle keep their existing cache and mounted watches. Staff and Project remain direct select reads. Successful results stay available to the mounted list while its access and data context remain valid. |
+
+The deployed experimental database had no recent matching 5xx records for
+the five select routes. The exact response behind the reported banner remains
+unconfirmed. No backend contract or schema change is implied.
+
+The scoped regression reproduced eager requests before the fix. The seven
+invoice tests, ESLint and the Angular development build passed after the fix.
+The HTTP fixture verifies that the closed filters make no select requests, a
+failed Staff lookup identifies the selector and status, and retry keeps the
+successful Project choices. Live authenticated verification is pending.
+
 
 ## Final reconciliation — 2026-10-12
 Status: Source implementation reconciled for every source-backed filter; Manual Agreement No explicitly unavailable pending domain storage. No schema/EF/migration changes.

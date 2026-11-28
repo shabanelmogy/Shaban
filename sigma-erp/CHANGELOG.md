@@ -1,5 +1,12 @@
 # Sigma documentation changes
 
+## 2026-11-28 — Compact invoice header actions
+
+Owner instruction: reduce invoice button sizes and align Advance Tax and
+Miscellaneous. UI24 documents the shared title's compact option for primary,
+secondary and Back actions, and the shared primary trigger for the invoice
+type dropdown. Advance Tax and Miscellaneous are the last two options.
+
 ## 2026-11-28 — Currency and document allocation presentation
 
 Owner instruction: use the Credit Note currency field presentation for future

@@ -25,7 +25,7 @@ domain transitions. It is not a container for every button click.
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771
-- ui.24: ## 24. Colors, icons, buttons | sha256:0442d06c4dfff6f2db3bb2a0662e9f366f0f9894c8df0c00369ceb7a7594af9b
+- ui.24: ## 24. Colors, icons, buttons | sha256:0735df7d7612a3d63af9d2c53fdddff3985c05c3d59f3efa1c39c7a166575c25
 - ui.25: ## 25. RTL and dark theme | sha256:b450b237e819afdc7067840cc31352f41cdeeb60432239653b2e8c79bfcdf036
 - ui.26: ## 26. Permissions and route access | sha256:c596611d06131eccb93219ef991100aea97a6e054678b78e350983d0c5be627f
 - ui.27: ## 27. Focus and keyboard | sha256:05fab3e975ee897d37f63406d7d61e39ff6b161ae174429a7834ff9a8ab387e6

@@ -47,14 +47,13 @@ Complete the list, reading and outputs around the three existing credit paths. R
 ## Proposed list contract
 
 The filter header uses the UI4 shared FilterPanel with the Workshop Job list as
-its reference. Credit Notes places the seven filters in the main grid using ten
-desktop tracks. The note number and agreement number each use one track. The
-date range, customer and branch each span two tracks. The Voided Only filter
-uses the native checkbox and label arrangement prescribed by UI4 topic 04/03.
-The list and its visible reference options start in parallel. The existing
-shared breakpoints wrap the fields on narrower screens.
-The one-row layout supersedes the earlier More Filters disclosure and its
-on-open lookup schedule.
+its reference. The main row contains Credit Note No, Type and Date Range. The
+More filters disclosure opens the second row with Agreement No, Customer,
+Branch and Voided Only. The two number fields each use one track. Date Range,
+Customer and Branch each span two tracks at desktop widths. Voided Only uses
+the native checkbox and label arrangement prescribed by UI4 topic 04/03.
+The list and authorized filter options start in parallel. The shared breakpoints
+wrap the fields on narrower screens.
 
 | Column or action input | Angular projection | Backend ListVM | Evidence / decision |
 |---|---|---|---|
@@ -190,3 +189,15 @@ Compare selection-to-currency and selection-to-rate-badge timings on the same te
 | Create and update draft | Master5 and BE15, `CreditNoteService` and `JournalVoucherResolver.SaveCurrencyDraftJVAsync` | Keep source, journal and reservations in one serializable transaction with the existing writer locks. Source persistence and generated-journal evidence require separate stages. Resolve the Sales link only when constructing a Sales fallback line, and resolve VAT links only where journal composition uses them. |
 | Counter Receivable and On Delivery Note | BE8/15 and the frozen source contracts | Reuse the invoice and posted-journal evidence materialized within the same write after customer and source checks. Keep header and target-line reservation queries authoritative, including the refresh after removing a draft's prior allocations. Reuse the VAT link already resolved for the delivery source validation. |
 | Return to Credit Notes | UI22 and `DetailsComponent.save` / `ListComponent.connectList` | The editor navigates after the API confirms the committed write. The list reads a fresh page separately. Measure the write response, lock wait and list refresh independently using the same tenant and line counts. SQL Server and end-to-end timing remain pending. |
+
+#### Credit Notes filter disclosure
+
+| Concern | Canonical block and reference | Owner decision and implementation |
+| --- | --- | --- |
+| More filters | UI4, `Workshop/Job/components/list/list.component.html`, and shared `FilterPanelComponent` / `FilterAdvancedDirective` | The owner clarified that the disclosure applies to the second row only. Use the shared advanced template, closed initially. Keep the main fields, Reset and projected actions visible when More filters is toggled. Keep the advanced values in the same form and count checked Voided Only as an active filter. Toggling does not submit, reset or reload reference options. |
+| Narrow-screen Filters | UI4 topic 04/01 and shared `FilterPanelComponent` | Use the shared responsive behavior below 1200px. The screen needs no desktop opt-in or local collapse CSS. |
+
+The scoped Credit Notes list suite passed all eight tests at 1440px in Chrome
+Headless. It checked the field groups, the Voided Only count, persistent form
+values and the visibility of the main row and actions across disclosure.
+In-app visual acceptance is pending.

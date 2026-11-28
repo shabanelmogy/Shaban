@@ -8,7 +8,9 @@
 | العقد | [عقد الوصول](RENTAL_AGREEMENT_ACCESS_CONTRACT_FREEZE.md) |
 | النطاق | محرر الإنشاء والعرض والتعديل والطباعة وتقسيم الرسوم، واستهلاك مصدر الاتفاقية الرئيسية، وسياق طلبات الكتابة |
 
-العرض يطلب تفاصيل عقد واحد عبر `RentalAgreementService.getDetails` تحت `RentalAgreement.View`. يعرض أسماء الحقول المتاحة في تفاصيل العقد نفسها. في العرض تظهر المعرّفات المحفوظة للاتفاقية الرئيسية والبلدان حيث لا يملك رد التفاصيل أسماءها. ترتيب العرض أو الطباعة يتبع السجل الذي اجتاز قراءة الخادم. زر التعديل يحتاج متطلب التعديل كاملًا وحالة قابلة للتعديل من تفاصيل العقد.
+العرض يقرأ صفًا واحدًا عبر `RentalAgreementService.getView` تحت `RentalAgreement.View`، ويستخدم إسقاط `RentalAgreementListVM` الذي يطابق أعمدة الجدول الحالية. لا يطلب العرض قراءة التفاصيل أو قوائم التعديل. التعديل يستخدم `RentalAgreementService.getDetails` ويحمل `RentalAgreementDetailVM` الكامل عند فتح مسار التعديل. الطباعة تظل قراءة مستقلة عند طلبها، لأن مستند الطباعة يعرض الرسوم والتفاصيل المالية المحفوظة. زر التعديل يعتمد على حالة الصف الخفيفة وصلاحية التعديل، ثم يعيد قراءة التفاصيل قبل التعديل.
+
+Owner verification boundary — 2026-11-28: the owner requests source-only iteration for this slice. Do not run an application build, standalone TypeScript checks, or Angular tests for development speed. TypeScript and template diagnostics are reviewed through the owner's IDE; any reported IDE error is fixed in source and recorded in the next handoff. Source inspection and scoped diff review remain the agent checks.
 
 الإنشاء مستقل عن عرض العقود. يحتاج إلى `RentalAgreement.Create` ومصادر التهيئة والتعرفة وإعداد الضريبة. التعديل يحتاج `RentalAgreement.View` و`RentalAgreement.Update` ومصادر التهيئة والتعرفة المشتركة بين مساري الكتابة. طلب إعداد الضريبة خاص بالإنشاء. يبقى مالك الضرائب والحساب والتعرفة الحالي مسؤولًا عن السلوك المالي. حارس `currentAccessGuard` تحت تخطيط التطبيق يستهلك السجل المركزي، والمسارات الحالية تستبقي حارس الخروج لمسودة غير محفوظة وتحويل `details/:id` إلى العرض.
 
@@ -16,10 +18,11 @@
 
 | القراءة | المالك والتصنيف | الإلغاء وعرض التقدم |
 |---|---|---|
-| `RentalAgreement/GetByWithNavigationsId/{id}` | طلب مباشر لعرض العقد أو تجهيز تعديله | داخل تهيئة المحرر، يلغى بتغير الوصول أو هوية العقد |
+| `RentalAgreement/{id}/view` | قراءة خفيفة لعرض صف الاتفاقية الحالي | داخل تهيئة العرض، يلغى بتغير الوصول أو هوية العقد |
+| `RentalAgreement/GetByWithNavigationsId/{id}` | قراءة التفاصيل الكاملة للتعديل أو الطباعة عند الطلب | داخل تهيئة التعديل أو طلب الطباعة، يلغى بتغير الوصول أو هوية العقد |
 | `RentalAgreement/VehicleTypes` و`RentalAgreement/Projects` و`Booking/options?rentalAgreementOnly=true` | مصادر خيارات مباشرة بلا تفعيل تخزين مرجعي محلي لها | طلبات متوازية ضمن دورة تهيئة الإنشاء والتعديل |
 | `Customer/GetSelect` و`Country/GetSelect` | التخزين المرجعي المعتمد في `BaseService`، وإبطال القائمة من الكتابات الناجحة بواسطة خدمة المصدر. يستعمل `ReferenceLookupBindings` مراقبة منفصلة بعد أول نتيجة ناجحة | تُفصل المراقبات عند السحب وتُعاد بعد التهيئة. تحتفظ المسودة بالتسميات المنتقاة بصورة مقيدة وتعرض الأخطاء وإعادة المحاولة |
-| `RentalMasterAgreement/GetSelect` | قائمة مباشرة، منفصلة عن قراءة المصدر المحدد | ضمن تهيئة محرر الكتابة |
+| `RentalMasterAgreement/GetSelectByCustomer?customerId={id}` | قائمة مباشرة مقيدة بالعميل المختار؛ يمسح المحرر القائمة والاختيار السابقين عند تغير العميل | ضمن محرر الكتابة بعد اختيار العميل، مع إلغاء الطلب عند تغير الوصول أو هوية العقد |
 | `RentalMasterAgreement/{id}/view` | قراءة وثيقة مباشرة للمحرر المضمّن من اتفاقية رئيسية | تُعاد عند استعادة المنح للتحقق مجددًا من المصدر قبل الحفظ |
 | `SettingsCommonModel/GetMySetting` | استثناء الإعداد المفرد في التخزين المشترك عبر `TaxSettingsService` و`CommonSettingsService`، مع إبطال من حفظ الإعداد | طلب إنشاء تحت مالك تقدم التهيئة. جرى فصل إلغائه عن إعادة تهيئة خيارات نفس الوثيقة |
 | `Tariff/GetBookingCharges` | حساب تشغيلي مباشر حسب النوع والتواريخ، مع تأخير قصير لاستيعاب تغير المدخلات | تُلغى النسخة القديمة عند طلب جديد أو سحب المنحة، وتبقى نتيجة التعرفة المكتملة ومسودتها بعد عودة المنحة |
