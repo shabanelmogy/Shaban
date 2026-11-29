@@ -12,6 +12,8 @@
 
 Owner verification boundary — 2026-11-28: the owner requests source-only iteration for this slice. Do not run an application build, standalone TypeScript checks, or Angular tests for development speed. TypeScript and template diagnostics are reviewed through the owner's IDE; any reported IDE error is fixed in source and recorded in the next handoff. Source inspection and scoped diff review remain the agent checks.
 
+Branch-write correction — 2026-11-28: Rental Agreement rental-only booking options now return vehicles from the actor's transaction branches. The writer validates the selected vehicle branch before creating BookingCharge children, and `BranchAccessDeniedException` remains an expected 403 path through the outer exception middleware instead of being recorded as an unexpected 500. Read access to a branch does not grant transaction access.
+
 الإنشاء مستقل عن عرض العقود. يحتاج إلى `RentalAgreement.Create` ومصادر التهيئة والتعرفة وإعداد الضريبة. التعديل يحتاج `RentalAgreement.View` و`RentalAgreement.Update` ومصادر التهيئة والتعرفة المشتركة بين مساري الكتابة. طلب إعداد الضريبة خاص بالإنشاء. يبقى مالك الضرائب والحساب والتعرفة الحالي مسؤولًا عن السلوك المالي. حارس `currentAccessGuard` تحت تخطيط التطبيق يستهلك السجل المركزي، والمسارات الحالية تستبقي حارس الخروج لمسودة غير محفوظة وتحويل `details/:id` إلى العرض.
 
 إرسال حمولة تحتوي معرّف اتفاقية رئيسية يحتاج `RentalMasterAgreement.View` حتى إذا ظل المعرّف كما كان في تعديل عقد مرتبط، وفق فحص الخادم الحالي. تغلق نافذة اختيار الاتفاقية إذا سُحبت تلك المنحة، ويبقى محتوى باقي محرر العقد حسب منحته. فتح العقد من بند الاتفاقية الرئيسية يتبع عقد المصدر المثبت، بما فيه تطابق الاتفاقية والبند والعميل واعتماد المصدر.
