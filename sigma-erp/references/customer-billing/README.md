@@ -25,6 +25,11 @@
 
 يتطلب التشغيل هجرة مالك مقترحة باسم `AddRentalCustomerBillingPolicyAndDeliveryState` ثم البناء والقبول الحسابي والتشغيلي. لم تُنشأ/تُشغّل هجرة أو اختبارات أو بريد فعلي؛ التفاصيل والأمثلة وقائمة فحوص المسارات في المطابقة المرتبطة.
 
+## تحديث تنفيذي — ٢٩ نوفمبر ٢٠٢٦
+
+- **الافتراضي الآمن للعميل ومنع العقود غير القابلة للفوترة:** في إنشاء العميل الفرد (`IndividualPartner`) والشركة (`CompanyPartner`)، أصبحت القيم الافتراضية `InvoicingRule = DateToDate (0)` و`InvoicingType = Post (1)` مع إزالة `LeaseFinancial (3)` من قائمة قواعد فوترة التأجير. كما أصبح `RentalAgreementService` يشترط في الإنشاء والتعديل على العقود غير المجانية وجود قاعدة مدعومة (`DateToDate` / `CalendarMonth` / `ThirtyDays`) وتوقيت مدعوم (`Advance` / `Post`) على العميل قبل حفظ العقد بدل استبعاده صامتًا عند إصدار الفواتير.
+- **إظهار توقيت الفوترة في جدول الفواتير الرئيسي:** أُضيف حقل `InvoicingType` (`Advance` / `Post`) إلى `InvoiceListVM` وإسقاط `InvoiceProfiler` وعمود `Billing Timing` في شاشة `/Invoice` مع فلتر عمود؛ يُحتسب `Advance` إذا كان `InvoiceDate.Date < ToDate.Date` وإلا يُقرأ من إعداد فوترة العميل (`LeaseInvoicingType ?? InvoicingType` لـ `Lease` و`InvoicingType` لـ `Rental`).
+
 ## نطاق الحصر ومالكو البيانات
 
 المساران الفعليان هما `/IndividualPartner` و`/CompanyPartner`؛ يربطهما ملف `SiGmaAngularFrontEnd/src/app/pages/routing.ts:1205,1212` بوحدتي المسارات ثم محرري `components/details`. إعدادات الفرد داخل خطوة الفوترة في النموذج الرئيسي؛ إعدادات الشركة في مكوّن `detalisForm/billing-info`، مع اختيار إضافي لتجميع الفواتير داخل بيانات الشركة الأساسية.

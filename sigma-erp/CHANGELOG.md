@@ -1,5 +1,25 @@
 # Sigma documentation changes
 
+## 2026-11-29 — Rental accounting, branch invariants, and Invoice list/detail updates
+
+Owner follow-up across rental accounting, accrual closing guards, customer
+billing validation, and invoice list/editor UX:
+- BE15 (`backend/15/02-journal-posting-and-accounts.md`) records
+  `LinkAccountsGeneral.DeferredRevenue` (`2-04-005`), rate-unit revenue routing
+  (`4-01-001` / `4-01-060` / `4-01-061`), operating-revenue routing for
+  `FinesSurcharge` (`4-01-062`) and `Tolls` (`4-01-063`), `MonthCloseService`
+  `accrualsNotApproved` guard with SQLite-safe date bounds, dynamic VAT
+  precision, and parent-anchored rental branch invariants.
+- `references/customer-billing/README.md` records the `DateToDate` + `Post`
+  customer defaults, removal of `LeaseFinancial` from rental selectors,
+  `RentalAgreementService` customer billing validation, and the `/Invoice` list
+  `Billing Timing` (`InvoicingType`: `Advance` / `Post`) column.
+- UI16 (`ui/16/01-working-branch-defaults.md`) records re-applying parent
+  `branchId` locks after `form.enable()`, main-row lazy-safe branch lookup
+  loading (`InvoicesComponent`), and mutable array cloning for `TS4104`.
+- UI13 (`ui/13/06-routed-editors.md`) records the standard `feature-title-leading`
+  Back button baseline on routed invoice detail/editor screens.
+
 ## 2026-11-28 — Compact invoice header actions
 
 Owner instruction: reduce invoice button sizes and align Advance Tax and

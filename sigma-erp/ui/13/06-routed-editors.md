@@ -22,6 +22,7 @@ reason, or a governing exception for every row before handoff.
 | Pending work | Guard tab/type changes during Save/uploads/cleanup/confirmations, retain controls and draft values, preserve dirty-exit and cleanup-only retry owners | UI10/13/18 |
 | View and print | Same record editor in all modes; read-only View; print all required saved sections independent of active tab, with released height/scroll bounds | UI13/15/21 |
 | Responsive/help | Review actual intermediate/breakpoint/short-height layouts, long EN/AR, RTL/themes; update existing in-app guide and leave runtime acceptance explicit | UI29; Master5/7 |
+| Leading Back action | Routed detail/edit screens (`CoreInvoiceEditorComponent`, `WorkshopInvoiceEditorComponent`, `TaxAdvanceDetailsComponent`, `RentalGenerationComponent`) render a leading Back icon button (`feature-title-leading`, `sigma-secondary-button sigma-icon-button no-print`) invoking the guarded cancel/close handler that preserves list query state (`returnQueryParams`) and disables while save/confirm/email actions run | UI24; UI13 |
 
 Purchase Requests is the observed consumer for this consolidation; shared
 FormSection/EditorTabs/EditableCollectionTable/SummaryCards/styles remain the

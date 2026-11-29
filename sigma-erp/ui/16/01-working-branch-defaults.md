@@ -29,3 +29,20 @@ branch filter and no save payload has its branch forced. Allowed-branch and
 operation permissions remain deferred to the comprehensive authorization owner
 (UI26). Evidence/consumer inventory: current-branch-defaults plan/review under
 Sigma reviews; source-only, owner runtime acceptance pending.
+
+### Parent-anchored branch locks
+Child financial dialogs or editors whose branch is owned by a parent booking or
+agreement (`BookingDepositDialogComponent`, `Rental/Agreement/deposit`, and
+agreement-linked `Receipt`) must lock `branchId` to the parent's effective
+branch and re-apply that lock after every `form.enable()` / `applyEditableState()`
+call so edit-state resets never unlock the branch control.
+
+### Main-row branch filter & readonly signal cloning
+Primary list screens with `BranchId` filtering place the branch selector in the
+main first row and load its options on init while keeping remaining advanced
+lookups lazy (`InvoicesComponent` queues `pendingAdvancedLookups` when Advanced
+Filters open during the initial branch fetch; `RentalPlannerComponent` filters
+and displays `branchName` directly). When binding `CurrentBranchService.options()`
+(`readonly CurrentBranchOption[]`) to PrimeNG `<p-select [options]>`, wrap it in
+a mutable shallow copy (`computed(() => [...this.currentBranch.options()])`) so
+Angular strict template checking does not fail with `TS4104`.
