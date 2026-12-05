@@ -71,6 +71,8 @@ implement a different backend design.
 8. Define filter parsing, stable paging, and response metadata.
 9. Define both declared-failure and transport-failure behavior.
 10. Record schema and API compatibility impact.
+11. Apply the override and forwarding-method review to the affected backend
+    services and controllers (Master5 topic `05/03`).
 
 ## Required outputs
 

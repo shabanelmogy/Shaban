@@ -4,6 +4,15 @@
 
 > Money, tax and derived-value rules for every form. Derived row cells: block 14 *Derived cells*.
 
+**Editable debit and credit amounts.** When both inputs represent the two
+sides of one ledger row, bind `LockLedgerSidePipe` to the `disabled` property of
+a `fieldset.sigma-ledger-side` around each amount. A positive amount disables
+the opposite side and its step buttons. The disabled color and dashed border
+distinguish the field in light and dark themes. Clearing the amount or returning
+it to zero enables the opposite side. Keep Angular form controls enabled for
+validation and payload mapping. Existing two-sided entries stay editable for
+correction. Required numeric zero placeholders use `allowEmpty=false`.
+
 **Exact monetary text.** When a frozen currency contract transports
 money as decimal strings, retain the string through form, payload, display and
 export. Use `financialTextValidator` / `isCurrencyAmountText` and

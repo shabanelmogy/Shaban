@@ -26,3 +26,50 @@ Frozen Tier S owner request: space the Vehicles buttons. Active pages/routing `/
 Affected application files were clean before this bounded change: Vehicles list HTML and existing `UserGuide/content/fleet-guide.ts` EN/AR Vehicles notes. Existing `/UserGuide/fleet` reader/menu retained. Other dirty Sales/Suppliers/Staff/shared work preserved. No list/read/write/API/payload/domain/action contract change, no backend/entity/AutoMapper/index/schema/migration change. Source-only cache/loading/performance disposition for this single-element delta: no service URL/cache owner/bootstrap/watch/invalidation or request/query/start/finalize/visibility change; no index or measurable speed change is justified by removing a presentation wrapper. Broad existing screen conformance/timing/network/SQL/visual acceptance is not claimed from this fix. Phases0/1 decision,2 presentation and6 reconciliation apply proportionally; backend/detail/domain phases not applicable. No agents needed for one projection wrapper.
 
 All8 recipe checks passed before using Phase02; existing canonical rule is sufficient, no new learning/rule/skill or generated-packet change. No build/test/lint/typecheck/browser/runtime/DB/migration/snapshot/commit/push/deploy/Graphify/Sigma MCP run. Suggested frontend commit only: `fix(fleet): restore shared spacing between vehicle actions`.
+
+## Experimental fleet data refresh — 2026-12-01
+
+The owner requested replacing corrupt vehicle, make, model, type and directly associated test data and expanding the catalog. The verified SQL Server target was `SQL5106.site4now.net / db_a82a9c_sigmaoperations1`, subscription `1007`. The configured ERP target and the hosted-development and currency-refresh records establish this as the experimental database. The [review SQL](VEHICLES_EXPERIMENTAL_FLEET_REFRESH.sql) defaults to rollback and guards the expected pre-refresh fixture.
+
+| Scope | Corrected | Added | Non-deleted total after |
+| --- | ---: | ---: | ---: |
+| Makes | 5 | 2 | 8 |
+| Models | 2 | 62 | 65 |
+| Vehicle types | 7 | 16 | 23 |
+| Vehicle category definitions | 0 | 23 | 23 |
+| Fleet vehicles | 52 | 24 | 76 |
+| Related Sales Fleet records with placeholder models | 11 | 0 | — |
+| Rental tariff titles | 3 | 0 | — |
+| Lease tariff titles | 3 | 0 | — |
+
+Existing vehicle, make, model, type and tariff rows retained their primary keys. Where a legacy make or model was synthetic, the replacement is a documented training association, with established Corolla links retained where consistent. The 52 existing non-deleted vehicle records were aligned to matching make, model and ACRISS type definitions. Four vehicle rows needed duplicate fleet/chassis repairs or a missing eTag. The duplicated chassis token was explicitly marked as test data and had zero matches across the six other chassis-text owners. Clearly generated engine capacities were cleared on the scoped fixture rows without confirmed trim evidence. The 11 related Sales Fleet rows were aligned with the shared models and types, and nine impossible model years were cleared. The six tariff changes affected titles only.
+
+The 24 new examples use manufacturer-listed models, with years and engine sizes populated where supported by a trim source. They use explicitly synthetic registration, chassis, fleet and tag identifiers and omit vehicle-specific insurance, registration and financial values. Each of the four active branches 2, 20, 46 and 47 received six examples. The new type definitions are active internally and hidden from the external booking plugin. ACRISS classes express sample fleet classifications inferred from the published body and drivetrain, with unspecified fuel codes where applicable. Category luggage counts of zero mean unspecified and are labeled accordingly. [ACRISS matrix](https://www.acriss.org/car-codes/expanded-matrix/)
+
+Model and specification references were the official dealer catalogs and product pages. [Toyota UAE model range](https://www.toyota.ae/en/new-cars/), [Toyota trim index](https://www.toyota.ae/en/site-map/), [Nissan Dubai model range](https://en.nissan-dubai.com/vehicles/configure.html), [Nissan Middle East 2024 Sunny](https://www.nissan-me.com/experience-nissan/news-and-events/latestnews/nissan-introduces-new-sunny.html), [Hyundai UAE](https://hyundai-uae.com/en/find-a-car/), [Kia UAE](https://www.kia-uae.com/), [Mazda UAE](https://mazda-uae.com/), [Honda UAE](https://honda-mideast.com/en-ae/automobiles), [BMW Dubai](https://www.bmw-dubai.com/), [Mercedes-Benz Dubai](https://www.mercedes-benz-mena.com/dubai/en/models/)
+
+A rollback rehearsal and a committed serializable transaction both passed. An independent post-commit query found zero duplicate plate, chassis or fleet numbers, zero missing identifiers, zero make/model/type or ACRISS mismatches, zero invalid Sales Fleet years, and 24 examples with valid active branches. Before and after controls matched across 18 sets, including archived vehicles and types, another subscription's vehicle rows, branches, agreements, bookings, documents, invoice and journal details, and rental, lease, limousine and labour rate data.
+
+Four historical vehicle rows (4, 8, 9, 10) still refer to archived branch 1. Branch 2 appears on some jobs or workshop movements for three of them. Those transaction scopes do not establish the vehicles' owning branch, and the live agreements for vehicle 10 identify either the archived branch or no branch. Reassignment requires the actual owning branch for each unit.
+
+Application source, schema and endpoint contracts did not change. SQL verification ran against the hosted development data. Application builds, tests, lint and UI acceptance were outside this data operation. Suggested documentation commit message is `docs(fleet): record experimental catalog and data refresh`.
+
+## Experimental fleet reference and demo refinement — 2026-12-01
+
+The owner asked to review the experimental records, correct as much as practical and improve the test experience. Scope was the shared fleet definitions, their workshop dependencies and the 24 uniquely labeled demonstration vehicles from the preceding refresh. Target was independently confirmed as `SQL5106.site4now.net / db_a82a9c_sigmaoperations1`, subscription `1007`.
+
+| Data area | Committed result |
+| --- | --- |
+| Vehicle not-ready reasons | Replaced the nine known test labels and added six operational reasons. The tenant now has 15 non-deleted reasons. |
+| Model and body style | Added 16 model/year/body-style definitions with same-tenant references to the published models. |
+| Workshop | Added four service definitions, four periodic plans, nine reusable checklist items and 54 checklist links, evenly split across plans and services. |
+| Demo vehicles | Completed all 24 sample profiles with illustrative mileage, colors and fleet usage. There are 16 rental, four replacement and four staff vehicles. Seeded 16 Available and eight Ready to Go initial statuses for units with no prior operational references. |
+| Existing vehicles | Replaced 35 one-character test tags and seven excess duplicates. Reassigned three current demo records from the archived branch to active branches. |
+
+The vehicle body-style entries use the official Toyota UAE line and the Nissan Sunny 2024 release. The scheduled service data uses published Toyota and Honda 10,000 km or six-month examples and the Mazda 10,000 km/six-month and 20,000 km/annual checks. The checklist is an illustrative test configuration and each vehicle's maintenance schedule still governs actual servicing. [Toyota models](https://www.toyota.ae/en/new-cars/), [Nissan Sunny](https://www.nissan-me.com/experience-nissan/news-and-events/latestnews/nissan-introduces-new-sunny.html), [Toyota service guidance](https://www.toyota.ae/ar/news/ownership-guides/how-often-does-a-car-need-maintenance/), [Mazda maintenance schedule](https://mazda-uae.com/media/jk3mav4h/mazda_maintenance.pdf#page=6), [Honda UAE service guidance](https://www.honda.ae/en/cars/owners/warranty/)
+
+Vehicles 8 and 9 were assigned to active branch 2 for current testing based on the existing workshop movement and job branches. Vehicle 10 was assigned to active Default Branch 20 for current testing because its older agreements were closed and had no useful active-branch evidence. Vehicle 4 retains archived branch 1 because two open agreements have no branch assignment. Its reassignment requires the intended active branch and a review of those two agreements. Closed and open agreement records retained their original fields. Existing workshop service definitions and checklist references were preserved where movements and bookings already used them.
+
+Both SQL transactions passed rollback rehearsal, committed successfully and affected zero rows when rehearsed again afterwards. An independent SQL read confirmed 15 current not-ready reasons, 16 body-style definitions, four plans, 54 valid checklist links, 24 complete demo profiles, and zero duplicate or one-character eTags among the 76 non-deleted vehicles. Twelve comparison sets matched, including existing workshop definitions and checklist rows, agreements, existing workshop movements and bookings, tariff records and Sales Fleet equipment. The demo vehicle profiles and status examples contain synthetic data. No application source or schema change was required. Verification was at the database level, with UI acceptance pending.
+
+Reproducible review SQL defaults to rollback. [Fleet reference definitions](VEHICLES_EXPERIMENTAL_REFERENCE_REFINEMENT.sql), [Fleet demo examples and legacy tag repairs](VEHICLES_EXPERIMENTAL_DEMO_REFINEMENT.sql). Suggested documentation commit message is `docs(fleet): record reference cleanup and demo scenarios`.

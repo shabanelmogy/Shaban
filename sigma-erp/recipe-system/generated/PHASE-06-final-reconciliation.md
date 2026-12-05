@@ -14,8 +14,8 @@ itself; this packet restates no values.
 - master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:72151748eed8cbdbf4467f6f638ecf74e4f7b1034f2b0e5baed7710b9c7b6209
-- master.5: ## 5. Continuous quality gates | sha256:dcd8e281dd9e5801000a5c92d638b40fb50854d06006fe3505da75b790d57d4b
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.7: ## 7. End-to-end reconciliation and final report | sha256:0d1d9b8a9f0f0bf0c5bc289c16d80cba6b868698a370130d02be552ee63dd74c
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
@@ -29,14 +29,14 @@ itself; this packet restates no values.
 - ui.28: ## 28. Request cancellation and stale responses | sha256:74ae9fdcdf9daa83fd23f5f6d2c92c906cd9ef0ed7a78f75c01fdf9243fcfa2e
 - ui.29: ## 29. Verification expectations | sha256:52e0b1f24fb7514abf8c9b14cf83b0b6099b24db1ea46c90614f92705f8d67e0
 - ui.30: ## 30. Backlog, by priority | sha256:77a0a17bdf69c842b3408be79066d3a4df716337950a1e04179037bcb4bd2e12
-- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:0983535564fda910eb148cbb4a66079548016ce287b95a9409c7cec41974ed0a
+- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:11923d5e5fb5a30f2b15e9410f88f8cc3471e6fbffb2d2c23a9f5cf08d2fd60f
 - backend.2: ## 2. Step 2 — EF configuration | sha256:cf4f75793ea80c2bd92d2b51a51aa3b0d57240be85e4bd11f928737190874460
 - backend.6: ## 6. Step 6 — Controller | sha256:f0f56867e3997a688067c5e5ec7f19070f1f4d621a0d5617e4e9639fdf74eba6
 - backend.7: ## 7. ListVM scope rule | sha256:a32c3c557eec2057ea19e2c4233176c5c701135a7c02173f650fa242b9a69091
 - backend.8: ## 8. Validation: duplicates, keys, delete | sha256:25c8c824e257a558545cb1475aa83b0e02ccb83c6cd980bc163c4d0840cfd344
 - backend.9: ## 9. Search model and filters | sha256:1064b113a9c3badecae45e5ea387980d383a30fa398be6353802ced34de04d27
-- backend.18: ## 18. Edge cases | sha256:ca231703f8f3eecb2ba71fb505d7d6960d9c84ae8c2a9f3e3a73847bc553c3b8
-- backend.19: ## 19. Backlog | sha256:493488c2021b90bff96e5b33c8d5b2ba627b3066395da07b17e395a377ddc953
+- backend.18: ## 18. Edge cases | sha256:5d2c42e2ba1b0e93ad515103518d96fad8267ed2bd6a6f935797a75dcc38917b
+- backend.19: ## 19. Backlog | sha256:4af89f96be378a62ddc644a343bbaa9b8c50b94ff2f62f91a185da849823da34
 
 Approved references used by prior phases:
 
@@ -109,6 +109,7 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
 | 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
+| 21 | Screen data readiness plan ↔ findings, data outcomes, confirmed writer fixes and remaining demo checks | Master5 §Screen data readiness and cleanup |
 
 ## Required outputs
 
@@ -138,6 +139,7 @@ Confirm, with the owner's check list:
 - screen guide created/updated and matched to final source (Master7);
 - mappings and server-owned payload fields (BE3, BE4);
 - screen cache source matrix or a supported not-applicable reason (UI2);
+- override and forwarding-method decisions reconciled with final callers (Master5 topic `05/03`).
 - shared extraction: repeated patterns extracted or adopted, remaining copies
   counted in UI30 item 39, or why nothing qualified (Master5 topic `05/03` §Shared-extraction gate);
 - merge markers and whitespace;

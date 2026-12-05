@@ -22,7 +22,9 @@ guessing permissions.
   development/test databases need no repeated permission; production,
   out-of-project databases, full reset and database drop do.
 - An unqualified review/audit is source-read-only (review artifacts allowed). A
-  plan stops at the plan; a named phase executes only that phase.
+  plan displays the complete applicable PLAN-00 sections, including data
+  readiness/correction and verification, then stops at the plan; a named phase
+  executes only that phase.
 - Implement/fix/refactor authorizes the confirmed in-scope work through contract
   freeze, implementation, scoped build, affected tests and changed-file lint,
   reconciliation and the in-app screen guide, including the scoped EF migration

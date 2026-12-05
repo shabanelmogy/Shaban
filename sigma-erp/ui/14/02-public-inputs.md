@@ -12,12 +12,14 @@
 | `fillHeight` | Defaults false; set true only when the feature places the table in a bounded flex area; the shared host and scroll frame then participate in the available height instead of expanding the page |
 | `maxHeight` | Optional responsive upper bound for the shared scroll frame; pair with `fillHeight` when totals or other content must remain visible below the table |
 | `stickyHeader` | Defaults false; makes the frame the single vertical scroll owner with a sticky header row. Use with `fillHeight` in a bounded flex parent, or with `maxHeight` (2026-10-01) |
+| `pinFirstColumn` | Defaults true. Set false for a wide editable table where the first column would obscure fields in a narrow scrolling frame. |
 | `columns` | Required ordered header definitions; optional `width` fixes a column through the shared colgroup/layout; `minWidth` supplies a minimum-width hint; `numeric` applies the compact numeric-column class; optional `align` (`start`/`center`/`end`) controls header alignment, with existing default preserved; `required` renders the required marker |
 | `emptyMessage` | Required translated-key empty-state message |
 | `emptyIcon` | Optional decorative Bootstrap icon for the empty state |
 | `editable` | Shows the Add action, action column, and Remove buttons when true |
 | `actionsVisibleInView` | Defaults false; retains the projected action cell/header in View when it also contains row data. The feature hides mutations and keeps data controls read-only; the default Remove button remains editable-only. |
-| `addLabel` | Translated-key label for the shared primary Add action |
+| `addLabel` | Translated-key label for the shared Add action |
+| `addInFirstColumn` | Places an accessible Add icon in the first column heading. Use for compact scrollable tables with no visible section heading. Stacked `fitWidth` layouts and tables without columns use the toolbar action. |
 | `addDisabled` | Disables Add while a prerequisite such as lookup data is unavailable |
 | `removeDisabled` | Defaults false; disables the default Remove action while a feature snapshot is loading/saving |
 | `validationMessage` | Optional translated-key collection-level validation alert rendered in the shared toolbar; the feature owns the condition/key (for example duplicate logical rows) |

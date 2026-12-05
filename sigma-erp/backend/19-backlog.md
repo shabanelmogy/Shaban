@@ -37,7 +37,7 @@ business risk first — accounting and security, then contract, then structure; 
 | 27 | Only `AddAsync` takes a `CancellationToken` | `UpdateAsync`, `RemoveAsync`, `DetailAsync` and `GetManyAsync` cannot stop their queries when the request is cancelled (block 5). Owner decision D5-2: deferred; the interface changes once, no per-service workaround |
 | 21 | `ReverseMap()` in 213 of 320 profiles | Creates unreviewed write maps (block 4). Replace with explicit one-way maps per screen review; reference `BranchProfiler` |
 | 8 | `Result`/`Results` typing (backend side) | The Angular side is typed since 2026-10-01 (D5-4, UI block 2). `Results<T>` on the server still exposes the untyped `Result` members; tighten it when the API contract is next versioned |
-| 9 | Service base is very large | `Services/Bases/Service.cs` — the filter builder is merged into `BuildFilterPredicate` (2026-09-30) and the list has hooks (`ApplyListFilters`/`ApplyListOrder`, 2026-10-01); the helpers are tabled in block 5. Remaining: split the file by concern when it is next changed |
+| 9 | Service base is very large | `Services/Shared/Bases/Service.cs` — the filter builder is merged into `BuildFilterPredicate` (2026-09-30) and the list has hooks (`ApplyListFilters`/`ApplyListOrder`, 2026-10-01); the helpers are tabled in block 5. Remaining: split the file by concern when it is next changed |
 
 ### Resolved
 

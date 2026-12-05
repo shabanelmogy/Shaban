@@ -65,6 +65,13 @@ control is touched:
   (`company-field-error`, `job-editor-field-error`, …); those copies are removed when the screen
   is reviewed.
 
+**Submit validation feedback.** When a form or search filter shows a general
+message after local validation fails, use `createFormFeedback` from
+`shared/utils/form-state.ts`. Use `setValidation(form, message)` for that
+attempt. The next value change on the same form clears the summary.
+`FieldError` continues to show each invalid control. Use the state owner's
+ordinary `set` for server, access, loading, or context feedback.
+
 **Reserve feedback without layout shifts.** The optional `reserveMessage` input
 accepts an existing translation key representing the longest expected feedback.
 The shared component renders that translated text and its icon invisibly

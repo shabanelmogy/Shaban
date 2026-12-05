@@ -5345,29 +5345,27 @@
     {
       "route": "Supplier",
       "kind": "feature",
-      "viewPermissionKeys": [],
-      "createPermissionKeys": [],
-      "updatePermissionKeys": [],
+      "viewPermissionKeys": ["Supplier.View"],
+      "createPermissionKeys": ["Supplier.View", "Supplier.Create", "Currency.Lookup", "Country.Lookup", "ContactGroup.GetSelectByType"],
+      "updatePermissionKeys": ["Supplier.View", "Supplier.Update", "Currency.Lookup", "Country.Lookup", "ContactGroup.GetSelectByType"],
       "resource": [
         "Supplier"
       ],
       "sourceEvidence": [
-        "routing.ts:731 route 'Supplier'",
+        "routing.ts route 'Supplier'",
         "routeFile F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Suppliers/Supplier/supplier.routes.ts",
-        "F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/Suppliers/Supplier/services/supplier.service.ts:18 super('Supplier')",
-        "sidebar-menu-data.ts:81 link '/Supplier'"
+        "administrative-definition-access.ts Supplier policy registered by route-access-policy.ts",
+        "Supplier list and dialog use AdministrativeDefinitionSession for route, action and request checks",
+        "SupplierController inherits View, Create, Update and Delete endpoint operations"
       ],
-      "status": "resource-only",
-      "reason": "Resource name proven by BaseService super(resource) only; active route consumer/request not yet confirmed.",
-      "unknownEvidence": [
-        "Custom/direct URL actions remain unclassified until exact endpoint mapping is added."
-      ],
-      "evidenceLevel": "resource-only",
-      "candidatePermissionKeys": [
-        "Supplier.View",
-        "Supplier.Create",
-        "Supplier.Update"
-      ]
+      "status": "operation-confirmed",
+      "reason": "The profile requires Supplier.View. Its modal and delete action enforce their own existing grants and editor lookup dependencies.",
+      "evidenceLevel": "operation-confirmed",
+      "eventPermissionKeys": {
+        "listDetailsExport": ["Supplier.View"],
+        "delete": ["Supplier.View", "Supplier.Delete"]
+      },
+      "operationEvidenceSource": "reviews/SUPPLIERS_CONFIRMED_FIXES_CONTRACT_FREEZE.md"
     },
     {
       "route": "SupplierStatement",

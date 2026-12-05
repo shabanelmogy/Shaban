@@ -1,6 +1,6 @@
 ## 13. Pattern 1 — Normal entity
 
-> **Status: Canonical** — reference `Services/BranchService.cs` (rewritten on the base hooks
+> **Status: Canonical** — reference `Services/Administration/CompanyAndMasterData/BranchService.cs` (rewritten on the base hooks
 > 2026-10-01)
 
 Inherit the base and override only what the entity really needs:

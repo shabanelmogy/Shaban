@@ -24,7 +24,7 @@ assign IJournalNumberGenerator's number before the owning save, so it is not res
 Numbering is driven by the `SettingsDocumentNumberModel` row: prefix, whether the
 branch code is included, whether a year/month segment is included, and the
 numeric part length. Per-entity rules live in a `switch` in
-`Services/HelperServices/CodeCreateService.cs`. When an entity is not in that
+`Services/Shared/Infrastructure/CodeCreateService.cs`. When an entity is not in that
 switch it falls back to `{ENTITYNAME}-{Ticks}`.
 
 **What you do for a new entity:** nothing, unless it needs a business-visible number. If it

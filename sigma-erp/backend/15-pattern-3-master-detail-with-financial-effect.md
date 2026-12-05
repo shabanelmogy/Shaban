@@ -7,7 +7,7 @@
 - [Installment payments, loan down payments, loan schedule revisions](15/03-installments-and-loans.md)
 - [VAT allocation, collection concurrency, quantity returns](15/04-vat-concurrency-returns.md)
 
-> **Status: Canonical** — reference `Services/VouchersServices/InvoiceService.cs`
+> **Status: Canonical** — reference `Services/Vouchers/InvoicesAndNotes/Invoices/InvoiceService.cs`
 
 Everything in pattern 2, plus any journal voucher, allocations and related flags
 actually written by the execution path, goes inside **one explicit

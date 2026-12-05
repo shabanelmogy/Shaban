@@ -80,6 +80,7 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
 | 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
+| 21 | Screen data readiness plan ↔ findings, data outcomes, confirmed writer fixes and remaining demo checks | Master5 §Screen data readiness and cleanup |
 
 ## Required outputs
 
@@ -109,6 +110,7 @@ Confirm, with the owner's check list:
 - screen guide created/updated and matched to final source (Master7);
 - mappings and server-owned payload fields (BE3, BE4);
 - screen cache source matrix or a supported not-applicable reason (UI2);
+- override and forwarding-method decisions reconciled with final callers (Master5 topic `05/03`).
 - shared extraction: repeated patterns extracted or adopted, remaining copies
   counted in UI30 item 39, or why nothing qualified (Master5 topic `05/03` §Shared-extraction gate);
 - merge markers and whitespace;

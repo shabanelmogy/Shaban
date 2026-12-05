@@ -191,3 +191,20 @@ Source checks: both complete resource XML documents parse and contain no duplica
 Applied proportional discovery/contract freeze, backend localized-message implementation, UI guide update and final reconciliation. Grid/detail-write/action/runtime implementation phases have no new work for this continuation. No new screenshot requirement or unresolved business decision. No subagents: small sequential change below the delegation gate. No build/tests/lint/browser/database/migration/snapshot/commit/push/deployment commands were run.
 
 Owner verification: rebuild/restart the backend, repeat the previously failing Rental Search in EN and AR, confirm agreement number and actual reason (and charge item ID when applicable), correct the identified saved source, and retry. Check preview still propagates the same detailed source error and valid agreements retain the same preview amounts. Suggested backend commit: `fix(invoice): identify invalid rental source agreements and charges`. Suggested frontend commit: `docs(invoice): explain rental source validation recovery`.
+
+## Owner continuation — rental project filter and review retry, 2026-11-30
+
+| Item | Status |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+
+The Rental generation workspace now exposes the existing Project.Lookup reference as an optional Project filter. The selected projectId is included in the typed candidate query and applied by RentalInvoiceSourceService to the persisted RentalAgreement.ProjectId relationship. Lookup failure remains recoverable without blocking Customer readiness, and context changes clear the selected project and its lookup state.
+
+Review-required agreements keep the strict source-owned behavior. The search response now states that the agreement was left out because it needs review and instructs the user to correct the source and search again. No Ignore action, compatibility backfill or silent financial bypass was added.
+
+The existing 500-source selection boundary remains unchanged. Automatic splitting into Speed's 10-invoice batches is deferred until owner measurements establish a safe boundary that preserves preview fingerprints, source locks and atomic financial writes. The agreement-close invoice trigger remains a separate product/accounting decision and is outside this continuation. The owner's note that the auction system is deferred is treated as out of scope.
+
+Source verification: Angular development build succeeded. Backend SiGma.Business build succeeded with zero warnings and zero errors. Changed-file ESLint succeeded for the Rental generation TypeScript and specification files. The focused Angular test command remains blocked by unrelated pre-existing type errors in other specifications, and the backend test build was blocked once by the running SiGma.ServerAPI process locking its output files. No browser, database, migration, commit, push or deployment was run.
+
+Owner verification: grant Project.Lookup, open Generate Rental Invoices, confirm Project options load, search with a selected project and verify only matching agreements appear. Correct a review-required agreement and search again to confirm it becomes eligible. Measure candidate counts, preview time, generation time, SQL reads and lock duration before changing the 500-source boundary.

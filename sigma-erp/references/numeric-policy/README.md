@@ -156,7 +156,7 @@
 |---|---|
 | سياسة الكميات بالخلفية | [سياسة الكميات](<F:/My Work/Sigma/SigmaBackend/SiGma.Helpers/Helpers/QuantityNumberPolicy.cs>) |
 | سياسة المال والتوزيع وسعر الصرف | [السياسة المالية](<F:/My Work/Sigma/SigmaBackend/SiGma.Helpers/Helpers/FinancialNumberPolicy.cs>) |
-| دقة العملة الأساسية والتحقق | [محلل السياسة المالية](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Resolver/FinancialNumberPolicyResolver.cs>) |
+| دقة العملة الأساسية والتحقق | [محلل السياسة المالية](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Resolver/Shared/Finance/FinancialNumberPolicyResolver.cs>) |
 | ضريبة المستند وتوزيعها | [سياسة الضريبة](<F:/My Work/Sigma/SigmaBackend/SiGma.Helpers/Helpers/VatPolicy.cs>) |
 | التحقق من تخزين مبلغ غير سالب | [تحقق المبلغ](<F:/My Work/Sigma/SigmaBackend/SiGma.Helpers/Filters/NonnegativeStoredDecimalAttribute.cs>) |
 | تصنيف الكمية والدقة في الواجهة | [سياسة الكميات الأمامية](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/utils/quantity-number-policy.ts>) |
@@ -165,11 +165,11 @@
 | تقريب المال ومعاينة الضريبة | [مساعد الأرقام المالية](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/utils/financial-number.util.ts>) |
 | مظهر الإدخال وتحقق الدور | [توجيه الإدخال الرقمي](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/directives/quantity-input.directive.ts>) |
 | خدمة السياسة في الواجهة | [خدمة السياسة المالية](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/service/financial-number-policy.service.ts>) |
-| سياسة العملة المرسلة وتطبيع سعر الصرف | [خدمة العملات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/AdministrationsServices/CurrencyService.cs>) |
+| سياسة العملة المرسلة وتطبيع سعر الصرف | [خدمة العملات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/Accounts/Settings/CurrencyService.cs>) |
 | العرض المالي والأعمدة والتصدير | [عارض المال](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/pipes/money.pipe.ts>) و[تنسيق الجدول](<F:/My Work/Sigma/SiGmaAngularFrontEnd/src/app/modules/shared/components/data-table/data-table.format.ts>) |
-| مثال تبنٍّ للساعات والتخزين | [إعداد أعمدة كشف الساعات](<F:/My Work/Sigma/SigmaBackend/SiGma.DataAccess/Configuration/TimeSheetConfig.cs>) و[خدمة الساعات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/TimeSheetService.cs>) |
+| مثال تبنٍّ للساعات والتخزين | [إعداد أعمدة كشف الساعات](<F:/My Work/Sigma/SigmaBackend/SiGma.DataAccess/Configuration/TimeSheetConfig.cs>) و[خدمة الساعات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/EquipmentRental/TimeSheets/TimeSheetService.cs>) |
 | مثال عداد مقابل سعر في السجل نفسه | [إعداد سعر المعدات وعدادها](<F:/My Work/Sigma/SigmaBackend/SiGma.DataAccess/Configuration/EquipmentAgreementRateConfig.cs>) |
-| مثال تقريب كمية محسوبة | [معاينة فوترة المعدات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/EquipmentRentalInvoiceService.Billing.cs:112>) |
+| مثال تقريب كمية محسوبة | [معاينة فوترة المعدات](<F:/My Work/Sigma/SigmaBackend/SiGma.Business/Services/EquipmentRental/Invoices/EquipmentRentalInvoiceService.Billing.cs:112>) |
 | تاريخ القرار المعتمد وتوضيح البيانات التجريبية | [خطة السياسة المشتركة ومطابقتها](<F:/My Work/Sigma/reviews/QUANTITY_HOURS_NUMBER_POLICY_MAINTENANCE_EVOLUTION_PLAN.md>) |
 
 ## حالة التغطية والتحقق

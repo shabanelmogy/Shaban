@@ -1,0 +1,49 @@
+# Transportation invoice generation — source review
+
+| Item | Value |
+|---|---|
+| Status | Draft |
+| Owner verification pending | yes |
+| Review date | 2026-12-03 |
+| Scope | Create a Transportation invoice from the unified Invoices menu, from due-period discovery through the generated invoice |
+
+## Evidence and route
+
+1. The two supplied Speed captures show one selectable row per agreement and billing period, with select-all, Agreement, Customer, Start Date, Period and Invoice No, then Generate and Close. One agreement can have multiple rows, including a visibly partial first period. This supports reviewing multiple due periods together. The timestamps alone do not establish how business boundaries are calculated.
+2. The Speed [Invoices guide](../../references/speed-analysis/2026-10-28/sidebar/18-vouchers/screens/01-invoices.md) lists both Transportation endpoints. The [Invoices index controller](../../references/speed-analysis/2026-10-28/readable/controllers/C1336--tenant.views.crs.vouchers.invoices.index.js#L1056) opens the generator. The [generator controller](../../references/speed-analysis/2026-10-28/readable/controllers/C1335--tenant.views.crs.vouchers.invoices.generateTransportationModal.js#L67) loads due rows on entry, sends selected rows without an invoice number, and copies each returned invoice ID, number and error back to its row by row ID. It formats UTC dates in browser-local time and contains labels for Date-to-Date, Calendar Month, Thirty Days, Advance and Post. The client does not establish which rules the server actually applies to Transportation, or whether generation posts a journal.
+3. The pinned [Odoo invoice guide](../../references/odoo-rental/2026-11-02/originals/content/applications/finance/accounting/customer_invoices.rst#L168) is a secondary reference for separate draft and posting states. It does not resolve Speed's Transportation posting policy.
+4. Sigma's existing [Transportation module review](TRANSPORTATION_MODULE_FEATURE_REVIEW.md) identified the generic agreement relationship and unresolved financial workflow. The live path now starts at unified Invoices → Invoice Type → Transportation, navigates to `/TransportationInvoice/create`, opens the manual creation dialog directly, and returns to the unified list when it closes. The product's single-list requirement is met by the current routing.
+
+## Findings and reconciliation
+
+| Priority | Concern | Source evidence and status |
+|---|---|---|
+| P1 | Due-period list and bulk generation | Missing. The active editor accepts Agreement, Customer, Start Date and free-text Period, then posts a single record. The source controller also exposes AddList, which bulk-inserts supplied DTOs and returns one aggregate result. Neither path discovers due periods, accepts stable period identities, or returns an outcome with invoice ID/number per period. The old component in the unified invoice folder has no active route or production consumer found, and its Generate handler posts an empty string. |
+| P1 | Invoice ownership and billing periods | Conflicting. The live lookup is `Agreement/GetSelect` and the entity FK is the generic Agreement, while operational contracts are saved as TransportationAgreement. Customer is selected independently. Generic validation checks supplied references but does not derive customer/branch from a transportation source or enforce matching ownership. Period is display text, with no source-owned structured billing dates or duplicate-period protection in the create path. |
+| P1 | Amounts, posting and classification | Missing. The create service maps the DTO, assigns the base currency and inserts it. It does not derive contract amounts, tax or totals, assign a Transportation creation type, or post a journal. Unified display identifies it by the entity subtype. Transportation is present in the document approval catalog, but the unified invoice approval eligibility and shared invoice accounting metadata do not implement its financial posting. |
+| P2 | Date display and per-row feedback | Missing in the active UI. The current editor has an editable date and free-text period, rather than showing the source dates and generation results for each period. The screenshots support the four data columns plus Invoice No and selection. Preserve configured display conventions without treating displayed local hours as billing boundaries. |
+
+## Decisions and evidence still needed
+
+- Keep the direct route and unified list. A replacement generation screen should consume due periods from the server and keep results on the same rows. The read model evidenced by Speed needs agreement number, customer, agreement start, period, invoice number and a stable row identity for selection. Structured dates and authoritative amounts belong to the server.
+- Use the real Transportation Agreement as the source. Validate tenant, writable branch, eligibility and period identity again on generation, and prevent duplicate coverage across retries and concurrent requests. Do not reclassify legacy generic-agreement rows automatically. Their counts, source linkage and financial state have not been measured.
+- Obtain a Speed backend contract, anonymized generated invoice plus journal, or owner decision for interval/cutoff rules, partial periods and agreement closure, monthly and per-trip pricing, inclusion of extra trips, tax/currency/branch/account selection and whether Generate creates a draft or posts. The captures and client controller cannot settle these questions. Sigma's operational agreement already stores monthly and per-trip rates, and its agreement item stores the extra-trip amount. That establishes available inputs, not the invoice formula.
+- At implementation acceptance, cover several due periods from one agreement, partial first/final periods, row-level success/failure, duplicates and replay, access by branch, source currency/tax, and the chosen posting policy. Return to the unified invoice list with the generated Transportation rows available through its normal filters.
+
+## Verification
+
+Source discovery and reconciliation only. The recipe drift check passed. No application source, database or settings were changed. Build, lint, tests, browser behavior, live data and measured performance were not executed. The current batch path validates each supplied DTO before one SaveChanges call; no performance estimate is inferred from this.
+
+## Review of the parity plan — 2026-12-03
+
+The [implementation plan](TRANSPORTATION_INVOICE_MAINTENANCE_EVOLUTION_PLAN.md) correctly identifies the direct route, server-owned due periods, row results and open posting policy. Resolve these findings before treating its write and rollout contracts as frozen.
+
+| Priority | Plan location and consequence | Required correction and acceptance example |
+|---|---|---|
+| P1 | Sections 3–4 cover price changes after preview. The agreement update maps the current header and reconciles its live items. A December preview of an unbilled October period can therefore use December's rate, customer or schedule even if nothing changes after preview. | Freeze the effective-date rule for unbilled historical periods. Identify the authoritative terms for each period or flag a period with insufficient evidence. Test a rate change between October service and December generation, including a change within the billed period. |
+| P1 | Section 4 requests trip identities when trips determine charges. The scheduled-trip reader emits multiple dated occurrences of the same agreement item with the same ItemId. Using ItemId alone could mark every occurrence billed or suppress later trips. | If trips are billable, distinguish each scheduled occurrence from its template and each extra trip from a scheduled occurrence. Freeze how edits affect identity. Verify that two dates from one schedule can be billed separately and a retry cannot bill either twice. |
+| P1 | Sections 5–6 retain the generic Agreement FK for historical reads and postpone financial classification until slice 4. Rental void checks both TransportationInvoice.AgreementId and the shared AgreementNo. The active creation enum lacks Transportation and defaults to Rental. Independent agreement number spaces can collide. | Complete the clean-start data inventory and remove compatibility-only dependencies. Qualify dependency checks by source identity and persist the correct financial type before enabling any generated draft. Exercise a rental and transportation agreement sharing the same displayed number and verify both the unified type label and the rental void guard. Preserve genuine dependencies. |
+| P1 | Section 4 promises that independently successful rows survive a row failure. The equipment reference wraps the whole batch in a shared transaction and returns no outcomes if it fails to commit. Speed's client shows row errors but gives no proof of the transaction boundary. | Specify the transaction boundary and commit acknowledgement for each accepted invoice, coverage record and applicable journal. Retry after a lost response must return the same authorized invoice. Cover a database failure on the second selected period after the first was committed. |
+| P2 | Section 4 defines header select-all as the displayed page. The Speed handler iterates its entire loaded due collection. Paging can leave eligible periods out of an otherwise identical user action. | Define selection over the loaded result set, or explicitly approve page-only selection as a Sigma difference. Verify the selected count and scope with two pages, including a period already invoiced. |
+
+Further schema review should start with the existing FromDate and ToDate on InvoiceBase. The source owner may still need a distinct coverage key. Confirm the meaning of each stored date before adding columns. The finance decision about Generate and posting remains open. This review changed only the review artifact.

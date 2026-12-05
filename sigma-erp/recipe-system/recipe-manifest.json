@@ -71,10 +71,10 @@
       "template": "templates/PHASE-01-domain-api.template.md",
       "output": "generated/PHASE-01-domain-api.md",
       "approvedReferences": [
-        "SigmaBackend/SiGma.Business/Services/BranchService.cs",
-        "SigmaBackend/SiGma.Business/Services/VouchersServices/PurchaseOrderService.cs",
-        "SigmaBackend/SiGma.Business/Services/VouchersServices/InvoiceService.cs",
-        "SigmaBackend/SiGma.Business/Services/AdministrationsServices/ChargeSettingsService.cs"
+        "SigmaBackend/SiGma.Business/Services/Administration/CompanyAndMasterData/BranchService.cs",
+        "SigmaBackend/SiGma.Business/Services/Vouchers/PurchasingAndSuppliers/PurchaseOrders/PurchaseOrderService.cs",
+        "SigmaBackend/SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/InvoiceService.cs",
+        "SigmaBackend/SiGma.Business/Services/Administration/UsersAndSystem/Settings/ChargeSettingsService.cs"
       ],
       "sources": [
         { "book": "master", "block": 0 },

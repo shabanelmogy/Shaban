@@ -6,7 +6,7 @@
 - [Quotation domain-action specialization](14/02-quotation-domain-actions.md)
 - [Explicit transaction boundary](14/03-explicit-transaction-boundary.md)
 
-> **Status: Canonical** — reference `Services/VouchersServices/PurchaseOrderService.cs` (FK checks and delete fixed 2026-10-01)
+> **Status: Canonical** — reference `Services/Vouchers/PurchasingAndSuppliers/PurchaseOrders/PurchaseOrderService.cs` (FK checks and delete fixed 2026-10-01)
 
 A header plus detail rows, saved as one graph. No journal voucher, no
 allocation.

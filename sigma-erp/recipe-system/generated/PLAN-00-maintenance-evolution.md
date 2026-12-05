@@ -14,17 +14,17 @@ it does not authorize source edits.
 - master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:72151748eed8cbdbf4467f6f638ecf74e4f7b1034f2b0e5baed7710b9c7b6209
-- master.5: ## 5. Continuous quality gates | sha256:dcd8e281dd9e5801000a5c92d638b40fb50854d06006fe3505da75b790d57d4b
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.7: ## 7. End-to-end reconciliation and final report | sha256:0d1d9b8a9f0f0bf0c5bc289c16d80cba6b868698a370130d02be552ee63dd74c
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
 - ui.29: ## 29. Verification expectations | sha256:52e0b1f24fb7514abf8c9b14cf83b0b6099b24db1ea46c90614f92705f8d67e0
 - ui.30: ## 30. Backlog, by priority | sha256:77a0a17bdf69c842b3408be79066d3a4df716337950a1e04179037bcb4bd2e12
-- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:0983535564fda910eb148cbb4a66079548016ce287b95a9409c7cec41974ed0a
-- backend.18: ## 18. Edge cases | sha256:ca231703f8f3eecb2ba71fb505d7d6960d9c84ae8c2a9f3e3a73847bc553c3b8
-- backend.19: ## 19. Backlog | sha256:493488c2021b90bff96e5b33c8d5b2ba627b3066395da07b17e395a377ddc953
+- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:11923d5e5fb5a30f2b15e9410f88f8cc3471e6fbffb2d2c23a9f5cf08d2fd60f
+- backend.18: ## 18. Edge cases | sha256:5d2c42e2ba1b0e93ad515103518d96fad8267ed2bd6a6f935797a75dcc38917b
+- backend.19: ## 19. Backlog | sha256:4af89f96be378a62ddc644a343bbaa9b8c50b94ff2f62f91a185da849823da34
 
 Approved references are selected only after the affected UI/backend shapes are
 known:
@@ -36,6 +36,11 @@ derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserv
 unrelated changes; source-read-only review still forbids application-source edits.
 Planning is owned by Master1 ("Maintenance and evolution planning before
 implementation"); each step below names the block that owns its rule.
+
+Every Plan handoff and every artifact created from this template must expose all
+applicable sections below. Do not summarize away data readiness, correction or
+retention, migration, verification, or open decisions. Mark a section `Not
+applicable` with the reason when the scope proves it does not apply.
 
 ## Purpose
 
@@ -87,7 +92,8 @@ behavior is not the target ceiling.
    permissions/tenancy, integrations, migrations, and documentation.
    Before freezing the target, apply Master2's analysis-guide gate and record
    Master4's reference-cycle rows; frontend declarations never prove server or
-   financial rules. Execution permissions are unchanged by this step.
+   financial rules. Include Master5's screen data readiness plan in the affected
+   screen rows. Execution permissions are unchanged by this step.
 3. Record every unclear rule in the Logic Ambiguity Register as Confirmed,
    Derived, Missing, Conflicting, or Uncertain. Name the evidence or owner needed
    to resolve each non-confirmed rule.
@@ -124,6 +130,11 @@ behavior is not the target ceiling.
 | Concern | Current owner/source | Current behavior | Consumers | Known debt/constraint | Evidence |
 |---|---|---|---|---|---|
 | | | | | | |
+
+### Unnecessary overrides and forwarding methods
+
+Include the review step and its scoped evidence in the plan and chat handoff.
+Use Master5 topic `05/03`, Review of overrides and forwarding methods.
 
 ### Logic Ambiguity Register
 
@@ -177,6 +188,12 @@ evidence (Master2, Master4).
 | Change | Existing data/consumer behavior | Migration/backfill/default | Rollout order | Recovery/rollback | Owner action |
 |---|---|---|---|---|---|
 | | | | | | |
+
+### Data Readiness and Correction Plan
+
+| Data scope/check | Current evidence | Classification | Correction or retention rule | Target and authorization | Verification and rollback |
+|---|---|---|---|---|---|
+| | | Legacy / Current write gap / Unverified / No finding | | | |
 
 ### Dependency-Ordered Implementation Plan
 

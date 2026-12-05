@@ -67,6 +67,17 @@ File names below are relative to that folder.
   statuses such as "Completed" are not used. Existing artifacts are historical
   and are not renamed or rewritten.
 
+## Complete-plan handoff
+
+For every `Plan` or `Maintenance / Evolution Plan` request, the chat handoff and
+the plan artifact must expose every applicable PLAN-00 section. This includes
+current state, scope and exclusions, reference evidence, screen and data
+readiness, correction or retention rules, impact map, ambiguity register,
+Keep/Extend/Refactor/Replace/Create/Remove decisions, target contracts,
+migration/backfill/compatibility, dependency-ordered implementation slices,
+verification and rollback, and open decisions. Mark an inapplicable section
+with its reason instead of dropping it from the plan.
+
 ## Final report
 
 Report:

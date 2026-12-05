@@ -12,7 +12,7 @@
 
 | الأمر | الاستخدام |
 |---|---|
-| `Plan <feature>` | تخطيط قبل التنفيذ، خصوصًا لو الـ logic غامض أو التغيير كبير |
+| `Plan <feature>` | عرض الخطة الكاملة لكل الأقسام المنطبقة، ثم التوقف عند الخطة |
 | `Review <feature>` | مراجعة read-only للموجود وتحديد المشاكل والـ drift |
 | `Implement <feature>` | تنفيذ الخطة أو العقود المجمدة |
 | `Verify <feature>` | مطابقة ما نُفّذ مع العقد وكتابة تقرير. راجع [جدول الأوامر المعتمد](<F:/My Work/Sigma/.agents/SIGMA_WORKFLOW_RULES.md#2-task-modes-and-commands>) لمعرفة الفحوص المسموحة. |
@@ -79,12 +79,15 @@ Plan → Review → Implement → Verify → Close
 هذا الأمر يعني:
 
 - مراجعة الموجود end-to-end.
+- عرض حالة البيانات وجاهزيتها وقواعد التصحيح أو الإبقاء عليها.
 - تحديد الـ logic الغامض أو المتعارض أو المفقود.
 - عمل Impact Map.
 - تحديد هل كل جزء يحتاج Keep / Extend / Refactor / Replace / Create / Remove.
 - مقارنة البدائل والـ trade-offs.
 - مناقشة القرارات التي تغيّر Business Semantics قبل Freeze.
-- تحديد migration / compatibility / rollout / verification.
+- عرض العقود، وخطة الترحيل أو الـ backfill، وخطوات التنفيذ المرتبة، والتحقق،
+  والاسترجاع، وكل القرارات المفتوحة.
+- تحديد قيود compatibility وrollout عند انطباقها.
 - منع التنفيذ حتى تصبح الخطة قابلة للـ Freeze.
 
 ---
@@ -137,6 +140,9 @@ Plan → Review → Implement → Verify → Close
 ---
 
 ## 7. مراجعة Feature موجودة بدون تعديل
+
+أدرج خطوة **مراجعة الـ override الزائد** في خطة المراجعة ونتيجتها وفق
+[القاعدة في الدليل الرئيسي](master/05/03-shared-owners-and-extraction.md#review-of-overrides-and-forwarding-methods).
 
 ```text
 راجع <المسار أو الميزة> end-to-end read-only

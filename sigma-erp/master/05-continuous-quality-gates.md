@@ -4,7 +4,7 @@
 
 - [Scoped build, test and lint checks and authorization scenario evidence](05/01-build-test-and-scenario-evidence.md)
 - [View, create, edit and delete performance, loading conformance and cache evidence](05/02-performance-loading-cache-evidence.md)
-- [Shared list components, shared pieces and the shared-extraction gate](05/03-shared-owners-and-extraction.md)
+- [Shared owners, review of overrides and forwarding methods, and the shared-extraction gate](05/03-shared-owners-and-extraction.md)
 - [Production notes](05/04-production-notes.md)
 
 These gates apply during every phase and are audited again in Phase 6. They are
@@ -150,6 +150,34 @@ not a late cosmetic review.
 - Use stable ordering with paging.
 - Define large child-collection behavior.
 - Do not load all pages merely to simulate server paging.
+
+### Screen data readiness and cleanup
+
+Include a data readiness plan in the existing review for each in-scope screen.
+Scale it to the affected paths and reuse evidence for shared data. Record the
+screen, the affected list, form, lookup and action, and the scenario a demo
+operator should be able to complete. Inventory the parent and related rows,
+displayed names and terminology in supported languages, links, required fields,
+dates, states and totals that drive that scenario. Identify the verified test
+environment and subscription when data execution is authorized.
+
+- Compare the row's history and deployment evidence with the current write
+  path. Record whether the problem is legacy data, a confirmed current write
+  gap, or still unverified. An old creation date by itself leaves the current
+  behavior unverified.
+- Repair or seed experimental rows from verified references and current
+  contracts. Use clearly fictional data for demo details. Remove unrepairable
+  movements only within the authorized scope, after checking their dependencies,
+  financial allocations and accounting effects. Record what changed and confirm
+  retained movements and balances still reconcile.
+- Fix a confirmed recurring defect in the owning writer, with a focused
+  regression check. Keep the data repair and the prevention evidence traceable
+  independently.
+- Record before and after evidence when execution is authorized. Verify row
+  counts, links, displayed values and the scenario at the authorized level.
+  Mark uncertain findings, pending demo checks and owner decisions explicitly.
+  Follow [Master1's execution rules](01-governance-and-review-principles.md)
+  for reviews, plans, database changes and interactive verification.
 
 ### Money and tax
 
