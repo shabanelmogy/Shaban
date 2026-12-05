@@ -42,7 +42,7 @@ Record a separate print rule if a future screen review confirms one.
 
 - Producer: `Administration/Settings/components/profile`, `services/profile.service.ts`,
   `SettingsProfileModelController` and `SettingsProfileModelService`.
-- Gate Pass: `SiGma.Business/Services/JobService.cs`,
+- Gate Pass: `SiGma.Business/Services/WorkshopOperations/Jobs/JobService.cs`,
   `Workshop/Job/components/gate-pass/gate-pass.component.ts` and its template.
 - Review and frozen decisions: `reviews/PROFILE_SETTINGS_FEATURE_REVIEW.md`
   and `reviews/PROFILE_SETTINGS_CONTRACT_FREEZE.md`.

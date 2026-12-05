@@ -20,6 +20,11 @@ unrelated changes; source-read-only review still forbids application-source edit
 Planning is owned by Master1 ("Maintenance and evolution planning before
 implementation"); each step below names the block that owns its rule.
 
+Every Plan handoff and every artifact created from this template must expose all
+applicable sections below. Do not summarize away data readiness, correction or
+retention, migration, verification, or open decisions. Mark a section `Not
+applicable` with the reason when the scope proves it does not apply.
+
 ## Purpose
 
 - Understand what Sigma already owns before adding a parallel concept.
@@ -70,7 +75,8 @@ behavior is not the target ceiling.
    permissions/tenancy, integrations, migrations, and documentation.
    Before freezing the target, apply Master2's analysis-guide gate and record
    Master4's reference-cycle rows; frontend declarations never prove server or
-   financial rules. Execution permissions are unchanged by this step.
+   financial rules. Include Master5's screen data readiness plan in the affected
+   screen rows. Execution permissions are unchanged by this step.
 3. Record every unclear rule in the Logic Ambiguity Register as Confirmed,
    Derived, Missing, Conflicting, or Uncertain. Name the evidence or owner needed
    to resolve each non-confirmed rule.
@@ -107,6 +113,11 @@ behavior is not the target ceiling.
 | Concern | Current owner/source | Current behavior | Consumers | Known debt/constraint | Evidence |
 |---|---|---|---|---|---|
 | | | | | | |
+
+### Unnecessary overrides and forwarding methods
+
+Include the review step and its scoped evidence in the plan and chat handoff.
+Use Master5 topic `05/03`, Review of overrides and forwarding methods.
 
 ### Logic Ambiguity Register
 
@@ -160,6 +171,12 @@ evidence (Master2, Master4).
 | Change | Existing data/consumer behavior | Migration/backfill/default | Rollout order | Recovery/rollback | Owner action |
 |---|---|---|---|---|---|
 | | | | | | |
+
+### Data Readiness and Correction Plan
+
+| Data scope/check | Current evidence | Classification | Correction or retention rule | Target and authorization | Verification and rollback |
+|---|---|---|---|---|---|
+| | | Legacy / Current write gap / Unverified / No finding | | | |
 
 ### Dependency-Ordered Implementation Plan
 

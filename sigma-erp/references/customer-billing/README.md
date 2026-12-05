@@ -84,17 +84,17 @@
 
 | الإعداد أو المسار | الدليل | النتيجة المثبتة |
 |---|---|---|
-| قاعدة فترات الإيجار | `VouchersServices/RentalInvoiceSourceService.cs:121,294,339` | من تاريخ لتاريخ يتبع نوع الاتفاقية: يوم أو أسبوع أو شهر؛ الشهر التقويمي يصل إلى أول الشهر التالي؛ ثلاثون يومًا من بداية الاتفاقية. النهاية تقف عند نهاية العقد |
+| قاعدة فترات الإيجار | `Vouchers/InvoicesAndNotes/Invoices/RentalInvoiceSourceService.cs:121,294,339` | من تاريخ لتاريخ يتبع نوع الاتفاقية: يوم أو أسبوع أو شهر؛ الشهر التقويمي يصل إلى أول الشهر التالي؛ ثلاثون يومًا من بداية الاتفاقية. النهاية تقف عند نهاية العقد |
 | توقيت إصدار الإيجار | الملف نفسه `:244` | مقدم يصبح قابلًا للفوترة عند بداية الفترة، ولاحق عند نهايتها، مقارنة بيوم البحث |
 | التجميع حسب المشروع | الملف نفسه `:213` | اقتراح حسب العميل والمشروع والفرع؛ عند غياب المشروع يرجع إلى الفصل حسب الاتفاقية مع سبب. ليس أمر دمج مطلقًا؛ تبقى قيود مجموعة التوليد |
 | فترة الائتمان | الملف نفسه `:222,231` | تدخل بصمة المصدر؛ لم يثبت حساب استحقاق أو منع إصدار بها في النطاق. وجودها في البصمة لا يثبت تطبيق أثر مالي |
-| عملة الإيجار | الملف نفسه `:297`؛ `VouchersServices/RentalInvoiceGenerationService.cs:291` | يرفض عملة عميل محددة تختلف عن الأساسية؛ الفاتورة الناتجة تستخدم الأساسية. لا تحويل عملات مفترض |
-| ضريبة الإيجار | `VouchersServices/RentalInvoiceSourceService.cs:206` | يأخذ نسبة الاتفاقية المحفوظة ويراجعها بسياسة الضريبة؛ لا يقرأ قاعدة ضريبة العميل مباشرة في هذا المسار |
+| عملة الإيجار | الملف نفسه `:297`؛ `Vouchers/InvoicesAndNotes/Invoices/RentalInvoiceGenerationService.cs:291` | يرفض عملة عميل محددة تختلف عن الأساسية؛ الفاتورة الناتجة تستخدم الأساسية. لا تحويل عملات مفترض |
+| ضريبة الإيجار | `Vouchers/InvoicesAndNotes/Invoices/RentalInvoiceSourceService.cs:206` | يأخذ نسبة الاتفاقية المحفوظة ويراجعها بسياسة الضريبة؛ لا يقرأ قاعدة ضريبة العميل مباشرة في هذا المسار |
 | خصم الإيجار | الملف نفسه `:177` | يوزع خصم الاتفاقية المحفوظ؛ لا يطبق حقل خصم العميل مباشرة |
 | المخالفات والطرق في مولد الإيجار | الملف نفسه `:139,369` | يستبعد أنواع المخالفات ورسومها والطرق المعرفة في `IsDeferred`؛ لم يثبت أن اختيار العميل للضم أو الفصل يغير هذا القرار |
 | ضريبة فاتورة المعدات | `EquipmentRentalInvoiceService.Billing.cs:115,126` | يقرأ قاعدة ضريبة العميل: الصفرية والمعفاة تعطيان نسبة صفر، وإلا يستخدم النسبة العامة |
 | عملة المعدات | الملف نفسه `:116,119` | يُسقط عملة العميل في الاستعلام، لكن العملة المطبقة تأتي من مصدر التسليم/العقد الرئيسي. إسقاط الحقل ليس تطبيقًا له |
-| النص المعروض في القارئ القديم | `AgreementServices/RentalAgreementService.cs:1000`؛ `AgreementServices/LeaseAgreementService.cs:782` | يعيد نصًا ثابتًا «لكل إيجار» أو «شهري». النص وحده لا يثبت استخدام إعداد العميل |
+| النص المعروض في القارئ القديم | `Rental/Agreements/RentalAgreementService.cs:1000`؛ `Lease/Agreements/LeaseAgreementService.cs:782` | يعيد نصًا ثابتًا «لكل إيجار» أو «شهري». النص وحده لا يثبت استخدام إعداد العميل |
 | بقية الإعدادات | بحث الأسماء في النطاق المحدد | لا استهلاك مباشر مثبت لحد الائتمان أو قواعد التأجير الطويل أو الضم أو البريد أو قيم رسوم سالك والمخالفات ودرب وأنواعها أو خصم العميل |
 
 خدمة توليد الإيجار تعيد قراءة المصادر عند تجهيز المعاينة والتوليد (`RentalInvoiceGenerationService.cs:53,129`). يجب الحفاظ على إعادة التحقق هذه؛ لا يحول هذا المرجع إعدادات العميل المالية إلى ذاكرة تخزين مؤقت معتمدة للحفظ.
@@ -151,7 +151,7 @@
 
 - مصدر الفرد: `SiGmaAngularFrontEnd/src/app/modules/Customers/Individual/IndividualPartner/components/details/details.component.ts:227,613,826` والقالب المقابل `:404,437,468`، ونموذج `models/create.ts`.
 - مصدر الشركة: `SiGmaAngularFrontEnd/src/app/modules/Customers/Companies/CompanyPartner/utils/company-form.ts:22,70`، ومكوّن `components/detalisForm/billing-info/billing-info.component.ts` وقالبُه، ومكوّن `detail/detail.component.html:33`.
-- مصدر الحفظ المشترك: `SigmaBackend/SiGma.Helpers/Models/PartnerBillingInfo.cs`؛ عقود الإضافة والتحديث والتفاصيل داخل `SiGma.ViewModels/ViewModels/PartnerBillingInfo/`؛ `SiGma.Business/MapperConfig/PartnerBillingInfoProfiler.cs`. يعيد كل من `IndividualPartnerService` و`CompanyService` ربط معلومات الفوترة التابعة عند التحديث.
+- مصدر الحفظ المشترك: `SigmaBackend/SiGma.Helpers/Models/PartnerBillingInfo.cs`؛ عقود الإضافة والتحديث والتفاصيل داخل `SiGma.ViewModels/ViewModels/PartnerBillingInfo/`؛ `SiGma.Business/MapperConfig/Shared/Contacts/PartnerBillingInfoProfiler.cs`. يعيد كل من `IndividualPartnerService` و`CompanyService` ربط معلومات الفوترة التابعة عند التحديث.
 - مصدر قيم الاختيارات: `SigmaBackend/SiGma.Helpers/Enum/{InvoicingRule,InvoicingType,TaxRule,FinesInvoiceType,InvoiceGenerationMethods}.cs`، وتعريفات الواجهة المقابلة داخل `modules/shared/enums/`، ومنها `surchargeCalculationType.ts`.
 - عقود العملاء القائمة: [عقد الوحدة](<F:/My Work/Sigma/reviews/CUSTOMERS_MODULE_DOMAIN_API_CONTRACT_FREEZE.md>) و[عقد واجهة الفرد](<F:/My Work/Sigma/reviews/INDIVIDUAL_PARTNER_ANGULAR21_FRONTEND_CONTRACT_FREEZE.md>).
 - عقود الفواتير القائمة: [عقد الخدمة](<F:/My Work/Sigma/reviews/INVOICE_SERVICE_BACKEND_CONTRACT_FREEZE.md>)، و[عقد توليد الإيجار وتعديلاته](<F:/My Work/Sigma/reviews/RENTAL_INVOICE_GENERATION_API_CONTRACT_FREEZE.md>)، و[مطابقة توليد الإيجار](<F:/My Work/Sigma/reviews/RENTAL_INVOICE_GENERATION_FINAL_RECONCILIATION.md>).

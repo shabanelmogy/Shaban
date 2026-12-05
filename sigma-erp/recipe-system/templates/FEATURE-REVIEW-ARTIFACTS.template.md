@@ -45,10 +45,18 @@ Delete inapplicable empty sections instead of filling repetitive N/A tables.
 | Actions | |
 | Permission mechanism | Link the actual session/route policy and backend authorization contract (UI26, Master4) |
 | Screen dependencies and workflow (D4-28) | Link the applicable evidence rows or supported Not applicable outcomes |
+| Overrides and forwarding methods (Master5 topic `05/03`) | Member, base member, caller and Keep/Simplify/Remove decision, or no in-scope candidates |
+| Screen data readiness (Master5) | Link the data readiness rows for each in-scope screen |
 | Applicable phases | |
 | Skipped phases and reason | |
 | Explicit exclusions | |
 | Maintenance/evolution plan status | |
+
+## Screen data readiness (Master5)
+
+| Screen and demo scenario | Data scope, display names and relationship checks | Evidence and diagnosis | Planned action, owner and authorization | Before/after evidence and pending checks |
+|---|---|---|---|---|
+| | | Legacy data / Current write gap / Unverified / No finding | | |
 
 ## Screen user guide completion (Master7)
 

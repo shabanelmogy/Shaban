@@ -1,5 +1,103 @@
 # Sigma documentation changes
 
+## 2026-12-04 — Let wide expense columns scroll horizontally
+
+UI14 documents the opt-out from first-column pinning for editors whose wide
+fields need the full scrolling frame on narrow screens.
+
+## 2026-12-04 — Clearly disable the opposite debit or credit amount
+
+UI19 specifies the native fieldset disabled state and shared disabled styling
+for the opposite amount and its step buttons.
+
+## 2026-12-04 — Compact Add action for payment rows
+
+UI14 records the shared editable table option for placing Add in the sticky
+first column heading when the payment editor needs the table space.
+
+## 2026-12-04 — Lock the opposite debit or credit amount
+
+The owner requested the same editing behavior wherever one ledger row has a
+debit and a credit amount. UI19 records the shared read-only binding and the
+zero/clear behavior.
+
+## 2026-12-04 — Clear submit validation on form edits
+
+The owner requested consistent validation feedback after corrections. UI19
+records the shared form-state owner for transient editor and filter messages.
+
+## 2026-12-02 — Explicit unnecessary-override review step
+
+The owner requested a visible override review step. The plan and backend phase
+templates now route to Master5 topic 05/03. The owning rule specifies the evidence
+to record and the caller verification for authorized changes.
+
+## 2026-12-02 — Module folders across Business layers
+
+Business interfaces, mappings, and supporting code follow the same module and
+sidebar group layout as the service implementations. Backend block 0 and the
+active source references now point to the matching namespaces and folders.
+
+## 2026-12-02 — Sidebar groups and namespaces for Business services
+
+Business service folders follow the frontend sidebar groups and their namespaces
+match the source tree. Backend block 0 and the service source references record
+the new layout.
+
+## 2026-12-02 — Module folders for Business services
+
+The owner requested frontend-style module folders for Business service
+implementations. Backend block 0 records the layout. Active service references
+and the domain/API recipe now point to the module folders.
+
+## 2026-12-02 — Limousine end-to-end review fixes
+
+Owner review of Limousine from masters to invoice, then «اكيد الضريبة بعد
+الخصم، والباقى شوف الانسب ونفذ الخطة». The plan is the project document
+`LIMOUSINE_END_TO_END_REVIEW_PLAN.md`; the frozen slice is
+[`LIMOUSINE_REVIEW_FIXES_CONTRACT_FREEZE.md`](workspace/reviews/LIMOUSINE_REVIEW_FIXES_CONTRACT_FREEZE.md).
+Trip tax is calculated after the discount and a discount may not exceed the
+charges. Limousine invoices support Void, which releases the trip billed
+balance. A finished, unbilled trip can be corrected with a reason. No-show trips
+are billable with charges entered by the user. External vehicle cost stays on
+the trip as in Speed, with a supplier filter on the trips list. Terminal trip states are not
+reversible in the approval workspace. The consolidated (Single) invoice is
+recorded retroactively. Trip numbers are unique per subscription (unique
+index after a clean data check; migration pending with the owner). The quotation
+conversion and tariff pricing stay deferred; settings-driven rules wait for the
+cross-screen settings review. ZATCA is out of scope. Source-only; one owner
+migration (trip number index).
+
+## 2026-12-02 — Review of overrides and forwarding methods
+
+The owner requested this check for future feature reviews after the Customers
+review. Master5 topic `05/03` owns the comparison. The screen skill, feature
+review template and final reconciliation packet route reviewers to it.
+
+## 2026-12-02 — Three-layer workflow and state-machine standard (Lease reference)
+
+Owner instruction: record the three-layer workflow and state-machine model for
+new and reviewed screens. Master4 (`§Action-state contract` -> `Three-layer
+workflow and state-machine model`, routed from `D4-28`) owns the distinction
+between code-driven document process flows, in-code domain state machines
+(`LeaseAgreementLifecycle`, no separate state table), and `DocumentApproval`
+blocking gates versus sidecar review tracking plus `DocumentApprovalSourceReader`
+alignment. The `sigma-screen-refactor` skill adds a routing pointer only, and
+affected generated packets are refreshed.
+
+## 2026-12-02 — Complete plan handoff and data correction section
+
+Plan and Maintenance / Evolution Plan requests must expose the complete
+applicable PLAN-00 content. The planning template now includes a dedicated Data
+Readiness and Correction Plan section covering evidence, correction or retention
+rules, authorization, verification and rollback.
+
+## 2026-12-02 — Screen data readiness in reviews
+
+Master5 defines the plan and evidence for reviewing demo data per screen.
+Master4, the screen skill and the review packets route to it from discovery
+through final reconciliation.
+
 ## 2026-11-29 — Rental accounting, branch invariants, and Invoice list/detail updates
 
 Owner follow-up across rental accounting, accrual closing guards, customer

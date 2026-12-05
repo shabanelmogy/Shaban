@@ -110,3 +110,22 @@ invoice projection before paging`; guide change may accompany the frontend docs
 commit. No build/test/lint/browser/database/migration/commit command run. Owner
 checks: rebuild Business then ServerAPI, verify server filter count/paging across
 Rental/Workshop/AdvanceTax and other source types, and EF filter translation.
+
+## Unified invoice list — 2026-12-03
+
+- Owner correction: the main list must include every supported voucher invoice source. Keep the existing financial-document list and specialized routes. Billing Invoice is a separate entity and feature. Speed's Invoices screen and dated index controller (R0330, C1336) show a common list with invoice-type options; Sigma source resolves the supported types and access contract.
+- GET /Invoice retains Invoice.View. Include Rental and Lease plus only the sources whose owning read grant is in the current effective access snapshot: Invoice.GetTaxAdvance for Tax Advance, MiscellaneousInvoice.View for Workshop and Miscellaneous, and View on LimousineInvoice, EquipmentRentalInvoice and TransportationInvoice for their sources. Preserve tenant/branch scope, restrict sources before count and page, and retain ID-descending order and the existing envelope.
+- Add exact Filters[sourceKind] using the existing InvoiceListVM SourceKind values. Retain legacy numeric API filters and restore old numeric list URLs. Project both Limousine modes distinctly using IsBulk. Use the same source options for the main and grid filters.
+- Route existing View and Print through the owning detail routes. Preserve row action support, endpoint grants, branch transaction rules and server hints. Keep approval history on the existing core and dedicated tax surfaces. No writer, schema or deployment changes.
+
+Verification:
+- Source: reviewed the scoped frontend, backend and documentation diffs. The InvoiceBase projection contains all nine listed source kinds. Existing branch and tenant filters, the server-paged DataTable and the action catalog own their respective behavior. Speed documentation and the dated controller cover the shared list. No complementary Odoo rule was needed for the local source grants.
+- Backend build and tests: `dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj --no-restore --filter FullyQualifiedName~SalesInvoiceDownstreamConsumerTests -p:OutDir=<isolated-output>` built ServerAPI and the test project. Twelve tests passed, including authorized source combinations, denial of an unauthorized source filter, exact Limousine source matching, count and page. The isolated output avoided locking the running API. The additional `SalesBranchReadTests` filter passed six tests, including relational branch filters.
+- Frontend tests: `ng test --watch=false --browsers=ChromeHeadless --ts-config=<scoped-config> --include=src/app/modules/Vouchers/Invoices/Invoice/components/list/list.component.spec.ts` passed seven tests. The scoped configuration excludes existing compilation failures in unrelated specs reached by the default spec configuration. ESLint passed on the eight changed frontend files.
+- Owner acceptance: in the updated application, open Invoices, leave Invoice Type on All, choose a date range and branch that include a saved Limousine invoice, and open the invoice number from the main result. Confirm narrowed type selection and totals with both a full-access actor and a user without the Limousine view grant. Live browser and database acceptance remain pending.
+- Frontend build: `npm run ng -- build --configuration=development --output-path=../.codex-build/invoice-list-development` passed with the final labels. Scoped diffs passed whitespace checks with the repository CRLF lines recognized.
+
+Suggested commits:
+- Frontend: `fix(invoice): show and filter all invoice sources`
+- Backend: `fix(invoice): list permitted invoice sources before paging`
+- Documentation: `docs(invoice): reconcile unified invoice list contract`

@@ -54,11 +54,13 @@ splitting dependent work. Run the packet drift check before using a packet.
   View, Create, Edit and Delete and record the evidence in the current review.
 - [ ] **Shared owners** — reuse/extend Sigma's PrimeNG-based owners; extract
   genuinely shared behavior; no competing wrappers. (Master5)
+- [ ] **Overrides and forwarding methods** — apply Master5 topic `05/03` §Review of overrides and forwarding methods.
 - [ ] **Numbers** — quantities/fractional hours/meters → shared quantity policy;
   counts/identities integer; money → financial policy. (BE18; UI14/19)
 - [ ] **Screen dependencies and workflow** — Master4 §Screen dependencies and workflow (D4-28).
 - [ ] **Data** — experimental data: correct clean-start model, no compatibility
-  paths for old rows. (Master1)
+  paths for old rows (Master1). Record the plan and evidence per in-scope screen
+  (Master5 §Screen data readiness and cleanup).
 - [ ] **Verify** — scoped build, affected specs and changed-file lint during
   authorized implementation; report each separately. (Master5/7)
 
@@ -82,7 +84,7 @@ headings first and read only the named or needed sections by line range.
 | Reports, summaries, footer rows, printing, tab/side-list titles, report context changes | UI20 §Filter bar, §Search: validate, then run, §Tabbed report sections, §Shared summary/KPI cards, §Totals footer, §Export; UI6/8/21/22/28/29; BE2/7/17 · AccountReportConfig, ReportPrintSession, DataTable.footerRows, `.sigma-print-only`, `.sigma-report-filter-context`, noReportOptions, VehicleStatusQueries.Latest |
 | Inline report/filter feedback | UI22 · StateMessage.compact |
 | Branch-scoped report reads and company-wide exclusions | BE9 · AgreementReturnReportQueries.LatestIdsAsync |
-| Domain actions, approval workflow, journals, linked documents | Master4; UI7/9/13/22/26/28; BE8/11/12/14/15/18 · injectApprovalStatusAction, DocumentApprovalCycle |
+| Domain actions, approval workflow, journals, linked documents | Master4 §Three-layer workflow and state-machine model; UI7/9/13/22/26/28; BE8/11/12/14/15/18 · injectApprovalStatusAction, DocumentApprovalCycle, LeaseAgreementLifecycle |
 | Authorization, current-session access, write invariants | UI7/21/26/28; BE6/8/9; Master4/5/7 · PermissionPrerequisites, CapabilityPermissions |
 | Permission changes while editors/overlays are mounted | UI13 §Access changes while a body-appended editor is open; UI26/28 · EditorDialog access requirement |
 | Concurrent writers, conditional grants, shared catalogs | BE8; Master4/5 · TransactionWriteLock |

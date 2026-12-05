@@ -12,36 +12,36 @@ are finalized.
 - master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:72151748eed8cbdbf4467f6f638ecf74e4f7b1034f2b0e5baed7710b9c7b6209
-- master.5: ## 5. Continuous quality gates | sha256:dcd8e281dd9e5801000a5c92d638b40fb50854d06006fe3505da75b790d57d4b
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
-- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:0983535564fda910eb148cbb4a66079548016ce287b95a9409c7cec41974ed0a
+- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:11923d5e5fb5a30f2b15e9410f88f8cc3471e6fbffb2d2c23a9f5cf08d2fd60f
 - backend.1: ## 1. Step 1 — Entity | sha256:52a1318fd245375c9ebdc492abb38eeb87a8004d48bb1007ade18b500143a030
 - backend.2: ## 2. Step 2 — EF configuration | sha256:cf4f75793ea80c2bd92d2b51a51aa3b0d57240be85e4bd11f928737190874460
 - backend.3: ## 3. Step 3 — ViewModels | sha256:933970f27dabf7974427031b8da025a0bda06fa7c341134c8f666665299bc4a6
-- backend.4: ## 4. Step 4 — AutoMapper profile | sha256:f44d1e86220f2d11780e9d94370219270c183c004aef0ba39f7f9cb9e1550f11
-- backend.5: ## 5. Step 5 — Interface and service | sha256:2756fc24a8a3aff7b061c8bd51716403d7c353bdfc79bd1573223eac9d5381ba
+- backend.4: ## 4. Step 4 — AutoMapper profile | sha256:71082c78d7fc27847fa40d49673e9d2e05e7f67440ee62ea8ad9ba0ff7bd5848
+- backend.5: ## 5. Step 5 — Interface and service | sha256:6ea9c1a07709480d80b0fc60e5c02659655b745033855bde04b4759377b91aec
 - backend.6: ## 6. Step 6 — Controller | sha256:f0f56867e3997a688067c5e5ec7f19070f1f4d621a0d5617e4e9639fdf74eba6
 - backend.7: ## 7. ListVM scope rule | sha256:a32c3c557eec2057ea19e2c4233176c5c701135a7c02173f650fa242b9a69091
 - backend.8: ## 8. Validation: duplicates, keys, delete | sha256:25c8c824e257a558545cb1475aa83b0e02ccb83c6cd980bc163c4d0840cfd344
 - backend.9: ## 9. Search model and filters | sha256:1064b113a9c3badecae45e5ea387980d383a30fa398be6353802ced34de04d27
 - backend.10: ## 10. Select and dropdowns | sha256:5492c310ca8d128504e1e223600fba3d8bdfaaacd7ef8907446d57a536edcc06
-- backend.11: ## 11. Document numbers (No) | sha256:5e5b57934271ae234d4fe49041c94703c53cc2eae9babe645b502a693e2e1e1d
+- backend.11: ## 11. Document numbers (No) | sha256:2c0e7b28f7430754d7a2893ab66323543454932e332db7ca1649e4e1e6d59797
 - backend.12: ## 12. Activate and deactivate | sha256:9f0e81c5f9c502123092dbd91de4e11b7886c0575d38a8c715fadece39f252c3
-- backend.13: ## 13. Pattern 1 — Normal entity | sha256:b3b6cf30cbd6bfab549f516d75cc31f5abaa64e43d53ae0f1ba906d57b80dc33
-- backend.14: ## 14. Pattern 2 — Master-detail, no financial effect | sha256:9aa937b534848693453be58682e411e089a6de631363ffa72ab529b3abebe432
-- backend.15: ## 15. Pattern 3 — Master-detail with financial effect | sha256:99a22dc9b24695edc30eef7ed5b7ff1241576830b4f86fd3d1424af7a06e6465
-- backend.16: ## 16. Pattern 4 — Settings | sha256:66be4b0b3eab54af0f2d37c4658f255db8e9fe8e4fcaace16627754174ac2c9e
+- backend.13: ## 13. Pattern 1 — Normal entity | sha256:fff70facf9c72a34327b268510e4014d6dd0844fbdd9dcda026172514808f5fe
+- backend.14: ## 14. Pattern 2 — Master-detail, no financial effect | sha256:8cfb2a257d3163b7536c93baffbee6805603ae1401a4b9c09ba3cf6ecf0594bf
+- backend.15: ## 15. Pattern 3 — Master-detail with financial effect | sha256:2a67e3687f3bfa0a7efebf696092451fb126355ab1a07fda77c479eeecc21db1
+- backend.16: ## 16. Pattern 4 — Settings | sha256:5b4ec16c72073f397552488bdae7e19dc35019ff8b1f4a921c8313471c3c00d8
 - backend.17: ## 17. Pattern 5 — Reports | sha256:6e520119b8b0176bf5baf978b85b9f5744cdbf7078edae0bb77b69d44c237ab0
-- backend.18: ## 18. Edge cases | sha256:ca231703f8f3eecb2ba71fb505d7d6960d9c84ae8c2a9f3e3a73847bc553c3b8
+- backend.18: ## 18. Edge cases | sha256:5d2c42e2ba1b0e93ad515103518d96fad8267ed2bd6a6f935797a75dcc38917b
 
 Approved backend references:
 
-- `SigmaBackend/SiGma.Business/Services/BranchService.cs`
-- `SigmaBackend/SiGma.Business/Services/VouchersServices/PurchaseOrderService.cs`
-- `SigmaBackend/SiGma.Business/Services/VouchersServices/InvoiceService.cs`
-- `SigmaBackend/SiGma.Business/Services/AdministrationsServices/ChargeSettingsService.cs`
+- `SigmaBackend/SiGma.Business/Services/Administration/CompanyAndMasterData/BranchService.cs`
+- `SigmaBackend/SiGma.Business/Services/Vouchers/PurchasingAndSuppliers/PurchaseOrders/PurchaseOrderService.cs`
+- `SigmaBackend/SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/InvoiceService.cs`
+- `SigmaBackend/SiGma.Business/Services/Administration/UsersAndSystem/Settings/ChargeSettingsService.cs`
 
 The Master Guide and canonical books are authoritative; this packet is
 derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
@@ -103,6 +103,8 @@ implement a different backend design.
 8. Define filter parsing, stable paging, and response metadata.
 9. Define both declared-failure and transport-failure behavior.
 10. Record schema and API compatibility impact.
+11. Apply the override and forwarding-method review to the affected backend
+    services and controllers (Master5 topic `05/03`).
 
 ## Required outputs
 

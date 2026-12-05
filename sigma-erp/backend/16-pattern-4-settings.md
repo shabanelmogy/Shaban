@@ -1,7 +1,7 @@
 ## 16. Pattern 4 — Settings
 
 > **Status: Canonical** — owner decision 2026-10-01. Shared owner:
-> `Services/HelperServices/ServiceHelper.cs` (`IServiceHelper`). References:
+> `Services/Shared/Infrastructure/ServiceHelper.cs` (`IServiceHelper`). References:
 > `FieldsSettingsService` (single rows), `NotificationsSettingsModelService` and
 > `EmailTemplateService` (several rows by key).
 

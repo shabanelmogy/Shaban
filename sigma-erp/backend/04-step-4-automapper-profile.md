@@ -2,7 +2,7 @@
 
 > **Status: Canonical**
 
-One profile per entity, four maps, nothing else. Reference: `SiGma.Business/MapperConfig/BranchProfiler.cs`
+One profile per entity, four maps, nothing else. Reference: `SiGma.Business/MapperConfig/Administration/CompanyAndMasterData/BranchProfiler.cs`
 (four maps, no `ReverseMap`, no `Ignore`).
 
 ```csharp

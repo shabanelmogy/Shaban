@@ -41,9 +41,17 @@ records are not rule sources. Record any conflict you resolve.
   end-to-end` request edits no application source, configuration or instruction
   file. It may create/update the prescribed review artifacts. "Report only,
   write no files" is a separate explicit instruction.
-- **Plan** stops at the plan. **A named phase** executes only that phase and
-  stops at its handoff. A Blocked handoff stops that phase with the exact decision;
-  a later phase starts only when it is Frozen or reviewer assumptions are approved.
+- **Plan** produces the complete applicable plan and then stops. The response and
+  plan artifact must expose every applicable PLAN-00 section, including current
+  state, scope and exclusions, reference evidence, screen and data readiness,
+  correction or retention rules, impact map, ambiguity register, Keep/Extend/
+  Refactor/Replace/Create/Remove decisions, contracts, migration or backfill,
+  dependency-ordered slices, verification and rollback, and open decisions.
+  An applicable section may be marked `Not applicable` with its reason; it may
+  not be omitted or collapsed into an unspecified summary. **A named phase**
+  executes only that phase and stops at its handoff. A Blocked handoff stops that
+  phase with the exact decision; a later phase starts only when it is Frozen or
+  reviewer assumptions are approved.
 - **Implement / fix / refactor** (named or direct) authorizes the confirmed
   in-scope implementation in one pass: freeze consumed contracts, implement,
   review the scoped diff, reconcile, and deliver the in-app user guide for an
@@ -69,13 +77,13 @@ records are not rule sources. Record any conflict you resolve.
 
 | Command (English · Arabic) | Behaviour |
 |---|---|
-| `Plan <feature>` · `خطط لـ <الميزة>` | Plan, then stop |
+| `Plan <feature>` · `خطط لـ <الميزة>` | Full applicable PLAN-00 plan, then stop |
 | `Review <feature>` · `راجع <الميزة>` | Read-only findings and drift |
 | `Review … and implement the confirmed fixes` · `راجع … ونفذ الإصلاحات المؤكدة` | Implement findings supported by guides and frozen contracts |
 | `Implement <feature>` · `نفذ <الميزة>` | Implement the frozen plan/contracts in one pass |
 | `Verify <feature>` · `تحقق من <الميزة>` | Report-only Phase 6 comparison; scoped builds and experimental-database reads allowed |
 | `Close <feature>` · `اقفل <الميزة>` | Phase 6 reconciliation and closure |
-| `Maintenance / Evolution Plan <topic>` | PLAN-00: end-to-end current state, Impact Map, Keep/Extend/Refactor/Replace/Create/Remove, open decisions; stop at the plan |
+| `Maintenance / Evolution Plan <topic>` | Full PLAN-00: current state, scope, data readiness/correction, Impact Map, Keep/Extend/Refactor/Replace/Create/Remove, contracts, implementation slices, verification and open decisions; stop at the plan |
 | `Feature Review end-to-end` | Read-only Phases 0–6 report; no source edits |
 | `Contract-First Split Review` | Freeze shared domain/API contract, then review both layers against it |
 | `Existing-State Audit` / `Impact Analysis` | Read-only inventory / impact map |

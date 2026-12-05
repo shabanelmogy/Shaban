@@ -7,7 +7,7 @@
 | Use when | An accounting document: a header, lines, server-calculated totals and a journal — invoice, bill, credit or debit note, receipt, payment, journal voucher, deposit |
 | Do not use when | The record has no accounting effect (use [02](02-list-with-routed-master-detail-editor.md)); the screen edits many financial rows without a document header (use [05](05-financial-collection-editor.md)) |
 | Owning blocks | [1](../01-feature-folders-and-wiring.md) editor shell; [13](../13-modal-with-tabs.md) routed variant; [14](../14-editable-collection-table.md) `EditableRows`, derived cells, shared summary; [19](../19-validation-messages.md) *Money and tax in forms*; [7](../07-action-button-cycle.md) approve/post/void; backend [15](../../backend/15-pattern-3-master-detail-with-financial-effect.md) |
-| Approved reference | Editor shell `Workshop/Job/components/editor`; backend `Services/VouchersServices/InvoiceService.cs`. The first voucher reviewed becomes the full document reference |
+| Approved reference | Editor shell `Workshop/Job/components/editor`; backend `Services/Vouchers/InvoicesAndNotes/Invoices/InvoiceService.cs`. The first voucher reviewed becomes the full document reference |
 | Backend pattern | 3 Master-detail with financial effect, plus the open journal decisions in `reviews/JOURNAL_ENTRIES_DECISION_SHEET.md` |
 | Contracts to freeze first | Document Add/Update with the full-snapshot lines (D4-3); totals and VAT ownership (per tax rate, rounded once — D4-4); the posting policy (posts on save, or on approval); the action-state contract for approve, post, void and credit (Master block 4); the account of every journal line |
 

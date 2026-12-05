@@ -53,3 +53,17 @@
 - عامل التقارير: مجلدات `StatementOfAccount` و`BalancesSummary` و`ReceivableAgeAnalysis` و`followUpReport` تحت العملاء، وتقرير `reviews/Customers/REPORTS_MODULE_REVIEW.md` فقط.
 - عامل الخلفية: ملفات خدمة العملاء وتقاريرها وخدمات الأفراد والشركات والسائق والمتابعة والحظر وواجهاتها وDTOs المباشرة فقط عند الحاجة، مع الامتناع عن تعديل خدمة أساسية أو مخطط أو موارد ترجمة مشتركة أو ملف مسبق التعديل؛ وتقرير `reviews/Customers/BACKEND_MODULE_REVIEW.md`.
 - الجذر: بقية النطاق، العقود والتكامل والقرارات والقواميس والدليل والوثائق والحزم والمطابقة النهائية. تبقى كل القرارات والعقود المذكورة تاريخًا محفوظًا ولا يعاد تعريفها بصمت.
+
+## Customer service inheritance amendment (2026-12-02)
+
+The owner approved the customer override review findings. Company and Individual
+uniqueness checks use the enforced snapshot subscription, falling back to the
+repository subscription when enforcement is off. Keep invalid-field and invalid-ID
+errors, missing-subscription 401, hidden-branch conflicts, self-exclusion, live
+rows, reference checks and the existing write locks. The ordinary detail endpoint
+reads the visible row once and retains its existing mapping and feature-specific
+404. Grid filtering keeps the composed contact number and uses the scalar DTO
+property for inactive status. Company deletion retains its existing request context.
+The combined Customer list uses the shared paging defaults and limit whenever
+either paging input is supplied, and still returns all visible rows when both
+inputs are omitted. No schema or fixture changes are required.

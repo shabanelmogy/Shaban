@@ -106,6 +106,7 @@ empty matrix needs an explicit reason.
 | Actions | |
 | Permission mechanism | |
 | Screen dependencies and workflow (D4-28) | Source evidence rows or supported Not applicable outcomes |
+| Screen data readiness (Master5) | Plan and evidence rows for each in-scope screen, including its demo scenario |
 | Screen cache gate (UI2 / Master5) | Source matrix location, or explicit not-applicable evidence |
 | Loading conformance (UI22 / Master5) | Actual route/component, per-operation global/local/silent owner, request lifecycle/visibility evidence |
 | Screen operation performance and index gate (Master5 topic `05/02`; UI29; BE7/2) | View, create, edit and delete paths, baseline evidence or pending owner plan, candidate index coverage/risks |

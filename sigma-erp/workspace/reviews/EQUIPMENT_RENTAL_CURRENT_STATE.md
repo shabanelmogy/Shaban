@@ -4,18 +4,23 @@
 |---|---|
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
-| Last recorded round | 2026-10-30 |
+| Latest source audit | [Setup through invoice creation, 2026-12-04](EquipmentRental/EQUIPMENT_RENTAL_TO_INVOICE_FULL_STACK_REVIEW.md) |
+| Last recorded round | 2026-12-03, configurable dispatch approval and final billing |
+| Active repair plan | [Cycle maintenance, data correction and acceptance](EQUIPMENT_RENTAL_CYCLE_REPAIR_MAINTENANCE_EVOLUTION_PLAN.md) |
 | Full review | [EQUIPMENT_RENTAL_FULL_STACK_REVIEW.md](EQUIPMENT_RENTAL_FULL_STACK_REVIEW.md) (306 KB, newest at the top) |
+| Latest Speed comparison | [Equipment Rental cycle review](EQUIPMENT_RENTAL_SPEED_CYCLE_FEATURE_REVIEW.md) |
 
 Read this first, then open only the needed section of the full review by heading.
 
 ## Summary
 
 - Four screens: equipment rental quotations, master agreements, delivery notes, timesheets; plus billing, invoice and financial-status dialogs.
-- Latest completed round (source-only): nine operational-conformance fixes — list lifetime, read cancellation, guarded confirmations, delivery and preparation date validation.
-- The five findings of the read-only full review are fixed: write progress in the finance dialogs, the wrong "draft only" message, a per-rate reference query on agreement save, English business messages, and the delivery list repopulating after a context clear.
-- Sections from the top of the file down to "تشخيص فشل ترحيل الساعات" are small diagnoses and fixes from 2026-10-30 after the handoff.
-- Business logic missing versus the reference is recorded in the parity plan and deferred to the client review; no full parity is claimed.
+- Source repairs now validate equipment custody between delivery notes and use the same monthly pricing rule in manual and batch invoice creation. Approved zero-hour sheets no longer interrupt hourly invoicing. Runtime and data acceptance are pending.
+- Hours wholly before billing are retained for operations. Crossing sheets require a split using actual hours. Approval, generation, posting and financial close check the billing boundary, and agreement finance detects missing or non-writable delivery branches.
+- The second source review confirmed the pre-billing hours and monthly proration findings. It also traced overlapping historical custody after return-date edits, missing preparation/dispatch ordering and the tenant-specific invoice approval gate.
+- Delivery rows now expose separate date actions and a guided final billing action. The unified invoice list exposes equipment approval status and posting through the existing source controller.
+- With Delivery Note policy enabled, handover requires the approved prepared revision. Final Billing loads remaining due periods for the selected returned delivery.
+- Earlier operational fixes and historical diagnoses remain in the full review. The repair plan records the remaining Speed differences and the tenant decisions required.
 
 ## Contracts and plans in force
 
@@ -23,12 +28,14 @@ Read this first, then open only the needed section of the full review by heading
 - [Review fixes plan](EQUIPMENT_RENTAL_REVIEW_FIXES_MAINTENANCE_EVOLUTION_PLAN.md): first slice only.
 - [Simplification contract](EQUIPMENT_RENTAL_SIMPLIFICATION_CONTRACT_FREEZE.md) and [domain/API contract](EQUIPMENT_RENTAL_DOMAIN_API_CONTRACT_FREEZE.md); the older operational contract still governs pricing where not replaced.
 - [Workflow overview](EQUIPMENT_RENTAL_WORKFLOW_OVERVIEW.md).
+- [Due-generation contract](EQUIPMENT_RENTAL_INVOICE_DUE_CONTRACT_FREEZE.md) and [Sales Orders association](EQUIPMENT_MASTER_AGREEMENT_SALES_ORDERS_CONTRACT_FREEZE.md).
 
 ## Pending
 
 - Runtime, browser and the owner checks listed in section "المطابقة النهائية وتسليم الجولة التشغيلية".
 - Migration `UnifyEquipmentQuantityAndHourDetails` was pending with the owner on 2026-10-30; check the actual migration history before relying on that.
 - Missing-logic decisions with the client.
+- Target Speed settings and examples for delivery approval levels, hour allowances, return charges and final invoice behavior.
 
 ## Useful sections in the full review
 

@@ -48,6 +48,29 @@
 - Legacy copies in files the change does not touch are left for their own screen review
   (UI backlog 39).
 
+### Review of overrides and forwarding methods
+
+Include this check as a named step in every feature review plan. Compare each
+in-scope override and forwarding method with the actual inherited or shared
+implementation and trace the callers that use it. Record the member, base
+member, caller, evidence and decision in the review. Record the scope checked
+and that no candidates were found when the inventory is empty.
+
+- **Keep** when the feature contract requires specific behavior. Identify what
+  the caller would lose by using the base directly.
+- **Simplify** when a required override repeats work already performed on the
+  same call path, such as validation or a database read. Identify which owner
+  should perform that work once.
+- **Remove** when callers can use the inherited operation directly with the
+  same observable behavior. Identify any caller adaptation it needs.
+
+Follow the code through the hooks and queries it invokes. Compare applicable
+tenant and branch access, validation and locking, paging, response and error
+contracts, request context and cache invalidation. Record any unverified
+difference before recommending removal. A read-only review reports the decision.
+When implementation is authorized, apply confirmed simplifications and removals,
+update the callers and verify the affected call paths before reconciliation.
+
 ### Shared-extraction gate
 **After every phase or task, before it is reported complete,** the reviewer asks what in the code
 it touched could be shared, and does it in the same task:

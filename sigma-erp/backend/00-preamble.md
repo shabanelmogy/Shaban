@@ -43,9 +43,23 @@ Always in this order. Each step depends on the one before it.
 | 1 | Entity | `SiGma.Helpers/Models/<Entity>.cs` |
 | 2 | EF configuration | `SiGma.DataAccess/Configuration/<Entity>Config.cs` |
 | 3 | ViewModels | `SiGma.ViewModels/ViewModels/<Entity>/` |
-| 4 | AutoMapper profile | `SiGma.Business/MapperConfig/<Entity>Profiler.cs` |
-| 5 | Interface + service | `SiGma.Business/IServices/I<Entity>Service.cs`, `SiGma.Business/Services/<Entity>Service.cs` |
+| 4 | AutoMapper profile | `SiGma.Business/MapperConfig/<Module>/<Group>/<Entity>Profiler.cs` |
+| 5 | Interface + service | `SiGma.Business/IServices/<Module>/<Group>/I<Entity>Service.cs`, `SiGma.Business/Services/<Module>/<Group>/<Entity>Service.cs` |
 | 6 | Controller | `SiGma.ServerAPI/Controller/<Entity>Controller.cs` |
+
+Place each Business service and its partial files under the owning module and
+sidebar group in `SiGma.Business/Services`. Keep helpers used by multiple groups
+with their owning module or in `Shared` when they serve multiple modules. Generic
+service bases belong in `Shared/Bases`. Match the .NET namespace to the folder
+path and update service consumers when moving a type.
+Use a descriptive folder name when a sidebar label collides with an entity
+type. The Staff and Workshop modules use `StaffManagement` and
+`WorkshopOperations` for that reason.
+
+Apply the same module and group ownership under the Business layer folders.
+Keep interfaces and mappings aligned with their corresponding service. Place
+resolvers, specifications, extension methods and validation files with their
+owning module within each layer.
 
 Then tell the owner to run `Add-Migration <Name>` with a suggested name (Master
 block 7, "Suggested migration name and commit messages"). Never create, edit, or run a
@@ -55,10 +69,10 @@ migration yourself, and never touch `SiGmaDbContextModelSnapshot.cs`.
 
 | # | Pattern | Reference service | Choose when |
 |---|---|---|---|
-| 1 | Normal entity | `SiGma.Business/Services/BranchService.cs` | One entity, ordinary Add/Update/Detail/List/Select/Delete |
-| 2 | Master-detail, no financial effect | `SiGma.Business/Services/VouchersServices/PurchaseOrderService.cs` | A header owns detail rows; no journal voucher, no allocation |
-| 3 | Master-detail with financial effect | `SiGma.Business/Services/VouchersServices/InvoiceService.cs` | A financial-effect workflow; the current approved draft policy distinguishes Save from Approve/Post where applicable. Existing references may still write a journal during Save; record that as historical not-yet-migrated behavior in the feature contract. |
-| 4 | Settings | `SiGma.Business/Services/AdministrationsServices/ChargeSettingsService.cs` | A screen loads and saves a whole configuration set keyed by a logical key |
+| 1 | Normal entity | `SiGma.Business/Services/Administration/CompanyAndMasterData/BranchService.cs` | One entity, ordinary Add/Update/Detail/List/Select/Delete |
+| 2 | Master-detail, no financial effect | `SiGma.Business/Services/Vouchers/PurchasingAndSuppliers/PurchaseOrders/PurchaseOrderService.cs` | A header owns detail rows; no journal voucher, no allocation |
+| 3 | Master-detail with financial effect | `SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/InvoiceService.cs` | A financial-effect workflow; the current approved draft policy distinguishes Save from Approve/Post where applicable. Existing references may still write a journal during Save; record that as historical not-yet-migrated behavior in the feature contract. |
+| 4 | Settings | `SiGma.Business/Services/Administration/UsersAndSystem/Settings/ChargeSettingsService.cs` | A screen loads and saves a whole configuration set keyed by a logical key |
 | 5 | Report | `QueryReport<T>()` plus a feature service, block 17 | Read-only, reads across tables, returns sections and totals. No CRUD, no `ListVM` |
 
 Pick the **simplest** pattern that fits. Do not add detail reconciliation to a

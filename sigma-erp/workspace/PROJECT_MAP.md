@@ -208,9 +208,9 @@ SigmaBackend/
 ├── SiGma.ServerAPI/
 │   └── Controller/StaffController.cs
 ├── SiGma.Business/
-│   ├── IServices/IStaffService.cs
-│   ├── Services/StaffServices/StaffService.cs
-│   └── MapperConfig/StaffProfiler.cs
+│   ├── IServices/StaffManagement/StaffProfiles/IStaffService.cs
+│   ├── Services/StaffManagement/StaffProfiles/StaffService.cs
+│   └── MapperConfig/StaffManagement/StaffProfiles/StaffProfiler.cs
 ├── SiGma.ViewModels/
 │   └── ViewModels/Staff/
 │       ├── StaffAddVm.cs

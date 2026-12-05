@@ -51,6 +51,8 @@ Task<Result<TDetailVm>> DetailWithNavigationsAsync(int id);
 Task<Results<DropdownDto>> SelectAsync();
 ```
 
+Apply the override and forwarding-method review in Master5 topic `05/03`.
+
 The service inherits the generic base and overrides **only** what needs
 feature-specific rules:
 
@@ -108,7 +110,7 @@ with the block 9 paging contract.
 
 ### What the base service gives you
 
-Use these before writing a line of your own (`Services/Bases/Service.cs`, 2026-10-01):
+Use these before writing a line of your own (`Services/Shared/Bases/Service.cs`, 2026-10-01):
 
 | Need | Base member | Block |
 |---|---|---|

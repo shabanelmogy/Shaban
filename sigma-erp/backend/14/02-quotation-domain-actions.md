@@ -2,7 +2,7 @@
 
 ### Quotation domain-action specialization — Canonical
 
-`SiGma.Business/Services/SalesQuotationService.cs` plus its interface and
+`SiGma.Business/Services/Sales/Quotations/SalesQuotationService.cs` plus its interface and
 controller are the complete reference for a quotation action lifecycle. A
 quotation type may expose fewer transitions. Do not copy every Sales action;
 freeze the feature's own state, payload, dependency, route, and target-state

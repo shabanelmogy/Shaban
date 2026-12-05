@@ -47,6 +47,16 @@ Newest first. Details and exact status live in the linked file.
 
 | Work | Main file |
 |---|---|
+| Transportation from agreement and trip sheet to invoice posting | [End-to-end review](TRANSPORTATION_MODULE_FULL_STACK_REVIEW.md) · [Current state](TRANSPORTATION_MODULE_CURRENT_STATE.md) |
+| Rental excess kilometres from delivery to invoice creation | [End-to-end review](EXCESS_KMS_INVOICE_FULL_STACK_REVIEW.md) |
+| Limousine from booking to invoice approval and revenue reporting | [End-to-end review](LIMOUSINE_FEATURE_REVIEW.md) · [Current state](LIMOUSINE_CURRENT_STATE.md) |
+| Long-term lease from inquiry to settlement | [End-to-end review](Lease/LEASE_END_TO_END_FULL_STACK_REVIEW.md) · [Lease current state](LEASE_CURRENT_STATE.md) · [Quotation current state](LEASE_QUOTATION_CURRENT_STATE.md) |
+| Car rental from data entry to invoice | [End-to-end review](Rental/RENTAL_TO_INVOICE_FULL_STACK_REVIEW.md) · [Rental current state](RENTAL_CURRENT_STATE.md) · [Invoice current state](RENTAL_INVOICE_CURRENT_STATE.md) |
+| Standalone Miscellaneous invoice against Speed | [Review and matching plan](MISCELLANEOUS_INVOICE_MAINTENANCE_EVOLUTION_PLAN.md) |
+| Unified customer invoice approval | [Review](UNIFIED_INVOICE_APPROVAL_FEATURE_REVIEW.md) |
+| Suppliers corrections and experimental groups | [Current state](SUPPLIERS_CURRENT_STATE.md) · [Reconciliation](SUPPLIERS_CONFIRMED_FIXES_FINAL_RECONCILIATION.md) · [Review](SUPPLIERS_DOCUMENTATION_REVIEW_FULL_STACK_REVIEW.md) |
+| Staff module full-stack review | [Review](STAFF_MODULE_FULL_STACK_REVIEW.md) |
+| Rental sidebar, financial impact and settlement | [First delivery](Rental/RENTAL_SETTLEMENT_FIRST_DELIVERY_CONTRACT_FREEZE.md) · [Plan](Rental/RENTAL_SETTLEMENT_MAINTENANCE_EVOLUTION_PLAN.md) · [Review](Rental/RENTAL_SIDEBAR_FINANCIAL_IMPACT_ANALYSIS.md) |
 | Broker settings | [Contract and reconciliation](BROKER_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
 | National ID format settings | [Contract and reconciliation](NATIONAL_ID_FORMAT_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
 | Enterprise Dashboard settings | [Screen contract](ENTERPRISE_DASHBOARD_SETTINGS_SCREEN_CONTRACT_FREEZE.md) |
@@ -73,12 +83,6 @@ Newest first. Details and exact status live in the linked file.
 | Vehicle Expense Type Report | [Review](VEHICLE_EXPENSE_TYPE_REPORT_FEATURE_REVIEW.md) |
 | Vehicle Expense Report | [Review](VEHICLE_EXPENSE_REPORT_FEATURE_REVIEW.md) |
 | Tax Return view | [Review](TAX_RETURN_REPORT_FEATURE_REVIEW.md) |
-| Tax Return open points | [Deferred](Deferred/TAX_RETURN_CLASSIFICATION_AND_RECOVERY_REVIEW.md) |
-| Tax Collection Report | [Review](TAX_COLLECTION_REPORT_FEATURE_REVIEW.md) |
-| Salesperson Discount Report | [Review](SALESPERSON_DISCOUNT_REPORT_FEATURE_REVIEW.md) |
-| Vehicles Purchase Report | [Review](VEHICLES_PURCHASE_REPORT_FEATURE_REVIEW.md) |
-| Salesperson Invoices Report | [Review](SALESPERSON_INVOICES_FEATURE_REVIEW.md) |
-| Sale Report based on invoice | [Review](SALE_REPORT_BASE_ON_INVOICE_FEATURE_REVIEW.md) |
 
 ## Maintaining this index
 

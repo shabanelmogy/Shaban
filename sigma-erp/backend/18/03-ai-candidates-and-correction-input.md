@@ -2,7 +2,7 @@
 
 ### Correction-record input policy
 The two Data Entry Correction services reuse the internal static
-`Services/HelperServices/CorrectionInputPolicy` for their common write-VM
+`Services/DataEntryCorrections/Shared/CorrectionInputPolicy.cs` for their common write-VM
 DataAnnotations, distinct positive SLA IDs, complete current eligibility checks
 and tenant/folder/GUID/extension stored-path checks. Unchanged historical ID sets
 and saved paths remain compatible; changed selections must be wholly eligible.

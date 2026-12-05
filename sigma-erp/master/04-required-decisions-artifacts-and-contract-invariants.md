@@ -19,6 +19,7 @@ Create a manifest before detailed review with:
 - action inventory;
 - known permission mechanism;
 - the screen dependencies and workflow evidence required by D4-28;
+- the [screen data readiness plan and evidence](05-continuous-quality-gates.md#screen-data-readiness-and-cleanup) for each in-scope screen;
 - applicable phases and packets;
 - explicit exclusions;
 - unresolved requirements and required source of truth.
@@ -113,6 +114,9 @@ Trace both directions from the actual route and operation:
    operational or financial effects using the Action-state contract. Record the
    difference between configured policy, screens wired to it and confirmed adoption
    gaps. Use existing model behavior and accepted contracts for each path.
+   Apply the three-layer workflow and state-machine classification in the
+   Action-state contract below when the feature participates in a document
+   chain, operational lifecycle, or approval policy.
 4. **Access.** Use the Authorization contract for actual route, action and
    endpoint access, including settings reads/writes, dependent lookups, policy
    management, approval decisions and consuming operations where applicable.
@@ -260,6 +264,52 @@ Status modal and tab share the server state and actions; the separate read-only
 Log displays recorded writes. Settings policy ownership remains per model.
 The shared labels do not silently rename legacy persisted enum values;
 each model documents its mapping and historical-row behavior.
+
+#### Three-layer workflow and state-machine model
+
+Owner architectural standard (2026-12-02, verified on Lease): when creating a new
+screen or reviewing an existing one, evaluate three distinct layers and apply only
+the layers the feature genuinely needs (record `Not applicable` with reason for
+simple reference masters or lookups rather than inventing states or approvals):
+
+1. **Business process flow (code-driven document chain).** Document-to-document
+   handoffs (for example `LeaseInquiry` -> `LeaseQuotation` ->
+   `LeaseMasterAgreement` -> `LeaseAgreement` -> `LeaseInvoice`, plus optional
+   `LeaseQuotation` -> `PurchaseOrder`) belong in code (domain guards, source-use
+   contracts and direct UI creation actions), never in a user-editable generic
+   process builder. Classify every upstream/downstream link explicitly as
+   *Mandatory*, *Optional-but-guarded when linked*, or *Not applicable*.
+2. **Domain state machine (in-code lifecycle guard, no dedicated state table).**
+   Entities with multi-action operational lifecycles centralize legal transitions
+   and action guards in a dedicated domain lifecycle helper (reference:
+   `LeaseAgreementLifecycle`) or explicit full-tuple predicates on the service
+   (`LeaseQuotationService`, `LeaseMasterAgreementService`) backed by persisted
+   entity columns/enums and existing stage/action logs. Do not add a separate
+   generic state-machine database table.
+3. **Dynamic approval workflow (`DocumentApproval`).** Tenant-configurable
+   multi-level human approvals always use Sigma's existing `DocumentApproval`
+   engine, never a parallel approval table. Classify each registered document
+   explicitly:
+   - **Blocking approval gate** (`DocumentApprovalCatalog` +
+     `DocumentApprovalEndpointRules` `NativeSources` +
+     `DocumentApprovalActionFilter` / `SiGmaDbContext` write boundary): place on
+     pre-execution commercial, contractual or financial commitment boundaries
+     (for example `LeaseQuotation` internal approval and `LeaseMasterAgreement`
+     approval). Avoid duplicating blocking gates on high-volume child execution
+     records already governed by an approved master agreement unless a real domain
+     boundary requires it.
+   - **Independent / sidecar review tracking** (`DocumentApprovalCatalog` +
+     `injectApprovalStatusAction`, outside `NativeSources`): appropriate for
+     pre-sales leads (`LeaseInquiry`) or daily operational execution records
+     (`LeaseAgreement`, `RentalAgreement`, `Booking`) where blocking every record
+     would stall operations while optional approval visibility remains useful.
+   - **`DocumentApprovalSourceReader` alignment check:** for every document
+     registered in `DocumentApprovalCatalog`, verify both
+     `AllowsWorkflowReversal` (allowing valid post-revision editable states such
+     as `LeaseQuotation` `InternalApproval=Pending, CustomerApproval=Revised`,
+     and blocking terminal operational states such as `IsClosed` or `IsVoided`)
+     and `Status`, so `sourceStatus` resolves cleanly instead of displaying a
+     blank placeholder in the approval workspace.
 
 ### Override-justification contract
 
