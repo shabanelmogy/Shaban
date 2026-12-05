@@ -22,7 +22,7 @@ itself; this packet restates no values.
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
 - ui.1: ## 1. Feature folders and wiring | sha256:5cc01bb0046ac37ffc0d8d7121fd7c4e873217f023a40e1307deadc47aefe44b
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
-- ui.13: ## 13. Modal with tabs | sha256:b4268bab6e2bfbe795005a57981688c41549ebd3ad6312ddc03f120516250817
+- ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
 - ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
 - ui.21: ## 21. Report print | sha256:f9013f0d3c2398bcc4233daf759fafbeeb38c293335be13444ffeaf988698053
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974

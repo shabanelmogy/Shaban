@@ -1,5 +1,12 @@
 # Sigma documentation changes
 
+## 2026-11-30 — Accounting party and contact person
+
+Owner decision: financial entries and allocations use the accounting party.
+Record the customer or supplier directly in the editor and import contract.
+Company contact persons are optional descriptive references. BE15 owns the distinction,
+the validation of company ownership and the treatment of historical reversals.
+
 ## 2026-11-29 — Rental accounting, branch invariants, and Invoice list/detail updates
 
 Owner follow-up across rental accounting, accrual closing guards, customer

@@ -29,7 +29,7 @@ itself; this packet restates no values.
 - ui.8: ## 8. Export to Excel | sha256:401fd301b29ea30aaf7b4601df409e3c62a171632ec02d5dd719215a01f9cd1d
 - ui.9: ## 9. Confirm: delete | sha256:5a86d1c89cac29713709575f30a616cf4d5cab08916d1dbc76c8808ec20dfd87
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
-- ui.16: ## 16. Dropdowns, lookups, enums | sha256:467408e883c55ec485dd0e6998cf8481cf5c9e660b067ff6eb24acc057a7a102
+- ui.16: ## 16. Dropdowns, lookups, enums | sha256:715c711fc95e61abc6cac139cd8c2ee1b2d4b6dbdf12a89b9f2cf6b68de8ce96
 - ui.17: ## 17. Dates | sha256:091b41901b811471ba30e616f1bde917b92b48ea65bd4c74de67e351f40a0401
 - ui.19: ## 19. Validation messages | sha256:1117bde4c8efb76e307fbf7ec9cf9fda82ab8787a32bd2594a0c09742a10564f
 - ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73

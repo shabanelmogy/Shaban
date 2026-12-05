@@ -72,6 +72,25 @@ Use it when a receivable/payable account that groups posted to must become their
 
 ### Journal posting policy
 
+**Accounting party and contact person.** Use `PartnerId` for the named
+party on a journal line and for settlement or allocation. At the document
+boundary use `CustomerId` or `SupplierId` when the workflow requires that
+role. A company contact person is a descriptive reference owned by its
+company. Require a direct customer or supplier selection when the workflow
+specifies an accounting party. Apply the same rule to imports. A contact
+person is optional descriptive data and supplies no accounting party or
+currency. When selected, validate that the person belongs to the specified
+customer. A payable-only document that requires a supplier uses the supplier
+selector. A document that permits either role accepts exactly one of them.
+
+The shared journal and partner-account owners exclude contact persons from
+new ledger entries. Read legacy party fields by their declared meaning.
+A historical reversal uses the original posted partner and account, with
+the debit and credit exchanged for the corresponding line. It cannot move
+the original balance to a different party. The financial document screen
+uses the labels **Customer**, **Supplier**, **Accounting party**, and
+**Contact person** according to these roles.
+
 The source document owns its journal; the journal never lives apart from it (owner
 approval 2026-09-29). Every write goes through `JournalVoucherResolver`:
 
