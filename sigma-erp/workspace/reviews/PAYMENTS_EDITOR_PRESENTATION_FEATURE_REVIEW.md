@@ -80,3 +80,14 @@ Verified the existing dated lookup in CurrencyService and the Payment binding to
 Owner layout refinement from screenshot 12345. Keep the UI1 and UI13 two-row editor. Within the second section, align party, currency and amount on wide screens, place the dated split action beside the amount, and show derived money only when available. Use the UI19 shared rate badge for actual currency conversion. Keep its inline request progress and use the existing accepted quote. The user requested presentation cleanup, so the base-rate suppression is enabled only for Payment.
 The layout uses the existing form sections and shared currency component. Focused Angular template compilation, ESLint on six changed TypeScript and HTML files, scoped whitespace review, and all 38 Payment and shared currency specifications passed. The layout test covers 1080px and 440px editor widths, identity-rate suppression and conditional amount wording. Live visual acceptance is pending. Suggested frontend commit — Compact the Payment details fields and foreign-rate badge. Suggested documentation commit — Record the Payment details layout refinement.
 The final 38-test rerun also measures the foreign-currency amount input and confirms it retains room beside the split action when the badge is visible.
+
+## Follow-up — Back action in payment view
+
+The UI3 title shares the same leading Back button across payment modes,
+following the Credit Note editor reference. It reuses the payment exit guard
+and returns to the Payments list. The bilingual guide records the action.
+Verification is source-only at the owner's request. Build, test execution
+and application acceptance are pending.
+
+Suggested commits are `fix(payments): show Back on the payment view` and
+`docs(payments): record the view Back action`.

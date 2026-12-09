@@ -23,6 +23,14 @@ SourceSnapshot adds final rounded AccountingComponents and AccountingUnsupported
 
 PayrollRunService is owned by calculation worker while editing; finance worker owns new service/entities. Save/Approve cannot replace any revision with AccountingJournalVoucherId even if payments were fully reversed. Read saved HasAccounting into PayrollRunVm; changed paid/accounted preview remains comparison-only. Source-only verification, exact API/guide updates and whole scoped diffs; no builds/tests/database/browser or migrations/snapshots.
 
+### Save read reuse
+
+The owner's payroll-save performance investigation found that saving an existing run loaded the same current revision and employee snapshots before the guards and again in calculation. Save passes the transaction's already-loaded revision to calculation. Process still loads the saved revision for comparisons. Save retains write-time source calculation, expected-version checks, revision history, and the serializable transaction and write lock.
+
+A disposable read-only benchmark used the verified experimental tenant's November run (4, 12 employee rows, 33,715 snapshot characters per query) and an open connection. Across nine alternating samples per case, one equivalent revision read had a median of 225.6 ms versus 459.6 ms for two. This is client-side database-read timing. Full Save latency and concurrent request timing are pending. The existing unique revision and line indexes support the query; this patch removes a repeated read and requires no index or migration. Initial list, editor read and delete are outside this change. Suggested source commit: `perf(payroll): reuse calculation and payout reads`.
+
+The isolated BranchAccess `dotnet test --filter` run built the Business and ServerAPI targets and passed 65 payroll operation, authorization and payout tests. The saved-run replay retained the original revision, and a payout followed by void returned the same version and settlement state as a fresh read. Scoped whitespace checks passed. Suggested documentation commit: `docs(payroll): record save read timing and verification`.
+
 ## Historical change record — exit cutoff clarification (2026-10-12)
 
 The owner asked whether events after the exit date are recorded. The existing

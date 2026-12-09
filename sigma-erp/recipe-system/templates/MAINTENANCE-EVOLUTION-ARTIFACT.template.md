@@ -5,9 +5,10 @@
 | Status | Draft |
 | Owner verification pending | yes |
 
-This document is the reviewable pre-implementation plan for changing or extending
-an existing Sigma capability. It records decisions; it does not create platform
-authority and it does not authorize uncertain business logic.
+Use this artifact for an explicit review plan or for planning a change to an
+existing Sigma capability. In Plan mode record the proposed checks, decision
+boundaries and pending owner review. Implementation freeze and rollout fields
+apply when the requested work includes planning a change.
 
 ## Plan metadata
 
@@ -34,6 +35,22 @@ authority and it does not authorize uncertain business logic.
 | Explicit non-goals | |
 | Affected workflows/roles | |
 | Known operational/data constraints | |
+
+## Review coverage (for review plans, Master1 “Planning a review”)
+
+Use the two inventories and completeness check in Master1 “Planning a review”.
+List the screens, modes and handoffs in order. Carry the rows below into the
+owner-facing plan and, when the review runs, into final reconciliation.
+
+| Screen, operation or handoff | General check and owning section | Planned source and acceptance evidence | Applicability or open decision |
+|---|---|---|---|
+| | | | |
+
+## Screen data readiness and correction (Master5)
+
+| Screen and operator scenario | Required data and links | Classification and evidence | Correction or retention | Authorized verification and recovery |
+|---|---|---|---|---|
+| | | | | |
 
 ## Existing-State Inventory
 

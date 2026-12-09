@@ -1,25 +1,21 @@
 <!-- Part of UI block 4: see ../04-filters.md. Same status and authority as the block. -->
 
-**General narrow-screen collapse.** Every
-`form[appFilterPanel]` has a shared Filters disclosure below1200px (screen media
-max-width1199.98px), with no per-screen opt-in. It starts expanded and toggles
-the main fields, any already-open advanced fields, Reset and projected actions
-together. It is a native type=button with translated EN/AR label, contextual
-Expand/Collapse accessible name, unique aria-controls and aria-expanded. It
-uses the existing themed toggle/focus/chevron owner and busy gate.
+**Shared mobile filter disclosure.** List pages and reports use the same
+translated Filters button (native type=button, accessible name, aria-expanded
+and aria-controls). At widths up to 640px the fields start collapsed and
+actions such as Search, Reset, Print and Export remain available. Toggle
+only presentation: retain mounted controls, values, dirty state and any open
+advanced section. Toggling never submits or resets the form. Use the shared
+focus path to reveal a collapsed field before focusing it. Print is
+independent of the collapsed state.
 
-Collapse only changes screen presentation: all currently mounted controls and
-actions remain mounted, values/dirty state and advancedOpen are retained, and
-no Search, Reset, form-disable or submit event is triggered. At1200px and above
-the disclosure is hidden and normal filter content is visible irrespective of
-the narrow-screen collapsed state; narrowing again restores that local state.
-The separate More filters action retains its own semantics. Screen-only hiding
-also leaves print independent of collapsed state. Keep direct main/advanced
-grids and toolbar children so inline/stable/responsive layouts retain their
-existing contracts; features add no collapse handlers or CSS. Shared guidance
-is authored once in UserGuide/content/shared-screen-guidance.ts and shown in
-each module guide's existing overview. Source-only, owner responsive, keyboard,
-form-state, RTL/theme and print acceptance pending.
+Every `form[appFilterPanel]` provides this behaviour automatically. From 641px
+through 1199.98px the button remains available and the default is expanded.
+At 1200px and above the list disclosure is hidden and all fields are visible.
+A manual choice persists while that panel remains mounted. More filters
+retains its existing interaction and the disclosure preserves toolbar actions
+and their busy states. Shared user guidance lives in the bilingual module
+guide overview. [Report-specific size rules](../20/02-shell-and-visual-invariants.md#mobile-filter-disclosure).
 
 **Action spacing.** FilterPanelComponent owns the action flex-row gap through
 its numeric `actionGap` input (pixels, default8), exposed internally as
@@ -84,3 +80,10 @@ Item Issue adopts the same shared reference as Workshop Job list: three main
 fields, stableLayout=true and date feedback reserved with
 `reserveMessage="validationMessages.date"`. Existing earlier screens, widths,
 queries, toolbar placement and responsive breakpoints remain unchanged.
+
+**Custom main filter tracks.** A standard stacked filter panel may set
+`--sigma-filter-main-tracks` on the form when its primary fields need different
+widths. Keep a date range wide enough for both dates and its clear control,
+and let lookup fields grow within the remaining space. Use the available panel
+width to wrap fields. The shared single-column layout still applies at 720px
+and below. The variable applies only to the main grid of the stacked layout.

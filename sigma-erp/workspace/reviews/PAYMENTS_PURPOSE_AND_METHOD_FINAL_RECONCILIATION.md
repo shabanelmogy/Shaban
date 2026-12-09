@@ -30,3 +30,47 @@
 - Root owns Angular, the contracts, EF migration and integration. One inherited-model worker owned the bounded API/service work that could proceed against the frozen contract in parallel. No full test suite, live browser workflow, commit, push or deployment was run.
 
 Suggested commits are `feat(payments): capture voucher purpose and method details` for both application repositories and `docs(payments): reconcile purpose and method details` for documentation.
+
+## Follow-up — separate primary and additional filters
+
+The owner requested that overflow fields move to the second filter card. The
+main grid keeps Payment No, Payment Type, Branch and the wide Date Range.
+Customer / Supplier and Payment Method move to the shared UI4 More Filters
+panel with Method Type, Approval Status, Keyboard Search, Status and Voided Only.
+The new additional filters participate in the shared active-filter count and the
+same Payment query when the panel closes. Removing the local date/party wrapper
+restores the shared responsive grid. The in-app guide lists the new locations.
+
+Scoped Angular compilation and all 15 Payment list tests passed. The filter
+test covers date readability in both directions and an applied search with the
+additional panel closed. Live visual acceptance is pending.
+
+Suggested commits are `fix(payments): group additional list filters` and
+`docs(payments): record the list filter groups`.
+
+## Follow-up — compact date range and primary Customer / Supplier
+
+Customer / Supplier is back in the primary grid next to Date Range. The date
+track is capped at 196px to fit both dates and the clear control. A wider
+container gives the party field more room. The grid wraps when the list panel
+is narrower or the shared single-column breakpoint applies. Payment Method stays
+in More Filters. The guide and advanced-filter count reflect these locations.
+
+The list regression covers 700px, 1080px and 1600px panel widths, date
+readability in both directions, and an applied search that combines the
+primary party and additional payment method. Live visual acceptance is pending.
+
+Suggested commits are `fix(payments): compact the primary list filters` and
+`docs(payments): record responsive list filter widths`.
+
+## Follow-up — align the Status filter with the other dropdowns
+
+The Status field in More Filters uses the same UI4 PrimeNG Select presentation
+as the adjacent Approval Status field. It now binds to the Payments filter form,
+retains the default All choice and maps Active and Inactive to the existing
+query. The Payments guide already identifies the filter location. PrimeNG
+metadata validation and the scoped source review passed. Build and application
+verification were left pending at the owner's request.
+
+Suggested commits are `fix(payments): align the status filter dropdown`
+and `docs(payments): record the status filter presentation`.

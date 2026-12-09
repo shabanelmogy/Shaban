@@ -51,3 +51,35 @@
 ## ملحق تكامل المصدر — 2026-11-04
 
 أثبت فحص النماذج أن القيود الأجنبية التاريخية/المولدة يمكن أن تحمل سعر استخدام دون أصل مالي محفوظ؛ حقلا Debit/Credit فيها أساسيان. يضيف DetailVM العلم AmountsAreBaseCurrency، وتفحص الخدمة HasOriginalAmounts الداخلي المشتق من وجود الأصلين بكل سطر. عند غياب الأصل لأجنبية يعرض الموروث بالكسور الأساسية وتحذير صريح، ويختار مجموع/طباعة العملة الأساسية أو تسميتها العامة عند غياب دليل الرمز. لا يحول أو يعيد تسعير قيد يدوي أجنبي بلا الأصل الموثق، ولا يستنتج مبلغًا تاريخيًا بقسمة الأساسي على سعر مفترض. القديمة الأساسية ذات CurrencyId=null تحتفظ به وباللقطة الفارغة في ordinary save؛ أخذ أول لقطة يتطلب معاينة صريحة. هذا سد لتعارض تمثيل قديم مع قرار منع إعادة تسعير التاريخ، وليس backfill أو تغيير سياسة مالية.
+
+## Owner clarification — automatic currency preview, 2026-12-08
+
+The owner requires JV to follow the selection interaction in Payment and UI19. This decision supersedes the manual Preview button and the preview page loader described above. The target currency and date remain separate from the applied voucher values until confirmation.
+
+| State | Editor behavior |
+|---|---|
+| Open a new or saved voucher | Initialize the controls from the company base currency or saved voucher. The first preview begins with a user edit. |
+| Change currency or enter a valid date | Automatically request the existing JournalVoucher.PreviewCurrency action using the target, the current journal lines and the accepted or saved snapshot. Typed dates trigger the request once the full day, month and four-digit year are valid. Choosing the current date again refreshes a foreign quote. |
+| Fetching the quote or awaiting confirmation | Show the inline loading badge beside Currency. Keep the amount fields stable and prevent Save. The shared confirmation displays the proposed rate, original and base totals, and rounding differences. |
+| Apply | Update the draft currency, date, line amounts and precision together. A foreign currency shows its accepted rate and effective date beside Currency. Company base currency shows its code and a single set of amounts. |
+| Cancel the confirmation | Restore the applied currency and date in the controls and retain the draft amounts and previous quote. |
+| Preview fails | Show the error with Retry. Keep the target available for correction and prevent Save while it differs from the applied currency or date. |
+| Access is revoked or the context changes | Cancel a protected preview and ignore its late response. |
+| View and print | Present the saved data and saved rate evidence. |
+
+For example, start with a balanced draft containing a debit and a credit of 100 USD each. Select EUR and accept a quote of 1 EUR = 2 USD. The editor shows 50 EUR on each side and 100 USD as the base equivalent of each total. Canceling the confirmation restores USD and keeps both 100 USD inputs.
+
+The journal preview action requires its independent permission and returns the proposed debit and credit for each line, including base amounts and rounding differences. The backend request, monetary calculations, saved amount validation, optimistic concurrency, posting and allocation contracts remain in force.
+
+## Owner correction — one voucher date, 2026-12-08
+
+The Payment editor has one Date field. Apply that presentation to JV. This corrects the previous JV editor layout that exposed a separate target date. The earlier preview lifecycle still governs the pending draft values internally.
+
+| Concern | Owner and reference | Required behavior in JV |
+|---|---|---|
+| Date input | Payment details Date field, UI17 and UI19 | The voucher has one visible Date field. The editor uses it for both the voucher date and the automatic currency lookup. The read view shows the applied voucher date. |
+| Effective rate | JournalVoucher.PreviewCurrency and CurrencyService.GetRateAsync | Selecting a currency uses the voucher date already in the editor. The service reads the latest applicable rate on or before that date. Changing Date requests a quote for the new date. |
+| Rate details | Shared DocumentCurrencyRateComponent, UI19 | The Currency badge shows the rate, both currency codes and the rate effective date. The rate effective date can precede the voucher date. The base currency shows its code. |
+| Apply and cancel | JV preview and shared confirmation | Confirming applies the affected draft values together. Canceling restores the previous date and currency in the same fields and retains the earlier amounts. |
+
+For a voucher dated 8 December, selecting EUR can show a rate dated 6 December when that is the latest applicable entry in the rate table. The voucher date stays 8 December. The user edits Date only when the voucher itself needs a different date.

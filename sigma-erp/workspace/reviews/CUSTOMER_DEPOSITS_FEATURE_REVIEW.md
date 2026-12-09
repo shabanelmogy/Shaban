@@ -128,3 +128,52 @@ Suggested frontend commit: `feat(vouchers): add customer deposits register and h
 Suggested backend commit: `feat(deposits): complete register queries and validate whole-source transfers`.
 
 No builds, tests, lint, browser automation, database commands, migrations, snapshots, commits, pushes or deployment commands were run. Only source/documentation/static-parser/XML/Git/recipe-drift inspection was performed.
+
+## 2026-12-08 — Collection through settlement and refund
+
+The owner authorized implementation after review. The [cycle contract](CUSTOMER_DEPOSITS_CYCLE_CONTRACT_FREEZE.md) records the supported collection, allocation, refund and journal workflow, action permissions, and acceptance figures. It supersedes this review's earlier boundary for use and journal actions. The later Payment source freeze already governs the Refund entry.
+
+| Area | Source finding and reconciliation |
+| --- | --- |
+| Collection | Booking, Rental Agreement and Lease Agreement own linked collection. Their Add Deposit creates a draft receipt/journal. Receipt Approval Status owns approval and posting. The register now links to standalone Receipt Create with the Deposit Receipt type selected. Its return uses the existing route access guard. The generic register CRUD is inappropriate for registering new cash. |
+| Register and reports | Scope remained the existing grid and applied-search contract. A posted-source flag allows balance actions for a held or expired positive balance. Gross deposit, use, refund and balance remain separately presented. Transfer remains gated by absence of prior use/refund. Receipt source dates still govern filtering, so older deposits can appear after clearing the current-month range. |
+| Use | Previously the write existed without an Angular entry, and the available-invoice read listed the customer's journals by document total across viewable branches. The row action now queries one deposit's scoped eligibility. Invoice amounts come from the actual receivable debit and effective allocation rows, and the same rules run again at save. The UI records one invoice per action. The existing atomic writer and allocator own the journal, internal receipt and allocation. |
+| Refund and journal | The retained Refund workflow writes one refund event per posted voucher. The shared journal dialog reads the posted collection, use and all matching refund-event journals. It distinguishes movement types, including each partial refund, rather than depending on the last refund link. |
+| Institutional evidence | Speed guide and extracted list code confirm the Use and Refund action pattern. The pinned Odoo rental guide corroborates collection and refund as separate steps. Sigma's frozen accounting and access contracts supply the amounts, posting and branch rules. The existing screenshot evidence remains limited to the register and hold or transfer dialogs. |
+
+The six base overrides remain scoped. Add, Update and Remove validate the owned document and saved financial evidence. AddList and UpdateList perform those checks in a single transaction and reject invalid or repeated rows. GetMany continues to forward the generic list contract into the register projection. The receipt, deposit, journal and shared allocator remain the mutation owners. No new tables, index, mapper profile or data migration is required. The list and reports retain their existing bounded paging. The Use quote removes the allocation write lock from the read path and batches ledger line and allocation reads; the writer limits its candidates to the submitted invoice IDs. Real-data latency and query plans remain unmeasured.
+
+Manual acceptance covers the exact figures in the cycle contract, both an active and a read-only branch, hidden actions before source posting, unchanged report filters, keyboard and RTL behavior, and the desktop and narrow layouts. Validation requires the base currency, open posting period, active branch, linked receivable and deposit liability, an approved posted invoice, and a configured refund payment method. Use test data and verify the actual ledger after each movement.
+
+### Verification and handoff
+
+| Layer | Executed check |
+| --- | --- |
+| Frontend build | `ngc -p tsconfig.app.json --noEmit` succeeded. The scoped Karma test bundle also built successfully. |
+| Frontend tests and lint | Headless Karma ran the two Customer Deposit specs and the Receipt details spec using a temporary scoped spec configuration. All 32 passed. ESLint passed the changed frontend files. |
+| Backend build and tests | `dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj --no-restore --output <isolated-directory>` built ServerAPI and the test assembly. The focused rerun passed all 12 deposit tests for read/write branch rules, exact invoice balances, prior partial refunds and PDC transfer. The initial wider run passed 50 of 52. One synthetic account seed was corrected and its test passed in the focused run. The separate receipt/payment report test `Companywide_structural_probes_do_not_remove_the_published_receipt_or_payment_branch_scope` still returned an empty collection at line 120 on isolated rerun. Its report implementation and fixtures were outside the changed source scope. |
+| Source | Scoped Git diff and whitespace checks passed with the repository's Windows line-ending convention. The Deposit controller documentation XML parsed and its Use Context route matched the implementation. |
+| Operational acceptance | No application UI acceptance, live transaction, deployment, database migration or SQL timing run was performed. The running ServerAPI process held its output files, so verification uses a separate local output directory. |
+
+Suggested commits:
+
+- Frontend: `feat(deposits): add receipt entry, invoice use and journal actions`
+- Backend: `feat(deposits): scope invoice allocations and reconcile refund journals`
+- Documentation: `docs(deposits): record the collection-to-refund workflow`
+
+## 2026-12-08 — Row actions from the two Speed screenshots
+
+The screenshots confirm a row menu with View, Use Deposit, Refund, Extend, Transfer, Edit, Delete, Print and Journal, with fewer financial actions on some rows. The Speed screen guide and extracted list code confirm the separate View and Print operations. The frozen [row-actions contract](CUSTOMER_DEPOSITS_ROW_ACTIONS_CONTRACT_FREEZE.md) records the owner decision to delete an eligible unapproved receipt and deposit together.
+
+| Action | Reconciliation |
+| --- | --- |
+| View and Print | Shared EditorDialog. The dialog reads one saved row through the existing Search endpoint using the deposit ID independently of screen filters, then presents its balances and status. The Print action previews an individual statement through the shared print session. |
+| Edit | Shared action form with persisted hold duration and notes. The action context requires the update grant when it returns notes. Existing Update owns the two metadata fields and still checks the saved deposit state and transaction scope. |
+| Delete | Shared confirmation names the deposit and explains that both records will be deleted. The existing Delete endpoint now delegates to Receipt Service, which resolves the deposit inside its existing financial write lock. It cleans the receipt, matching wrapper and draft journal in the same transaction. Posted and used records are rejected. |
+| Workflow and layout | Existing Use, Refund, Extend, Transfer, Journal and Approval Status contracts remain the authority. The menu uses shared ActionButton ordering and the prior filter layout. Speed's visible controls and current Sigma rules supply the scope. No indexes, schema, or real data were changed. |
+
+Verification: the Headless Karma bundle built and all 22 Customer Deposit component tests passed. ESLint passed the Customer Deposit source/templates, guide and vocabulary. The isolated ServerAPI and BranchAccess build completed through `dotnet test` with all 13 focused tests passing, including removal of the unapproved receipt/register/draft journal and preservation of the posted receipt/register/journal. Scoped diff and whitespace checks passed with the repository's line ending convention. Application acceptance and native printer output remain pending.
+
+Suggested frontend commit: `feat(deposits): add view, edit, print and confirmed draft deletion actions`.
+Suggested backend commit: `fix(deposits): delete draft deposits through the receipt owner`.
+Suggested documentation commit: `docs(deposits): record screenshot-backed row actions`.

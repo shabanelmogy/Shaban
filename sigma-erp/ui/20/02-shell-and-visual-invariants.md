@@ -76,6 +76,22 @@ or PrimeNG wrapper scroll rules. Statement of Account now adopts this shared
 variant; its earlier `statement-*` filter/palette/height styles remain legacy
 examples only.
 
+#### Mobile filter disclosure
+
+Use `REPORT_PAGE_COMPONENTS` for templates with the shared
+`sigma-report-filter-panel` strip. The shared report filter component attaches
+to those strips automatically. Give an older shared report form the
+`appReportFilterPanel` marker and mark custom field-only groups with
+`data-report-filter-fields`. Keep the existing actions, status feedback and
+report context visible when the fields are collapsed.
+
+The disclosure starts collapsed when the report has at most 640px of
+available width or 480px of available height. A narrow or short viewport
+also triggers it for forms outside a bounded report route. At wider and
+taller sizes the fields are visible. The [shared filter disclosure contract](../04/01-layout-and-spacing.md)
+owns focus, form state, accessible button semantics and print. Check the
+boundaries using the [responsive consistency matrix](../29-verification-expectations.md#responsive-consistency-gate).
+
 #### Title, filter, summary and table width
 
 **General owner choice, 2026-10-03:** canonical `.sigma-report-panel` title cards

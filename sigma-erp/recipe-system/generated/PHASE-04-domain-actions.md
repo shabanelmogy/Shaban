@@ -9,10 +9,10 @@ domain transitions. It is not a container for every button click.
 ## Canonical provenance
 
 - master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
+- master.1: ## 1. Governance and review principles | sha256:8d6c548e0087fefb50b1d0d1f2ce0a0b65dd9c9a91f764743d0c105dcf96d0a5
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:1207051ac2a054082ed15757fa0f517541d9ff199351752370645ee7ba00e461
 - master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04

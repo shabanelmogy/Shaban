@@ -20,3 +20,19 @@ The UI09 source action reference is Workshop Job close-job. Use the existing Cus
 ## Pending accounting choices
 
 The remaining create variants require the posting contract for petty cash and general/staff, the supplier advance account and its settlement owner, the stock movement owner, or the staff advance/loan receivable owner. A separate customer and supplier choice is confirmed whenever both roles are eligible. The final report must track these independently from the verified source workflow links.
+
+## 2026-12-08 Supplier Payment row allocation
+
+The owner requested Allocation from the Supplier Payment row menu and confirmed both eligible Bills and JVs as targets. Speed list controller C1379 and allocation controller C1220 confirm the separate action on a saved voucher, editable allocation amounts, export, and remaining amount. Sigma uses UI09 and the shared editor dialog. `Payment.View` and transaction access to the payment branch govern both `GET` and `POST Payment/{id}/supplier-allocation`. Each option also requires View and Allocate on its own resource (`Bill` or `JournalVoucher`).
+
+The source is an approved, non-voided, independently posted Supplier Payment in the base currency. Targets are approved bills or approved, posted, non-voided manual JV credit lines with positive available capacity under the same supplier, branch, currency and payable account. Exclude opening, revaluation and generated journals. The chooser distinguishes posted allocations from capacity after pending debit-note holds against bills. Booking ID uses the stored JV line JobId when present, as in the existing Journal allocation read. Save accepts one Bill ID or Journal Detail ID per row, exact amounts and the observed remaining payment balance. The Bill allocator keeps its existing write path. The shared allocation lock also governs exact paired JV line writes from this action. A failure rolls back the entire batch. Allocation adds settlement links without creating or changing posted journals.
+
+### Supplier Payment allocation presentation
+
+| Concern | Canonical reference | Source conformance |
+|---|---|---|
+| Modal and balances | UI13 Document Allocation, Credit Note and Debit Note Allocation | The shared editor dialog shows the payment number in its subtitle and keeps the footer fixed. A payment, allocated and remaining balance summary appears above Open documents. The empty result uses the compact Close dialog. |
+| Document toolbar | UI13 Document Allocation, Debit Note Allocation | All eligible documents appear initially. The local All, Bills and Journal vouchers filter narrows the table and Excel export. Totals and Save still cover all entered amounts. |
+| Table and amount entry | UI14 Document allocation in Lines, Credit Note and Debit Note Allocation | Shared sticky-header editable collection table and `appNumericFocus`. Each row reserves and associates its own amount error, and the dialog shows the payment total limit above the documents. The Already Allocated cell and export use exact money. If its display value is missing, derive it from the server's original amount and due balance, independently of pending holds and edits. |
+
+Visual acceptance remains pending in the running application.

@@ -1,5 +1,95 @@
 # Sigma documentation changes
 
+## 2026-12-08 — Column-aligned charge distribution totals
+
+UI14 documents the shared editable collection footer slot. Receipt Charges
+Allocation places its total under the amount column using that slot.
+
+## 2026-12-08 — Branch-dependent lookups
+
+UI16 specifies how the selected branch controls eligible options, invalidates
+dependent values and cancels stale requests. Receipt customer selection is the
+first adoption of this clarification.
+
+## 2026-12-08 — Sidebar professional experience, mini icon rail, and keyboard/scroll polish
+
+UI1 `01-authenticated-shell.md` records the owner's 2026-12-08 decisions:
+single open root group, per-user persisted desktop mini icon rail (68px) with
+side flyout popover and aligned header mark, automatic ancestor expansion on
+external navigation while preserving scroll on internal sidebar clicks,
+multi-token bilingual search with safe `<mark>` highlighting and non-closing
+Escape in mobile Drawer, direction-aware RTL/Level-1/Level-3 keyboard
+navigation with roving Pin focus, self-terminating reveal observer, and snappier
+hover/open motion timings.
+
+## 2026-12-08 — Common currency presentation across financial screens
+
+UI19 adopts Payment as the presentation reference for the shared currency
+field, automatic previews and dated foreign-rate display. It records
+base-only and saved documents and the currency display rules for outputs.
+
+## 2026-12-07 — State machine and workflow evidence across screens
+
+Master4 owns the review procedure and worked purchasing example. Master1
+places it in the opening plan, the feature review template records the
+evidence, and Master7 carries transition and reader findings into the handoff.
+
+## 2026-12-07 — Shared mobile filter disclosure in lists and reports
+
+UI4 owns the common default, retained form state and visible actions. UI20
+routes all shared report strips through the disclosure and owns the
+report-specific available-size thresholds. The bilingual guide overview
+explains the behaviour across modules.
+
+## 2026-12-07 — Collapse Trial Balance filters on mobile
+
+UI20/01 records the Accounts report disclosure, its available-size thresholds
+and the actions that remain visible. The bilingual guide explains the toggle.
+
+## 2026-12-07 — Responsive coverage in every screen review
+
+Master1 names responsive behavior for every in-scope screen in the review plan.
+Master7 links its UI29 responsive matrix at handoff, with source findings and
+visual acceptance status.
+
+## 2026-12-06 — Build review plans from scope and applicable requirements
+
+Master1 now checks the plan in both directions before presentation. Each screen
+or operation has checks, and each requirement from its routed documents has a
+check, a justified exclusion or a discovery question. Review and plan templates
+carry this inventory into Master7 reconciliation. The handoff exposes reviewed
+versus identified overrides and distinguishes stored-row evidence from source
+validation. The existing tier, plan-first and execution boundaries still apply.
+
+## 2026-12-06 — Complete coverage at screen-review handoff
+
+Master7 now checks the final report against the applicable owning documents
+as well as the opening plan. The normal review command and report templates
+route to this check. Decisions on overrides and actual data readiness remain
+visible to the owner, including pending evidence.
+
+## 2026-12-06 — Explicit filter and override checks in review plans
+
+The owner confirmed that review plans must show the full applicable coverage.
+Master1 now names responsive filter order, both displayed range endpoints,
+and override/forwarder disposition as individual checks. The plan and review
+templates carry the checks into reconciliation with separate evidence for
+source, visual and runtime verification.
+
+## 2026-12-06 — General review steps in owner-facing plans
+
+The owner requested complete review plans for any Sigma feature. Master1 now
+routes each review plan through the applicable general evidence gates alongside
+the feature journey. The workspace command table, Arabic command reference,
+discovery and planning packets and artifact templates distinguish a normal
+source review from a request to present the plan first.
+
+## 2026-12-05 — Size primary payment list filters by available space
+
+UI4 records the optional main-grid tracks for stacked filter panels. Payments
+uses a compact date range and lets its primary customer/supplier field grow
+with the available width.
+
 ## 2026-12-04 — Let wide expense columns scroll horizontally
 
 UI14 documents the opt-out from first-column pinning for editors whose wide

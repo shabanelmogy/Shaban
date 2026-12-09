@@ -41,6 +41,11 @@ records are not rule sources. Record any conflict you resolve.
   end-to-end` request edits no application source, configuration or instruction
   file. It may create/update the prescribed review artifacts. "Report only,
   write no files" is a separate explicit instruction.
+- **Review planning.** For a review or audit, present the tier-scaled plan from
+  [Master1, Planning a review](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/01-governance-and-review-principles.md#planning-a-review>)
+  and continue the requested source review. A request to see, discuss or approve
+  the plan first (including “اعرض الخطة الأول”) selects Plan mode and stops
+  before the audit. Keep named phases within their requested boundary.
 - **Plan** produces the complete applicable plan and then stops. The response and
   plan artifact must expose every applicable PLAN-00 section, including current
   state, scope and exclusions, reference evidence, screen and data readiness,
@@ -78,7 +83,7 @@ records are not rule sources. Record any conflict you resolve.
 | Command (English · Arabic) | Behaviour |
 |---|---|
 | `Plan <feature>` · `خطط لـ <الميزة>` | Full applicable PLAN-00 plan, then stop |
-| `Review <feature>` · `راجع <الميزة>` | Read-only findings and drift |
+| `Review <feature>` · `راجع <الميزة>` | Present Master1's scoped plan and perform the read-only review. Apply Master7 “Coverage of a screen review” at handoff. |
 | `Review … and implement the confirmed fixes` · `راجع … ونفذ الإصلاحات المؤكدة` | Implement findings supported by guides and frozen contracts |
 | `Implement <feature>` · `نفذ <الميزة>` | Implement the frozen plan/contracts in one pass |
 | `Verify <feature>` · `تحقق من <الميزة>` | Report-only Phase 6 comparison; scoped builds and experimental-database reads allowed |

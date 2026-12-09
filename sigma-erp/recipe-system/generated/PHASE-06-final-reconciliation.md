@@ -11,19 +11,19 @@ itself; this packet restates no values.
 ## Canonical provenance
 
 - master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
+- master.1: ## 1. Governance and review principles | sha256:8d6c548e0087fefb50b1d0d1f2ce0a0b65dd9c9a91f764743d0c105dcf96d0a5
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:1207051ac2a054082ed15757fa0f517541d9ff199351752370645ee7ba00e461
 - master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
-- master.7: ## 7. End-to-end reconciliation and final report | sha256:0d1d9b8a9f0f0bf0c5bc289c16d80cba6b868698a370130d02be552ee63dd74c
+- master.7: ## 7. End-to-end reconciliation and final report | sha256:a56672b0988b8e4c8fcd1b6feedac7c32e433ea6ea274cffb6437052dd3a9a42
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
-- ui.1: ## 1. Feature folders and wiring | sha256:5cc01bb0046ac37ffc0d8d7121fd7c4e873217f023a40e1307deadc47aefe44b
+- ui.1: ## 1. Feature folders and wiring | sha256:f75adbeacf146ce7683351690fc8e4fc53749e141a487e546198e781eb7b1fba
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
-- ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
+- ui.20: ## 20. Report page | sha256:c94d43b3bc5cc9866fdaa0f464d4454755ca895457fab60ed6633f8e370ea516
 - ui.21: ## 21. Report print | sha256:f9013f0d3c2398bcc4233daf759fafbeeb38c293335be13444ffeaf988698053
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.28: ## 28. Request cancellation and stale responses | sha256:74ae9fdcdf9daa83fd23f5f6d2c92c906cd9ef0ed7a78f75c01fdf9243fcfa2e
@@ -108,8 +108,9 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 17 | Reports: Phase 2 report evidence ↔ final slicing, counts, totals, print/Excel scope | UI20, UI21 |
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
-| 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
+| 20 | Screen dependencies, state machine and workflow rows ↔ final writers, readers and owner checks | Master4 D4-28 and its state machine and workflow review procedure, Master7 |
 | 21 | Screen data readiness plan ↔ findings, data outcomes, confirmed writer fixes and remaining demo checks | Master5 §Screen data readiness and cleanup |
+| 22 | Scoped overrides and forwarding methods ↔ base behavior, actual callers and disposition | Master4 override contract, Master5 topic `05/03` |
 
 ## Required outputs
 
@@ -121,6 +122,9 @@ Record each as match, finding or Uncertain, with actual symbols.
   `05/01`); authorized migrations (Master7). Browser execution needs its own request.
 
 ### Reconciliation table
+
+Apply Master7 “Coverage of a screen review” and link the completed coverage
+rows from the owner-facing handoff.
 
 | Contract/path | Producer artifact | Consumer artifact | Final source evidence | Status | Required action |
 |---|---|---|---|---|---|

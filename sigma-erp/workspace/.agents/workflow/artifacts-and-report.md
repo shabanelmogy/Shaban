@@ -80,6 +80,8 @@ with its reason instead of dropping it from the plan.
 
 ## Final report
 
+For a review, reconcile the [Master1 review plan](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/01-governance-and-review-principles.md#planning-a-review>) using [Master7's coverage handoff](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/07-end-to-end-reconciliation-and-final-report.md#coverage-of-a-screen-review>) before summarizing findings.
+
 Report:
 
 - Files changed.

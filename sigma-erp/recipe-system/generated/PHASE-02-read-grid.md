@@ -11,28 +11,28 @@ itself; this packet restates no values.
 ## Canonical provenance
 
 - master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
+- master.1: ## 1. Governance and review principles | sha256:8d6c548e0087fefb50b1d0d1f2ce0a0b65dd9c9a91f764743d0c105dcf96d0a5
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:1207051ac2a054082ed15757fa0f517541d9ff199351752370645ee7ba00e461
 - master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
-- ui.1: ## 1. Feature folders and wiring | sha256:5cc01bb0046ac37ffc0d8d7121fd7c4e873217f023a40e1307deadc47aefe44b
+- ui.1: ## 1. Feature folders and wiring | sha256:f75adbeacf146ce7683351690fc8e4fc53749e141a487e546198e781eb7b1fba
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.3: ## 3. Header | sha256:4db9c662bd1cae41fba43b7834a5fdfa264f734df1b8fae2e570666762020bde
-- ui.4: ## 4. Filters | sha256:5e342fe503bfd8f4af9ec1b812ba0adeab360ee458c9477880a10f405938aaa3
+- ui.4: ## 4. Filters | sha256:859e7819899ebf32fa5b978148e325c206de13c300b6380bf2545be1b534c127
 - ui.5: ## 5. Columns | sha256:c5f934c401c1c24c3faa4ebb0cd9a43175df02a6f225ac69057589a2d3c358b5
 - ui.6: ## 6. Grid and footer | sha256:a908cf767c848e540ee709fe01f62eb8dab010cf7a65f2b321a12f89635d7d7b
 - ui.7: ## 7. Action button cycle | sha256:7c10bdb0f997b7e95bcee31fcb61c4fa25040a81d859708d580cfc7a1921d678
 - ui.8: ## 8. Export to Excel | sha256:401fd301b29ea30aaf7b4601df409e3c62a171632ec02d5dd719215a01f9cd1d
 - ui.9: ## 9. Confirm: delete | sha256:5a86d1c89cac29713709575f30a616cf4d5cab08916d1dbc76c8808ec20dfd87
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
-- ui.16: ## 16. Dropdowns, lookups, enums | sha256:715c711fc95e61abc6cac139cd8c2ee1b2d4b6dbdf12a89b9f2cf6b68de8ce96
+- ui.16: ## 16. Dropdowns, lookups, enums | sha256:55b4cd60e682135c18d0ac180d9d969af388b6c291e6a6023609846cadc698eb
 - ui.17: ## 17. Dates | sha256:091b41901b811471ba30e616f1bde917b92b48ea65bd4c74de67e351f40a0401
-- ui.19: ## 19. Validation messages | sha256:bf056a3630a3ed57a36ded9e6e640349637eedeb035b861d7468fc31c6eda875
-- ui.20: ## 20. Report page | sha256:d199e2faa6c2ad0cc4baa8d18b7ab1e9c72713c2b32703b61c388bb5558a1e73
+- ui.19: ## 19. Validation messages | sha256:d300cf8c920300587e02146ea1324ad456eca708fc743fd14636bd1fae0195a0
+- ui.20: ## 20. Report page | sha256:c94d43b3bc5cc9866fdaa0f464d4454755ca895457fab60ed6633f8e370ea516
 - ui.21: ## 21. Report print | sha256:f9013f0d3c2398bcc4233daf759fafbeeb38c293335be13444ffeaf988698053
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771

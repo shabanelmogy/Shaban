@@ -22,15 +22,37 @@ Add PaymentPurpose numeric values PettyCashCustomer = 3, PettyCashSupplier = 4, 
 
 New conditional full snapshot `postingLines` accepts a nullable line `id` (new or an owned saved line), `accountId`, optional `partnerId` for the account sub-lookup, optional `jobId`, and nullable `description`. Use `debit` and `credit` as exact JSON decimal strings for ledger lines. Each ledger line is one-sided and positive, and total debits must exceed total credits. Staff rows may have no sub-lookup selection as shown. General and Staff write a method credit for the exact positive difference.
 
-Expense lines instead carry exact JSON decimal string `amount`, optional `supplierBillNo`, `supplierBillDate` and `taxSupplierId`. Positive net expenses debit their selected posting account. Tax follows the existing verified purchase supplier policy. Default the tax supplier from the supplier-purpose header. When paying a customer, the optional actual supplier identifies the VAT treatment, and absent supplier evidence gives zero tax. Require supporting bill number and date for positive input tax. Snapshot effective rate and allocated tax amount per row using the shared document tax owner. Debit Tax Paid and credit the payment method for the gross. Read returns persisted `taxAmount` and `taxRate` alongside the snapshot lines; the client never writes tax amounts or rates. Validate same-tenant accessible references and applicable posting account rules. Keep the reference's job, account sub-lookup and supporting bill fields.
+Expense lines instead carry exact JSON decimal string `amount`, optional `supplierBillNo` and `supplierBillDate`. Positive net expenses debit their selected posting account. Use only the selected header supplier for purchase VAT. A customer expense has no supplier and zero VAT. Require supporting bill number and date for positive input tax. Snapshot the tax supplier, effective rate and allocated tax amount per row using the shared document tax owner. Debit Tax Paid and credit the payment method for the gross. Read returns persisted `taxAmount` and `taxRate` alongside the snapshot lines; the client supplies no line supplier, tax amount or tax rate. Validate same-tenant accessible references and applicable posting account rules. Keep the reference's job and supporting bill fields.
 
 The draft editor previews tax and gross using the existing `Supplier/TaxRate`
-read and `allocateDocumentTaxTexts`. The preview uses the line supplier first,
-then the supplier-only header fallback, and treats a missing supplier as a zero
-rate. The `Supplier.GetTaxRate` grant governs the supplier-rate preview. The
+read and `allocateDocumentTaxTexts`. The preview uses the header supplier
+for the supplier purpose and treats a missing supplier as a zero rate. The
+`Supplier.GetTaxRate` grant governs the supplier-rate preview. The
 editor explains unavailable previews and offers retry after failed reads.
 View displays the stored amounts. Save remains the authoritative calculation.
 
+On 2026-12-05 the owner specified a single party selection in the petty cash
+voucher header. The expense table omits both the generic account Sub Lookup
+and the Tax Supplier column in create, edit and view. The signed-off supplier
+VAT policy now reads its only supplier from the header. Draft saves recalculate
+under this rule. View shows the saved tax amounts without updating stored
+documents. The General Payment Sub Lookup keeps its current contract.
+
 For these four types the server maintains one dated, positive aggregate amount row equal to the gross or debit-credit difference so established cash/banking consumers retain their amount semantics. Client sends `paymentDetails: []` and `postingLines` when creating/editing them. Customer and Supplier ordinary drafts continue sending positive dated amount rows and no posting lines. Detail returns the positive aggregate amount row and the ledger or expense rows. Validate full snapshots, preserve saved line IDs, clear former child lines when switching type, and use existing aggregate locks. Journal action guards must recognize all approved shapes and still reject shared, posted-for-edit, allocated, or unrelated journals.
 
-Implement the backend model, validation and accounting and the Angular editor in parallel after this freeze. Root owns the integrated migration and verification. No historical classification or data backfill. Supplier Advance, Stock Purchase (For Job), and staff originating advance/loan require their own source and accounting decisions.
+Implement the backend model, validation and accounting and the Angular editor in parallel after this freeze. Root owns the integrated migration and verification. No historical classification or data backfill. Supplier Advance and staff originating advance/loan require their own source and accounting decisions.
+
+## Owner amendment — stock purchase uses a Goods Received Note
+
+The owner confirmed that the items enter inventory through a Goods Received Note
+(GRN). Stock Purchase Payment (For Job) can save a pending voucher linked to
+one approved, active stock GRN for a job in the payment branch. The approved
+receipt owns the item, unit, received quantity, price, tax and gross amount.
+The voucher stores the receipt foreign key and its base-currency amount. The
+customer/supplier choice remains one visible payment type; the supplier must
+match the receipt supplier and the customer must match the receipt's job customer.
+Saving edits neither the GRN nor Item Issue, creates no accounting entry, and
+uses the normal pending payment status. Preserve the existing GRN View grant
+for reads and selection on Payment writes. Stock payment approval stays
+unavailable until the accounting treatment (including any supplier bill
+settlement) is confirmed separately.

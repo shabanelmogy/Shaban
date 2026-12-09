@@ -43,6 +43,9 @@ this mode (UI19), retaining validators and message visibility. Other reports
 keep their defaults until reviewed. No feature alignment CSS or business change;
 source-only, owner visual/runtime acceptance pending.
 
+Accounts reports use the [shared report filter disclosure](02-shell-and-visual-invariants.md#mobile-filter-disclosure).
+Trial Balance's `compactFilterLayout` controls field and action density.
+
 The fourteen complete Accounts reports use an Accounts-local typed
 `AccountReportConfig`/`AccountReportPageComponent` over the existing shared hosts,
 controls, grid and cards. Configurations retain feature-owned filter names,

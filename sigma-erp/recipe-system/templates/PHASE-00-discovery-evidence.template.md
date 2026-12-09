@@ -17,6 +17,9 @@ derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserv
 unrelated changes; source-read-only review still forbids application-source edits.
 Each step names the block that owns its rule; this packet restates no values.
 
+For a review, carry forward the owner-facing coverage map from Master1
+“Planning a review”. Apply the workspace command boundary before starting discovery.
+
 ## Purpose
 
 - Define one review boundary.
@@ -105,7 +108,7 @@ empty matrix needs an explicit reason.
 | Endpoints | |
 | Actions | |
 | Permission mechanism | |
-| Screen dependencies and workflow (D4-28) | Source evidence rows or supported Not applicable outcomes |
+| Screen dependencies and workflow (D4-28) | Link Master4's state machine and workflow review rows or the source-backed applicability decision. |
 | Screen data readiness (Master5) | Plan and evidence rows for each in-scope screen, including its demo scenario |
 | Screen cache gate (UI2 / Master5) | Source matrix location, or explicit not-applicable evidence |
 | Loading conformance (UI22 / Master5) | Actual route/component, per-operation global/local/silent owner, request lifecycle/visibility evidence |

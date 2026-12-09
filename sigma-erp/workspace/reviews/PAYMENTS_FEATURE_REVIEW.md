@@ -11,6 +11,8 @@
 
 The latest owner request supersedes the initial split choices for petty cash and stock. See [the current selector and source reconciliation](PAYMENTS_EXPENSE_AND_SOURCE_FINAL_RECONCILIATION.md). Each of those names appears once in the Payment Type dropdown and the available party role is selected with Customer and Supplier radios.
 
+[Salary Payment inline entry](SALARY_PAYMENT_INLINE_ENTRY_CONTRACT_FREEZE.md) defines the current payroll workflow in Payments. [Staff Advance Payment and Staff Loan Payment drafts](STAFF_ADVANCE_AND_LOAN_PAYMENT_DRAFT_CONTRACT_FREEZE.md) defines staff payout entry and output and records the remaining approval and recovery decision.
+
 When the same payment workflow supports customers and suppliers, present a separate Payment Type for each role. Each type offers its own party lookup and keeps the underlying workflow's approved detail rows and accounting. Persist the selected type for edit, readback and filtering. A type switch clears the selected party and party-dependent data. The server validates the selected party against the role of the submitted type.
 
 For Petty Cash Expense Payment, the target choices are Petty Cash Expense Payment – Customer and Petty Cash Expense Payment – Supplier. Both recipient populations are eligible, with one party type per voucher. The mixed picker in screenshot 10 remains historical Speed evidence. Ledger, VAT and job-reference rules still need their own confirmation before this workflow is activated. Apply the same separation to another workflow only where eligibility for both populations is established.

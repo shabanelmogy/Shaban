@@ -4,8 +4,9 @@
 |---|---|
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
-| Latest source audit | [Setup through invoice creation, 2026-12-04](EquipmentRental/EQUIPMENT_RENTAL_TO_INVOICE_FULL_STACK_REVIEW.md) |
-| Last recorded round | 2026-12-03, configurable dispatch approval and final billing |
+| Latest source audit | [Entry through financial close, 2026-12-06](EquipmentRental/EQUIPMENT_RENTAL_ENTRY_TO_CLOSE_FULL_STACK_REVIEW.md) |
+| Previous invoice audit | [Setup through draft and subsequent fixes](EquipmentRental/EQUIPMENT_RENTAL_TO_INVOICE_FULL_STACK_REVIEW.md) |
+| Latest fixes | [Entry-to-close corrections](EquipmentRental/EQUIPMENT_RENTAL_ENTRY_TO_CLOSE_FIXES_CONTRACT_FREEZE.md) |
 | Active repair plan | [Cycle maintenance, data correction and acceptance](EQUIPMENT_RENTAL_CYCLE_REPAIR_MAINTENANCE_EVOLUTION_PLAN.md) |
 | Full review | [EQUIPMENT_RENTAL_FULL_STACK_REVIEW.md](EQUIPMENT_RENTAL_FULL_STACK_REVIEW.md) (306 KB, newest at the top) |
 | Latest Speed comparison | [Equipment Rental cycle review](EQUIPMENT_RENTAL_SPEED_CYCLE_FEATURE_REVIEW.md) |
@@ -17,10 +18,9 @@ Read this first, then open only the needed section of the full review by heading
 - Four screens: equipment rental quotations, master agreements, delivery notes, timesheets; plus billing, invoice and financial-status dialogs.
 - Source repairs now validate equipment custody between delivery notes and use the same monthly pricing rule in manual and batch invoice creation. Approved zero-hour sheets no longer interrupt hourly invoicing. Runtime and data acceptance are pending.
 - Hours wholly before billing are retained for operations. Crossing sheets require a split using actual hours. Approval, generation, posting and financial close check the billing boundary, and agreement finance detects missing or non-writable delivery branches.
-- The second source review confirmed the pre-billing hours and monthly proration findings. It also traced overlapping historical custody after return-date edits, missing preparation/dispatch ordering and the tenant-specific invoice approval gate.
+- The December 6 corrections allow historical billing-start entry after sale preparation, require reopening before reversing a settling credit, enforce base currency before equipment approval and filter linked quotes from new choices.
 - Delivery rows now expose separate date actions and a guided final billing action. The unified invoice list exposes equipment approval status and posting through the existing source controller.
 - With Delivery Note policy enabled, handover requires the approved prepared revision. Final Billing loads remaining due periods for the selected returned delivery.
-- Earlier operational fixes and historical diagnoses remain in the full review. The repair plan records the remaining Speed differences and the tenant decisions required.
 
 ## Contracts and plans in force
 
@@ -32,7 +32,7 @@ Read this first, then open only the needed section of the full review by heading
 
 ## Pending
 
-- Runtime, browser and the owner checks listed in section "المطابقة النهائية وتسليم الجولة التشغيلية".
+- Runtime and data acceptance for the December 6 corrections and baseline settlement. Existing foreign-currency agreements need an accounting correction decision.
 - Migration `UnifyEquipmentQuantityAndHourDetails` was pending with the owner on 2026-10-30; check the actual migration history before relying on that.
 - Missing-logic decisions with the client.
 - Target Speed settings and examples for delivery approval levels, hour allowances, return charges and final invoice behavior.

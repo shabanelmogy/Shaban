@@ -48,6 +48,24 @@ private loadBranches(): void {
 Bind `optionLabel="value"` and `optionValue="id"` — that matches
 `DropDownSelect`, so do not invent other field names.
 
+### Branch-dependent lookups
+
+Use the selected document or filter branch for any lookup whose eligible
+choices depend on it. Pass the numeric branch ID to the lookup owner and use
+the returned eligible choices. The server checks branch access and applies
+the screen's eligibility contract. Declare the treatment of shared records,
+records without a branch, and the cleared branch explicitly. Keep the scope
+of a historical register filter aligned with the saved documents it searches.
+
+When the branch changes, switch to the new lookup context, cancel the earlier
+read and prevent stale results from replacing the new options. Clear choices
+and dependent values that the new branch invalidates. Preserve selections
+that the new scope still permits. Include the branch in any cache key and
+keep the lookup's loading, empty, error and Retry states. Respect a source
+document's branch and party locks. Read-only and historical displays use the
+saved labels. Verify two branches with different choices, a cleared branch,
+a late response from the previous branch, and the saved or source-owned case.
+
 Accounts report dropdowns cache their translated option arrays by source-array
 identity and current language, avoiding rebuilding a large lookup on every
 change-detection pass. A replaced lookup array or language change supplies fresh

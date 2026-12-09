@@ -1,9 +1,164 @@
 | Field | Value |
 |---|---|
-| Status | Draft |
+| Status | Closed |
 | Owner verification pending | yes |
 
 # Purchasing and suppliers — end-to-end source review
+
+## 2026-12-07 end-to-end review
+
+| Field | Value |
+|---|---|
+| Status | Closed |
+| Owner verification pending | yes |
+| Scope | Five Purchasing and Suppliers entries, their operational handoffs, supplier ledger readers and approval Settings. Tier L. |
+| Evidence | Working source at frontend `a9647308` and backend `44b75522`, including local PR, PO and GRN edits. Read-only SQL for experimental subscription 1007. Application acceptance pending. |
+
+### Findings in priority order
+
+This table records the findings at review time. The [implementation reconciliation](#2026-12-07-confirmed-findings-implementation) gives their current disposition.
+
+| Priority | Finding, trigger and consequence | Source and acceptance |
+|---|---|---|
+| P1 | **First approval of a new supplier bill conflicts with the shared approval write guard.** Saving a normal draft leaves its posting snapshots unset. During approval the service sets the tracked bill lines' posted net and tax account, records the native decision and saves. EF sees a changed document child. The shared approval boundary rejects it as `ApprovalSourceChanged`. This check precedes the enabled-policy check. It also affects a zero-total draft when the posted net changes from null to zero. The enclosing purchase/allocation transaction only commits on success. | `BillService.cs::AddCoreAsync` and lines 1853–1861, `BillConfig.cs::Configure`, `DocumentApprovalSourceReader.cs::Lines`, `SiGmaDbContext.DocumentApprovals.cs` lines 164–180 and 222–225. The snapshots also participate in the generic revision hash. Acceptance: first approval of a base-currency GRN bill with tax, then a zero-total bill, with the policy disabled and with a completed policy. Verify one native decision, the prescribed journal count, exact snapshots, invoice coverage, and full rollback on a genuine draft edit. |
+| P2 | **A voided record can still look approved.** Void preserves the approval enum on GRN, Bill and Return. The approval workspace reads that enum first and renders it as the source status. The Return grid also has only an approval badge. Two rows can look equally approved while only one has an effective financial or stock effect. | `DocumentApprovalSourceReader.cs::Status` and `ReadCoreAsync`, `approval-documents.component.html` source status, `Bill.MarkVoided`, `GoodsReceivedNote.Void`, `PurchaseReturn.Void`, `PurchaseReturnsComponent.columns` and `approvalBadge`. Acceptance: compare active-approved and voided-approved records in the list, source detail and approval workspace. Preserve the recorded decision and surface the terminal void state. |
+| P2 | **Return list sorting is dropped.** Number, date, branch and supplier headers advertise sorting. The shared lazy table emits the sort field/order. The list's pagination handler considers only filters, offset and page size. On the first page a sort-only click returns immediately. On later pages a request may fire but the selected order still is not sent. | `PurchaseReturn/components/list/list.component.ts` lines 91–108 and 258–271, `DataTableComponent.onTableLazyLoad`, `PurchaseReturnService.list` in Angular, `withGridFilters`. Acceptance: sort each advertised column twice from page one and again from page two, verify server ordering across page boundaries. |
+| P2 | **Initial Return filter lookup failures have no recovery control.** The initial branch/supplier requests suppress the error interceptor and translate transport errors into null. Only successful reads bind a watcher. A false result sets a flag the template never reads. The permitted filter can stay empty with no explanation or Retry. | `PurchaseReturnsComponent.loadDropdowns` lines 188–208, list template lines 9–17. Acceptance: fail one permitted lookup while the other and the list succeed, then retry that lookup and retain the applied filters. |
+| P2, corrected | **Three guide topics described approval configuration as future work.** The PR, Bill and Return topics conflicted with the registered policies. The shared guide now explains the final level and the separate native action. Both languages cover the enabled-policy and manual paths. | `UserGuide/content/purchase-requests-topic.ts:106`, `bills-topic.ts:157`, `purchase-returns-topic.ts:55`, `purchase-documents-topics.ts:14`. Four content modules changed. PR, PO, GRN, Bill and Return reuse the shared step under `/UserGuide/vouchers-purchasing`. |
+| P3 | **The goods-return picker scans supplier history repeatedly.** It loads eligible receipt lines plus all matched bill and return lines, filters both collections afresh for every receipt, and filters returns again per billed line. List opening, Save and native approval have different costs. The latter two reuse this entire picker query even for one selected line. | `PurchaseReturnService.Goods.cs::GetGoodsSourcesAsync` lines 19–80, `SaveGoodsCoreAsync`, `PurchaseReturnService.GoodsActions.cs::DecideGoodsAsync`. Group by source IDs once. Bound write checks to the submitted segments while retaining authoritative company-wide capacity checks. Measure on a supplier with deep history before selecting an index. |
+
+### Business journey and transition evidence
+
+The first input is an active supplier and the document's branch, item/unit or account, currency quote and required policy configuration. The end of the reviewed chain is a posted supplier movement, its effective allocation/open balance or a physical reversal with the corresponding change in stock and source capacity. A standalone supplier profile and its three reports are separate menu entries. Their payable readers are included at the boundary. No separate audit of those four screens is claimed.
+
+**Approval mechanism shared by all five.** `DocumentApprovalCatalog` registers each type, `DocumentApprovalEndpointRules.NativeSources` maps its approval operations, and the action filter augments the saved approval read and checks native approval. `DocumentApprovalService.DecideAsync` applies the current version, order, user/role and decision reason. The final successful policy level marks the run Approved. None of these five is in `RequiresInvoiceApproval`, including Bill. Native approval remains a separate action, with its own guards, history and effects. A disabled or absent policy permits the manual path subject to access and native eligibility. A configured active policy gates native approval on the current approved revision. A policy-level rejection and a native document rejection are distinct records. The source revision and effective permission are rechecked at the write boundary. See `DocumentApprovalController.SavePolicy`, `EvaluateGateAsync`, `DocumentApprovalActionFilter.OnActionExecutionAsync`, `SiGmaDbContext.PrepareDocumentApprovalWritesAsync`, and `DocumentApprovalCycleComponent.saveDecision`.
+
+**Common native transitions.** Saved Pending → Approved or Rejected. Eligible Approved → Pending requires a reason. Native Rejected is terminal. Reasons for Reject and Unapprove are nonblank and capped at 500 characters. Void is a separate terminal flag where supported. Source View reads the context. ManageApproval and applicable saved-record transaction scope govern decisions. Each writer checks the source again under its owning lock. The saved editor and row dialog use the same document approval context. Existing unknown approval values have no inferred history.
+
+| Screen or branch | Initial state, source link and progress | Native action, guards and effects | Correction, downstream reader and denied case |
+|---|---|---|---|
+| Purchase Request | Pending. May originate in Item Requisition. Consumption is calculated per source line from live Pending/Approved orders. States include NoQuantity, Open, PartiallyUsed and Closed. | Approve validates the supplier, reference identities, input shape and saved currency basis. Picker selection stages rows. Saving a sourced PO reserves quantities and the appropriate source discount. No journal or stock entry on PR approval. | Linked PO dependency prevents native unapproval/rejection under the PR lock. Rejected PO releases its reservation. `PurchaseRequestService.DecideApprovalAsync`, `ReliableReservations`, `GetConsumptionAsync`, `PurchaseOrderService.WithinCapacity`. |
+| Purchase Order | Pending manual order, compatible PR lines or upstream owner such as Job. Approval, net receipt progress and invoice coverage are separate. | Approve after source and pricing checks. Stock/Asset routes to receipt, General/Job routes directly to Bill. Job-origin creation in current source requires an open Job. Picking a source alone persists nothing. | Approved → Pending is blocked by a live receipt reference or a retained direct bill. Reverting to Pending retains PR reservation. Native rejection releases it. `PurchaseOrderService.DecideApprovalAsync`, `HasAnyLiveReceiptAsync`, `HasDirectBillAsync`, `BillableOrderIdsAsync`, `BillService.PurchaseOrderSource.cs`. |
+| Goods Received Note | Pending receipt can reserve receiving capacity. PO links are optional for a manual receipt and validated by source detail ID when supplied. | Approved stock receipt contributes stock. Issue-to-Job can create a linked draft issue, whose later approval consumes stock. Receipt approval creates no payable journal. Approved receipt is eligible for partial line billing. | Unapprove or Void requires no blocking bill/return/effective issue and sufficient stock to remove the effect. The service handles the linked pending issue under lock. `GoodsReceivedNoteService.DecideApprovalCoreAsync`, `HasEffectiveReferencesAsync`, `CanRemoveStockEffectAsync`, `VoidCoreAsync`. |
+| Bill | Pending. GRN billing consumes received lines, direct billing consumes compatible PO lines, and manual bill types have their own line requirements. A saved draft reserves quantity without counting as invoiced. | Native approval revalidates exact sources, amounts, fiscal and posting references. The positive bill should post a balanced owned journal and persist posted-line snapshots. Zero-total uses the no-journal branch. First-approval conflict is P1 above. | Unapprove requires approved, correct owned posting, open original period and clean dependencies. It unposts the journal and keeps a draft reservation. Void flags the retained bill/journal and releases capacity. Allocation changes due and settlement independently. `BillService.ApprovalDecision.cs`, `BillService.Unapproval.cs`, `BillService.Void.cs`, `BillPayableCapacityReader.ReadAvailableAsync`. |
+| Financial return | Pending. Optional allocation lines identify eligible posted supplier credits. Same supplier, currency, branch, account and live remaining capacity are validated. | Approve posts debit supplier AP / credit validated counter-account. Allocations use exact journal-detail identities. Unallocated credit can remain on account. | Existing effective allocation blocks unapproval/void. Unapproval reuses the eligible retained journal. Void flags the source and JV. Source `PurchaseReturnService.Decide`, `VoidCore`, `UnapproveReturnAsync`. Supplier statement and aging read effective posted lines and allocations. |
+| Goods return | Pending quantity reserves a receipt segment, billed or unbilled. Receipt and optional original bill-detail identities are required for that segment. | Approve rechecks receipt date, capacity, same branch and available stock. It reduces item stock and reopens PO receiving capacity without a supplier journal. An asset return does not dispose of a fixed asset. | A live linked credit or a replacement receipt that relies on reopened capacity blocks unapproval/void. `GetGoodsSourcesAsync`, `DecideGoodsAsync`, `UndoableGoodsIdsAsync`. |
+| Goods credit | A separate pending credit selects positive quantities from approved goods-return lines with a proven original bill line. Draft credit reserves credit quantity. | Native approval uses original posted net, tax and accounts and the remaining quantity. It posts the supplier debit for a positive credit. It makes no second stock movement or automatic settlement. | Undo requires a valid owned journal and open period, or the zero-credit rules. Active allocation blocks reversal of a posted journal. `CreateGoodsCreditCoreAsync`, `ValidateGoodsCreditAsync`, `ApproveGoodsCreditAsync`, `HasValidRetainedJournalAsync`. |
+
+**Worked acceptance case.** Approve a stock PO for 10 units, receive and approve 4, then save a bill for 2 of the 4. PO remains Approved and partially received. The GRN has a draft reservation of 2 and no invoiced quantity for that bill. After successful native Bill approval the GRN is partially invoiced, the other 2 units remain available for billing, and the payable is open until settled. Try a competing bill for 3 while the draft reserves 2. The write should reject it. Try GRN unapproval with the bill present. It should be blocked. The P1 finding prevents accepting the successful billing leg from source alone.
+
+### Data readiness and experimental evidence
+
+Read-only SQL used the configured database `db_a82a9c_sigmaoperations1`, asserted its identity in each batch, and restricted business rows to subscription 1007 and nondeleted records. Counts describe this snapshot. No data changes or inference about other subscriptions.
+
+| Document | Approved / Pending / Rejected / unknown | Missing currency usage snapshot | Scenario readiness |
+|---|---|---|---|
+| Purchase Request | 5 / 3 / 0 / 0 | 8 of 8 | Seven live keyed order lines join back to live PR lines/parents. Use a new dated quote for conversion acceptance. |
+| Purchase Order | 10 / 10 / 2 / 0 | 19 of 22 | One live PO → receipt detail link and two live direct PO → Bill detail links. The only active policy row across the five types is PO. Its three saved workflow runs are approved. |
+| Goods Received Note | 0 / 1 / 0 / 2 | 3 of 3 | No approved modern receipt in this selection. No live bill-detail row carries a GRN-detail key. A new linked receipt is needed to exercise partial GRN billing. |
+| Bill | 3 / 1 / 0 / 2 | 6 of 6 | The pending bill has a live line with null posted net. Its existence confirms the input condition only. It was not submitted for approval. |
+| Purchase Return | 0 / 0 / 0 / 3 | Outside this selection | Zero live goods/credit lines. Need one independent financial return and separate billed/unbilled goods fixtures. |
+
+The five selections contain no voided headers. Historical null approvals and absent pricing snapshots do not identify a safe rate, date or approval history to backfill. Retain these rows for historical comparison. Use newly created documents for acceptance. Apply no repair without proven original financial inputs. Relevant downstream readers are `SupplierService.GetSupplierStatementAsync`, `GetSupplierBalancesSummaryAsync`, `GetPayableAgeAnalysisAsync` and the payable allocation matcher.
+
+### Coverage of the screen review
+
+| Opening plan and owner | Evidence and disposition |
+|---|---|
+| References, shapes, integration | Speed analysis guide chapter 8 and the 2026-10-28 Vouchers screen dossiers 06–10, plus index controllers C1409, C1398, C1672, C1233 and C1693 establish list/action surfaces. The pinned Odoo Vendor bills document provides secondary bill/payment context. Neither reference supplies Sigma's financial or permission rules. No owner screenshots in this round. Source-backed decision tables above supersede the historical manual-only expectation. |
+| Route, access and dependencies | `pages/routing.ts` lazy-loads all five feature routes. Routed aggregate editors use screen 02, financial documents use screen 08, their action dialogs use screen 09. BE14 governs sourcing/stock and BE15 governs financial effects. Supplier/branch, price snapshots, tax settings, posting period and policy are checked where consumed. The list, saved editor, approval read/decision, and settlement/report edges were followed. Visibility after an actual role/branch change requires owner acceptance. |
+| Grid, filters and outputs | Field inventory below uses the five list declarations and C# list VMs. Shared table owns display and lazy events. PR/PO/GRN/Bill use the paged export reader. Return sorting is a finding. Date-range filters use shared validation, current-month reset, both ends and server request parameters. GRN and Bill tax report amounts use document precision. Visual truncation of dates and accessible feedback are pending. |
+| Read/write ownership and shared components | Typed endpoints, server-owned totals, source row identity and domain approval writers were traced. Bill mapping ignores client approval/log/void fields. Shared editor tabs, source picker, table, approval panel, reason dialogs and reference lookup bindings are used. The goods picker uses an in-memory synthetic document for the supplier's history. Its scalability is P3. |
+| Cache, loading and error recovery | Branch and Supplier opt into BaseService reference select caching. Screen watchers use ReferenceLookupBindings. Document detail, source capacity, approval and balances are operational reads. Shared data table and primary button suppress their local loading indicators while global loading is visible. Return lookup bootstrap has the P2 failure path above. In-flight indicator counts and retry under latency need visual acceptance. |
+| Performance by operation | View uses page/count and projected detail, with separate state/eligibility reads. Create validates headers, references and source capacity under write locks. Edit revalidates saved child identity/current dependencies and acquires the applicable source/currency locks. Delete checks state and references, then refreshes the list. The return capacity query is material on Create, Edit and approval. No index is proposed for repeated in-memory scans. Measure SQL/round trips, row counts, lock wait and full user latency for each operation on the same data distribution. |
+| Responsive, RTL, themes and filters | PR, PO, GRN, Bill and Return lists use the shared list and filter layouts. Check both sides of shared 720 and 1250 px rules and the actual narrow disclosure range. PR/PO editors also have print rules. GRN editor changes at 767 px, Bill loan/installment containers at 960 px, and both Return editor layouts at 760 px. Exercise list, editor, picker, approval dialog and GRN/Bill output with EN/AR, light/dark, sidebar open/collapsed, keyboard and two full dates. Source selectors reviewed, no visual tests executed. [Responsive matrix](../../ui/29-verification-expectations.md#responsive-consistency-gate) |
+| Screen data, rollback and handoff | Database counts and ready/missing cases above. Keep existing write locks and guards. Priority acceptance: first native bill approval, then rejection/stale decisions and rollback, partial receipt/billing, paid-bill credit, and both allowed and blocked reversals. No migration or contract change proposed by this review. |
+
+#### Grid fields and list contracts
+
+| Screen | Visible field keys, excluding shared actions | C# ListVM properties |
+|---|---|---|
+| PurchaseRequest | id, no, purchaseRequestType, date, approvalStatus, consumptionStatus, consumptionPercent, vehicles, supplierQuotationNo, supplierName, supplierCode, totalAmount, amountPlusTax, discount, currencyCode, netAmount | CurrencyId, CurrencyCode, MoneyDecimalPlaces, Id, No, PurchaseRequestType, Date, Vehicles, SupplierQuotationNo, SupplierName, SupplierCode, TotalAmount, AmountPlusTax, Discount, NetAmount, CanEdit, ApprovalStatus, CanDelete, CanCreatePurchaseOrder, ConsumptionStatus, ConsumptionPercent |
+| PurchaseOrder | id, no, receiptStatus, receiptPercent, billingStatus, hasDraftBillReservation, poType, date, approvedStatus, supplierQuotationNo, supplierName, supplierCode, branchName, jobName, vehicles, masterAgreementNo, notes, totalAmount, amountPlusTax, discount, currencyCode, netAmount | CurrencyId, CurrencyCode, MoneyDecimalPlaces, Id, No, POType, Date, SupplierQuotationNo, SupplierName, SupplierCode, BranchName, JobName, Vehicles, MasterAgreementNo, Notes, Discount, ApprovedStatus, BillStatus, BillingStatus, HasDraftBillReservation, ReceiptStatus, ReceiptPercent, TotalAmount, AmountPlusTax, NetAmount, CanEdit, CanDelete, CanCreateGrn, CanCreateBill |
+| GoodsReceivedNote | id, no, date, grnType, lpoNo, billNo, supplierBillNo, supplierName, supplierCode, branchName, jobName, approvalStatus, isVoided, billingStatus, hasDraftBillReservation, currencyCode, netAmount | CurrencyId, CurrencyCode, MoneyDecimalPlaces, Id, No, Date, GRNType, LPONo, SourceOrderCount, BillNo, BillingStatus, HasDraftBillReservation, SupplierBillNo, SupplierName, SupplierCode, BranchId, BranchName, JobName, ApprovalStatus, IsVoided, NetAmount, CanEdit, CanDelete, CanVoid, computed IsLegacyUnproven |
+| Bill | id, no, billType, approvalStatus, isVoided, supplierBillNo, purchaseOrderNos, date, supplierBillDate, supplierName, supplierCode, currencyCode, totalAmount, dueAmount, status, createdBy, branchName, vehicles, discount | Id, CurrencyCode, MoneyDecimalPlaces, No, ApprovalStatus, CanApprove, CanUnapprove, CanVoid, CanViewJournal, CanViewInstallments, IsVoided, CanAllocate, CanAllocateSupplierDebit, SupplierBillNo, PurchaseOrderNos, Date, SupplierBillDate, SupplierName, SupplierCode, TotalAmount, DueAmount, PaymentAllocationAvailable, Status, CreatedBy, BillType, BranchId, BranchName, Vehicles, Discount |
+| PurchaseReturn | displayId, display_purchaseReturnNo, kind, display_purchaseReturnDate, display_branch_name, display_supplier_name, display_supplier_code, detail, amount, approvalStatus | Kind, PurchaseReturnNo, PurchaseReturnDate, BranchId, SupplierId, SupplierName, SupplierCode, BranchName, CurrencyId, CounterAccountId, CounterAccountName, Amount, AllocatedAmount, CurrencyName, ApprovalStatus, JournalVoucherId, CanViewJournal, IsVoided, CanVoid, Detail, inherited Id, computed RemainingUnallocated, IsLegacyUnproven, CanEdit, CanDelete, CanApprove, CanReject |
+
+Return display keys are projected by `toPurchaseReturnGridRow`. Its eligibility flags and hidden `IsVoided` travel in the response. Their availability does not establish that the operator sees the lifecycle state.
+
+#### Overrides and forwarding methods
+
+| Service | Explicit overrides inspected | Controller |
+|---|---|---|
+| PurchaseRequest | 15 — SearchColumns, ApplyListFilters, ApplyListOrder, GridFilterProjection, ApplyGridFilters, MaterializeListAsync, DetailAsync, DetailWithNavigationsAsync, AddAsync, AddListAsync, UpdateAsync, UpdateCoreAsync, UpdateListAsync, RemoveAsync, HandleActiveAsync | Inherited list endpoint |
+| PurchaseOrder | 15 — SearchColumns, ApplyListFilters, ApplyListOrder, GridFilterProjection, ApplyGridFilters, MaterializeListAsync, GetAllWithNavigationsAsync, AddAsync, AddListAsync, UpdateAsync, UpdateListAsync, DetailAsync, DetailWithNavigationsAsync, RemoveAsync, HandleActiveAsync | GetListAsync |
+| GoodsReceivedNote | 16 — SearchColumns, ApplyListFilters, ApplyListOrder, MaterializeListAsync, GridFilterProjection, ApplyGridFilters, GetAllWithNavigationsAsync, AddAsync, UpdateAsync, UpdateCoreAsync, DetailAsync, DetailWithNavigationsAsync, RemoveAsync, AddListAsync, UpdateListAsync, HandleActiveAsync | Inherited list endpoint |
+| Bill | 11 — GetManyWithNavigationsAsync, GetManyAsync, ApplyGridFilters, GetAllWithNavigationsAsync, AddAsync, UpdateAsync, AddListAsync, UpdateListAsync, RemoveAsync, DetailAsync, DetailWithNavigationsAsync | GetListAsync |
+| PurchaseReturn | 12 — GetManyWithNavigationsAsync, ApplyListFilters, MaterializeListAsync, ApplyGridFilters, DetailWithNavigationsAsync, DetailAsync, AddAsync, UpdateAsync, AddListAsync, UpdateListAsync, HandleActiveAsync, RemoveAsync | GetListAsync |
+
+Compared all 69 declared service overrides and three controller overrides with the shared `Service` list/detail/write hooks and `SiGmaControllerBase` endpoints. Keep the specialized projections, pre-page predicates, capability enrichment, child reconciliation, lock acquisition and unsupported bulk/active responses. Both PO/GRN detail entry points intentionally route through the same enriched detail projection. Bill list and detail aliases likewise retain their financial projections. **Simplify** the two PR detail implementations together: `DetailAsync` and `DetailWithNavigationsAsync` duplicate the same projection, consumption, eligibility, currency and not-found logic. Keep both HTTP contracts. For PO/Bill controller list wrappers, their successful data path is already available via the base method (Bill's two service methods share one reader), but the override forces HTTP 200 and the base uses `ToActionResult`. Keep the current public response until error-envelope compatibility is decided. Return's controller selects the date-range-validating reader. No TypeScript `override` declarations in the five active feature folders. Retain typed HTTP adapters and access-aware approval adapters; they supply route/payload, record identity or lifecycle context.
+
+### Verification boundary
+
+Read-only application phases 0–6 covered discovery, domain/API, list/read, detail/write, domain actions, wiring and reconciliation. The documentation follow-up corrected the four bilingual content modules above. The first-approval issue and four other application findings remain open. Existing backend edits to PR/PO/GRN job and unit checks were reviewed in place. Full application build, automated application tests, browser acceptance, postings and reversals remain unexecuted. No schema change, commit, deployment or delegation. The documentation repository owns the review procedure and generated packets. Suggested commits are `Document workflow review evidence and audit the purchasing cycle` for documentation and `Clarify purchasing approval levels and document decisions in the bilingual guide` for frontend content.
+
+The guide follow-up passed the local TypeScript compiler API check of the four changed modules with strict checking and no emit, with zero diagnostics. Local ESLint on those same four files exited 0. The scoped frontend whitespace diff passed. All eight recipe freshness checks and the documentation reference check passed after reconciliation.
+
+## 2026-12-07 confirmed findings implementation
+
+| Field | Value |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+| Contract | [Frozen correction scope](PURCHASING_SUPPLIERS_FINDINGS_CONTRACT_FREEZE.md) |
+
+| Finding | Reconciliation |
+|---|---|
+| Bill first native approval | `PrepareDocumentApprovalWritesAsync` accepts only `PostedNetAmount` and `PostedTaxAccountId` on existing same-tenant lines of the bill under native approval. `DocumentApprovalSourceReader` normalizes those two generated values in the revision. Pricing, quantity, foreign key, lifecycle and authorization guards still govern the transaction. The existing Bill journal writer supplies the snapshots. |
+| Void presentation | `DocumentApprovalSourceReader.Status` reports Voided for voided Bill, GRN and Return. `DocumentApprovalService` suppresses workflow actions for those terminal records and rejects direct Start or Decide requests. The approval enum and history remain available. The Return grid uses its existing `IsVoided` ListVM value for a separate status column and boolean filter. |
+| Return order | `PurchaseReturnsComponent.onPagination` handles sort-only changes and starts on page one when the sort changes. `PurchaseReturnService.list` sends official filter names with direction and paging. Backend `ApplyListOrder` resolves branch and supplier labels before the inherited ID tie-breaker and paging. Direct number/date orders use the inherited path. The override is required because the displayed name aliases do not match navigation member names. |
+| Lookup retry | Branch and Supplier watchers subscribe under the existing access session from the first read. `ReferenceLookupBindings` drives page progress and the shared Retry action for each failed source. Permission change clears old bindings, and the applied list filter is independent of lookup retry. |
+| Return capacity | `ReadGoodsSourcesAsync` materializes eligible rows once and groups Bill and Return claims by receipt detail, then by Bill line. Create, Edit and native approval pass only the selected receipt detail IDs. The lookup still offers all eligible receipt lines. Same-tenant competing claims, including hidden branch claims, and relevant inconsistent receipt-header references still participate. The existing transaction locks and amount and stock decisions continue to apply. |
+
+The Angular Return topic under `/UserGuide/vouchers-purchasing` describes the
+new list controls in both languages. The API model, AutoMapper projections and
+database schema already carry the necessary fields. No migration, backfill or
+index was needed. Query plans, elapsed timings, concurrent reservations and
+the financial and stock effects remain part of owner acceptance. Use a new
+approved receipt and the partial billing case documented above. Compare void
+and approved records across the source screen and approval workspace. Exercise
+sort across page boundaries and retry after one blocked lookup. No delegation.
+
+Angular application compilation passed with `ngc --noEmit -p tsconfig.app.json`.
+ESLint passed for the four changed TypeScript files. The standard Karma
+configuration compiles unrelated suites with existing type errors, including
+Balance Sheet, Equipment Timesheet and Purchase Request specs. With a temporary
+tsconfig containing the Return service and shared lookup binding specs,
+`ng test --watch=false --browsers=ChromeHeadless` passed all four tests.
+The recipe freshness check passed all eight packets and the book reference
+check passed.
+
+The scoped backend build of the BranchAccess test project and its dependencies
+passed with zero errors and 30 warnings. A temporary MSBuild targets file
+excluded generated migration designers and the model snapshot from the build
+after the ordinary compile stalled on the migration history. The change does
+not require a migration. `dotnet test --filter
+FullyQualifiedName~PurchasingApprovalRevisionTests|FullyQualifiedName~Voided_bill_has_no_policy_actions`
+passed six tests. The cases include positive and zero Bill posting outputs,
+enabled-policy revision evidence, rejection of a simultaneous quantity edit,
+and void action and status presentation. An earlier expanded run failed in
+existing journal and inline-decision fixtures that returned null context and
+in the initial setup of the new void test. The focused run includes the
+corrected test setup. SQL Server posting, contention and performance, as well
+as visual acceptance, remain pending.
+
+Suggested commits are `Allow guarded supplier bill approval outputs and scope
+return capacity reads` for backend, `Fix purchase return sorting, status and
+lookup recovery` for frontend, and `Reconcile purchasing review findings` for
+documentation.
+
+## Historical review — October 2026
+
 
 Date: 2026-10-22. Scope: Purchase Request → Purchase Order (including Job-origin PO) → GRN → linked Item Issue, then Bill → supplier payment/allocation or Purchase Return → supplier ledger and reports. This is a **source-only review**. No application source was changed and no build, test, lint, browser, database, migration, commit, or deployment command was run. Runtime behaviour and deployed schema remain for owner verification.
 

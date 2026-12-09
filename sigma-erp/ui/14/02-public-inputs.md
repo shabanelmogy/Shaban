@@ -28,6 +28,7 @@
 | `addRequested` | Requests a feature-owned add/default-row/dialog workflow |
 | `removeRequested` | Requests removal by current row index; it does not mutate the collection |
 | `appEditableCollectionActions` | Optional projected action buttons with typed row and index context; replaces the default Remove button without moving action-cell ownership into the feature |
+| `#collectionFooter` | Optional template of cells for one native table-footer row. Supply one cell per data column. The shared table appends its Actions cell where applicable and keeps the footer visible in the sticky scroll frame. |
 
 When the table is inside an enclosing `app-form-section`, project the Add action
 into the section heading with the `[form-section-actions]` slot and set
