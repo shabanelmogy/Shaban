@@ -38,7 +38,7 @@ domain transitions. It is not a container for every button click.
 - backend.12: ## 12. Activate and deactivate | sha256:9f0e81c5f9c502123092dbd91de4e11b7886c0575d38a8c715fadece39f252c3
 - backend.13: ## 13. Pattern 1 — Normal entity | sha256:fff70facf9c72a34327b268510e4014d6dd0844fbdd9dcda026172514808f5fe
 - backend.14: ## 14. Pattern 2 — Master-detail, no financial effect | sha256:8cfb2a257d3163b7536c93baffbee6805603ae1401a4b9c09ba3cf6ecf0594bf
-- backend.15: ## 15. Pattern 3 — Master-detail with financial effect | sha256:2a67e3687f3bfa0a7efebf696092451fb126355ab1a07fda77c479eeecc21db1
+- backend.15: ## 15. Pattern 3 — Master-detail with financial effect | sha256:90daca92d72b56bd9ad9abd1791b977f09aec83723e71df978a0568e4c55a382
 - backend.16: ## 16. Pattern 4 — Settings | sha256:5b4ec16c72073f397552488bdae7e19dc35019ff8b1f4a921c8313471c3c00d8
 - backend.18: ## 18. Edge cases | sha256:5d2c42e2ba1b0e93ad515103518d96fad8267ed2bd6a6f935797a75dcc38917b
 

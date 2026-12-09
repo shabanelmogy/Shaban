@@ -23,6 +23,7 @@
 | 6 | [18](../18-documents-and-upload.md) | Attachments through `DocumentUploadTracker` |
 | 7 | Backend [15](../../backend/15-pattern-3-master-detail-with-financial-effect.md), [8](../../backend/08-validation-duplicates-keys-delete.md) | Transaction, posting, VAT, allocations, `AllExistAsync` |
 | 8 | [UI19 currency](../19/01-money-and-tax.md#money-and-tax-in-forms), [UI14 Allocation in Lines](../14/01-bounded-scroll-and-print.md#document-allocation-in-lines), [UI13 Allocation dialog](../13-modal-with-tabs.md#document-allocation-dialog) | Currency field and the allocation surfaces used by the document |
+| 9 | [BE15 accounting party and contact person](../../backend/15/02-journal-posting-and-accounts.md#journal-posting-policy) | Party labels, contact-person ownership, and settlement identity |
 
 Then the cross-cutting blocks listed in the [catalog](00-catalog.md).
 
