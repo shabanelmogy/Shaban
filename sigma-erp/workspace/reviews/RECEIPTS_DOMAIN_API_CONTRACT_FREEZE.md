@@ -194,3 +194,29 @@ allocation+approval models/configs/DbContext, write/detail/allocation/approval D
 and ReceiptProfiler. Frontend worker owns Receipt feature files+new vocab/topic.
 No overlapping edits; coordinate exact method/interface names with root.
 No migration/snapshot/build/test/browser/database/commit/push commands.
+
+## Customer choices in the receipt editor — 2026-12-08
+
+The owner clarified that the affected screen is Receipt and asked for a general rule for branch-dependent lookups. The receipt editor used only Receipt Type when loading parties. The selected document branch was only passed to the separate receivables read.
+
+| Concern | Governing owner | Decision |
+|---|---|---|
+| Customer choices | UI16 and Receipt.Parties | Manual customer receipt types send the selected numeric BranchId to the existing direct lookup. It returns active, eligible Individual and Company customers assigned to that branch. Select a branch before choosing a customer. Unassigned customers have no evidence of eligibility for a selected branch. |
+| Changing branch | Receipt editor and its existing party, contact and receivables streams | Clear the previous manual customer, company contact and dependent allocations. Replace the customer options and cancel the prior lookup. Keep the established staff, general receipt and source-owned flows. |
+| Saved and linked values | Receipt Detail DTO and existing source contracts | Preserve the saved label for the unchanged receipt context. The register filter remains suitable for historical cross-branch receipts. Posting and source ownership remain governed by the existing receipt contracts. |
+| Protected lookup | Receipt.Parties and the Branch Access context | With BranchId supplied, require a live, accessible branch in the tenant. Calls from the register without BranchId keep their established contract. |
+### Owner amendment — General Receipt posting lines
+
+The owner's December 8 General Receipt screenshot and follow-up select the
+accounting-line workflow. Speed Receipts C1419 calculates the general receipt
+amount as visible credits less visible debits and submits voucher lines. The
+approved General Payment directions in the Payment ledger contract supply the
+counterpart pattern. Receipt is the incoming direction.
+
+| Surface | Frozen decision |
+|---|---|
+| Entry and display | Use the Sigma financial document editor (UI08/UI13/UI14). Header: type, date, branch, receipt amount and words, method, Detail and Additional Detail. General Receipt has no party or agreement field and uses the company's base currency via the shared currency policy. Present Account, Sub Lookup, Job, Description, Debit and Credit, row Add/Remove and column totals. Keep existing receipt document and print actions. General Receipt has no receivables or charge-distribution editor. |
+| Transport | Existing Receipt Add/Update/Detail routes. Add/Update accept `postingLines` full snapshot: nullable owned `id`, positive `accountId`, optional `partnerId` and `jobId`, optional trimmed description up to 500 characters, exact decimal string debit and credit (zero on the unused side). Detail returns ordered `postingLines` with the same fields plus `accountName`, `partnerName` and `jobName` for the saved read. Other receipt types accept an empty or omitted collection. Keep the existing amount field for shared transport and derive the General Receipt amount authoritatively. |
+| Authorization and validation | Existing Receipt.Create and Receipt.Update/View and transaction branch enforce the write. Use the same regulated leaf posting-account policy and optional sub-lookup selector as General Payment. Optional Job uses the existing authorized lookup and must belong to the receipt branch. Validate tenant, branch, references, line ownership, one positive side per row, 1–500 rows, representable base currency and a positive credit-minus-debit amount. Keep amount/words read-only in the General Receipt editor. |
+| Persistence and posting | Store ordered receipt-owned lines in `ReceiptPostingLine`. Draft Save writes the receipt, its lines and a balanced unposted generated journal atomically. The journal copies each entered line and adds a debit for the net receipt on the existing collection-method account. That account cannot also appear in entered lines. Revalidate saved lines and the exact journal at approval, preserve other receipt journal shapes, and retain the existing unapproval/void and downstream-consumption guards. |
+| Existing data | Preserve existing posted journals. On the verified experimental database adopt historical current General Receipts as a one-line snapshot only when their existing account, amount and journal line uniquely agree. Keep journals untouched. Report any nonmatching records; do not guess a classification. |

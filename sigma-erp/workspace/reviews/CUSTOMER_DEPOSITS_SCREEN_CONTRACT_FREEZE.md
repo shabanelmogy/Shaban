@@ -50,6 +50,14 @@ Due To Return is a read-only maturity bucket: nonvoid InHold/Expired with positi
 | Loading | UI22/28 | LoadingService + Layout host; StateMessage for overlay reads | Global list/export/write, local auxiliary/dialog read, exactly one visible owner |
 | Reports | UI20/21/8 | Shared ReportPage/print owner, DataTable, dataTableExportRows | Complete applied scope; preserve failed read errors and Retry |
 
+### Filter placement and width — 2026-12-08
+
+| Concern | Canonical owner | Current presentation |
+|---|---|---|
+| Advanced filters | UI4, `FilterPanelComponent` | The owner moved Type and Status to More filters. Both use the existing form and participate in the active-filter count. |
+| Advanced checkbox alignment | UI4 topic 03, Payments list | Expiry Today and Due To Return use a native checkbox immediately followed by its associated label. The shared grid places the two on the same control line. |
+| Main filter widths | UI4 topic 01, UI17 topic 03, Payments list | The main grid uses the shared track override. The 16rem desktop date track fits both endpoints; the customer lookup receives the wider flexible track when granted. The single-column mobile layout uses the shared breakpoint. Visual verification is pending. |
+
 ## Limits and verification
 
 ### Handoff correction — 2026-10-26

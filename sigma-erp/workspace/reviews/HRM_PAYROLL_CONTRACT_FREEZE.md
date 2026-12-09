@@ -69,6 +69,12 @@ Owner approved Superseded and asked for a viewable operation log. Add immutable 
 
 `GET /PayrollRuns/{id}/logs` returns Result<PayrollRunLogVm[]> in chronological order: `id`, `operation` ('Created'|'Recalculated'|'Approved'), `revisionNumber`, `previousRevisionNumber: number|null`, `occurredAt`, `performedBy`, `previousAmount: number|null`, `amount`. Tenant/root ownership required, no mutation endpoint. Show shared read-only dialog/table and translated operation labels from Process workspace and management row action.
 
+### Approval Status action placement
+
+The owner directed that Approve be shown within Approval Status in the saved payroll list. UI7 and UI09 apply. Use the shared EditorDialog and DocumentApprovalCycle with the saved current revision and central policy. Native Approve uses the existing PayrollRuns transition and expected version. Configured required levels retain the shared decision actions. The saved revision supplies the native approval actor and time. The Payrolls and approvals topic explains this entry point.
+
+Verification: Angular application `ngc -p tsconfig.app.json --noEmit` and changed-file ESLint passed. The scoped Payrolls, Payroll Disbursement and shared Approval Cycle Karma selection passed 26 tests. The new payroll tests cover the dialog entry, authoritative version, required policy stage and replaced revision. Live acceptance is pending. Suggested Angular commit: `fix(payroll): move approval into approval status`. Suggested documentation commit: `docs(payroll): record approval status entry point`.
+
 ## Final source clarification — audit time transport
 
 Approval/log timestamps remain stored in UTC. Reads explicitly restore UTC DateTime kind after SQL materialization so initial mutation responses and later reads serialize consistently. The shared UI date formatter converts those timestamps to the user's local time; labels identify local time. This presentation clarification adds no accounting or workflow change. The preview revision badge identifies the saved/base revision number without describing changed candidate figures as saved.

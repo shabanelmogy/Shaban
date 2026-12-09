@@ -15,15 +15,15 @@ explicit mode; a deliberate exception is recorded in the review.
 ## Canonical provenance
 
 - master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:f44fbc944fd600cfd540d9175b9ebfd0a92a5832d91a14350ade4ce5fa3007e7
+- master.1: ## 1. Governance and review principles | sha256:8d6c548e0087fefb50b1d0d1f2ce0a0b65dd9c9a91f764743d0c105dcf96d0a5
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b5b84e2e5e8db9f38ddeaca518378bb2d9a57b53394a5d312c46ec46564974bf
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:1207051ac2a054082ed15757fa0f517541d9ff199351752370645ee7ba00e461
 - master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
 - master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
 - master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
-- ui.1: ## 1. Feature folders and wiring | sha256:5cc01bb0046ac37ffc0d8d7121fd7c4e873217f023a40e1307deadc47aefe44b
+- ui.1: ## 1. Feature folders and wiring | sha256:f75adbeacf146ce7683351690fc8e4fc53749e141a487e546198e781eb7b1fba
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
 - ui.7: ## 7. Action button cycle | sha256:7c10bdb0f997b7e95bcee31fcb61c4fa25040a81d859708d580cfc7a1921d678
 - ui.9: ## 9. Confirm: delete | sha256:5a86d1c89cac29713709575f30a616cf4d5cab08916d1dbc76c8808ec20dfd87
@@ -31,12 +31,12 @@ explicit mode; a deliberate exception is recorded in the review.
 - ui.11: ## 11. Small modal on top | sha256:36fdc93109f5edde973e9db20655074637ded2a1307d0dfc37b55f678c8571a2
 - ui.12: ## 12. Step form | sha256:aeca622906c7ec315baa055edc522f397bf3c49eb1ad0cf21fa2642fd8f13289
 - ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
-- ui.14: ## 14. Editable collection table | sha256:2ef8610309bf456287219a253c4f4e8b0d09494df4cda28f1c95b549ad972c18
+- ui.14: ## 14. Editable collection table | sha256:dfb3dff6a0fc543c3f4dd1f01476c247cbbce723e82abfe51a7c8ec97c663592
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
-- ui.16: ## 16. Dropdowns, lookups, enums | sha256:715c711fc95e61abc6cac139cd8c2ee1b2d4b6dbdf12a89b9f2cf6b68de8ce96
+- ui.16: ## 16. Dropdowns, lookups, enums | sha256:55b4cd60e682135c18d0ac180d9d969af388b6c291e6a6023609846cadc698eb
 - ui.17: ## 17. Dates | sha256:091b41901b811471ba30e616f1bde917b92b48ea65bd4c74de67e351f40a0401
 - ui.18: ## 18. Documents and upload | sha256:c1423b8e0068409bc3d9f739913a9d7c6978a2d351530ee2954600ffdb2d405b
-- ui.19: ## 19. Validation messages | sha256:bf056a3630a3ed57a36ded9e6e640349637eedeb035b861d7468fc31c6eda875
+- ui.19: ## 19. Validation messages | sha256:d300cf8c920300587e02146ea1324ad456eca708fc743fd14636bd1fae0195a0
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771
 - ui.24: ## 24. Colors, icons, buttons | sha256:0735df7d7612a3d63af9d2c53fdddff3985c05c3d59f3efa1c39c7a166575c25

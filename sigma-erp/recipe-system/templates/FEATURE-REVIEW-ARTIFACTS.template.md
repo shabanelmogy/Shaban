@@ -26,6 +26,16 @@ Delete inapplicable empty sections instead of filling repetitive N/A tables.
 | Packet check result | |
 | Maintenance / Evolution Plan | Not required / Frozen / Blocked + artifact path |
 
+## Review plan
+
+Use the two inventories and completeness check in Master1 “Planning a review”.
+List the screens, modes and handoffs in order, or link their named manifest rows.
+Use the same scope and check names in Final Reconciliation.
+
+| Screen(s), mode or handoff | Required check and owning section | Evidence to inspect and acceptance criterion | Applicability, exclusion reason or discovery question |
+|---|---|---|---|
+| | | | |
+
 ## Feature Review Manifest
 
 | Item | Decision or evidence |
@@ -45,6 +55,7 @@ Delete inapplicable empty sections instead of filling repetitive N/A tables.
 | Actions | |
 | Permission mechanism | Link the actual session/route policy and backend authorization contract (UI26, Master4) |
 | Screen dependencies and workflow (D4-28) | Link the applicable evidence rows or supported Not applicable outcomes |
+| State machine and workflow | Link the journey, transitions and reader outcomes under Master4 “Recording the state machine and workflow in a screen review”, or give the source-backed applicability decision. |
 | Overrides and forwarding methods (Master5 topic `05/03`) | Member, base member, caller and Keep/Simplify/Remove decision, or no in-scope candidates |
 | Screen data readiness (Master5) | Link the data readiness rows for each in-scope screen |
 | Applicable phases | |
@@ -193,6 +204,13 @@ only scenarios relevant to the approved contract and changed paths.
 | | | | | | | |
 
 ## Final Reconciliation
+
+Apply Master7 “Coverage of a screen review” to reconcile the plan and the
+applicable owning-document checks, including any omitted from the plan.
+
+| Owning check and screen/operation | Source evidence and outcome | Executed result, specific blocker, or reason inapplicable |
+|---|---|---|
+| | | |
 
 | Contract/path | Producer artifact | Consumer artifact | Final source evidence | Status | Required action |
 |---|---|---|---|---|---|

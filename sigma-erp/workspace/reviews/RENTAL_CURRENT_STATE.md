@@ -4,7 +4,9 @@
 |---|---|
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
-| Latest round | 2026-12-04, approved Master Agreement price lock |
+| Latest round | 2026-12-06, actual-return validation and odometer correction |
+
+Read the [entry-to-close review](Rental/RENTAL_ENTRY_TO_CLOSE_FULL_STACK_REVIEW.md) alongside the [close corrections reconciliation](Rental/RENTAL_CLOSE_CORRECTIONS_FINAL_RECONCILIATION.md). Closing now rejects future actual returns. Reopening restores the saved pre-return odometer when the canceled return still owns the reading. The bilingual guide reflects the approved master price and the saved timesheet overtime behavior. The accounting policy for reversal after settlement, the vehicle-assignment gate and the independent collection handoff await owner decisions.
 
 Start with the [corrections contract](Rental/RENTAL_TO_INVOICE_CORRECTIONS_CONTRACT_FREEZE.md) and [end-to-end review](Rental/RENTAL_TO_INVOICE_FULL_STACK_REVIEW.md). The agreement editor retains pending booking prefill across a failed load and applies it on the first successful response. The bilingual guide describes posting after final invoice approval.
 

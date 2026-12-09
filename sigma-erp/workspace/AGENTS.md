@@ -1,6 +1,6 @@
 # Sigma — mandatory agent entry point
 
-Last routing update: 2026-11-19. This is the entry for Codex, Claude,
+Last routing update: 2026-12-06. This is the entry for Codex, Claude,
 Gemini/Antigravity, Kiro and WorkBuddy; project and folder pointers point here.
 
 ## Read before Sigma work
@@ -21,9 +21,10 @@ guessing permissions.
   writes, repairs and experimental-duplicate deletion in verified Sigma
   development/test databases need no repeated permission; production,
   out-of-project databases, full reset and database drop do.
-- An unqualified review/audit is source-read-only (review artifacts allowed). A
-  plan displays the complete applicable PLAN-00 sections, including data
-  readiness/correction and verification, then stops at the plan; a named phase
+- A review/audit starts with the tier-scaled review plan (companion §2), uses
+  Master7's coverage handoff, and is source-read-only (review artifacts allowed). A request to see the plan first
+  stops before the review. Plans display the complete applicable PLAN-00 sections, including data
+  readiness/correction and verification; a named phase
   executes only that phase.
 - Implement/fix/refactor authorizes the confirmed in-scope work through contract
   freeze, implementation, scoped build, affected tests and changed-file lint,

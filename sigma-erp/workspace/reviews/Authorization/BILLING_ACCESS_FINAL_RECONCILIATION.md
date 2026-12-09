@@ -228,3 +228,7 @@ fix(billing): enforce workspace and editor permissions
 SigmaBackend:
 fix(billing): align lean responses and read permission scope
 ```
+
+## Standalone Billing menu scope
+
+The owner narrowed the standalone Billing menu to the invoice workspace shown in the reference screenshot. The shared sidebar accordion now exposes Invoices and Billing guide. The guide covers that read-only workspace. Individual invoice creation and Bill Settings keep their registered routes and grants. The menu change supersedes their earlier placement under Billing.

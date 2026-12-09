@@ -172,6 +172,63 @@ The screen-by-screen review of the application follows this order. Each screen i
 6. Apply *Business correctness first* to every decision.
 7. Record the review, with the owner-run checks.
 
+### Planning a review
+
+Start a review with its plan in the owner-facing response, scaled to the tier and
+the requested phase. For a single element, identify its rule, evidence and check
+in one line. For a screen, module or end-to-end cycle, use the following
+coverage map alongside the business journey. Read the current owning sections,
+routed topics and applicable feature amendments when selecting checks. The map
+indexes those owners and also applies to features without sales or accounting.
+
+| Plan the work | Owning guidance | Evidence to name in the plan |
+|---|---|---|
+| Bound the journey and establish the baseline | Master1–3, UI screen catalog, backend pattern catalog | First input, actors, screens/modes, upstream and downstream owners, terminal outcome, exclusions, contracts and reference sources read or still needed. |
+| Trace dependencies, approvals and access for each screen | Master4 D4-24, 26–28 and three-layer model | Settings consumed and produced, defaults and failed reads, required/optional document links, legal state transitions, blocking or tracking approval, effective route/action/API grants and record/branch scope. |
+| Plan the state machine and workflow check | [Master4 screen review procedure](04-required-decisions-artifacts-and-contract-invariants.md#recording-the-state-machine-and-workflow-in-a-screen-review) | Name the stateful screens, their independent axes and the action and downstream reader to trace. For a read-only surface identify whose state it displays. |
+| Reconcile reads, writes and actions | Master4 decision and contract tables, applicable UI/backend blocks | Grid, filters, counts, detail, editable fields, child identity, validation, duplicates, deletion, concurrency, failure/retry and downstream effects. Include calculations, currency/tax, journals, allocations, reports and output where the workflow owns them. |
+| Check the operator's path and the shared implementation | Master5, UI blocks routed by shape, backend pattern | Route to rendered screen and request handler, shared owners and local deviations, request/loading/error/cache lifecycle, draft exit, language, keyboard/focus, RTL and themes. |
+| Review responsive behavior for every in-scope screen | [Master5 responsive gate](05-continuous-quality-gates.md#rtl-theme-and-responsive-behavior), [UI29 responsive matrix](../ui/29-verification-expectations.md#responsive-consistency-gate) | Name each screen and its applicable layouts, including lists, details, forms, dialogs and reports. Identify the shared and local layout rules, the supported widths and breakpoint intervals, and the evidence needed for source and visual checks. |
+| Verify responsive filter layout | UI4 topic 04/01, UI20 and UI29 | Name the list and report filters. Check field and action order, wrapping, narrow-screen disclosure where applicable, and accessibility and RTL at representative widths. Identify the shared layout owner and the expected visual evidence. |
+| Verify both dates of a period filter | UI17 topic 17/03, UI20 for reports | Check that the same range input shows both selected dates in full. Verify required/optional behaviour, defaults, month boundaries, Reset, invalid ranges and transport of both endpoints from the form to the query. |
+| Review overrides and forwarding methods | Master5 topic 05/03 | Compare every in-scope override and forwarder with its inherited owner and callers. Record Keep, Simplify or Remove with evidence, or record the checked scope if it has none. Apply verified removals and simplifications in authorized implementation. |
+| Plan operation performance | Master5 topic 05/02 | Separate View/Create/Edit/Delete traces where supported, blocking requests and queries, index evidence and pending measurements. |
+| Establish screen data readiness and correction criteria | Master5 screen data readiness, Master1 experimental data | A realistic scenario per screen, necessary linked records, languages, states and amounts. Distinguish old data, current writer defects and unverified cases. Name retention/correction checks and permitted verification. |
+| Reconcile and hand off | Master6–7 and the companion | Representative success, denial, failure and reversal scenarios, expected effects, evidence per producer/consumer, guide coverage, open decisions, verification boundaries and owner acceptance. |
+
+**Build the plan from two inventories (tiers M/L).**
+
+1. List the in-scope screens, modes, operations and handoffs in business order,
+   from the first input to the requested endpoint. Use the scoped menu/routes,
+   feature manifest and contracts. Mark any unconfirmed item and name the
+   source that will settle it.
+2. For each item, work through the map above, the selected UI/backend shapes
+   and their routed topics, Master4 decisions, Master5 gates, Master7
+   comparisons and feature contract amendments. Expand each applicable
+   requirement into a check with its owning section, the evidence to inspect
+   and the observable acceptance criterion. A shared row names all the
+   screens it covers and the common owner and evidence.
+3. Cross-check both inventories before presenting the plan. Every scoped item
+   must have checks, and every requirement on its documented route must have
+   a planned check or a reason it does not apply. If applicability depends on
+   discovery, keep the item visible with the question, source and next check.
+   Add newly discovered items to the same plan during review.
+
+Make the extent of each check explicit. For overrides and forwarders, plan to
+enumerate the members in the scoped owners and compare each with its base and
+callers. For screen data, distinguish checking the current writer and reader
+from checking stored rows. For the latter, specify the verified experimental
+target and selection, the links, states or amounts to reconcile, or the evidence
+still needed to identify the target. Examples illustrate acceptance criteria.
+The plan must also name the full set to which each criterion applies.
+
+Show the owner the ordered scope and coverage rows in the review plan. Carry
+the same rows into Master7 “Coverage of a screen review” with their results.
+Complete source-verifiable checks during the review. Record the exact blocker
+and its effect for unresolved checks, including runtime or visual checks.
+Follow the companion's command boundary. A plan-first request presents the
+populated plan and the applicable PLAN-00 sections, then stops before the audit.
+
 ### Scope and change discipline
 
 - Review only the requested feature and directly related contracts and wiring.

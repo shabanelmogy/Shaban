@@ -158,6 +158,34 @@ Before completion:
 
 ### Final report
 
+#### Coverage of a screen review
+
+An unqualified screen or module review covers all applicable checks on its
+documented route. At handoff, reconcile the review **against the owning
+documents as well as the opening plan**. An omitted planning row still needs
+a result. Use Master1's review map, the selected UI and backend shapes and
+their routed topics, Master4 decisions, Master5 gates, feature amendments and
+the comparisons above. Keep an explicitly narrowed review within its scope.
+
+In the existing review, pair each applicable check with its screen or operation,
+owner, evidence and outcome: source match, finding, executed check with result,
+or pending with the exact missing evidence and its effect. Explain exclusions.
+Match the results back to both inventories in Master1 “Planning a review”.
+Link the [Master4 state machine and workflow evidence](04-required-decisions-artifacts-and-contract-invariants.md#recording-the-state-machine-and-workflow-in-a-screen-review)
+for each applicable screen. Surface disagreements between a decision, its
+operational effect and what users see, with the affected transition and scenario.
+Link the [UI29 responsive matrix](../ui/29-verification-expectations.md#responsive-consistency-gate)
+for each in-scope screen, with its source findings and visual acceptance status.
+For an enumerated set such as overrides, report how many were identified and
+how many received a decision, with the members and outstanding reasons traceable
+from the row. For stored-data checks, record the actual target, selection and
+result, or mark the check pending. Group checks only when the named screens
+share the evidence. Resolve each missing row or identify its blocker and
+describe the affected coverage as partial. In the
+owner-facing reply link the coverage record and state material outcomes,
+including the override/forwarder decisions and screen data readiness or
+correction results, even when the decision was to retain behavior or rows.
+
 Report proportionally:
 
 - files changed;

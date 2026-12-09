@@ -311,6 +311,44 @@ simple reference masters or lookups rather than inventing states or approvals):
      and `Status`, so `sourceStatus` resolves cleanly instead of displaying a
      blank placeholder in the approval workspace.
 
+#### Recording the state machine and workflow in a screen review
+
+In the existing feature review, show the business journey first, then use the
+Action-state table above for each stateful screen. Name the initial state,
+terminal states and independent axes. Identify each axis as stored or derived,
+give its writer or calculation and name the reader that presents it. A report
+can consume another document's state. A reference picker may have no lifecycle
+of its own. Record that outcome with its source and stop the transition check
+there. For a tier S review, follow only the affected transition or reader.
+
+For each action, trace the trigger and actor, effective permission and record
+scope, full before/after state, server guard, side effects and downstream
+dependencies. Include the applicable reverse, cancel, retry and stale or
+concurrent decision paths. State what happens to reservations, quantities,
+posting, allocations and history where the document owns them. Compare the
+writer with the list, saved editor, approval workspace and downstream reader
+where those surfaces exist. Cite a file and symbol for both ends. Give a
+success scenario and a denied or stale scenario with observable outcomes.
+
+For configurable approvals, follow one policy from Settings through its
+assignee/step, decision endpoint and persisted version to the native write and
+its effect. Record behavior with the policy disabled and enabled. Identify
+whether the last human step authorizes a separate domain action or performs
+it. Classify any manual-only, tracking-only or unwired path from evidence.
+When approval stamps values on the header or lines, trace those writes through
+the persistence guard and the source-revision calculation. Verify that the
+guard admits the required posting outputs and still detects changes to the
+inputs the approver reviewed.
+At handoff identify the transition or reader that disagrees, the consequence
+and the acceptance scenario. Label source evidence and executed results.
+
+For example, take a stock purchase order for ten units. On an approved order,
+an approved receipt of four gives partial receipt progress. A draft bill for
+those four units reserves them. Approving that bill changes invoice coverage.
+The order's approval remains Approved throughout. Check the identities and
+quantities on each source line and the resulting states on both screens.
+The applicable feature contract supplies the rules for other document chains.
+
 ### Override-justification contract
 
 | Inherited virtual method | Override in target? | Exact feature-specific reason | Inherited behavior if not overridden |

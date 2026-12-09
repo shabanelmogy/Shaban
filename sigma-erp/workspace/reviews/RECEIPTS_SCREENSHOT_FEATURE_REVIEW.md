@@ -67,3 +67,25 @@ Sigma also has a journal-side allocation path. `JournalVoucherController.cs:56�
 R1–R4 are confirmed source discrepancies. R5–R8 describe missing or partial reference coverage. For acceptance, verify the same partner in both a normal and a high-history allocation load, no configuration writes on GET, recoverable errors from the Details tab, and a booking-only lookup with the same value in grid/export. Financial acceptance should prove draft Save, posted partial allocation, existing-allocation or void restrictions, and whether the approved charge-type workflow consumes the same balance. Speed artifacts or a finance decision are required for the unresolved charge accounting and posted reallocation rules.
 
 The recipe check passed for all eight entries. No subagent or running application was used. The [frozen Receipt contract](RECEIPTS_DOMAIN_API_CONTRACT_FREEZE.md), [prior review](RECEIPTS_FULL_STACK_REVIEW.md) and [currency handoff](CURRENCY_RECEIPT_SELECTION_CONTRACT_FREEZE.md) remain the implementation references.
+
+## 2026-12-08 — Receipt and Payment presentation alignment
+
+The subsequent owner request adopted Payment as the presentation reference for comparable receipt surfaces. The [presentation contract](RECEIPTS_PAYMENT_PRESENTATION_CONTRACT_FREEZE.md) covers the visible filter and editor composition. This supersedes the earlier placement of the party and agreement filters.
+
+| Area | Reconciliation |
+| --- | --- |
+| List | Shared FilterPanel and DataTable. Main filters now show receipt number, type, branch, date range and eligible party. More filters contains agreement/booking, method, allocation status and voided only. The underlying search parameters, branch access, totals, applied-search outputs and grid columns are unchanged. |
+| Editor | The existing routed, view and embedded template share compact FormSections inside one scroll area. The first section shows document identity, date and branch. The next starts with account or party, currency and amount, and contains links, payment fields and notes. The existing typed controls and currency preview behavior are preserved. Tab panel IDs match shared EditorTabs; receipt save, approval, source locks and print paths retain their owners. |
+| Runtime boundary | No backend, data, mapping, migration or API change. The change uses the existing filter, form section and editor owners. Layout rules are feature-level sizing. Server timing and live application acceptance are pending. |
+
+Verification: `ngc -p tsconfig.app.json --noEmit` and the scoped Karma bundle compiled. All 44 Receipt list, editor, and linked-context tests passed in ChromeHeadless using a temporary spec configuration limited to Receipt. The layout specification measured equal section widths, alignment at 1080px in LTR and RTL, and wrapping at 440px. The filter specification checked the displayed two dates and the existing agreement filter payload. ESLint passed the six touched TypeScript and HTML files, including the bilingual guide. A source comparison matched every receipt form-control binding against the baseline and scoped Git whitespace checks passed.
+
+Suggested commits: `style(receipts): align the receipt workspace with payments` and `docs(receipts): record payment presentation alignment`.
+
+### Owner follow-up — Filter width, allocation totals and currency presentation
+
+- UI4 owns the filter layout. The Receipt list now attaches its existing component stylesheet to the active component and assigns extra available width to Branch and Date Range. The grid fills the row with or without the optional party selector and retains the shared small-screen layout.
+- UI14 supplies the inline totals strip below the allocation table. The Receipt editor and print output use that strip where allocation totals apply. The shared card component is no longer consumed by Receipt. The same exact allocation and balance calculations feed the strip and existing save validation.
+- UI19 records Payment presentation as the common currency standard for new and reviewed financial screens. Receipt adopts the shared automatic preview and accepted foreign rate badge, hides the base-currency badge, and presents the base equivalent using the accepted dated quote. Existing source, permission, and posting contracts still apply. The bilingual Receipt guide describes automatic preview and the allocation strip.
+
+The focused Angular test bundle compiled and all 70 Receipt and shared currency tests passed in ChromeHeadless. The tests covered the complete filter row when the optional party field is hidden, allocation totals without cards, automatic preview binding and currency equivalent. Scoped ESLint and Git whitespace checks passed. The recipe generator and both documentation checks completed for all eight recipes. Live application and actual printing remain unverified.

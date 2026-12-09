@@ -95,3 +95,33 @@ Added notes: [] to that topic, preserving the shared required contract and all
 EN/AR content. No model weakening, shared reader or runtime behavior change.
 TierS source correction; scoped diff reviewed and whitespace check passed.
 No build/test/lint/runtime/DB/migration/commit. Owner compilation still pending.
+
+### Responsive layout follow-up — 2026-12-07
+
+Scope: `/Reports/TrialBalance`, the screen 07 dense accounting report. The
+active route already uses the shared bounded report shell. A crowded filter
+strip and two stacked totals left the shared table without usable height at
+narrow or short sizes.
+
+| Concern | Owning rule and reference | Trial Balance result |
+|---|---|---|
+| Report bounds and grid scroll | UI1/02, UI20/02 and UI20/05. Compare the Customer Statement shell and the Trial Balance shared hierarchy. | The route still fills the shell. The title, controls and totals stay outside the shared DataTable, which owns the results scroll. |
+| Filters and actions | UI20/01–02. The Accounts report family owns the report form and uses ReportActions and the shared output-button group. | Trial Balance opts into wrapping fields and actions. Filters start collapsed when the available report width is 640px or less or its height is 480px or less. Actions stay visible. The toggle keeps existing form values, and validation reveals the fields. |
+| Totals | UI20/03 and shared SummaryCards | Compact Debit and Credit cards use the existing slim density and fit side by side at narrow widths. Totals still come from the report response. |
+| User guide | Master7 | The existing bilingual Trial Balance topic in Accounts explains the filter toggle and horizontal table scroll. |
+
+| Range or condition | Expected arrangement and evidence |
+|---|---|
+| 320px and 390px wide | Filters start collapsed, wrap within the strip when expanded and preserve selections. The actions and two totals stay visible. Wide columns scroll inside the table. |
+| Short report height at 360px, 480px and with 56px reserved for application chrome | The filter disclosure preserves access to the toolbar and table in the default collapsed state. When the report exceeds both size thresholds, the fields appear inline again. |
+| 619–621px, 639–641px, 760–761px and 991–992px | The route remains bounded on both sides of the shared layout changes. The mobile disclosure is present through 640px. No filter-strip or document overflow. |
+| 1024px, 1365px and 1440px | The report uses its available width with and without 280px reserved for the desktop sidebar. |
+
+The scoped Chrome fixture renders the Trial Balance and shared Accounts report
+components with the application styles, in English/LTR and Arabic/RTL and light
+and dark themes. The Trial Balance and shared Accounts report suites passed all
+25 checks, including 92 viewport, direction, theme and sidebar combinations
+in the geometry check. The Angular `sigma` development build and ESLint for
+the six changed TypeScript and template files passed. The documentation
+reference and eight packet checks passed. Signed-in
+browser acceptance with real records, including lookups and output, remains pending.

@@ -249,3 +249,47 @@ fix(journal-vouchers): preserve nullable approval history dates
 تحقق المالك: افتح Journal من قائمة مطبّق عليها البحث وتأكد بقاء الرابط/الصفحة؛ طابق السطور والحساب/الطرف والنوع والمجاميع مع القيد المحفوظ في manual/generated/pending/voided. اختبر استجابة فارغة و404/false/error وRetry وإغلاق الطلب البطيء وإعادة الفتح لقيد آخر؛ يجب ألا تظهر سطور أو totals قديمة أو loader وراء mask. تحقق EN/AR/light/dark/narrow والتمرير/footer/focus/Escape/Cancel، ثم تأكد أن View وPrint يعملان كما قبل. البناء والتشغيل/المتصفح/SQL/قياس الزمن عند المالك. لم تنفذ builds/tests/lint/database/browser/migrations/commits/push/deploy/Graphify/Sigma MCP.
 
 اقتراح commit للواجهة: open jv journal in shared read dialog. للخلفية: expose lightweight journal voucher journal read. للوثائق: document shared journal dialog ownership. اقتراحات فقط ولم تُنفذ.
+
+## توحيد عرض العملة في محرر القيد — 2026-12-08
+
+طلب المالك تطبيق تنسيق العملة المعتمد في Payment على JV. النطاق عرض العملة في المعلومات الأساسية والتفاصيل والطباعة. يحكم عقد مسودة اليومية معاينة الهدف والتاريخ والتأكيد، ويحدد عقد قراءات اليومية معنى مبلغ القائمة الأساسي.
+
+| البند | الكتاب | المرجع | المالك | المطابقة المطلوبة |
+|---|---|---|---|---|
+| شارة السعر وتاريخه | UI19 | Payment details وDocumentCurrencyComponent | شارة العملة المشتركة | عرض نسبة العملة إلى الأساسية من اللقطة المقبولة أو المحفوظة وإخفاء شارة العملة الأساسية |
+| اختيار العملة والتاريخ | UI19 و[CURRENCY_JOURNAL_DRAFT_CONTRACT_FREEZE](CURRENCY_JOURNAL_DRAFT_CONTRACT_FREEZE.md) | JV details وPreviewCurrency | محرر القيد وخدمة اليومية | استخدام تنسيق الاختيار المعتمد مع زر المعاينة والتأكيد الخاصين بالقيد حسب العقد المجمد |
+| مبالغ التفاصيل والطباعة | UI19 وUI28 | Payment details وJV print | FinancialNumberPolicy وعرض القيد | تسمية المبالغ برمز عملتها ودقتها، وعرض الأساسي مرة واحدة وعرض المقابل الأجنبي من دليل القيد، مع الحفاظ على أساس مبلغ القائمة |
+
+تطابق التنفيذ مع الجدول. يشترك محررا Payment وJV في شارة السعر وتوزيعها، وتستخدم المعاينة زر القيد وتأكيده المجمّدين. تستخدم المقابلات في المسودة تقريب كل سطر كما في الخدمة، ويستخدم العرض والطباعة المبالغ الأساسية ولقطة السعر المحفوظة. يدل تحذير التاريخ الأجنبي على غياب الأصل، وتبقى مبالغه موسومة بالأساسية. حُدّث دليل القيد داخل التطبيق بالعربية والإنجليزية.
+
+نجح تجميع Angular باستخدام ngc مع tsconfig.app.json وnoEmit، ونجح ESLint للملفات المتغيرة. نجح 57 من 59 اختبارًا في مجموعة JV والمكوّن المشترك، منها حالات العملة الأربع الجديدة. أعاد تشغيل محرر JV السابق من HEAD إنتاج فشلي اختبار سحب الصلاحية من مسودة معدّلة وقرار تجاهل المسودة، ونجحت الاختبارات الأخرى في تشغيل المقارنة الذي شمل أيضًا Payment وReceipt. المراجعة البصرية داخل التطبيق متبقية.
+
+### Owner correction to the currency interaction — 2026-12-08
+
+The owner asked for the Payment interaction when choosing a currency. This supersedes the manual button decision in the preceding reconciliation. The [updated JV contract](CURRENCY_JOURNAL_DRAFT_CONTRACT_FREEZE.md#owner-clarification--automatic-currency-preview-2026-12-08) records the full flow and an example. The Arabic and English in-app guides explain selection, acceptance, cancellation and Retry.
+
+| Concern | Owner and reference | Reconciliation |
+|---|---|---|
+| Automatic trigger | UI19, Payment editor and JV preview action | Currency and valid date edits start the journal preview. The explicit Preview button was removed. |
+| Feedback | UI19 and the shared document currency rate badge | The inline badge shows loading at Currency and then the accepted foreign exchange rate and effective date. |
+| Draft integrity | JV contract and shared confirmation | Apply updates the draft together. Cancel restores the prior selection. Retry is shown on failure, and Save requires the applied selection. |
+
+Angular application compilation passed with `ngc -p tsconfig.app.json --noEmit`. The scoped Karma run for JV and DocumentCurrency finished with 60 of 62 tests passing. The three new tests cover automatic selection and its rate badge, partial date input and cancellation, and Retry after a failed quote. The adapted preview-permission test also passed. The two existing tests for dirty draft preservation and local discard still fail as on the prior baseline. Changed-file ESLint passed. Live visual verification is pending.
+
+Suggested frontend commit: `fix(jv): preview currency changes automatically`. Suggested documentation commit: `docs(jv): specify automatic currency selection`.
+
+### Single Date field reconciliation — 2026-12-08
+
+The owner clarified that Payment has one Date field. In JV the Date slot now contains the editable voucher date for users with the preview grant and the applied date for read-only users. The extra field and label were removed. The preview request uses the visible Date and the selected currency. The service resolves the applicable rate from the table, and the shared badge displays the quoted effective date. See the [single-date decision and dated example](CURRENCY_JOURNAL_DRAFT_CONTRACT_FREEZE.md#owner-correction--one-voucher-date-2026-12-08).
+
+Angular application compilation passed with `ngc -p tsconfig.app.json --noEmit`. The scoped Karma run for JV and DocumentCurrency finished with 60 of 62 tests passing. The single Date input, use of its date in the automatic request, different rate effective date and restoration on cancel are covered by the updated regression tests. The two existing draft-access tests reproduce the prior baseline failures. Changed-file ESLint passed. Live visual verification remains pending.
+
+Suggested frontend commit: `fix(jv): use the voucher Date for currency lookup`. Suggested documentation commit: `docs(jv): distinguish voucher and rate dates`.
+
+### Customer allocation test data, 2026-12-08
+
+The owner requested customer journals for a manual Allocation trial. The configured and independently verified hosted development target was SQL5106.site4now.net / db_a82a9c_sigmaoperations1, subscription 1007. The batch used the Default Branch (20), the open December 2026 period, base AED, the live customer contact-group account 193 and offset account 81. Customer rows were limited to the existing synthetic identities DEMO-CUST-01 and DEMO-CUST-02.
+
+One guarded SQL transaction used the journal-allocation and currency locks and advanced the existing JV counter by five. The write added five approved, posted journals (IDs 123–127), ten details, five base-currency snapshots, and five approval history rows under the explicit Sigma demo seed actor. It was rehearsed with rollback before committing. All vouchers balance. A fresh eligibility read matched the 500 AED debit to separate 200 and 300 AED credit sources for DEMO-CUST-01, and the 240 AED debit to one 240 AED credit source for DEMO-CUST-02. The scoped reads found zero saved allocations against these journals.
+
+Search 8 December 2026 in Default Branch. Use the Allocation action on JV639238827340374417 or JV639238827340374420 and select its customer debit line. The application interaction and allocation write are left for the owner's trial.

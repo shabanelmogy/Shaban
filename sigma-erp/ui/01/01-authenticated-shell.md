@@ -43,30 +43,35 @@ theme/background subscriptions and body-class cleanup (runtime retirement,
   LayoutInit/ScriptsInit, template plugin bootstraps or demo drawers/modals in
   the active shell. Browser titles derive from Router/catalog/translations,
   independently of whether navigation is visible.
-- LayoutComponent owns one flex viewport: header above workspace; a280px
-  desktop aside from992px, one flexible content region and a fixed footer.
-  The header button explicitly hides/shows the aside, giving its width back to
-  content. Below992px PrimeNG Drawer owns mask/Escape/focus and closes after
-  successful navigation to another page that started after the drawer opened.
+- LayoutComponent owns one flex viewport: header above workspace; a 280px
+  desktop aside from 992px (collapsing to a 68px mini icon rail persisted per
+  user in `localStorage`), one flexible content region and a fixed footer.
+  The header button toggles expanded/rail mode on desktop and opens/closes the
+  Drawer below 992px. PrimeNG Drawer owns mask/Escape/focus and closes after
+  successful navigation to another page that started after the drawer opened;
+  manual/Escape close returns focus to the header menu button, and search
+  Escape clears non-empty queries without closing the Drawer.
   Capture the current or last-successful Router navigation ID on every open,
-  including shortcut opening. Compare parsed UrlTree roots on NavigationEnd,
-  preserving matrix parameters and outlets while ignoring query and fragment
-  changes. Earlier in-flight navigation completion retains the newly opened
-  drawer. Render only one menu instance. Use logical CSS and
-  Sigma tokens; never copy Bootstrap layout utilities into this shell.
+  including shortcut opening (delayed until `onShow` on mobile). Compare parsed
+  UrlTree roots on NavigationEnd, preserving matrix parameters and outlets while
+  ignoring query and fragment changes. Earlier in-flight navigation completion
+  retains the newly opened drawer. Render only one menu instance. Use logical
+  CSS and Sigma tokens; never copy Bootstrap layout utilities into this shell.
   PrimeNG21's Drawer destruction skips mask cleanup when visible already became
   false during leave. The bounded ShellDrawerCleanupDirective invokes that
   instance's exported idempotent destroyModal if its mask survives destruction.
   Retain it until the publisher fixes this lifecycle; do not patch node_modules
   or sweep arbitrary body masks. Verify immediate mobile-close → desktop resize
   leaves no mask blocking the next page.
-- Desktop brand region and aside share `--sigma-navigation-width: 280px`
-  from LayoutComponent, including their borders. The logo region begins at
-  logical start; its32px hide/show button is centered on the logical-end border
-  between navigation and content. Below992px use a normal40px drawer button.
-  Preserve accessible expanded/action labels and mirrored directional glyphs.
-  Keep shortcut labels compact at992–1400px and bound wide direct labels to100px
-  without removing their full accessible names, titles or overflow actions.
+- Desktop brand region and aside share `--sigma-navigation-width: 280px` and
+  `--sigma-navigation-rail-width: 68px` from LayoutComponent, including their
+  borders. The logo region begins at logical start (displaying the compact
+  brand mark in rail mode); its 32px toggle button is centered on the
+  logical-end border between navigation and content. Below 992px use a normal
+  40px drawer button. Preserve accessible expanded/action labels and mirrored
+  directional glyphs. Keep shortcut labels compact at 992–1400px and bound wide
+  direct labels to 100px without removing their full accessible names, titles or
+  overflow actions.
 - A menu group row ends with its disclosure chevron; the independent Pin is
   before it, so a hidden Pin never reserves trailing space after the arrow.
   Custom rows own8px padding and publisher wrappers add none. Native
@@ -91,19 +96,21 @@ theme/background subscriptions and body-class cleanup (runtime retirement,
   Rows grow naturally while fixed controls remain centered. This keeps third/deeper-level actions within the existing
   viewport without clipping their focus outlines or changing pin/chevron order
  .
-- Selecting a sidebar page preserves the current bounded menu scroll position
- .
+- Selecting a sidebar page directly inside the menu preserves the current
+  bounded menu scroll position. External navigation (Appbar shortcuts, in-page
+  links, browser Back/Forward, deep links) automatically expands the selected
+  item's ancestor groups (retaining root single-group accordion) and reveals it.
   Keep the existing panel-item objects, child arrays and disclosure alive on
   ordinary route changes; update active styling in place instead of rebuilding
   the publisher model. A route signal read by the projected row template keeps
   its active classes current across OnPush publisher views. Leaf commands cancel
   pending group alignment without requesting their own reveal; NavigationEnd
-  updates selection without restarting alignment, including real path changes
-  and reselecting the current page. Query/fragment-only route changes also do
-  not start a fresh reveal. Search/language changes may rebuild the
-  model for their own purpose; existing manual-cancellation, remount, keyboard,
-  Pin and native-scroll ownership stay intact. No window scrolling, node
-  reordering, artificial spacer or feature-specific tracker workaround.
+  updates selection without restarting alignment on internal clicks, including
+  reselecting the current page. Query/fragment-only route changes also do not
+  start a fresh reveal. Search/language changes may rebuild the model for their
+  own purpose; existing manual-cancellation, remount, keyboard, Pin and
+  native-scroll ownership stay intact. No window scrolling, node reordering,
+  artificial spacer or feature-specific tracker workaround.
 - Exactly one sidebar row is the current page. Several
   catalog entries may open the same route, and a parent route also prefixes its
   child pages, so route matching (exactActive/activeExclusions) only yields
@@ -111,10 +118,17 @@ theme/background subscriptions and body-class cleanup (runtime retirement,
   path: the most specific matching route, then the entry the user chose last,
   then the first in catalog order; reselecting another entry for the already
   open page updates the selection without navigation. Groups are never the
-  current page, even when they carry a link. Only groups on the selected path
-  auto-expand and show primary label/icon colour without the row fill; the
-  selected leaf carries `aria-current="page"`. Do not fix duplicate selection by
-  editing catalog links.
+  current page, even when they carry a link. Root headers carry a 26px icon
+  pill; an expanded root group or active root leaf renders a distinct primary
+  gradient card, border, logical-start accent bar and solid primary icon badge,
+  while a collapsed root ancestor uses `.sigma-panel-item--has-active` with
+  primary-soft fill and tinted icon badge only when no other root header is
+  expanded (opening a new main menu clears active styling from previously
+  selected collapsed root headers and rail icons); nested expanded/ancestor
+  groups show a subtle tint without competing with the single selected leaf
+  (`aria-current="page"`). Keyboard focus outline applies only on
+  `:focus-visible` without overriding active backgrounds. Do not fix duplicate
+  selection by editing catalog links.
 - Active sidebar rows use the existing route-derived active state in the shared
   SidebarMenuComponent. Paint the whole custom row, including
   its Pin area, with `--sigma-primary-soft`, a1px border mixing38% primary with
@@ -190,31 +204,37 @@ owner interactive visual acceptance remain distinct.
 **Canonical shared owner:** existing `SidebarMenuComponent`, using PrimeNG21
 PanelMenu and the one MenuCatalogService tree. Translate/filter the adapter
 without copying route lists or changing catalog/pin identities. Preserve leaf
-exactActive/activeExclusions, recent visits and translated parent/child search;
-rebuild labels on language change. Ctrl/Command+K and slash focus search, opening
-hidden navigation through LayoutComponent when needed; never steal modal focus.
+exactActive/activeExclusions, recent visits (normalizing invoice variants even
+while collapsed/hidden) and multi-token bilingual parent/child search with
+safe `<mark>` highlights and live match announcements; rebuild labels on
+language change. Ctrl/Command+K and `/` focus search when unblocked (expanding
+the rail or opening the mobile Drawer when needed); never steal modal/popover
+focus. Keep direction-aware arrow keys (`ArrowLeft`/`ArrowRight` flipped in
+RTL across root and nested levels, syncing `PanelMenuList` active paths for
+pre-expanded Level 3 keyboard reachability) and roving Pin `tabindex`.
 
 PrimeNG owns disclosure/keyboard state. Root multiple=false preserves sibling
-accordion behavior; route/search supply initial expansion. Hide/show and
-desktop/Drawer remounts preserve expanded and collapsed groups plus search text
-through the typed SidebarMenuState owned by the existing LayoutComponent and
-passed to its single mounted menu. This is transient workspace state, not local
-storage or a user/account preference. Snapshot final publisher item.expanded
-after rendering and before rebuilding/destruction, so root sibling auto-collapse
-is retained too. Cache stable catalog group IDs in the adapter; never key saved
-state by translated labels or DOM positions. Keep search expansion separately;
-changing the query resets only search disclosure, and clearing search restores
-normal disclosure. Reopening the same query retains its disclosure. Known saved
-group states take precedence over initial route expansion; route-derived active
-leaf styling remains authoritative. Do not retain another hidden menu instance
-or change Drawer mask/focus ownership merely to preserve state.
-The shared adapter
-honors optional MenuItem.autoExpandOnActive (default true). The main
-Reports group sets false, so duplicate report links do not
-open it automatically on initial rendering or route-driven rebuilds. Manual
-publisher disclosure and search expansion remain available; other groups
-retain active-route expansion. Catalogue expanded remains a group marker,
-not the publisher's initial open state. The custom item
+accordion behavior; route/search supply initial expansion. Rail/expanded
+switches and desktop/Drawer remounts preserve expanded/collapsed groups,
+scroll position and search text through LayoutComponent's `SidebarMenuState`
+passed to its single mounted menu. This is transient workspace state, not user
+account state, while desktop rail mode itself persists per user in
+`localStorage`. Snapshot final publisher `item.expanded` on toggles, before
+search rebuilds and on destruction (never unconditionally inside
+`ngAfterViewChecked`), so root sibling auto-collapse is retained too. Cache
+stable catalog group IDs in the adapter; never key saved state by translated
+labels or DOM positions. Keep search expansion separately; changing the query
+resets only search disclosure, and clearing search restores normal disclosure.
+Reopening the same query retains its disclosure. Known saved group states take
+precedence over initial route expansion; route-derived active leaf styling
+remains authoritative. Do not retain another hidden menu instance or change
+Drawer mask/focus ownership merely to preserve state.
+The shared adapter honors optional MenuItem.autoExpandOnActive (default true).
+The main Reports group sets false, so duplicate report links do not open it
+automatically on initial rendering or route-driven rebuilds. Manual publisher
+disclosure, external direct Reports navigation and search expansion remain
+available; other groups retain active-route expansion. Catalogue expanded
+remains a group marker, not the publisher's initial open state. The custom item
 adapter owns one native anchor per leaf. Do not also set the publisher root
 routerLink: PrimeNG21 renders that root anchor even with an item template.
 Keep publisher roving focus, custom leaf/group elements tabindex=-1 and a
@@ -223,12 +243,14 @@ Group Enter activates the group button rather than the first Pin; native leaf
 links retain href/modified-click navigation. Retain active exclusions through
 the custom active style rather than a second RouterLinkActive rule.
 
-An explicitly opened group requests one pending header reveal. After render,
-consume it only if still connected, within the menu viewport and expanded;
-write only that viewport's scrollTop, clamped by the native range. Closing,
-Pin and route/search expansion do not request movement. Keep focus and page
-position; no scrollIntoView or Metronic measured-scroll plugin. Search stays
-above the flexing internal menu scroll owner.
+An explicitly opened group aligns its heading toward the top of the menu scroll
+viewport with an 8px top inset, clamped to its available range. Wait for
+rendered expanded state and layout, observe menu/motion-container resize
+events, and auto-disconnect the observer once settled (420 ms) so late viewport
+resizes never hijack scroll. Closing, Pin and internal leaf clicks do not
+request movement. Keep focus and page position; no scrollIntoView or Metronic
+measured-scroll plugin. Search stays above the flexing internal menu scroll
+owner.
 
 On a remount with retained disclosure, request one reveal after the adapter has
 rendered. Prefer the active visible leaf, then its deepest visible ancestor,
@@ -253,32 +275,25 @@ source conformance only, visual acceptance pending.
 
 ### Desktop navigation visibility
 
-The new header's explicit Angular toggle replaces the historical75px Metronic
-rail/hover attributes. Default desktop navigation is visible, hidden navigation
-returns the full280px to content, and hover does not reopen it. Below992px the
-PrimeNG Drawer owns visibility. Do not add per-feature margins or plugin/body
-attribute toggles. Preserve query/deep-link state and responsive internal scroll.
+The header toggle switches desktop navigation between the 280px expanded menu
+and a 68px mini icon rail (`--sigma-navigation-rail-width: 68px`), persisted
+per user in `localStorage`. Rail icons show direction-aware PrimeNG tooltips;
+group icons open a body-appended side flyout popover (`.sigma-rail-flyout`)
+supporting nested subgroups, Pins and an action to expand the full menu. Hover
+alone does not expand the rail. Below 992px the PrimeNG Drawer owns visibility.
+Do not add per-feature margins or plugin/body attribute toggles.
 
 ### Sidebar motion
 
 Motion is CSS owned by the shell, decorative only, and off under
 `prefers-reduced-motion: reduce`. It plays only after a user action: the desktop
-slide only after the header toggle (`LayoutComponent.navigationMotion`, reset on
-a breakpoint change), and row motion only for a group the user just opened:
-`SidebarMenuComponent` adds `sigma-menu-opening` to that group's content
-container for 1.2 s after a click on its row or Enter/Space/Right on it, when the
-publisher has expanded it. Selecting an item, load, refresh, search, language or
-access rebuilds and the mobile Drawer's menu render without motion. Every motion uses one soft ease-out curve,
-`cubic-bezier(.22, 1, .36, 1)` (`--sigma-menu-ease` in the menu). Desktop show/hide uses Angular
-`animate.enter`/`animate.leave` on the aside (`sigma-shell__navigation--enter`
-/`--leave` in `layout.component.scss`): the width opens over 460/380 ms while
-the menu keeps its 280px width and slides 48px in from the inline start. In `sidebar-menu.component.scss`: the group
-chevron rotates over 420 ms; a row's background and icon (scale 1.06) ease on
-hover over 340 ms; the
-current row's selection bar (`::before`) is static; and the rows of
-a group that opens fade and slide 12px in from the inline start over 520 ms
-with a 45 ms stagger (PanelMenu hides a
-closed group with `display: none`, so each opening restarts it). The mobile
-Drawer keeps PrimeNG's own slide. Motion uses transform and opacity only inside
-the menu, so it never changes row layout or the reveal/scroll alignment above.
+rail transition only after the header/rail toggle (`LayoutComponent.navigationMotion`,
+reset on a breakpoint change), and row motion only for a group the user just
+opened (`sigma-menu-opening` for 420 ms after click or Enter/Space/expand-arrow).
+Load, refresh, search, language, access rebuilds and mobile Drawer render
+without motion. All motion uses `cubic-bezier(.22, 1, .36, 1)` (`--sigma-menu-ease`):
+desktop width transition takes 240 ms; chevron rotates in 220 ms; row hover
+and icon scale (1.06) ease in 140 ms; opening rows fade/slide 12px from inline
+start over 200 ms with a 22 ms stagger (capped at 160 ms). Motion uses transform
+and opacity inside the menu so it never changes row layout or reveal alignment.
 

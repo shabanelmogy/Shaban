@@ -25,6 +25,10 @@ applicable sections below. Do not summarize away data readiness, correction or
 retention, migration, verification, or open decisions. Mark a section `Not
 applicable` with the reason when the scope proves it does not apply.
 
+For a review plan, apply the two inventories and completeness check in Master1
+“Planning a review” to the owner-facing plan and the sections below. Use review
+slices for a source-only request and the companion's Plan-mode handoff.
+
 ## Purpose
 
 - Understand what Sigma already owns before adding a parallel concept.

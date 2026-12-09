@@ -4,11 +4,15 @@
 |---|---|
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
-| Latest review | [2026-12-04 end-to-end findings](LIMOUSINE_FEATURE_REVIEW.md) |
-| Latest implementation | [Billing and workflow reconciliation](LIMOUSINE_BILLING_AND_WORKFLOW_FINAL_RECONCILIATION.md) |
+| Latest review | [2026-12-06 booking through financial closure](LIMOUSINE_FEATURE_REVIEW.md#booking-through-financial-closure) |
+| Latest implementation | [Entry-to-close corrections](LIMOUSINE_ENTRY_TO_CLOSE_CORRECTIONS_FINAL_RECONCILIATION.md) |
 | Earlier reconciliation | [LIMOUSINE_FIXES_FINAL_RECONCILIATION.md](LIMOUSINE_FIXES_FINAL_RECONCILIATION.md) (130 KB) |
 
-The six 2026-12-04 findings are implemented. They cover invoice eligibility, partial VAT allocation, base-currency tax precision, actual finish preservation, dispatch validation and tax previews. The bilingual guide now explains draft reservation and final approval.
+See the [document coverage](LIMOUSINE_FEATURE_REVIEW.md#coverage-by-owning-rule), [45 module service overrides](LIMOUSINE_FEATURE_REVIEW.md#overrides-and-forwarders) and [screen data decisions](LIMOUSINE_FEATURE_REVIEW.md#screen-data-and-correction-decisions). Tenant 1007 still needs source documents for trip and invoice repair. Three exact settings duplicates were retired.
+
+The December 6 implementation addresses all six source findings. Generation replays an operation identity, booking edits check the loaded revision, and an operational trip keeps its automatically assigned vehicle during a notes-only edit. Reset clears the applied selection, mode switches confirm discard, and all Single invoices display their period.
+
+The six December 4 corrections remain present in source. Draft generation reserves a trip portion, final approval posts its journal, and the invoice reaches Closed when effective allocations equal its gross.
 
 ## 2026-12-02 round
 
@@ -21,18 +25,12 @@ The six 2026-12-04 findings are implemented. They cover invoice eligibility, par
 - Invoice list location confirmed: `/Invoice/limousine`; generation `/LimousineInvoice/create`; guide corrected.
 - No-show trips are billable: charges entered when marking no-show, correctable with a reason until invoiced (contract amendment).
 - External vehicle cost: kept on the trip as in Speed; trips list filter by supplier for reconciling the supplier bill (contract amendment). Automatic posting waits for settings.
-- Trip number is the tenant balance key. Migration `20261202185418_TripBookingUniqueNo` exists in source. Database application is unverified.
+- Trip number is the tenant balance key. The hosted database records migration `20261202185418_TripBookingUniqueNo`.
 - Deferred: quotation to trip, tariff pricing; customer tax exemption, tax-inclusive prices and unread billing settings wait for the cross-screen settings review.
 
 ## Summary (2026-10-31)
 
-- Confirmed fixes implemented: tariff matrix (trip type × tariff group × rate type), mandatory assignment as an explicit event with a saved reason, booking branch independent of the vehicle, precision and cache corrections.
-- The rate editor is back to the original tariff sections as collapsible sections (owner's choice after a layout diagnosis).
-- Utilization report: first page of 120 rows, then batches on scroll; totals cover the whole period; print and Excel fetch a separate complete response.
-- Trip list: termination tax loads only when the termination dialog opens (9 → 7 source reads).
-- Trip booking: two horizontal tabs; general data split into six vertical tabs.
-- Tariff report: one tab per section of the report response.
-- Migration `20261031081301_PreserveTransportationTripDatesAndQuantityPrecision` was edited at the owner's request to drop and re-add the rate check constraint around the type change.
+- Tariff matrix, collapsible tariff sections, booking branch, explicit forced assignment, quantity precision, paged utilization with complete export, and on-demand finish tax reads are covered by the earlier reconciliation.
 
 ## Contracts and plans in force
 
@@ -45,6 +43,6 @@ The six 2026-12-04 findings are implemented. They cover invoice eligibility, par
 - Owner verification of the 2026-12-02 contract (seven checks in its last section).
 
 - Full automatic time/distance/waiting charges, tax categories and quotation conversion with trip capacity: partial reference parity.
-- Database migration history, build, tests and runtime acceptance.
+- Build, tests, demo coverage and runtime acceptance.
 
-See “Findings” and “Partial-invoice arithmetic” in the latest review.
+See “Open findings” for the December 6 review and “Partial-invoice arithmetic” for the older regression case.

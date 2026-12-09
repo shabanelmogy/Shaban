@@ -65,25 +65,33 @@ and currency precision also flow through the existing source-document picker.
 This UI contract does not authorize accounting transitions or changing linked
 document currency; their financial owners remain authoritative (BE15).
 
-**Currency field in connected financial editors.** Use the Credit Note
-`DocumentCurrencyComponent` presentation as the reference for adopted
-currency-enabled forms. Set `showRateBadge` and `autoPreview` on the shared
-component. Place it with the document header fields. Under the selector, the
-shared badge shows loading or the accepted conversion rate and rate date, with
-the amount and date isolated for RTL. Changing the currency or recognition date
-requests a new preview. Apply the accepted snapshot, amounts and currency
-precision together. Keep editable amounts and dependent header fields stable
-during the preview, and keep the component available to show an error and Retry.
-Gate Save on an accepted selection for the current date and currency.
+**Common currency presentation across financial screens.** Apply this
+standard when creating or reviewing a screen that shows document currency.
+Payment is the reference for the adopted editor layout; the shared
+`DocumentCurrencyComponent` owns the selector, accepted rate and rate date.
+Put the currency next to the amount. In an editor with an approved currency
+selection contract, enable `showRateBadge`, `hideBaseRateBadge` and
+`autoPreview`. Changing the currency or recognition date starts a preview,
+and the shared owner handles confirmation, errors and Retry. Apply the
+accepted snapshot, converted amounts and precision together. Keep dependent
+amount fields stable during the preview and gate Save on a selection valid
+for the current date and currency.
 
-For a new document that gets its default from an accounting party, wait for
-that party and its resolved default before initializing the quote. Use the
-existing lookup that resolves the actual accounting party, including a
-supplier or its equivalent where the contract supports it. A source-owned
-currency remains locked, including the base currency for counterparty
-allocations that are base-only. On Edit/View, use the persisted currency and
-snapshot. Apply this pattern when adopting or reviewing other connected
-financial editors under their own permissions and currency contracts.
+For an accepted foreign-currency quote, show the source and base currency
+codes, the dated rate, and the base equivalent when an amount can be
+calculated from that quote at base precision. Render no rate badge or
+duplicate equivalent for a base-currency selection. Use the saved currency
+and snapshot in View, print and historical output. When a new document
+defaults from its accounting party, wait for the applicable default. Keep
+the existing source currency lock and its actual reason visible. Source-owned
+and base-only documents show the resolved currency read-only.
+
+Show the currency code with the amount or in its corresponding Currency
+column on lists, reports and print. Use the amount's own currency precision,
+isolate the numeric rate and currency codes for RTL, and keep different
+currencies separate in totals unless an existing report contract owns a
+base conversion. The common presentation leaves quote and posting rules
+with the owning document contract.
 
 For a source-owned base-currency amount, pass no partner identity and set
 `requiredBasePolicy=true` on this same read-only owner. Its policy read and

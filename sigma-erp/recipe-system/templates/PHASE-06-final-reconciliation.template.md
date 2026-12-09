@@ -79,8 +79,9 @@ Record each as match, finding or Uncertain, with actual symbols.
 | 17 | Reports: Phase 2 report evidence ↔ final slicing, counts, totals, print/Excel scope | UI20, UI21 |
 | 18 | Completed screens ↔ module user-guide topics (EN/AR), registration and menu entry | Master7 |
 | 19 | Screen cache source matrix ↔ final source for every row | UI2 topic `02/01`, Master5 topic `05/02` |
-| 20 | Screen dependencies and workflow rows ↔ final source and owner checks | Master4 D4-28, Master7 |
+| 20 | Screen dependencies, state machine and workflow rows ↔ final writers, readers and owner checks | Master4 D4-28 and its state machine and workflow review procedure, Master7 |
 | 21 | Screen data readiness plan ↔ findings, data outcomes, confirmed writer fixes and remaining demo checks | Master5 §Screen data readiness and cleanup |
+| 22 | Scoped overrides and forwarding methods ↔ base behavior, actual callers and disposition | Master4 override contract, Master5 topic `05/03` |
 
 ## Required outputs
 
@@ -92,6 +93,9 @@ Record each as match, finding or Uncertain, with actual symbols.
   `05/01`); authorized migrations (Master7). Browser execution needs its own request.
 
 ### Reconciliation table
+
+Apply Master7 “Coverage of a screen review” and link the completed coverage
+rows from the owner-facing handoff.
 
 | Contract/path | Producer artifact | Consumer artifact | Final source evidence | Status | Required action |
 |---|---|---|---|---|---|
