@@ -69,7 +69,13 @@ Customer for customer types and Staff for staff type. New GET /Receipt/parties
 owned live active choices, no cache opt-in. Direct read keeps current policy;
 no broad Partner/GetSelect picker. General returns no party choices.
 
+The owner requested separate Customer Receipt and Supplier Receipt choices on 2026-12-09. Customer Receipt retains `ContactReceipt` (0). The standalone `SupplierReceipt` (7) uses the same stored partner reference and requires an active supplier in the current tenant. The typed party read and receipt writes require Supplier Lookup for this choice. The editor uses the Supplier reference for its currency default and the saved receipt snapshot for a retained document. The existing Receipt journal owner debits the collection account and credits the supplier’s linked account. Customer contacts and customer documents are excluded from Supplier Receipt.
+
+The owner extended the Payment editor pattern to Receipt. Create and Edit show a single Party Receipt choice followed immediately by Customer and Supplier radios. A newly selected party receipt defaults to Customer. Saved receipts restore the radio from the stored receipt type. Source-linked contexts retain their source party. Receipt writes, filter values and displayed register labels keep the concrete Customer Receipt and Supplier Receipt types.
+
 ## Receivable allocation: exact ledger targets, one source authority
+
+The owner extended the editor Allocation tab to Supplier Receipt. A typed Supplier Receipt lookup requires Receipt Receivables and Supplier Lookup. Its eligible targets are the positive, unallocated supplier debit lines on approved standalone Supplier Payment and Advance Payment journals with one authoritative payment owner, plus eligible manual journal lines. Use the same supplier, linked account, branch and base currency. The existing Receipt draft allocation inputs, balance checks, approval transaction and credit-line settlement apply. The separate posted receipt allocation action retains its existing type eligibility.
 
 New GET /Receipt/receivables?partnerId=&branchId=&receiptId= (optional) returns
 Result<List<ReceiptReceivableVM>>; bounded complete max500 candidates (fail on501,
@@ -161,6 +167,8 @@ not its payment/card/BankId accounting. No broad FX or tax-policy changes.
 
 ## UI/shared/cache/performance/ownership
 
+Saved Receipt view uses the existing read-value and status styles. Its routed header keeps the receipt number in the subtitle and shows the current approval or void status in the fourth voucher field. Saved notes and amount in words wrap across lines, and optional details appear when the receipt contains values. Card dates and values come from the saved receipt. Foreign currency rate presentation uses the saved quote and the shared currency rate component, with no editor currency lookup in View. The editor controls and print template keep their existing behavior.
+
 List/editor all typed, shared filter/date/money/status/table/actions/confirm/
 reason/approval/journal/log/print/export/DocumentUploadTracker. Never blank error
 callbacks, double success, hardcoded business labels or local palette. Global
@@ -169,6 +177,10 @@ read dialogs, silent retained reference refresh. Cache only actual opted sources
 (Branch/Customer/PaymentMethod etc); operational agreements/banks unless opted
 remain direct with explicit reasons. Bootstrap finite then watch once; preserve
 selected labels/draft, clear context and teardown. No new global caching.
+
+Receipt save review (2026-12-09): the editor validates the draft, sends its POST or PUT, completes any pending attachment cleanup, and reloads the receipt list or saved print route. The server now reuses the authoritative party eligibility check, skips the base-precision read for empty allocation inputs while still removing cleared rows, reads bank existence and currency together, and rechecks an unchanged sales source once on Edit. Normal standalone customer or supplier receipts without allocations execute two fewer database reads by source inspection. A bank transfer removes one further read, with another possible saving when both currency IDs are implicit. The receipt and journal still save under the existing transaction and write locks. The affected reads use existing keys or the base-currency lookup. No index change is proposed for their removal. Before/after elapsed time and lock waits need a measured save on the running instance.
+
+New Receipt opening review (2026-12-09): `/Receipt/create` publishes branches, payment methods and currency policy as their individual reads complete. The editor and document currency field share the scoped inline-policy request. A forced read is reserved for retrying a failed policy. Ready results remain available when a receipt type or payment method requires a new accounts or bank lookup. Required reads still use Reference Lookup Status and preserve permission cancellation and retry. Amount-in-words settings load separately from opening and retain the existing automatic/manual behavior. Verify cold and warm opening time, and switching to General Receipt or Bank Transfer during a pending read, on the running application.
 
 Import DDAS has no source contract: report explicit unsupported status and do
 not offer fake functional importer. Do not guess CSV columns/duplicate behavior.

@@ -12,6 +12,8 @@ On 2026-12-04 the owner replaced the mixed picker requirement for workflows that
 
 Later on 2026-12-04 the owner refined the selector. Petty Cash Expense Payment and Stock Purchase Payment (For Job) each appear once in the Payment Type dropdown. A Customer or Supplier radio option then determines the lookup. The expense and ledger-line handoff owns the persisted purpose codes and the approved petty-cash journal.
 
+The owner extended the Petty Cash selector pattern to ordinary Payment. Create and Edit show one Party Payment choice with Customer and Supplier radios. Customer is the default on new selection. Edit restores the saved role from the actual purpose, and switching roles clears the selected party and its draft allocations. The list retains separate Customer Payment and Supplier Payment labels and filters. The Add and Update payload retains the existing purpose codes and supplier allocation contract.
+
 ## Approved slice
 
 The owner requests implementation from the reference and delegates source-supported choices. UI08 and BE15 apply. The list and routed editor distinguish voucher purpose from the configured payment-method family. The existing ordinary payment journal supports customer and supplier counterparties. Customer Payment and Supplier Payment are the two writable purposes in this slice. Supplier settlement stays under the frozen bill allocation workflow. Payroll and payable cheques keep their source-owned routes.
