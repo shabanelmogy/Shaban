@@ -137,7 +137,7 @@ The owner authorized implementation after review. The [cycle contract](CUSTOMER_
 | --- | --- |
 | Collection | Booking, Rental Agreement and Lease Agreement own linked collection. Their Add Deposit creates a draft receipt/journal. Receipt Approval Status owns approval and posting. The register now links to standalone Receipt Create with the Deposit Receipt type selected. Its return uses the existing route access guard. The generic register CRUD is inappropriate for registering new cash. |
 | Register and reports | Scope remained the existing grid and applied-search contract. A posted-source flag allows balance actions for a held or expired positive balance. Gross deposit, use, refund and balance remain separately presented. Transfer remains gated by absence of prior use/refund. Receipt source dates still govern filtering, so older deposits can appear after clearing the current-month range. |
-| Use | Previously the write existed without an Angular entry, and the available-invoice read listed the customer's journals by document total across viewable branches. The row action now queries one deposit's scoped eligibility. Invoice amounts come from the actual receivable debit and effective allocation rows, and the same rules run again at save. The UI records one invoice per action. The existing atomic writer and allocator own the journal, internal receipt and allocation. |
+| Use | The row action queries eligible invoices for the same customer and branch as the saved deposit. Invoice amounts come from the posted receivable debit and effective allocation rows, and the same rules run again at save. The Payment and Receipt Allocation pattern displays all eligible invoices and saves their entered amounts together. The existing writer and allocator own the journal, internal receipt and allocation. |
 | Refund and journal | The retained Refund workflow writes one refund event per posted voucher. The shared journal dialog reads the posted collection, use and all matching refund-event journals. It distinguishes movement types, including each partial refund, rather than depending on the last refund link. |
 | Institutional evidence | Speed guide and extracted list code confirm the Use and Refund action pattern. The pinned Odoo rental guide corroborates collection and refund as separate steps. Sigma's frozen accounting and access contracts supply the amounts, posting and branch rules. The existing screenshot evidence remains limited to the register and hold or transfer dialogs. |
 
@@ -177,3 +177,206 @@ Verification: the Headless Karma bundle built and all 22 Customer Deposit compon
 Suggested frontend commit: `feat(deposits): add view, edit, print and confirmed draft deletion actions`.
 Suggested backend commit: `fix(deposits): delete draft deposits through the receipt owner`.
 Suggested documentation commit: `docs(deposits): record screenshot-backed row actions`.
+
+## 2026-12-11 — Rental Agreement Add Deposit opens with an empty body
+
+The Rental Agreement row action mounted the dialog for the selected agreement. After lookup completion, the Details panel existed in the DOM with a client height of zero. The content-sized dialog contained two nested zero-basis flex containers, which collapsed the form. An isolated Angular component test reproduced the zero-height panel before the correction and passed after it.
+
+| Concern | Owning block and reference | Source reconciliation |
+| --- | --- | --- |
+| Action dialog and record identification | Shape 09, UI13, Workshop Job `close-job.component.html` | The existing `EditorDialog` supplies the title, agreement subtitle and actions. |
+| Content sizing and scroll | UI13/08, Item Return `details.component.html`, shared `sigma-u-flex-fill` | The body, form and tab panels use the shared auto-basis utility. The existing tab panel retains overflow ownership. |
+| Initial reads and workflow | UI22 and the frozen deposit cycle contract | The change affects layout. The existing lookup feedback, agreement scope, save command and receipt approval path continue to apply. |
+
+Angular application compilation passed with `ngc -p tsconfig.app.json --noEmit`, and `ng build --configuration=development` produced a local bundle. The focused Chrome Headless test passed after the correction using a temporary TypeScript configuration limited to the dialog spec. The default spec configuration reported existing type errors in other tests. ESLint passed for the changed template and spec. Acceptance in the running Sigma application remains pending.
+
+## 2026-12-11 — Rental Agreement Add Deposit field layout
+
+The owner requested a clearer distribution of fields in the Add Deposit dialog. Keep deposit information, payment or instrument details, and notes in reading order. Give the written amount a full-width row, group collection controls together, and keep the existing Documents tab for attachments.
+
+| Concern | Owning block and reference | Target composition |
+| --- | --- | --- |
+| Grouping and responsive fields | Shape 09, UI13, Workshop Job `close-job.component.html` | Compact `FormSection` cards and the shared editor grid, with the standard narrow-screen columns. |
+| Conditional payment details | UI13 and the frozen deposit cycle contract | Project the agreement's existing collection controls into the instrument grid. Preserve the form controls and conditional rendering rules for each method. |
+| Dialog sizing and scroll | UI13/08, Item Return `details.component.html` | Keep the content-sized shared dialog and one scrollable tab panel. |
+
+The development build succeeded with `ng build --configuration=development`. A scoped `ng test` run with Chrome Headless passed all six Rental Agreement and Booking deposit tests. The Agreement specs covered visible form height, field order, the full-width written amount, horizontal overflow and conditional cheque and authorization fields. ESLint passed for the six changed TypeScript and template files. The scoped source diff passed whitespace checks. Visual acceptance in the running Sigma application remains pending.
+
+## 2026-12-11 — Rental Agreement Add Deposit opening latency
+
+The Rental Agreement list mounts the Add Deposit dialog for the selected row. The form previously waited for a `forkJoin` of branch, payment method, bank and common settings reads. The base currency policy started only after this group and the separate agreement details read completed. Bank choices apply only to bank transfer. The base currency read uses company policy and has no dependency on the agreement customer.
+
+| Concern | Owning block and reference | Target composition |
+| --- | --- | --- |
+| First render and loading | Master5/02, UI22 and Shape 09, shared `EditorDialog` and `ReferenceLookupStatus` | Render the form immediately. Keep local loading feedback and the existing save guards during required reads. |
+| Request dependencies | UI2 and Master5/02, Receipt `loadDropdown` and shared `DocumentCurrencyComponent` | Start the base currency policy with the agreement and required lookups. Branch and payment method retain scoped cache reads and watches. Common settings retain their singleton cache. Request the direct bank lookup only for bank transfer and make it retryable. |
+| Agreement validation | Frozen customer deposit cycle contract, Rental Agreement details and AddDeposit services | Retain the source customer and branch checks and the existing save transaction. The full agreement details read remains on the preparation path. |
+| Currency readiness | UI19 and shared `DocumentCurrencyComponent` | Validate a read-only base currency against the actor context of the base policy. A conversion snapshot is required for the editable selection path. |
+
+The cold opening path starts five reads where it previously started six across two stages. The direct Bank/GetSelect read now starts only after the PaymentMethod/GetById response identifies a transfer. Existing cache hits can further reduce the number of actual requests. No schema or query changes were needed for this correction.
+
+The development build succeeded with `ng build --configuration=development`. The focused Chrome Headless run passed all 29 tests across the Rental Agreement deposit dialog and shared Document Currency access specs. The opening tests held responses pending to verify presence of the form and a concurrent currency request, and covered transfer lookup failure, retry and subsequent save readiness. The currency access test covers rejection after an actor change. ESLint passed for all five changed TypeScript and template files. Live network and end-to-end timing remain pending.
+
+## 2026-12-11 — Add Deposit duplicate loading and agreement read
+
+| Concern | Owning block and reference | Target composition |
+| --- | --- | --- |
+| Opening feedback | UI22/01 and Shape 09. Workshop Job `close-job`, shared `EditorDialog` and `ReferenceLookupStatus`. | The agreement deposit dialog owns visible readiness feedback on both tabs. Document Currency delegates its lookup feedback to the parent and retains its policy and retry behavior. Save uses the dialog overlay. |
+| Source context | UI5, BE7, Master5/02, frozen deposit cycle. `RentalAgreementListVM` and `RentalAgreementLifecycle`. | Publish the Add Deposit prerequisite with the scoped list row and use its effective branch. Remove the full agreement detail read from opening. Keep the authoritative AddDeposit validation and transaction. |
+
+The opening component test held the reads pending and observed two loading indicators and one full agreement request before the correction. It observed one loading indicator and zero agreement detail requests afterward. Cold opening starts four reads instead of five, before cache reuse. The remaining branch, method, settings and base currency reads retain their existing owners and cancellation. The dialog retries a failed currency policy from either tab. The list exposes `CanAddDeposit` based on transaction branch access, the open and nonvoid state, and the presence of a customer. Save continues to read the live agreement and validate its state, customer and branch. Both frontend and API must use the updated list contract. There is no database migration.
+
+`ngc -p tsconfig.app.json --noEmit` passed. Scoped Chrome Headless passed all 38 tests across the Add Deposit, list access and Document Currency access specs. ESLint passed for the nine changed TypeScript and template files. The bilingual in-app deposit guide describes the row prerequisites and retry. Live verification on the running application and elapsed-time measurement remain pending.
+
+The focused `dotnet test` run built the API and passed `Wave1_permissions_list_flags_void_and_unclose_cleanup_work_as_designed`. A temporary MSBuild input excluded `RequiredExecutionBranchMigrationTests.cs` from that run because it refers to the missing `updateauth` migration type. The migration test and project configuration were left intact.
+
+Suggested commits:
+
+- Frontend: `fix(rental): consolidate add deposit loading`
+- Backend: `fix(rental): return deposit eligibility with agreement rows`
+- Documentation: `docs(deposits): record add deposit loading verification`
+
+## 2026-12-11 — Restore Rental Agreement Add Deposit action
+
+The owner reported the action was missing. Both menu visibility and execution depended on a new `CanAddDeposit` response field introduced in the preceding round. A manageable agreement row without that field reproduced the failure. Restore the established `CanManage` row contract as the sole business-state condition for the menu and retain the existing action permission and transaction branch rules (UI7/02). The dialog still uses the effective branch from the list and skips a full agreement read. The AddDeposit write continues to validate the live customer, agreement state and branch.
+
+The proposal to add `CanAddDeposit` to the list response was removed from both layers. The previous opening and single-loader changes were retained. The new regression test failed against the new-field dependency and passed after restoring the list rule, including the branch passed to the dialog. Angular application compilation passed with `ngc -p tsconfig.app.json --noEmit`. All 38 scoped Chrome Headless tests and the four-file ESLint check passed. The in-app guide distinguishes row action availability from the customer validation at Save. Live verification remains pending.
+
+Suggested commits: frontend `fix(rental): restore add deposit row action`, documentation `docs(deposits): record restored rental action eligibility`.
+
+## 2026-12-11 — Connection error presentation
+
+| Concern | Owner and source reference | Reconciliation |
+| --- | --- | --- |
+| Shared connection feedback | UI22/04 and `errorInterceptor` / `ApiErrorDialogService` | Present a Sigma API transport failure through one shared connection dialog, including requests that own their ordinary inline errors. Keep forwarding the failed HTTP response and respect the request's publication guard. |
+| Inline retry | UI22 and shared `StateMessage` / `ReferenceLookupStatus` | Suppress a duplicate inline connection message while retaining action and retry state. Retain ordinary inline errors. |
+| Startup lookups | Shared reference cache, document currency policy, shell and Access Status | Preserve the globally presented error key through cache refresh, currency and both access recovery views. Rental Agreement Add Deposit retains the currency retry and save readiness checks. |
+
+The focused Chrome Headless run passed 61 tests across seven specs. It covered one dialog for three failed transport requests with mixed presentation ownership, ordinary inline server errors, and recovery of Add Deposit save readiness when its currency policy is retried. The Access Status test reproduced a duplicate inline alert and then verified that only Retry remained on the page after the shared dialog opened. The 401 session test now checks the existing request-owner loading cleanup contract. The API dialog's forbidden-response tests also verify that permission-code arrays use their existing permission messages. The bilingual in-app guide describes the connection message and retry action. Live offline verification remains pending.
+
+The development bundle build passed with `ng build --configuration=development` on the earlier implementation. Its generated files predate the final shell, Access Status and user-guide changes. Angular application compilation passed with `ngc -p tsconfig.app.json --noEmit` after the shell change. The final focused test bundle compiled Access Status and exercised its retry. ESLint passed for the 16 scoped TypeScript and template files. The scoped frontend and documentation diffs passed whitespace checks.
+
+Suggested commits are `fix(ui): consolidate API connection feedback` for the frontend and `docs(deposits): record connection feedback verification` for documentation.
+
+## 2026-12-11 — Fully consumed cash deposit actions
+
+The owner supplied the Refund, Extend and Transfer dialogs as functional evidence and clarified that all three entries must disappear after the deposit is fully used. Speed's Deposits guide and C1295 identify the same three operations on held rows. The existing cycle contract governs the posting and transfer rules.
+
+| Concern | Owner and reference | Decision |
+| --- | --- | --- |
+| Visibility | UI7/02, shared `ActionButton`, `CustomerDepositsComponent.actions` | Use the server's three existing eligibility flags. Refresh the applied search after a successful action. |
+| State and balance | Master4, `CustomerDepositService.UseDepositCoreAsync` and `SearchDepositsAsync` | Full use records `Settled`. A monetary row with its face amount fully consumed also fails the Extend balance check if it is still marked In-Hold. Existing Refund and Transfer guards already reject that row. |
+| Stale Extend request | BE8, Shape 09, `CustomerDepositService.GetActionContextAsync` and `ExtendDepositCoreAsync` | Apply the same remaining-amount condition during dialog preparation and inside the existing write lock. The instrument-specific hold rules continue to use their own state and expiry. |
+
+Transfer remains a whole-deposit operation for an eligible unused source. A partially consumed deposit can still be refunded up to its available balance and extended when otherwise eligible. Receipt approval continues to govern the monetary settlement path. No schema or accounting changes are required.
+
+The regression first returned `CanExtend = true` for a 100 deposit with 100 consumed and zero available. The corrected register and dialog context suppress Extend for that row and the service rejects a direct Extend request without changing its hold days. The tests also cover normal Settled status, partial and untouched balances, and the existing receipt and PDC transfer paths.
+
+The focused `dotnet test` run for `SiGma.BranchAccess.Tests.csproj` built the business and API projects and passed 12 tests selected by `CustomerDepositAvailabilityTests`, `Deposit_transfer_enforces_target_status_capacity` and `PdcDeposits_are_counted_in_held_scope`. The same temporary MSBuild exclusion used earlier bypassed the unrelated migration test referencing the missing `updateauth` type. The Angular `ng test` bundle compiled and all 28 Customer Deposit list and action tests passed in Chrome Headless. ESLint passed for the bilingual guide file, and the scoped source and documentation whitespace checks passed. The application and SQL Server were not used for verification.
+
+Suggested commits are `fix(deposits): block extension after full consumption`, `docs(ui): explain cash deposit action availability` and `docs(deposits): record consumed-balance verification` for the backend, frontend and review repositories respectively.
+
+## 2026-12-11 — Short Extend label
+
+The owner reported that the long Extend label still appeared. UI23 applies runtime catalog values after the bundled dictionary. Component tests reproduced the old label in both the UI7 action menu and UI13 editor title with that value in the runtime dictionary. Both surfaces now use `customerDeposits.extendAction`, exported as `Extend` and `تمديد`. The catalog extraction verified both languages. The focused Angular test bundle built successfully and all 30 list and dialog tests passed in Chrome Headless. ESLint passed for the five changed files. Live verification remains pending. Suggested frontend commit `fix(deposits): use the short Extend label`.
+
+## 2026-12-11 — Transfer the remaining cash balance after use
+
+The owner authorized the change and supplied Transfer, Extend and Refund screenshots as functional references. The Speed deposit guide and C1299 establish the agreement picker and transfer submission. The pinned Odoo deposit guide corroborates collection and refund. The [cycle contract](CUSTOMER_DEPOSITS_CYCLE_CONTRACT_FREEZE.md) defines Sigma's remainder transfer and accounting behavior.
+
+| Concern | Owner and reference | Reconciliation |
+| --- | --- | --- |
+| Transfer and Extend editors | UI7, UI13 and Shape 09, Workshop Job `close-job` and shared `EditorDialog` | Transfer shows the current agreement, target picker and server-quoted remainder. Extend presents the old and new days in the same two-column editor grid. The dialog title and deposit subtitle use the shared shell. The refund screenshot remains a functional reference for the existing refund workflow. |
+| Remainder and exact quote | Master4, UI19 and BE8, `CustomerDepositService` | Search, context, candidate lookup and the locked transfer writer agree on posted cash, existing usage, positive remainder and In-Hold status. A stale gross amount is rejected. The API serializes the quote as decimal text and the Angular form returns that quote without numeric conversion. |
+| Assignment history | BE15 and the existing Audit Trail, `BalanceAgreementId`, `RentalAgreementReceiptScope`, `BookingReceiptScope` | The destination is an eligible agreement for the customer in the receipt's branch. The original receipt and application receipts retain their links. The assignment, two agreements and transferred amount are audited in the existing transaction. Held reads and later refund or use attach to the current assignment. The move creates no accounting entry or approval. |
+| Schema | `CustomerDepositConfig`, `20261211024320_AddCashDepositBalanceAgreement` | One nullable agreement FK and its index. The generated script adds only these objects and the migration history entry. The scoped migration was applied to the verified hosted experimental catalog in the recovery below. |
+
+The initial frontend regression sent the original 100 instead of the quoted 50.25. The final focused Angular bundle built and passed 31 Customer Deposit list and dialog tests. ESLint passed for seven scoped frontend files. The scoped API build and EF SQL generation succeeded. The focused .NET run passed 12 tests, including a posted cash deposit with 50 used, a rejected stale transfer quote, the successful move of the 50 remainder, preserved source receipt links and the tracked audit action. The unrelated migration test referencing the missing `updateauth` type was excluded using temporary MSBuild input. The bilingual in-app guide reflects the new behavior.
+
+Suggested commits are `feat(deposits): transfer a partially used cash balance`, `feat(ui): show the transferable deposit balance` and `docs(deposits): reconcile cash balance transfers` for the backend, frontend and review repositories respectively.
+
+### Deposits Search HTTP 500 recovery
+
+The owner supplied SQL Server error 207 from `GET CustomerDeposit/Search`. A read of the running API's verified experimental catalog `db_a82a9c_sigmaoperations1` on `SQL5106` matched the reported trace and confirmed that the baseline was registered while `CustomerDeposit.BalanceAgreementId` and its migration were absent. The updated register query already referenced the new relationship.
+
+Applied only `20261211024320_AddCashDepositBalanceAgreement` with the reviewed EF-generated SQL. The guarded transaction confirmed the expected prior history, the nullable column, the index, the trusted FK and both migration IDs before committing. All 44 existing deposit rows were preserved. A separate SQL connection read all 44 rows through the new agreement join and confirmed the migration marker. Browser verification of the Deposits page remains pending.
+
+## 2026-12-11 — Refund action screen source review
+
+The review starts with an eligible Customer Deposit row and follows Refund through the action context, payment and bank choices, submit, balance refresh, journal and refund report. It covers screenshot fields and outputs, source/branch/approval, amount and method validation, concurrency and retry, money persistence, loading, responsive layout and data readiness. General Payment creation, other deposit actions and new accounting or cancellation flows are outside this review. Application, browser, stored-row and test execution are pending for this review. The supplied screenshot is functional evidence. Speed's Deposits guide and C1290 establish a remaining-balance default, payment notes and a print preview after saving its payment. The pinned Odoo rental guide documents a separate refund through a credit note and establishes neither the Sigma screen layout nor its posting contract. The governing Sigma decision is the source-owned workflow in [Payments source workflows](PAYMENTS_SOURCE_WORKFLOWS_CONTRACT_FREEZE.md) and the [deposit cycle](CUSTOMER_DEPOSITS_CYCLE_CONTRACT_FREEZE.md).
+
+| Coverage | Owner and source | Result |
+| --- | --- | --- |
+| Open and authorize | UI7/26 and BE9. `CustomerDepositsComponent.actions`, `CustomerDepositController`, `BranchOperationRules`, `BranchScopeRegistry` | `CanMoveBalance` exposes Refund for an In-Hold, nonvoid deposit with a posted source and positive balance. The operator needs the deposit action and read/lookup grants in the UI. The POST is transaction-scoped to the saved deposit and revalidates the source. The bank selector needs its own lookup grant. The source-action shortcut from the older Payment contract has no corresponding route link in the current Payment list. |
+| Form and source context | UI09/13/17/19. Shared `EditorDialog`, Workshop Job `close-job`, `CustomerDepositActionComponent` and `GetActionContextAsync` | Date defaults to today. Amount, method and notes are editable and a bank is shown for transfer. The read provides available amount, branch ID and scale. The form omits the visible customer, current agreement, branch name, currency code, original/used/refunded breakdown and amount in words. Amount and notes start empty. Preserve source-owned identity and show it read-only. A default equal to the available balance can remain editable for a partial refund. |
+| Workflow and state | Master4 and BE15. `GetLiveSourceAsync`, `RefundDepositCoreAsync`, `JournalVoucherResolver`, `GetVoucherDetailsAsync` | The source receipt must be approved and its ledger posted, or the linked PDC must be cleared with eligible posting, or the opening source must have a live posted journal. Refund debits the original liability and credits the selected disbursement account after period validation. A partial refund leaves In-Hold. A full refund stores Refunded and the register displays Settled. Due To Return derives its eligibility from source date and hold days as a read filter. The refund guard consumes the saved In-Hold state. The same transaction saves the journal, consumed amount and a separate refund event. The action posts immediately. The register's Approval Status tracks the deposit record independently. Journal and the collection/refund report read the saved events. |
+| Output | UI13/20 and the frozen Payment source contract. `RefundDepositCoreAsync` and `CollectionRefundDetailReportService` | Save records a refund event and posted journal and returns the deposit ID. The screenshot's Create New Payment and Save and Print reflect Speed's payment owner. Sigma has no separate Payment voucher or print action on this dialog. A print feature should first identify the refund proof to print and use the saved event and journal as its evidence under the current contract. A new Payment workflow needs a separate posting decision. |
+| Opening and error ownership | UI2/22/28. `CustomerDepositActionComponent.load`, `readBanks`, `save`, `BankService` | Context and method choices are required direct reads. The direct, uncached bank read also joins the opening batch whenever Bank.Lookup is granted, even for cash. A bank failure is only visible on transfer, where there is no bank-specific retry. A failed required read has a dialog retry. The write uses inline feedback, restores entered values on failure and refreshes the applied list on success. The dialog renders its saving overlay and the same write also increments the global loader. Browser evidence is needed to count what is visible. |
+| Responsive and accessibility | UI13/27/29. `action.component.html`, shared editor and `styles.scss` | General grid intervals are four columns above 1024px, two at 701–1024px and one at 700px and below. The dialog has a 640px target width, labels for editable controls, a scrollable body and shared footer. Verify long Arabic branch/customer names, exact cents, validation and the conditional bank field at both breakpoints, in both directions and themes. Browser acceptance remains pending. |
+| Evidence and overrides | Master5/7 | No new model, route, records or implementation edits in this review. The inherited Bank/GetSelect call and the Payment method lookup wrapper were traced to their HTTP routes. Provider tests exist for the register and Angular refund form. No fresh test result or stored-row reconciliation is claimed. A representative dataset needs an approved deposit, open period, linked liability and cash/bank accounts, a usage and a previous refund. |
+
+### Findings and acceptance priorities
+
+1. **High — stored balance precision.** The refund event uses `decimal(22,6)` and server validation accepts the base currency's configured precision up to six places. `CustomerDeposit.UsedAmount` is `decimal(18,2)`. A legal three-place refund such as 0.125 can change the journal and refund event at three places while the deposit's cumulative amount is stored at two. Search, the next refund cap and transfer then consume the rounded figure. Align storage with the existing money policy and verify persisted values across successive small refunds and final settlement. No current data loss was measured in this review.
+2. **High — payment-method rules differ across the request boundary.** The UI requires a method and consumes `GetPaymentOptionsAsync`, which excludes cheque. `RefundDepositVM` permits a null method, and `RefundDepositCoreAsync` then credits the default collection account. A compatible active cheque method submitted directly can also reach the ordinary posting path. Align the server with the same eligible payment-method owner and any explicit exceptions. The bank path checks activity and a linked account. Verify bank and source currency compatibility as part of the same contract since the refund posts in the company base currency and the writer does not compare the bank currency explicitly.
+3. **Medium — opening delay and recovery.** Hold the bank response pending while opening a cash refund. The form currently waits for that optional response. Load bank choices when Bank Transfer is selected and provide retry for that lookup while retaining entered values.
+4. **Medium — missing decision context and print contract.** Show customer, effective agreement, source branch, currency and original/used/refunded/available figures above entry controls. Use the exact amount-in-words preview if adopted. Preserve the source branch as authoritative, including after a balance transfer. Decide whether a future Save and Print produces a refund acknowledgement or journal output before introducing it.
+
+Acceptance scenarios are a full cash refund, a partial cash refund after use and earlier refund, a bank transfer with an eligible bank, a fully consumed or expired row, and a changed balance during an open dialog. Verify the liability and payment accounts, exact refund total, saved event and journal, method and branch denials, interruption and retry without duplicate submission, and the updated register and report. A lost-response retry of a permissible partial amount requires a separate idempotency check because the current transaction lock serializes requests and the amount check then reads the latest balance. The sample calculation is `300 − 100 used − 50 refunded = 150 available`. A refund of 150 closes the balance and a refund of 151 is rejected. Application acceptance for these scenarios remains pending.
+
+### Refund screenshot follow-up
+
+The owner clarified that the screenshot's details should be implemented. UI13 Shape 09 and the existing Workshop action-dialog reference govern the shell. The refund form now shows date and collection branch, customer and effective agreement, the original, used, refunded and available amounts, editable refund amount, base currency code, amount in words, method and notes. The server supplies the context. The amount starts at the available balance, notes start with the deposit number and the source branch remains read-only. The conditional bank field retains the existing validation. The in-app guide documents these fields.
+
+Save and Print uses the same refund command and opens a refund confirmation with the journal reference returned after successful posting. The shared report print session prints the confirmation and offers a repeat print before closing. The refund still uses the existing posted journal and refund event as its evidence. No separate Payment voucher, posting change or migration is introduced in this presentation slice. Balance precision, payment eligibility and bank lookup performance from the source review remain follow-up items. Browser and physical print acceptance remain pending.
+
+The initial Angular test reproduced the missing context and blank defaults. The final `ng test` bundle passed all 33 Customer Deposit list and action tests in Chrome Headless, including the saved confirmation and the failed-save print guard. ESLint passed for eight scoped frontend files. `dotnet build SiGma.ServerAPI/SiGma.ServerAPI.csproj --no-restore` succeeded. Suggested commits are `feat(deposits): return refund context and journal reference`, `feat(ui): complete refund details and print confirmation` and `docs(deposits): record refund screenshot follow-up`.
+
+### Refund field visibility and method reconciliation
+
+The owner requested the same conditional inputs as Payment and reported that branch and customer were out of view in Refund. The short-dialog regression reproduced automatic scrolling from `CustomerDepositActionComponent.onShown` to the Refund Amount control. The experimental SQL read for the previously supplied deposit ending in `815333` confirmed both source names exist. The opening focus now preserves the top of the dialog with customer and source branch before the agreement and amounts. Validation can still move focus into the form after submission.
+
+| Concern | Owner and reference | Reconciliation |
+| --- | --- | --- |
+| Layout and opening | UI09/13/17/19/27, shared `EditorDialog`, `FormSection`, and Payment details | Deposit Details groups the read-only identities and balance. Refund Details groups the date, exact amount and words, method fields and notes. The opening position keeps the first section visible on short viewports. |
+| Conditional inputs | `PaymentDetailsComponent`, `ReceiptDetails`, `isCardPaymentType`, `parseMonthValue` | Cash has no extra inputs. Bank Transfer shows an active-bank selector with deferred loading and retry. Card methods show transaction number, last four digits and expiry month. Changing method clears the previous values. Receipt retains its batch and fee fields and uses calendar month formatting and serialization for card expiry. |
+| Authorization and accounting | BE8/9/15, `PaymentMethodEligibility`, `RefundDepositCoreAsync` | The command checks active payment eligibility and source branch, and rejects missing or cheque methods. Bank Transfer requires an active bank and uses its linked disbursement account. The command saves only the applicable new values on the existing refund event, with the same journal and refund state transitions. The source summary remains read-only. |
+| Schema | `20261211032451_AddDepositRefundPaymentDetails` | Four nullable fields, one bank index and one restricted bank FK. The guarded migration ran on `SQL5106` / `db_a82a9c_sigmaoperations1` after verifying its two baseline entries and reviewing the generated SQL. A separate connection confirmed the new history entry, four nullable columns, the index and trusted FK. All 44 deposits and the one existing refund event were preserved. |
+
+The Angular `npm run build -- --configuration development` build succeeded. The Angular `ng test` run with the Customer Deposit list and action specs passed 35 tests in Chrome Headless. The expanded run with Payment and Receipt details passed 118 of 122 tests, including the relevant method fields and saved expiry assertions. The four failures were three Payment layout and CSS assertions and the Receipt allocation retry assertion. ESLint passed for ten scoped files. The Server API `DepositRefund` configuration built during EF scaffolding and script generation. The scoped `SiGma.BranchAccess.Tests.csproj` run passed 12 deposit availability, transfer and held PDC cases. It used a temporary exclusion for the unrelated migration test that references the absent `updateauth` type.
+
+The additional `dotnet vstest` filter for the collection and refund report classes passed 10 of 12 tests. `CustomerCollectionReportTests.Restricted_branch_rows_and_options_exclude_hidden_financial_vouchers` and `CollectionRefundDetailReportTests.Companywide_structural_probes_do_not_remove_the_published_receipt_or_payment_branch_scope` expected a visible receipt/payment section and received an empty collection. These tests exercise report branch filtering outside the method detail changes.
+
+Browser acceptance of the running application, a posted refund for each method and physical printing remain pending. The earlier balance-precision and retry-idempotency findings remain open. The bilingual guide describes the method fields and the source context at the top of the dialog.
+
+Suggested commits are `feat(deposits): validate and store refund payment details`, `fix(ui): keep refund context visible and align method fields` and `docs(deposits): reconcile refund payment methods` for the backend, frontend and review repositories respectively.
+
+## 2026-12-11 — Deposit action visibility by collection type
+
+The owner asked why Use Deposit is absent for Bank Transfer - Receipts and requested a review of every action family. The review followed the menu predicates and action permissions to `SearchDepositsAsync`, scoped context readers and write guards. It compared the source conditions with a read-only SQL Server query on the verified experimental catalog `SQL5106` / `db_a82a9c_sigmaoperations1`, subscription 1007. The query covered all 44 current deposit rows. No application actions or SQL writes ran during this slice.
+
+The exact Bank Transfer - Receipts row `CUSTOMERDEPOSIT-639325105030416640` links to Deposit Receipt `-0033`. Its recorded amount is AED 132, consumed amount is zero, receipt approval is NotApproved, and its journal is unposted. The register correctly returns zero available. The two ordinary Bank Transfer rows are a draft for AED 131 and a posted, fully consumed deposit for AED 100. The method label and its Receipts suffix do not participate in balance action eligibility.
+
+| Saved method or source | Rows | Pass the register's Use/Refund balance and source predicate | Main eligibility |
+| --- | ---: | ---: | --- |
+| Bank Transfer and Bank Transfer - Receipts | 3 | 0 | Two unapproved receipts and one fully consumed receipt. An approved, posted, nonvoid Deposit Receipt with an In-Hold positive balance qualifies regardless of its method label. |
+| Cash and Cash - Receipts | 10 | 3 | The three eligible rows have live collections and a held remainder. The remainder transfer after use is currently defined for eligible posted cash only. |
+| Credit Card and Credit Card - Receipts | 6 | 4 | Two draft collections have zero available. These are collected card receipts, with independent card authorization rows below. |
+| Debit Card and Debit Card - Receipts | 3 | 1 | Two draft collections have zero available. |
+| Card Refund and Card Refund - Receipts | 2 | 0 | Both source receipts still await approval and posting. |
+| Other and Other - Receipts | 2 | 0 | Both source receipts still await approval and posting. |
+| Receivable cheque | 6 | 2 | Two cleared, posted collections qualify. Three remain pending and one bounced. |
+| Opening balance cash and cheque | 2 | 2 | Both have held balances and live posted opening journals. The register disallows transfer from opening balance under the frozen contract. |
+| Guarantee Cheque | 4 | 0 | Three held instruments use Return Cheque, Extend and eligible whole-instrument Transfer. The returned instrument has closed movement actions. |
+| Pre Authorization | 6 | 0 | Four live authorizations use Renew, Record Capture and eligible whole-instrument Transfer. One expired, and one settled after capture. The collected receipt carries the financial balance after capture. |
+
+| Action | Current gate |
+| --- | --- |
+| View and Print | Register View and Search grants on the saved row. |
+| Use Deposit and Refund | Live source with an In-Hold positive remainder. UI26 also gates each operation through its own grants. Use context additionally requires eligible base-currency allocation, tenant and branch scope, and the customer receivables account. Invoice availability is shown inside the dialog. |
+| Extend and Transfer | Extend accepts an In-Hold deposit with recorded remainder or a held guarantee cheque. Transfer accepts supported held, unused sources and live instruments, subject to target validation. The partially used remainder path is restricted to eligible posted cash by the earlier explicit owner decision. |
+| Return Cheque, Renew and Record Capture | The current held instrument type and corresponding context determine the action. Capture validates the approved and posted card receipt that confirms terminal collection. |
+| Edit and Delete | Edit allows non-instrument, nonvoid In-Hold or Expired records. The draft receipt fields use the new receipt eligibility context. Delete requires the narrower unused draft-receipt conditions and receipt Delete permission. |
+| Journal | Its own view grant opens the existing journal read across collection, use, refund and linked capture. The menu currently offers this entry even for a row with no journal. |
+
+Two state mismatches were reproduced in the evidence. Cash deposit ending `559306` still stores In-Hold after its linked receipt and journal were voided. The bounced cheque deposit ending `902548` also stores In-Hold. Both correctly have zero available for Use/Refund, but the published Extend and unused Transfer predicates can admit them because those guards use the wrapper state and recorded remainder without excluding the terminal source state. Their locked commands reuse those same insufficient predicates. These are separate findings from the expected Bank Transfer behavior. The Journal menu on uncollected custody or pending cheque rows can also lead to an empty dialog. The twelve monetary rows passing the register predicate show source eligibility before applying any specific user's action grants. No posted, held, non-base direct collection matched this test catalog read.

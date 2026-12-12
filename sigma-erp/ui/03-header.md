@@ -20,6 +20,17 @@ The shared report/workspace alignment exceptions are defined below. A
 feature must not compensate by re-padding the title or the panel; where the
 title needs a compensating offset, match the responsive panel padding instead.
 
+**Horizontal page tabs.** Routed panels with a horizontal `app-editor-tabs`
+strip directly in the panel or its editor form use a 4px bottom margin on the
+title. List and editor panels with these tabs use a 4px row gap. A strip that
+is a direct child of one of those panels uses the panel gap alone. Elsewhere,
+horizontal workspace tabs use a 4px bottom margin through the shared strip
+mixin. Direct settings navigation uses the same compact list-panel gap.
+The shared reference lookup status occupies a layout row only while it
+renders inline feedback, so idle or shell-only loading adds no gap.
+Button dimensions and vertical tab layouts follow
+[the shared tabs contract](13/05-accessible-tabs.md).
+
 **Owner general presentation choice, 2026-10-03:** the title card uses the same
 surface wash, border, shadow, 8px radius and 3px logical-start primary accent as
 the shared filter card. Its padding is 8px/10px, matching the list filter panel;
@@ -60,8 +71,9 @@ LinkAccounts and OpeningBalances, including title, tab, filter and table frames.
 
 **Tabbed editor body alignment.** The existing
 `sigma-editor-panel--workspace` also removes inline padding from nested
-`sigma-editor-body` regions through `src/styles.scss`. Keep vertical spacing,
-flex bounds and internal scroll unchanged. Its title, top FormSection, tab
+`sigma-editor-body` regions through `src/styles.scss`. Preserve body spacing,
+flex bounds and internal scroll. Use the shared horizontal tab spacing above.
+Its title, top FormSection, tab
 strip, active panel and complete summary/footer region then use the same
 available width. Do not add `mx-*` to a width100% FormSection host or reintroduce
 body inline padding locally: margins plus100% width can overflow and misalign

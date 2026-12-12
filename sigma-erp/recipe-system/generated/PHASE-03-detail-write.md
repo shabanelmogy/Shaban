@@ -30,7 +30,7 @@ explicit mode; a deliberate exception is recorded in the review.
 - ui.10: ## 10. Confirm: discard | sha256:9d7b4e3b61a158c12105800fa71c6b20c2bb9d7138d3c2cba6612da36b4ce747
 - ui.11: ## 11. Small modal on top | sha256:36fdc93109f5edde973e9db20655074637ded2a1307d0dfc37b55f678c8571a2
 - ui.12: ## 12. Step form | sha256:aeca622906c7ec315baa055edc522f397bf3c49eb1ad0cf21fa2642fd8f13289
-- ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
+- ui.13: ## 13. Modal with tabs | sha256:26d8c6a996de567c8982bb0f98392e53ed48699a54e7b64a252b4d4a60c089c1
 - ui.14: ## 14. Editable collection table | sha256:dfb3dff6a0fc543c3f4dd1f01476c247cbbce723e82abfe51a7c8ec97c663592
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
 - ui.16: ## 16. Dropdowns, lookups, enums | sha256:55b4cd60e682135c18d0ac180d9d969af388b6c291e6a6023609846cadc698eb

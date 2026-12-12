@@ -208,3 +208,31 @@ counterpart pattern. Receipt is the incoming direction.
 | Authorization and validation | Existing Receipt.Create and Receipt.Update/View and transaction branch enforce the write. Use the same regulated leaf posting-account policy and optional sub-lookup selector as General Payment. Optional Job uses the existing authorized lookup and must belong to the receipt branch. Validate tenant, branch, references, line ownership, one positive side per row, 1–500 rows, representable base currency and a positive credit-minus-debit amount. Keep amount/words read-only in the General Receipt editor. |
 | Persistence and posting | Store ordered receipt-owned lines in `ReceiptPostingLine`. Draft Save writes the receipt, its lines and a balanced unposted generated journal atomically. The journal copies each entered line and adds a debit for the net receipt on the existing collection-method account. That account cannot also appear in entered lines. Revalidate saved lines and the exact journal at approval, preserve other receipt journal shapes, and retain the existing unapproval/void and downstream-consumption guards. |
 | Existing data | Preserve existing posted journals. On the verified experimental database adopt historical current General Receipts as a one-line snapshot only when their existing account, amount and journal line uniquely agree. Keep journals untouched. Report any nonmatching records; do not guess a classification. |
+
+
+### Owner amendment — Advance Tax Receipt party type
+
+The owner requested Customer and Supplier choices for Advance Tax Receipt. This extends the earlier party-eligibility rule for this subtype.
+
+| Concern | Governing owner and reference | Decision |
+|---|---|---|
+| Party Type | UI08 and UI16, existing Advance Receipt selector and Receipt.Parties lookup | Standalone Advance Tax Receipt uses Customer or Supplier with Customer as the initial choice. Customer choices follow the selected branch. Supplier choices use the existing tenant-scoped active-supplier lookup and Supplier.Lookup prerequisite. Switch context using the existing dependent-field clearing and request cancellation. Restore the saved role from IsSupplierParty. Source-linked receipts keep the source customer. |
+| Save and approval | BE8 and BE15, ReceiptService, PermissionPrerequisites and generated Receipt journal | Keep ReceiptType AdvanceTaxReceipt and store the existing partner ID. Require Supplier.Lookup for supplier writes; supplier receipts cannot carry a customer contact or agreement/quotation. Keep the current debit to the collection-method account and credit to the selected party's linked account. Approval revalidates the party and journal. The existing cash receipt does not add VAT posting, a tax adjustment or receivable allocation. |
+
+### Owner amendment — Advance Tax Receipt Actions menu
+
+The owner excluded Advance Tax Receipt from the register’s allocation actions. Apply this exception for both Customer and Supplier and for pending and approved rows. This revises the previous charge-type action visibility rule for this receipt type.
+
+| Concern | Book and reference | Shared owner | Decision |
+|---|---|---|---|
+| Register row actions | Screen 08, UI7 and UI7/02. Payment register `list.component.ts` uses row eligibility for its allocation action. | `ActionButtonComponent` consumes the receipt register's `ActionList<ReceiptDTO>`. | Omit Allocation (Receivables), Allocation (Payables) and Allocation (Charges Types) for Advance Tax Receipt. Keep General Receipt's existing exclusion and the established row, branch and grant rules for other types. The change concerns menu visibility. Existing API contracts, saved charge classifications and posting remain governed by their existing rules. |
+
+### Owner amendment — Staff Advance Receipt, Staff Loan Receipt and Deposit entry
+
+| Concern | Evidence and shared owner | Decision |
+|---|---|---|
+| Entry and output | Owner screenshots 999 and 9999, Speed Receipts guide R0304 and C1419 lines 295–298, 519–527 and 1073–1077. UI08 and the existing routed Receipt editor, searchable selector, currency policy, form and attachment owners. | Add Staff Advance Receipt (8) and Staff Loan Receipt (9) to manual Create New Receipt and to register type filters and output. Use an active employee, date, branch, a positive amount in the base currency, amount in words, collection method, both detail fields and documents. Use existing Save and Save and Print. Omit customer links. Hide Deposit Receipt from the manual type selector. Source-owned deposit entry, filtering and saved receipt display retain the existing type. |
+| Transport and access | BE8, BE14 and the existing Receipt service, branch scope and permission catalogue. | Store the new values in the existing Receipt type column and employee in the existing party ID. Use the Staff Receipt lookup and the existing Receipt permissions and action policy. No schema change, backfill or new permission is needed. |
+| Approval and recovery | The owner followed up that both should use the same system as existing actions. BE15 and the Staff Receipt writer, `GetValidatedStaffAccountAsync`, receipt journal and Approval Status. Speed C1424 uses the common list lifecycle. | Save a pending receipt and a balanced generated draft journal. Debit the collection-method account and credit the existing linked employee account. Approval revalidates and posts through the common action. Use the Staff Receipt rules for ledger allocation, void and other actions. Payroll schedules and deduction installments remain owned by HRM. |
+
+Implement the entry and lifecycle contract, then verify the real selector, staff-only lookup, journal construction, print entry and approval. No database backfill is in scope. Review the Angular, API and documentation diffs separately and reconcile the bilingual guide.

@@ -21,7 +21,7 @@ domain transitions. It is not a container for every button click.
 - ui.9: ## 9. Confirm: delete | sha256:5a86d1c89cac29713709575f30a616cf4d5cab08916d1dbc76c8808ec20dfd87
 - ui.10: ## 10. Confirm: discard | sha256:9d7b4e3b61a158c12105800fa71c6b20c2bb9d7138d3c2cba6612da36b4ce747
 - ui.11: ## 11. Small modal on top | sha256:36fdc93109f5edde973e9db20655074637ded2a1307d0dfc37b55f678c8571a2
-- ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
+- ui.13: ## 13. Modal with tabs | sha256:26d8c6a996de567c8982bb0f98392e53ed48699a54e7b64a252b4d4a60c089c1
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
 - ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771

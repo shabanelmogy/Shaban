@@ -21,7 +21,7 @@ itself; this packet restates no values.
 - ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
 - ui.1: ## 1. Feature folders and wiring | sha256:f75adbeacf146ce7683351690fc8e4fc53749e141a487e546198e781eb7b1fba
 - ui.2: ## 2. Service and response wrappers | sha256:3b648464835e13b2c1e982dd87e8d21a51eb8e0a0bb2ddf9b0aa26f79d56de97
-- ui.3: ## 3. Header | sha256:4db9c662bd1cae41fba43b7834a5fdfa264f734df1b8fae2e570666762020bde
+- ui.3: ## 3. Header | sha256:01a9ada586eca3999a4b05d6673061e74020296c5518300c3be6a21d86567d84
 - ui.4: ## 4. Filters | sha256:859e7819899ebf32fa5b978148e325c206de13c300b6380bf2545be1b534c127
 - ui.5: ## 5. Columns | sha256:c5f934c401c1c24c3faa4ebb0cd9a43175df02a6f225ac69057589a2d3c358b5
 - ui.6: ## 6. Grid and footer | sha256:a908cf767c848e540ee709fe01f62eb8dab010cf7a65f2b321a12f89635d7d7b

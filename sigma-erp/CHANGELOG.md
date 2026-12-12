@@ -1,5 +1,18 @@
 # Sigma documentation changes
 
+## 2026-12-11 — Documents tab in modal editors
+
+UI13 records the owner's decision to group attachment lists and file actions
+in a dedicated Documents tab in modal editors. Rental Agreement Add Deposit is
+the modal reference. Customer Deposits Edit adopts the same tab composition.
+
+## 2026-12-10 — Compact spacing around horizontal page tabs
+
+UI3 defines the shared title inset and row gap for tabbed page panels. The
+shared workspace tab strip uses a 4px bottom margin where the panel gap does
+not supply it. Empty reference lookup status components no longer add a row
+between the title and tabs in Payment and other panels.
+
 ## 2026-12-08 — Column-aligned charge distribution totals
 
 UI14 documents the shared editable collection footer slot. Receipt Charges
