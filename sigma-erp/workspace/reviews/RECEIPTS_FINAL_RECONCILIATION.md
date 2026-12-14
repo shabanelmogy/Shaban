@@ -221,3 +221,101 @@ The command reduction is repeatable. These samples showed shorter warm creates a
 
 
 The scoped `SiGma.ServerAPI` build completed with zero errors. The filtered `SiGma.BranchAccess.Tests` run passed 83 of 87 cases, including the selected Receipt cases. All four failures reproduced against the pre-change business assembly, with the same results. Three fiscal close and integrity fixtures raised SQLite `no such table: Asset`. The payable-cheque fixture returned `AccountClassificationBankRoleMismatch`. The backend and documentation diff checks passed.
+
+
+### Staff Receipt save diagnosis — 2026-12-09
+
+Master5 performance scope: standalone Staff Receipt create and same-date edit; no application source changes. The routed editor submits one write for this path. Its save-time currency preview branch applies to General Receipt. The response is followed by attachment reconciliation and navigation, outside the service measurement.
+
+A direct Receipt service probe used the current scoped ServerAPI build, verified experimental SQL Server catalog `db_a82a9c_sigmaoperations1`, subscription 1007, branch 20, cash method 12, base AED, an existing eligible staff member and an exact mapped account under the single Staff group. There were no attachments or receivable allocations. The probe used a first create, a warm create with a fresh service instance, and a same-date edit. Connection opening, outer transaction start/rollback, fixture selection and result verification are outside the totals. EF command durations include network time and exclude direct application locks.
+
+| Save path | Service time | EF commands | Time in EF commands | SaveChanges |
+|---|---:|---:|---:|---:|
+| First create | 13.84 s | 40 | 8.50 s | 2 |
+| Warm create | 11.53 s | 40 | 8.52 s | 2 |
+| Same-date edit | 20.06 s | 54 | 16.18 s | 2 |
+
+Most create commands took about 200 ms. Initial staff validation and the four subsequent partner, group and account reads took approximately 1.02 s combined. The two ContactGroup queries first enforce a single Staff group and then read the type of that same group. The partner is also read in journal validation. An absent exact mapping can invoke auto-linking. The linked-account benchmark did not take that branch. The common path writes the receipt, its currency evidence and draft journal atomically. In the edit sample, the eligibility query took 1.83 s and the journal provenance query took 0.55 s. These figures identify repeated reads and edit eligibility/provenance as candidates for a scoped follow-up. No index is proposed on one sample. The existing ContactGroup index is filtered to default rows and does not cover all groups used by the Staff uniqueness guard. The LinkAccounts mapping already has a tenant/type/value-leading slot key. Query-plan and browser measurements remain pending.
+
+The scoped ServerAPI build completed with zero errors. The probe verified a balanced unposted journal at the updated amount, linked the credit to the selected employee and the existing Staff account, and rolled back all probe writes. No application code, schema or retained business data changed.
+
+
+### Staff Receipt save optimization — 2026-12-09
+
+| Concern | Governing block and owner | Implementation boundary |
+|---|---|---|
+| Staff account reads | Master5 performance, BE8 and BE15. ReceiptService party validation and LinkAccountLookup. | Reuse the validated Staff party and the group type used by the unique-group query. Preserve missing, ambiguous and auto-link outcomes. |
+| Receipt edit state | BE8. ReceiptService action-state predicates and JournalReportSourceResolver. | For a saved Staff Receipt, restrict the query to that receipt type and evaluate its two-line journal and Staff-party predicates. Project receipt ID, journal ID and the eligibility result. Keep journal provenance, historical downstream guards and the final save-time checks. |
+| Editable generated journal | BE8, BE14 and BE15. SiGmaDbContext currency journal guard and JournalVoucherResolver. | Evaluate the same live-draft, active-allocation and source exclusivity predicates together, preserving the special note allocation rules and both atomic saves. |
+
+
+The performance regression probe used the same subscription 1007, branch 20, AED, cash method 12, an eligible staff member with exact account mapping, and no allocations or attachments. It required at most 38 EF commands for create and 49 for edit. The baseline passed the accounting checks but failed the command ceilings. The final build passed both ceilings.
+
+| Save path | Before | After | EF commands |
+|---|---:|---:|---:|
+| First create | 13.84–14.00 s | 13.66 s | 40 to 38 |
+| Warm create | 11.06–11.53 s | 11.37 s | 40 to 38 |
+| Same-date edit | 14.90–20.06 s | 16.02 s | 54 to 48 |
+
+The table includes the two baseline runs and the final implementation run. The edit eligibility query in the final run took 1.24 s and the ownership query 0.44 s. Elapsed times remain within the range of the baseline samples. The reductions are two commands on create and six on edit. There were two atomic saves per measured write. The probe verified the staff account, balanced draft, successful journal posting, rejected editing after approval, rejected ambiguity with two Staff groups, and rolled back both the receipts and temporary group. No schema change was needed. Browser timing remains pending.
+
+
+The scoped `SiGma.ServerAPI` build passed with zero errors. The final scoped `SiGma.BranchAccess.Tests` run passed 12 of 12 selected receipt and credit-note cases. The earlier broader selection passed 28 of 33. All five failures reproduced against the pre-change assemblies: three journal-approval fixtures raised null-reference errors and two supplier-receivable fixtures lacked required PaymentApprovalLog.CreatedBy data. A separate SQL Server probe verified the shared edit and journal guards for the current credit-only General Receipt workflow. It created a two-line draft, edited the amount from AED 100 to AED 130, approved the balanced journal, rejected a debit input, and verified rollback. The scoped source and documentation whitespace checks passed.
+
+Suggested backend commit: `perf(receipts): reduce staff account and draft journal reads`. Suggested documentation commit: `docs(receipts): record staff receipt performance results`.
+
+
+### Advance Tax Receipt Party Type — 2026-12-10
+
+The existing Receipt editor and party lookup now support Customer and Supplier on standalone Advance Tax Receipts, under the owner amendment in the Receipt domain/API contract. The subtype remains AdvanceTaxReceipt. The bilingual guide describes the selector and source-owned customer rule. The picker, draft write, edit eligibility and approval follow the selected party. The existing posting method, tax handling and allocation rules apply. No migration was required.
+
+The scoped ServerAPI build completed with zero errors. All eight selected backend tests passed, including allowed and denied supplier grants and distinct customer/supplier choices. The isolated Receipt Angular suite compiled and passed 72 of 74, including the two new party selection cases. A pre-change snapshot reproduced the same two existing failures in allocation retry and card expiry rendering. Changed-file ESLint reported the two existing loose null comparisons on the receipt details template. Scoped whitespace checks passed.
+
+The rolled-back service probe on verified development SQL Server catalog db_a82a9c_sigmaoperations1 used subscription 1007, branch 20, base AED, an existing eligible supplier with its mapped group account and cash method 12. It verified separate party choices, rejected an invalid supplier contact and an attempted allocation, created AED 100, edited it to AED 110 on the same subtype, and approved a balanced two-line journal with the supplier's linked credit. The receipt did not persist after rollback. Manual application acceptance remains pending.
+
+Suggested frontend commit: `feat(receipts): show party type on advance tax receipts`. Suggested backend commit: `feat(receipts): accept authorized suppliers on advance tax receipts`. Suggested documentation commit: `docs(receipts): record advance tax receipt party eligibility`.
+
+### Advance Tax Receipt allocation actions — 2026-12-10
+
+The register now omits Allocation (Charges Types) for Advance Tax Receipt through the same row eligibility rule used to open that dialog. The existing document-allocation allowlist already excludes this type. The result applies to Customer and Supplier rows before and after approval. The owner amendment records the UI7 action rule and its scope. The bilingual Receipt guide reflects the exception.
+
+The scoped Karma build compiled the Receipt register and all 25 register tests passed. Before the fix, the menu regression test found the charge action for all four party and approval combinations. Changed-file ESLint passed for the register, test and guide. Manual application acceptance remains pending.
+
+### Receipt operation performance — implementation scope
+
+Master5 topic 05/02. Trace and compare the common Receipt register and routed document paths for each subtype, plus both party roles for Advance and Advance Tax. The existing Staff Receipt measurements establish the cost of serial SQL requests. The controlled matrix uses branch 20, base currency, Cash and a fresh transaction per case in the experimental tenant. Fixtures are rolled back. Measure service create, draft detail and same-date update with SQL command and save counts, then compare the same data shape on the scoped API build. Network, browser rendering, uploads, printing and application-side acceptance remain separate measurements.
+
+| Path | Existing owner and decision |
+|---|---|
+| View and list | UI22, BE7 and the Receipt list/detail projection. Reuse booking-source evidence in the detail query. Avoid bank-reservation reads for rows that cannot use a posted action. Preserve source, tenant, branch and journal provenance checks. |
+| Create and update | BE8, BE14 and the Receipt writer. Resolve branch existence with the payment method read while preserving the validation order and subsequent posting checks. Combine edit-only settlement and card guards into one read. Apply eligibility as a SQL filter on the single-record edit path, then check provenance on the matches. When the currency snapshot is unchanged, persist the existing receipt and its rebuilt draft journal in one save. When the snapshot changes, save the new currency evidence before rebuilding the journal. On create, stage the Deposit wrapper with the draft journal. Keep transaction locks and linked document checks. |
+| Delete, refresh and readiness | Reuse the guarded document delete and current list refresh. Delete is source-reviewed in this slice. The task requires no schema change, backfill, cache policy change or production access. Compare scoped builds, tests and whitespace. Revert the three query changes independently if their source/fixture checks fail. |
+
+### Staff Advance Receipt and Staff Loan Receipt — 2026-12-10
+
+The routed editor, register and print labels recognize the two new staff receipt types. The editor uses the Receipt parties selector, the base-currency amount and words, the existing payment method and detail fields, and the existing document and print flow. Deposit is preselected by its source-owned entry path and remains in the register filter. General manual creation excludes Deposit. Existing Cash Deposit and card settlement readers label the two added types when shown in those workflows.
+
+Both types use the Staff Receipt party and accounting checks. The Receipt writer generates the draft journal with the collection method debit and the configured staff account credit. Approval Status posts it and the existing state rules govern edit, journal, allocation and void. The existing integer receipt type column accepts the two new values. The mapper and journal transport shapes stay the same. No migration or backfill was needed.
+
+The scoped SQL Server API build completed with zero errors. The filtered BranchAccess run passed 12 of 12 tests, including staff lookup isolation and existing Receipt branch and bank-clearing cases. The three affected Angular spec files compiled. They passed 73 of 75 tests, including both new type choices and source-owned Deposit entry. The same allocation retry and card expiry assertions failed in the pre-change run. ESLint passed on the seven changed TypeScript and template files. Source diff checks passed. Browser verification of printing, controls, and attachments remains pending.
+
+Suggested frontend commit `feat(receipts): add staff advance and loan receipt options`. Suggested API commit `feat(receipts): support staff recovery vouchers and reduce receipt SQL reads`. Suggested documentation commit `docs(receipts): record staff recovery and performance evidence`.
+
+### Receipt operation performance — measurements
+
+The repeatable comparison runs the same service calls on an isolated local SQL Server Express test catalog. Each case uses branch 20, AED, a Cash method, and a new draft of AED 100. It opens the draft, changes the value to AED 110, approves it, and opens the approved record. It verifies totals, type, party, state and the journal. Both new staff types are checked against the exact configured staff account. Each case rolls back, and the fixture catalog has zero receipts, journals or deposits after the run. The hosted development run showed timeouts waiting for transaction resources, so hosted times are unsuitable for a before/after comparison.
+
+| Cases | Create | Draft view | Edit | Approved view |
+|---|---|---|---|---|
+| Customer, Advance for customer or supplier, Asset Sale | 39 to 38 | 10 to 7 | 49 to 44 | 11 to 9 for customer, customer Advance and Asset Sale. 10 to 8 for supplier Advance. |
+| Advance Tax for customer or supplier, Supplier | 39 to 38 | 10 to 7 | 49 to 44 | 10 to 8 |
+| General | 36 to 35 | 10 to 7 | 47 to 42 | 10 to 8 |
+| Staff | 38 to 37 | 10 to 7 | 48 to 43 | 11 to 9 |
+| Staff Advance, Staff Loan | 38 to 37 | 10 to 7 | 47 to 42 | 11 to 9 |
+| Deposit | 41 to 38 | 10 to 7 | 49 to 44 | 10 to 8 |
+
+Counts are EF commands per operation. Stopwatch data includes service-side lock and database waits. Raw SQL commands used for transaction locks are outside the EF count. Every same-date edit in the matrix uses one save. Creation of a Deposit Receipt uses two saves. Date-change probes for General Receipt and Staff Advance Receipt verified two saves, new currency evidence for the new date, and successful approval afterward. Receipt, journal and deposit-wrapper writes use the existing atomic transaction boundary. The affected detail, edit and reserve predicates target Receipt primary keys, JournalVoucherDetail.JournalVoucherId, CustomerDeposit.ReceiptId, CardTransactionBankTransferDetail (SubscriptionId, SourceReceiptId) and BankReconciliationLine (SubscriptionId, JournalVoucherDetailId). Those indexes exist in the local schema. The observed bottleneck calls for profiling the eligibility query under hosted load before proposing any index.
+
+Local elapsed times varied between runs. SQL traces showed the multi-table action eligibility query taking roughly 700–820 ms on some samples, including with its single-receipt primary-key predicate. A subtype-specific query was tried and removed after the traces continued to include the same eligibility tables. The list uses the same evaluator in batches after the paged projection. Routed view reads the saved detail and edit loads the needed lookups through the existing parallel and reference-cache bindings. Hosted application timing, the slow-query plan under representative load, and manual browser acceptance remain pending.
+
+The controlled latency run added 25 ms per intercepted EF command to both builds. Across the 12 cases, median service time changed from 1,225 to 1,185 ms for create, 340 to 260 ms for draft view, 1,800 to 1,730 ms for same-date edit, and 410 to 310 ms for approved view. The run passed every scenario, including generated journal balances, approval, and currency date changes. A final database check found zero receipts, journals and deposits. The local catalog retains synthetic reference fixtures. These measurements describe the controlled run.

@@ -91,3 +91,22 @@ and application acceptance are pending.
 
 Suggested commits are `fix(payments): show Back on the payment view` and
 `docs(payments): record the view Back action`.
+
+### Payment allocation presentation parity — 2026-12-09
+
+| Surface | Canonical owner and reference | Decision |
+|---|---|---|
+| Payment allocation tab | UI13/14, Receipt editor allocation panel and shared editable collection | Supplier Payment uses a peer Allocation tab. Keep the bill query paged, with amount, selected total and remaining amount above the table and a single internal row scroll. |
+| Payment Actions allocation | UI13/14, Receipt remaining allocation dialog and shared EditorDialog | Use compact totals, the document filter and Export toolbar, aligned amount cells and a fixed dialog footer. Preserve target filters and confirmation. |
+| Single-bill settlement opened from Payment | UI13/14, existing Bill allocation and Receipt dialog | Apply the compact totals and control-line format to the existing Bill dialog, retaining its selected source and authorization. |
+
+The owner requested presentation parity with Sigma Receipt. The existing Payment settlement contracts define availability; this change introduces no allocation action or tab for purposes without an editor allocation workflow.
+
+
+The editor retains a single Payment draft across Details, Allocation and Documents. The bill query keeps its paging and the existing page size choices. The Payment Actions dialog keeps its Bill and JV filter, Excel export, source-balance checks and duplicate-submit protection. The Bill dialog uses the same compact totals style while retaining its bill-specific source and amount fields. The bilingual Payment guide records the new tab and location of Distribute.
+
+Application AOT template compilation and ESLint for the changed TypeScript and HTML passed. PrimeNG validated the Paginator bindings. The isolated Payment ChromeHeadless run passed 53 of 56 cases, including the new Allocation tab regression and the existing Bill/JV write test. A clean pre-change snapshot reproduced the same three failures in Staff posting-row styling and Payment header layout. The normal test configuration also reported unrelated compilation errors, so the comparison used a temporary configuration limited to the Payment suites. Live application verification of scroll, RTL, and narrow viewports remains pending.
+
+Suggested frontend commit: `style(payments): align allocation tab and dialogs with receipts`. Suggested documentation commit: `docs(payments): record allocation presentation parity`.
+
+The owner flagged the line above the Supplier Payment allocation totals. The shared editor totals style includes a divider for totals below content. Both Supplier Payment allocation surfaces opt into the above-table style, which removes that divider and its top padding.

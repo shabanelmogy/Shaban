@@ -43,6 +43,12 @@ tabs does not create a new shell shape: it uses the same shared
 `app-editor-dialog` as a single-section editor and projects `app-editor-tabs`
 plus its feature-owned tab panels into the body.
 
+When a modal editor has an attachment section, put the attachment list, file
+actions, and empty state in a peer **Documents** tab beside **Details** or
+**General**. Keep both panels bound to the same editor draft. Rental Agreement
+Add Deposit is the modal reference for the Documents tab. Follow the shared
+[accessible tabs](13/05-accessible-tabs.md) and [upload controls](18-documents-and-upload.md).
+
 **Modal or routed page — decision rule.** Create, View and Edit
 of one record always use the same editor and pass an explicit `create | view | edit` mode:
 

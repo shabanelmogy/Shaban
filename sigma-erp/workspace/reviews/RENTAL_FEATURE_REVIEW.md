@@ -7,6 +7,26 @@
 
 Requested outcome: review the complete Rental frontend module and implement confirmed canonical-guide fixes. Frozen disposition and impact map: `RENTAL_MAINTENANCE_EVOLUTION_PLAN.md`. No new screenshots or business requirements. Existing unrelated user changes are preserved; backend contracts are read-only unless a specifically frozen directly related correction proves necessary.
 
+## 2026-12-11 — Rental Agreement list opening
+
+The owner reported slow initial loading of the agreement list. The active `RentalAgreement` route loads `Agreement_Routes` and `AgreementsComponent`. The list read starts independently of filter option requests, but the shell's shared lookup lease keeps its overlay active until every requested option has settled. The closed advanced panel triggered customer, sale origin and project reads even with no restored selections. The route also imported the agreement editor for the list entry.
+
+| Concern | Owning block and reference | Target composition |
+| --- | --- | --- |
+| Initial lookup scope | UI4, UI22/01, Master5/02. Shared `FilterPanel`, `ReferenceLookupStatus` and `LoadingService`. | Read branch and staff options at entry. Read customer, sale origin and project options for restored choices or when the user expands More Filters. Preserve staff options used by the row action. |
+| Routed editor code | UI1 and UI13. Credit Note route `loadEditor`. | Load the agreement editor from Create, View or Edit and preserve the dirty-exit guard. |
+| Query and scope | UI2, UI28 and existing Rental contracts. `RentalAgreementService.GetManyAsync` and `listRequirement`. | Keep filters, permissions, page count, sorting and invoicing status. The backend reads count, page and a conditional batched invoicing-status query. No SQL or index changes in this slice. |
+
+The existing shell loader continues to own the list and requested lookups. The bootstrap keeps its per-source finalization, inline errors and Retry. Authorization watches remain installed for every granted source, including one whose options have not loaded yet. Branch and customer use the shared select cache. Staff, sale origin and project use direct lookups. The scoped `list-access.spec.ts` failed its two request-count regressions before the fix and passed all seven tests after it. The cases cover lazy option reads, restored filters and access changes. The bilingual agreement guide describes the advanced choices and retry.
+
+Both Angular development builds succeeded with `ng build --configuration=development --stats-json`. The agreement list's static JavaScript dependency graph fell from 128 to 123 chunks and from 6,985,556 to 6,659,324 raw bytes. The agreement editor was absent from the final static graph. These totals include shared dependencies and do not measure compressed transfer or navigation time. The cold component test with all lookup grants and no restored selections went from five initial lookup calls to two, plus the existing paged list read. ESLint passed for the five changed TypeScript and template files, including the guide wording added after build compilation started. Live verification should compare cold and warm list navigation on the same company, branch, date range and page size, checking the agreement-list response and the time until the shell overlay clears. Live opening times and SQL plans remain unmeasured.
+
+## 2026-12-11 — Rental Agreement date and branch widths
+
+The owner requested a narrower date-range field with both dates readable and a wider branch field. Shape 02 uses the shared `FilterPanel` and `DatePicker`. UI4/01 allows custom stacked filter tracks, as used by the Receipt list. UI17/03 keeps the two-month range picker in one field and reserves room for both dates and the clear control. The owner reported clipping at 13rem, which resolves to 156–169px with the Sigma root font sizes. Set the date track to 200px, close to the 196px Payment list range, so the intermediate breakpoint does not reduce the field allowance. Keep the flexible branch track beside it, with responsive wrapping and the shared mobile layout.
+
+The seven scoped agreement list tests and template ESLint passed for the field rearrangement. The first Angular development bundle captured the 13rem layout before the owner's correction. The feature stylesheet compiled successfully with Sass at the final 200px value. Visual acceptance of the corrected value in the running application remains pending.
+
 ## Pre-edit conformance evidence
 
 | Concern | Owning block | Reference / shared producer | Target before implementation |
