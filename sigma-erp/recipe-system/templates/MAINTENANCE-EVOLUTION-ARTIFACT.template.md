@@ -38,13 +38,11 @@ apply when the requested work includes planning a change.
 
 ## Review coverage (for review plans, Master1 “Planning a review”)
 
-Use the two inventories and completeness check in Master1 “Planning a review”.
-List the screens, modes and handoffs in order. Carry the rows below into the
-owner-facing plan and, when the review runs, into final reconciliation.
-
-| Screen, operation or handoff | General check and owning section | Planned source and acceptance evidence | Applicability or open decision |
-|---|---|---|---|
-| | | | |
+Use Master1's two inventories and the shared
+[review table](FEATURE-REVIEW-ARTIFACTS.template.md#review-plan).
+In Plan mode populate only the planning columns and stop. Follow companion
+§2 for chat-only work. When authorized to review, update those rows in place
+or reference the frozen plan IDs from the active review.
 
 ## Screen data readiness and correction (Master5)
 

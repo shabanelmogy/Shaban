@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$VocabRoot = 'F:\My Work\Sigma\SiGmaAngularFrontEnd\src\app\modules\i18n\vocabs',
+    [string]$VocabRoot = '',
     # Limit the report to keys under these top-level blocks (for example: job,general). Empty = all.
     [string[]]$Block = @(),
     [int]$Show = 40
@@ -12,6 +12,21 @@ param(
 
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
+
+if (!$VocabRoot) {
+    $cwd = (Get-Location).ProviderPath
+    $candidates = @($cwd, (Join-Path $cwd 'SiGmaAngularFrontEnd')) | ForEach-Object {
+        Join-Path $_ 'src\app\modules\i18n\vocabs'
+    }
+    $found = @($candidates | Where-Object { Test-Path -LiteralPath $_ -PathType Container })
+    if ($found.Count -ne 1) { throw 'Cannot identify a single vocabulary directory. Supply -VocabRoot.' }
+    $VocabRoot = $found[0]
+}
+$VocabRoot = (Resolve-Path -LiteralPath $VocabRoot).ProviderPath
+foreach ($file in 'en.ts', 'ar.ts') {
+    $path = Join-Path $VocabRoot $file
+    if (!(Test-Path -LiteralPath $path -PathType Leaf)) { throw "Missing vocabulary file: $path" }
+}
 
 function Get-TranslationKeys([string]$Path) {
     $keys = New-Object System.Collections.Generic.List[string]

@@ -14,9 +14,7 @@ known:
 
 {{APPROVED_REFERENCES}}
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
+{{PACKET_GUIDANCE}}
 Planning is owned by Master1 ("Maintenance and evolution planning before
 implementation"); each step below names the block that owns its rule.
 

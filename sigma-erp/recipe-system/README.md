@@ -45,9 +45,9 @@ list/filter/ListVM contract are owned by `PHASE-02-read-grid`; there is no
 separate list-page task recipe.
 
 `templates/FEATURE-REVIEW-ARTIFACTS.template.md` is the reusable human and AI
-handoff document for one feature. Copy it outside `generated/`, fill only the
-applicable sections, and keep unresolved contract statuses visible through final
-reconciliation.
+handoff for one feature. Apply [Master1](../master/01-governance-and-review-principles.md#proportional-process)
+before creating a file. Reuse the active rows from discovery to reconciliation
+and keep unresolved decisions visible.
 
 `templates/MAINTENANCE-EVOLUTION-ARTIFACT.template.md` is the reusable planning
 document for an existing capability that is being extended or corrected. It
@@ -78,6 +78,15 @@ content, then fails when the committed packet is stale:
 .\Generate-SigmaRecipes.ps1 -Check
 ```
 
+To read one phase after a successful check, run the combined command.
+It validates all packets and returns only the requested instructions with
+compact source IDs. Any drift prevents output. Full SHA-256 fingerprints
+remain in the generated files. Block hashes are reused only within one run.
+
+```powershell
+.\Generate-SigmaRecipes.ps1 -Check -Recipe phase-02-read-grid -ShowInstructions
+```
+
 Changing any source block used by a recipe changes its fingerprint. Regenerate
 the packet and review whether the procedural template also needs a semantic
 update. The fingerprint catches source drift; human review decides whether the
@@ -96,7 +105,9 @@ repeats the drift.
 3. Use one approved reference per UI shape. Add a second reference only when the
    task genuinely contains a second shape.
 4. Write the template as a linear implementation sequence.
-5. Use visible placeholders such as `{{Feature}}` and `{{feature}}`.
+5. Include `{{SOURCE_FINGERPRINTS}}`, `{{APPROVED_REFERENCES}}` and
+   `{{PACKET_GUIDANCE}}` exactly once. The generator inserts shared guidance
+   at the last marker. Keep topic-specific references and checks in the template.
 6. Do not include deprecated examples or abbreviated code.
 7. Add a complete validation and handoff checklist.
 8. Generate the packet and run check mode.
@@ -123,12 +134,28 @@ repeats the drift.
 
 ## Read-only companion checks
 
-- `Check-Translations.ps1` — en/ar key parity per block (UI block 23).
-- `Check-BookReferences.ps1` checks canonical block numbers, local Markdown links,
-  directory links ending in a slash and Markdown heading fragments. Coverage
-  includes the public entry pages, book indexes and active review index.
-  Run after a book or skill change.
-  Source paths/types/classes are checked only when narrow current-task paths are
-  explicitly supplied through `-SourceScope`; no repository-root scan is accepted.
-  Output identifies skipped source checks; a documentation pass is not a source
-  conformance or runtime pass. Exit code counts unresolved checked paths/blocks/links.
+Run these from the documentation root, or invoke the scripts by path.
+
+```powershell
+.\recipe-system\Generate-SigmaRecipes.ps1 -Check
+.\recipe-system\Check-BookReferences.ps1
+```
+
+The reference check defaults to the script's parent repository folder and
+its tracked `workspace/`. Override with `-DocsRoot`, `-WorkspaceRoot` or
+`-SkillPath`. Missing mandatory workspace entries stop the check. The checker
+validates local Markdown links, directory links ending in `/`, headings, block
+references, instruction budgets, tables and current-state status rows.
+The recent-work table has at most 30 entries and one primary link per row.
+Local Markdown links must be relative. Templates and generated packets are
+included in documentation checks. Duplicate paragraphs and oversized book
+sections are advisory.
+
+Application checks are opt-in. Supply `-SourceScope` with specific feature files
+or folders. Use `-ApplicationRoot` for the parent of the application checkouts
+when separate from the workspace and current directory. Only children of
+`SiGmaAngularFrontEnd`, `SigmaBackend` or `SiGma` are eligible. Repository roots
+are rejected. A documentation pass gives no application or runtime evidence.
+
+For translation parity (UI23), pass `-VocabRoot` to `Check-Translations.ps1` or
+run it from the frontend root or its parent. Use `-Block` for the touched keys.

@@ -3,10 +3,10 @@
 | | |
 |---|---|
 | Status | **Draft canonical.** Binding for new work; open items in block 30 |
-| Version | 1.105 |
+| Version | 1.106 |
 | Last full source review | 2026-09-21 (the book has not had a full source re-verification since this date) |
 | Targeted source checks | 2026-10-23 — shared `data-table`, `editor-dialog`, `feature-title`, `base-component.service.ts`, `loading.service.ts`, and `src/styles.scss` were re-checked; later entries remain source-only unless they state otherwise |
-| Last content change | 2026-10-31 — UI19 TaxSettingsService preview facade uses shared represented-decimal money rounding with optional resolved currency precision. Targeted source-only reconciliation; earlier verification scope remains unchanged. History in ../CHANGELOG.md |
+| Last content change | 2026-12-14 — shared packet guidance. Source verification scope unchanged. See [history](../CHANGELOG.md). |
 | Verified by | source inspection only — no build, test, or browser run |
 
 Each implementation block has a **reference file** you can open, a
@@ -68,15 +68,10 @@ styling that the shared component or token already owns.
 
 ### Generation packets
 
-Coding models should not load this entire book when a reviewed phase or task
-packet exists. Use the generated packet under `recipe-system/generated/` and
-the approved reference named by that packet. Generated packets are derivative:
-this book remains authoritative when they disagree.
-
-`recipe-system/Generate-SigmaRecipes.ps1 -Check` verifies that each generated
-packet still carries the current fingerprints of its canonical source blocks.
-Tasks without a matching recipe use the smallest applicable block dependency
-closure from this book.
+Use [Master1's scope](../master/01-governance-and-review-principles.md#proportional-process)
+and [Master8's packet rules](../master/08-packet-generation-and-governance.md#packet-rules).
+Select the approved reference for the affected shape and open only the
+required blocks and topic files, including when no matching packet exists.
 
 ## Shared owner per shape
 

@@ -1,9 +1,7 @@
 # PHASE 2: Read Path and Grid
 
 Use this packet for the complete path from Angular filters through the backend
-query to Grid rendering, paging, and export. It is a checklist: each item names
-the block that owns the rule. Read that block (or its topic file) for the rule
-itself; this packet restates no values.
+query to Grid rendering, paging, and export.
 
 ## Canonical provenance
 
@@ -24,9 +22,7 @@ Reference ownership is explicit:
 
 Do not treat one of these references as authority for the other shapes.
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
+{{PACKET_GUIDANCE}}
 
 ## Mandatory in-place list replacement
 

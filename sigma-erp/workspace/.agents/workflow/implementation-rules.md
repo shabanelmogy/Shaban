@@ -5,6 +5,14 @@ before any authorized source edit. Permissions are in companion section 4.
 Each bullet is a reminder; the named block owns the rule and wins on any
 difference (Master8).
 
+## Scope checklist
+
+Within the authorized layers trace routing, lists, details, forms and modals,
+templates, styles, typed models, payloads, services, translations, permissions,
+loading, empty, validation and error states, confirmations, endpoints, entities,
+EF configuration, DTOs, mappings, transactions and calculations. Apply the
+companion's §6 boundary to each affected producer and consumer.
+
 ## Frontend and contract rules
 
 - Select the canonical reference for the specific UI shape from `SIGMA_UI_PATTERNS.md`; do not treat one feature as the reference for every screen type.
@@ -59,7 +67,7 @@ difference (Master8).
 
 ## Migration boundary
 
-- Owner instruction (2026-11-17): authorized implementation includes creating
+- Under Master1, authorized implementation includes creating
   and applying the EF migration required by that task on a verified Sigma
   experimental database. A direct migration request authorizes its named scope.
   Review-only, plan-only and named phase boundaries still apply. Include the
@@ -80,12 +88,8 @@ difference (Master8).
 Before reporting the result:
 
 - Identify the Git repository root for every scoped file and review the complete
-  scoped diff separately in each affected repository. Do not assume that the
-  workspace root is a Git repository. In the current workspace the root
-  `F:\My Work\Sigma` is not a repository even though an empty `.git` directory is
-  present there, and the relevant repositories are
-  `F:\My Work\Sigma\SiGmaAngularFrontEnd` and
-  `F:\My Work\Sigma\SigmaBackend`, as applicable.
+  scoped diff separately in each affected repository. Resolve the actual
+  [checkouts](../../PROJECT_MAP.md#1-repository-layout) before choosing a diff root.
 - If repository ownership protection blocks a read-only Git command, use a
   non-persistent per-command `git -c safe.directory=<repo> -C <repo> ...`
   override. Do not change global Git configuration solely to perform the

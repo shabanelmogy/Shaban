@@ -106,10 +106,11 @@ states, so leave it alone.
 
 **Parity check (read-only).** `recipe-system/Check-Translations.ps1` lists the keys missing
 from `ar.ts`, the keys missing from `en.ts` (a raw key in English — severe) and case-only
-differences. Run it for the blocks a review touched, for example:
+differences. From the documentation root, pass the vocabulary directory for
+the selected frontend and check only the blocks touched by the review.
 
 ```powershell
-& 'F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\Check-Translations.ps1' -Block job,validationMessages
+.\recipe-system\Check-Translations.ps1 -VocabRoot $vocabRoot -Block job,validationMessages
 ```
 
 The whole-file counts are volatile audit data (2026-10-01: about 1,570 keys missing from

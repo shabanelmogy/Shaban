@@ -5,7 +5,7 @@
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
 | Branch | `codex/document-approval-workflows` |
-| Scope | All 77 executable document types in `DocumentApprovalCatalog` |
+| Original scope | 77 document types at this reconciliation. See [current approvals](ERP_APPROVAL_CURRENT_STATE.md) for the subsequent exclusion and current coverage. |
 | Suggested migration | `AddDocumentApprovalPoliciesAndRuns` (owner only; not created) |
 
 ## تنفيذ ربط الموافقات بمالك الهوية والصلاحيات — ١٥ نوفمبر ٢٠٢٦

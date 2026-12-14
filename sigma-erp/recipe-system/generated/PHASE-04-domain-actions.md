@@ -8,15 +8,15 @@ domain transitions. It is not a container for every button click.
 
 ## Canonical provenance
 
-- master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:3d74ae71fa7ca4d78e3061da8b59c62bf979108fe9529ec4052336a6da002034
-- master.1: ## 1. Governance and review principles | sha256:8d6c548e0087fefb50b1d0d1f2ce0a0b65dd9c9a91f764743d0c105dcf96d0a5
+- master.0: # Sigma Feature Review Master Guide — Canonical - preamble | sha256:e0c2be49c852da3b8e246cf2cb1d3adea4cb8f7c4132f92ff0f77a7f9c197e75
+- master.1: ## 1. Governance and review principles | sha256:0cba20acb44ec6c39beae3f50904182868cff98b2b343cc160b6de769f749e31
 - master.2: ## 2. Screenshot and visual evidence policy | sha256:721d81476614305b2a1e7e426b54c3b64048b8efb8462f3573760af392758fda
 - master.3: ## 3. Phase model, ownership, and dependencies | sha256:401444b8a3fa2228c28387b28d1c7dab77fe83aeaa3a63a92b385644beacce27
-- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:1207051ac2a054082ed15757fa0f517541d9ff199351752370645ee7ba00e461
+- master.4: ## 4. Required decisions, artifacts, and contract invariants | sha256:b3a5f4e92be577c39da7401c8a3a22bbc72b215255d75b9e742b6a4f0fea0846
 - master.5: ## 5. Continuous quality gates | sha256:6307bbb19d77abf3463fbb16644bcfa0deb3ea3380954ec2ac70dd0fc2f44efe
-- master.6: ## 6. Human and AI review protocol | sha256:bd28aa60196f8c328cddc50e40cf2b0be15fce7f63c84580f50c72a2ea381b97
-- master.8: ## 8. Packet generation and governance | sha256:90dac99897883d0a9d4e973f60b38f549c45b3511dfd83bd5fe3e389da1eeb04
-- ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:8ee8fccad52b59f3ee3a04025d65de169c15d3dc986631ebbda114a9f8dc1e95
+- master.6: ## 6. Human and AI review protocol | sha256:6538b448d44de37bc0bed313ab6ab9c9633b4e6d8361eded1d81cf1ba07eb344
+- master.8: ## 8. Packet generation and governance | sha256:3bbef454ba16f4208ce73b7194e14bddb718a6f5ab0cae22a027029e03589a3f
+- ui.0: # Sigma UI Pattern Book — Draft Canonical - preamble | sha256:3ae7218bca684a57d9843653b0b20b02178e65b28d1237fc02ca0a9be7c77e8d
 - ui.7: ## 7. Action button cycle | sha256:7c10bdb0f997b7e95bcee31fcb61c4fa25040a81d859708d580cfc7a1921d678
 - ui.9: ## 9. Confirm: delete | sha256:5a86d1c89cac29713709575f30a616cf4d5cab08916d1dbc76c8808ec20dfd87
 - ui.10: ## 10. Confirm: discard | sha256:9d7b4e3b61a158c12105800fa71c6b20c2bb9d7138d3c2cba6612da36b4ce747
@@ -24,14 +24,14 @@ domain transitions. It is not a container for every button click.
 - ui.13: ## 13. Modal with tabs | sha256:f95dbd183528a69209cc942aad15b969b2d024e273a9a27bd74f793a80a4aa6d
 - ui.15: ## 15. View mode | sha256:94a4e740f8a7dd9614f7323aff83787b8217b6b96d95ad4dbba06f33cb43c1a5
 - ui.22: ## 22. Loading, empty, error, toast | sha256:895b36e116e8ead97b444e10d6ff9fa7c127a7e6606b18ed80952387b3789974
-- ui.23: ## 23. Translations | sha256:7460a1db2589334955d4a482c50409c1d406038456aeed8a5c8a172a3e3cc771
+- ui.23: ## 23. Translations | sha256:047f73727772daa438dc65c2ff8ff89af66bc3e6dee7b8b895cc6741307cdd84
 - ui.24: ## 24. Colors, icons, buttons | sha256:0735df7d7612a3d63af9d2c53fdddff3985c05c3d59f3efa1c39c7a166575c25
 - ui.25: ## 25. RTL and dark theme | sha256:b450b237e819afdc7067840cc31352f41cdeeb60432239653b2e8c79bfcdf036
 - ui.26: ## 26. Permissions and route access | sha256:c596611d06131eccb93219ef991100aea97a6e054678b78e350983d0c5be627f
 - ui.27: ## 27. Focus and keyboard | sha256:05fab3e975ee897d37f63406d7d61e39ff6b161ae174429a7834ff9a8ab387e6
 - ui.28: ## 28. Request cancellation and stale responses | sha256:74ae9fdcdf9daa83fd23f5f6d2c92c906cd9ef0ed7a78f75c01fdf9243fcfa2e
 - ui.29: ## 29. Verification expectations | sha256:52e0b1f24fb7514abf8c9b14cf83b0b6099b24db1ea46c90614f92705f8d67e0
-- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:11923d5e5fb5a30f2b15e9410f88f8cc3471e6fbffb2d2c23a9f5cf08d2fd60f
+- backend.0: # Sigma Backend Pattern Book — Draft Canonical - preamble | sha256:bb979633f43d7e59b98156cbc260ab7709bbfec8edda102c06ac2759c3115796
 - backend.5: ## 5. Step 5 — Interface and service | sha256:6ea9c1a07709480d80b0fc60e5c02659655b745033855bde04b4759377b91aec
 - backend.6: ## 6. Step 6 — Controller | sha256:f0f56867e3997a688067c5e5ec7f19070f1f4d621a0d5617e4e9639fdf74eba6
 - backend.8: ## 8. Validation: duplicates, keys, delete | sha256:25c8c824e257a558545cb1475aa83b0e02ccb83c6cd980bc163c4d0840cfd344
@@ -60,10 +60,8 @@ adapters retaining their state/effect/endpoint contracts;
 and screen 09). Other domain transitions select their owning feature reference
 after its state contract is frozen; do not copy quotation business rules.
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
-Each item names the block that owns its rule; this packet restates no values.
+Use the cited book sections for rules. Run `-Check` before use (Master8).
+Preserve unrelated work and follow companion section 2 for write limits.
 
 ## Purpose
 

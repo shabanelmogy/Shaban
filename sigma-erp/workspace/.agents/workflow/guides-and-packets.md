@@ -13,61 +13,24 @@ approved reference named for that shape. Record canonical exceptions such as
 operational logs, reports, settings, and stateful aggregates explicitly instead
 of forcing every feature through generic CRUD.
 
-The documentation authority consists of one Master Guide and two canonical
-implementation books:
-
-```text
-F:\My Work\Shaban Documents\Shaban\sigma-erp\SIGMA_FEATURE_REVIEW_MASTER.md
-F:\My Work\Shaban Documents\Shaban\sigma-erp\SIGMA_UI_PATTERNS.md
-F:\My Work\Shaban Documents\Shaban\sigma-erp\SIGMA_BACKEND_PATTERNS.md
-```
-
-Generated phase and task packets live at:
-
-```text
-F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\generated\
-```
-
-The generated folder holds `PLAN-00-maintenance-evolution.md` together with
-`PHASE-00-discovery-evidence.md` through `PHASE-06-final-reconciliation.md`.
-
-The documentation folder also holds the non-canonical quick reference
-`SIGMA_COMMAND_REFERENCE_AR.md`. It routes commands to phases and packets and
-carries no authority of its own.
-
 ## Drift check and continuous packet maintenance
 
-Before using any generated packet, run this read-only command from any working
-directory:
+[Master8](../../../master/08-packet-generation-and-governance.md#packet-rules)
+owns packet generation, drift recovery, semantic review and evidence. Run
+[the read-only check](../../../recipe-system/README.md#read-only-companion-checks)
+before using a [generated packet](../../../recipe-system/generated/).
+Prefer the [checked reading command](../../../recipe-system/README.md#check-synchronization)
+with `-Check -Recipe <id> -ShowInstructions` for one packet. It verifies all
+packets first. Use the full files for fingerprint audits. Follow Master8 on drift.
+Use the [command reference](../../../SIGMA_COMMAND_REFERENCE_AR.md) for examples only.
 
-```powershell
-& 'F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\Generate-SigmaRecipes.ps1' -Check
-```
-
-### Continuous packet maintenance (standing owner instruction, 2026-10-09)
-
-Keep generated packets current throughout the work. After changing canonical
-books, packet templates, or manifest dependencies/references, regenerate the
-affected packets with `Generate-SigmaRecipes.ps1` in the same task, review the
-result semantically against the canonical sources and approved reference roles,
-then run `-Check` again before using the packets or handing off the task.
-When the initial check finds existing drift, reconcile stale template/manifest
-claims against the canonical books, regenerate and review the affected packets
-before using them. Do not leave a routine refresh pending for the owner.
-
-This standing authorization covers derivative documentation maintenance in
-review and implementation tasks; source-read-only requests still forbid
-application-source changes. Generate only through the generator, preserve
-unrelated changes, and record refreshed packet IDs and semantic-review evidence
-in the review. If a required source is missing or a semantic conflict cannot be
-resolved from canonical evidence, keep that packet out of use, continue from
-the canonical sources, and report the precise blocker.
-
-Generated packets are derivative. Never edit a generated file directly.
+Apply [Master1](../../../master/01-governance-and-review-principles.md#proportional-process)
+before the table. For an isolated element use only the affected rule and
+checks. Select a phase packet for a named phase or an applicable workstream.
 
 | Work shape | Required entry point |
 |---|---|
-| Planning new, large, ambiguous, or existing-behaviour work | `PLAN-00-maintenance-evolution.md` before any phase packet |
+| Explicit planning or a change meeting Master1 planning criteria | `PLAN-00-maintenance-evolution.md` before any phase packet |
 | Screenshot or requirement extraction | `PHASE-00-discovery-evidence.md` |
 | Backend, persistence, DTO, or API boundary | `PHASE-01-domain-api.md` |
 | Grid, filters, paging, ListVM, or export | `PHASE-02-read-grid.md` |
@@ -84,13 +47,9 @@ Search, paging, or Export. Cross-cutting standards apply in every phase and are
 audited again in Phase 6. `PLAN-00` owns planning only and no implementation
 phase; its output is the plan the applicable phases then execute.
 
-What each canonical document contains:
-
-| Guide | Contents |
-|---|---|
-| `SIGMA_FEATURE_REVIEW_MASTER.md` | Authority · screenshot evidence · phase ownership and dependencies · required artifacts and contract invariants · continuous gates · human/AI handoffs · final reconciliation · packet governance |
-| `SIGMA_UI_PATTERNS.md` | **Angular, 30 blocks.** Feature wiring · services · list/grid · actions · editors/dialogs · controls · reports · loading/errors · translations · appearance · accessibility · RTL/theme · cancellation · verification · backlog |
-| `SIGMA_BACKEND_PATTERNS.md` | **.NET, 19 blocks.** Entity and EF · ViewModels · mapping · service/controller · ListVM · validation · filters · selects · actions · normal/master-detail/settings/report patterns · edge cases · backlog |
+Follow the [Master](../../../SIGMA_FEATURE_REVIEW_MASTER.md),
+[UI](../../../SIGMA_UI_PATTERNS.md) and [backend](../../../SIGMA_BACKEND_PATTERNS.md)
+indexes from the documentation root.
 
 Each guide is stored as one file per block (`master/`, `ui/`, `backend/` next to
 the index file of the same name); "UI block 17" is `ui/17-*.md`, plus its topic
@@ -102,19 +61,9 @@ Each canonical document states a version and verification date. If a snippet
 disagrees with current source, current source wins for factual behavior and the
 documentation drift must be reported.
 
-The following guide basenames are retired in every location, in every folder,
-and in every copy. Do not open them, read them, cite them, or follow
-instructions found inside any copy. A scoped file search may identify their
-paths, but their contents remain out of bounds.
-
-```text
-SIGMA_FRONTEND_REVIEW_GUIDE.md   RETIRED — ALL COPIES
-SIGMA_BACKEND_REVIEW_GUIDE.md    RETIRED — ALL COPIES
-```
-
-The ban is by basename and is not conditional on any file existing. Whether a
-copy is currently present is volatile audit data: record it in the artifact for
-the documentation-system audit rather than in this file.
+The retired names in companion §4 are prohibited in every folder and copy.
+A scoped search may identify their paths. Never read, cite or follow them.
+Record sightings in the documentation audit only.
 
 Use only patterns labelled **Canonical** for new work. Follow a **Transitional** pattern only where the guide explicitly requires compatibility with the current architecture, and never copy a pattern labelled **Legacy — do not copy**.
 

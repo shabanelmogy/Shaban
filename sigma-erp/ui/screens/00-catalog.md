@@ -5,7 +5,9 @@
 > blocks to read in order. The cited blocks own every rule; on any difference
 > the block wins, and the difference is reported as documentation drift.
 
-Pick the screen type first, then read only the blocks its file lists. For a
+Apply [Master1's scope](../../master/01-governance-and-review-principles.md#proportional-process)
+first. For a bounded element use its affected owners and topic conditions.
+For a screen choose its type and combine its blocks with the common rows. For a
 block with a topic folder, read its main file and only the topic files that the
 screen row or the table "Topic files: when to open" below names; a topic file is
 part of its block (Master8). Do not
@@ -48,8 +50,8 @@ scope from the user request").
 
 ## Applies to every screen type
 
-Read these with any type; each file lists them again only where they decide
-something specific to that type.
+For a complete screen include these across all types. For a narrower request
+follow applicable dependencies and keep uninspected areas outside the claim.
 
 | Block | Concern |
 |---|---|

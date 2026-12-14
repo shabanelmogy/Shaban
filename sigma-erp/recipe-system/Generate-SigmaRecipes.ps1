@@ -1,7 +1,8 @@
 [CmdletBinding()]
 param(
     [string]$Recipe,
-    [switch]$Check
+    [switch]$Check,
+    [switch]$ShowInstructions
 )
 
 Set-StrictMode -Version Latest
@@ -115,6 +116,9 @@ function Get-SourceBlock {
     }
 }
 
+if ($ShowInstructions -and (!$Check -or !$Recipe)) {
+    throw 'Reading instructions requires -Check and -Recipe <id>.'
+}
 $recipes = $allRecipes
 if ($Recipe) {
     $recipes = @($recipes | Where-Object { $_.id -eq $Recipe })
@@ -122,6 +126,15 @@ if ($Recipe) {
         throw "Recipe '$Recipe' was not found in $manifestPath."
     }
 }
+
+# Validate the entire set before returning the requested instructions.
+if ($ShowInstructions) { $recipes = $allRecipes }
+$instructions = $null
+$blockCache = @{}
+
+# One scope notice for every generated packet.
+$packetGuidance = 'Use the cited book sections for rules. Run `-Check` before use (Master8).' +
+    "`n" + 'Preserve unrelated work and follow companion section 2 for write limits.'
 
 $failed = $false
 foreach ($recipeDefinition in $recipes) {
@@ -133,6 +146,12 @@ foreach ($recipeDefinition in $recipes) {
         throw "Recipe template '$templatePath' contains an ellipsis. Use a complete instruction or a named placeholder."
     }
 
+    foreach ($marker in '{{SOURCE_FINGERPRINTS}}', '{{APPROVED_REFERENCES}}', '{{PACKET_GUIDANCE}}') {
+        if ([regex]::Matches($template, [regex]::Escape($marker)).Count -ne 1) {
+            throw "Expected exactly one $marker in $templatePath."
+        }
+    }
+
     $fingerprints = foreach ($source in $recipeDefinition.sources) {
         $bookDefinition = $manifest.books.($source.book)
         if ($null -eq $bookDefinition) {
@@ -140,7 +159,11 @@ foreach ($recipeDefinition in $recipes) {
         }
 
         $bookPath = [System.IO.Path]::GetFullPath((Join-Path $systemRoot $bookDefinition.dir))
-        $block = Get-SourceBlock -BookPath $bookPath -Block ([int]$source.block)
+        $key = "$($source.book).$($source.block)"
+        if (!$blockCache.ContainsKey($key)) {
+            $blockCache[$key] = Get-SourceBlock -BookPath $bookPath -Block ([int]$source.block)
+        }
+        $block = $blockCache[$key]
         "- $($source.book).$($source.block): $($block.Heading) | sha256:$($block.Hash)"
     }
 
@@ -154,7 +177,7 @@ foreach ($recipeDefinition in $recipes) {
     ).Replace(
         '{{APPROVED_REFERENCES}}',
         ($references -join "`n")
-    )
+    ).Replace('{{PACKET_GUIDANCE}}', $packetGuidance)
 
     $header = @"
 <!-- GENERATED FILE. DO NOT EDIT DIRECTLY. -->
@@ -172,9 +195,16 @@ foreach ($recipeDefinition in $recipes) {
         }
 
         $actual = Normalize-Text (Get-Content -Raw -Encoding UTF8 -LiteralPath $outputPath)
-        if ($actual -ne $expected) {
+        if ($actual -cne $expected) {
             Write-Error "Generated recipe is stale: $outputPath" -ErrorAction Continue
             $failed = $true
+        }
+        elseif ($ShowInstructions) {
+            if ($recipeDefinition.id -eq $Recipe) {
+                # Only replace the computed fingerprint list. Keep every check and reference.
+                $ids = foreach ($source in $recipeDefinition.sources) { "$($source.book).$($source.block)" }
+                $instructions = $body.Replace(($fingerprints -join "`n"), ($ids -join ', '))
+            }
         }
         else {
             Write-Output "OK $($recipeDefinition.id)"
@@ -194,4 +224,7 @@ foreach ($recipeDefinition in $recipes) {
 
 if ($failed) {
     exit 1
+}
+if ($ShowInstructions) {
+    Write-Output (Normalize-Text $instructions)
 }

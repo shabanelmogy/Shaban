@@ -4,7 +4,37 @@
 |---|---|
 | Status | Implemented — source-only |
 | Owner verification pending | yes |
-| Reviewed | 2026-12-03, source only |
+| Original review | 2026-12-03, source only |
+| Latest source check | 2026-12-14 · [Approval scope and revisions](ERP_APPROVAL_CURRENT_STATE.md) |
+
+## Current invoice approval
+
+The December 3 review required an enabled policy with at least one level. The checked source now accepts a recorded direct approval for an eligible draft when no levels exist. The earlier decision and its rationale remain below. A saved draft alone never authorizes posting.
+
+| Policy and source | Decision on the current revision |
+|---|---|
+| Missing policy or no live levels | Apply the [direct decision checks](ERP_APPROVAL_SCREEN_REVIEW_TRACKER.md#current-approval-routes). Approval is the only direct action. |
+| Levels exist, policy disabled | Block invoice approval. Disabling a chain cannot turn it into direct approval. |
+| Enabled levels | Check the assigned user or role and current pending step. Only the final approval triggers posting. |
+| Pending attempt, stale version or changed source | No direct takeover of a pending attempt on the same revision. Reject stale decisions and reload. A rejected invoice draft can start a fresh eligible attempt with history retained. |
+| Posted or voided | No further workflow decision. |
+
+The unified Invoice list in `Vouchers/Invoices/Invoice/components/list/list.component.ts` maps ten row kinds to six keys. `DocumentApprovalCatalog.RequiresInvoiceApproval` and `InvoiceApprovalPosting.PostAsync` use the same keys.
+
+| Document key | Unified row kinds | Posting method |
+|---|---|---|
+| Invoice | rental, lease, excessKms | invoices.ApproveAsync |
+| EquipmentRentalInvoice | equipmentRental | equipment.ApproveAsync |
+| TransportationInvoice | transportation | transportation.ApproveAsync |
+| TaxAdvanceInvoice | taxAdvance | taxAdvance.ApproveAsync |
+| MiscellaneousInvoice | workshop, miscellaneous | invoices.ApprovePreparedAsync |
+| LimousineInvoice | limousineSingle, limousineBulk | invoices.ApprovePreparedAsync |
+
+**Write boundary.** `DocumentApprovalService.DecideAsync` takes the source and run locks. `SaveDecisionAsync` saves the decision before invoking the posting service in the same transaction. `ExecuteLockedAsync` commits its own transaction only on success. Failed posting leaves the direct or final decision uncommitted. Earlier committed levels remain. Recheck the source and retry after correcting the cause. The access provider also requires EquipmentRentalInvoice.Finance for a non-admin equipment approver.
+
+**Posting check.** The invoice writers register `RequireDocumentApprovalGate`. In `SiGma.DataAccess/SiGmaDbContext.DocumentApprovals.cs`, the latest approved run must match the source revision and the direct or staged mode. Disabled levels block posting. The direct path uses the workflow decision endpoint. The separate native endpoint gate (`EvaluateGateAsync`) still refuses invoice approval without an enabled chain.
+
+**Evidence.** The December 13 local review (`DOCUMENT_APPROVAL_REVIEW_AR.md`) was checked against both application checkouts. The shared status dialog, `invoice-guide.ts` and the decision service agree on approval without levels. `DocumentApprovalInlineDecisionTests.cs` contains cases for missing and empty policies, disabled levels, terminal invoices and repeat decisions. This round checked source only. Exercise both modes through posting, including a failed post, retry and concurrent requests, before runtime acceptance.
 
 ## Scope and reference
 
@@ -13,6 +43,8 @@ The unified customer invoice list exposes eight creation entries and ten known r
 The [Speed screen guide](../../references/speed-analysis/2026-10-28/sidebar/18-vouchers/screens/01-invoices.md) lists approval, unapproval and bulk approval. The [index controller](../../references/speed-analysis/2026-10-28/readable/controllers/C1336--tenant.views.crs.vouchers.invoices.index.js#L1612) checks authorization and branch permissions, displays approval state and dispatches invoice actions. Neither source establishes when Speed posts a journal for each subtype. The [pinned Odoo reference](../../references/odoo-rental/2026-11-02/originals/content/applications/finance/accounting/customer_invoices.rst#L178) illustrates draft to posted on confirmation. Master4's three-layer model distinguishes operational source consumption, human approvals on a document revision and the financial effect of the native action.
 
 ## Source inventory
+
+The following inventory describes the pre-implementation baseline.
 
 Backend paths below name files in SigmaBackend. Frontend paths refer to the unified Invoice module. Posting is traced to the committed writer path in the code, including the second accounting call after any validation-only preview. No actual journal or tenant policy was read.
 
@@ -30,11 +62,13 @@ Backend paths below name files in SigmaBackend. Frontend paths refer to the unif
 
 Two embedded writers also matter. SalesAgreementService.cs:349,391 issues a sales-owned miscellaneous invoice with its own revenue and cost treatment. RentalSettlementService.cs:310–319 posts the positive settlement difference and links the resulting rental invoice when the settlement is approved. InvoiceActionService.cs:93–115,403–416 protects those links from independent financial mutations. A second approval must not post the same parent-owned effect again.
 
+> Historical record through December 3. For the current zero-level exception and posting checks use [Current invoice approval](#current-invoice-approval).
+
 ## Owner direction after review, 2026-12-03
 
 Every new customer invoice appearing in the unified list must pass through Sigma's existing DocumentApproval workflow before its financial effect can be posted. This direction supersedes the earlier recommendation below to restrict the common gate to independent invoices or allow direct posting without workflow levels. It also supersedes posting Excess KMs on generation. Creating an invoice from an approved job, sales agreement or rental settlement still requires approval of the invoice revision. Coordinate the parent transaction and its downstream state with that approval so each invoice posts once.
 
-The proposed user experience is to save the draft, show its approval progress and actions on the unified list, and make posting conditional on the approved revision. A single assigned level is sufficient when a company wants only one approver. A missing policy should leave the invoice pending and explain the missing setup. Whether final approval itself triggers posting or releases a separate financial confirmation remains an implementation decision. This records the desired behavior. The inventory below describes the current code.
+The proposed user experience is to save the draft, show its approval progress and actions on the unified list, and make posting conditional on the approved revision. A single assigned level is sufficient when a company wants only one approver. A missing policy should leave the invoice pending and explain the missing setup. Whether final approval itself triggers posting or releases a separate financial confirmation remains an implementation decision. This records the proposed behavior at that time.
 
 ## Implementation contract
 
@@ -50,7 +84,7 @@ Implementation order: common decision and transaction integration, existing draf
 |---|---|
 | All unified list types | Six registered invoice document keys cover all ten known row source kinds. The Invoice policy covers Rental, Lease and Excess KMs. The Miscellaneous Invoice policy covers standalone, Workshop and Sales Agreement outputs. Both Limousine modes share their existing policy. |
 | Generation and posting | New independent invoices and parent-generated outputs create drafts. Source-specific locks precede the approval-run lock. The existing posting services execute on the last decision inside the same transaction. Recheck source scope, fiscal period and balancing. A failed posting rolls back the last decision. |
-| Approval policies | Enabled policy with at least one level is required. The server checks the assigned actor, branch and approved revision. Historical posted/voided invoices expose workflow history and block repeat decisions. For a rejected draft, a later review starts a new attempt and retains the old history. The draft retains its source reservation. |
+| Approval policies | The December 3 implementation required an enabled policy with at least one level. See the [later direct approval path](#current-invoice-approval). Assigned decisions require actor, branch and revision checks. Historical posted/voided invoices expose workflow history and block repeat decisions. For a rejected draft, a later review starts a new attempt and retains the old history. The draft retains its source reservation. |
 | Advance Tax | Keep receipt optional. Use the existing allocation record as the reservation while the target journal is unposted. Revalidate its receipt and available capacity at approval. Ledger-effective allocation starts with the posted target journal. |
 | Sales and Workshop | Sales retains its agreed-item reservation and existing posted-invoice delivery guards. The invoice journal includes all saved revenue and cost lines and approval checks the write scope on its branches. Job completion can create a draft. Gate pass requires a posted, live invoice. |
 | Rental Settlement | A positive difference creates an invoice draft and records the settlement review using the existing Approved state. The case and agreement reach Resolved when that invoice posts. No-invoice outcomes and credits follow their own existing workflows. |

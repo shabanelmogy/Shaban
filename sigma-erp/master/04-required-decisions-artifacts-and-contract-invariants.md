@@ -2,7 +2,8 @@
 
 ### Feature Review Manifest
 
-Create a manifest before detailed review with:
+Apply [Master1's tiers and storage rules](01-governance-and-review-principles.md#proportional-process).
+For detailed reviews use the applicable manifest fields below in the same record.
 
 - feature name and requested outcome;
 - source directories and directly related contracts;
@@ -91,7 +92,7 @@ Make every applicable decision before writing code. Record its evidence.
 ### Screen dependencies and workflow (D4-28)
 
 Apply this check in discovery for every screen review, including read-only reviews.
-For tier S, record only the affected dependency or action in the existing review.
+For tier S include only the affected dependency or action in the short result.
 Use the [settings references](../references/settings/README.md) to find candidates.
 Trace both directions from the actual route and operation:
 
@@ -397,8 +398,8 @@ Every artifact starts with the status table: `Status` is one of Draft, Frozen, B
 Implemented — source-only, Closed, and `Owner verification pending` is yes or no. Free text
 such as "implemented and source-reviewed" is not a status.
 
-A Frozen contract is a hand-off, not a deliverable. An implementation task closes only with
-its review or reconciliation artifact, the block 7 report, the shared-extraction result
+A Frozen contract is a hand-off, not a deliverable. An implementation closes with the tier-appropriate
+review or reconciliation evidence (Master1), the block 7 report, the shared-extraction result
 (block 5) and the learning-protocol rows. An artifact never cites a file that does not exist
 yet; it names the file it will create as *pending*. Source: `reviews/COMPANIES_PARALLEL_IMPLEMENTATION_FEATURE_REVIEW.md` D3.
 

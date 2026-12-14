@@ -5,12 +5,9 @@
 | Status | Draft |
 | Owner verification pending | yes |
 
-Copy this file for one feature review. It records feature-specific evidence and
-decisions; it does not create architectural authority.
-
-Apply Master1's tier before copying: tier S uses a short existing-review entry;
-tier M fills only applicable screen contracts; tier L consumes its Frozen plan.
-Delete inapplicable empty sections instead of filling repetitive N/A tables.
+Use applicable sections in the active review under Master1. Follow companion
+§2 before writing. For chat-only work present evidence inline. Tier S uses
+the short handoff. Do not copy empty sections or duplicate a frozen contract.
 
 ## Review metadata
 
@@ -28,13 +25,15 @@ Delete inapplicable empty sections instead of filling repetitive N/A tables.
 
 ## Review plan
 
-Use the two inventories and completeness check in Master1 “Planning a review”.
-List the screens, modes and handoffs in order, or link their named manifest rows.
-Use the same scope and check names in Final Reconciliation.
+Apply Master1's two inventories. Start with the first three columns. Note
+unknown applicability with its question and source. Keep stable IDs, include
+each affected screen, and fill the remaining columns as work progresses.
+Link detailed evidence such as Master4 decisions, Master6 finding details and
+the responsive matrix by ID. Preserve any frozen input and cite its row ID.
 
-| Screen(s), mode or handoff | Required check and owning section | Evidence to inspect and acceptance criterion | Applicability, exclusion reason or discovery question |
-|---|---|---|---|
-| | | | |
+| ID and screen, mode or handoff | Check, owner and acceptance criterion | Planned source or exclusion reason | Evidence and outcome | Action or decision | Verification or blocker and effect |
+|---|---|---|---|---|---|
+| | | | | | |
 
 ## Feature Review Manifest
 
@@ -61,7 +60,6 @@ Use the same scope and check names in Final Reconciliation.
 | Applicable phases | |
 | Skipped phases and reason | |
 | Explicit exclusions | |
-| Maintenance/evolution plan status | |
 
 ## Screen data readiness (Master5)
 
@@ -199,41 +197,36 @@ only scenarios relevant to the approved contract and changed paths.
 
 ## Findings and Handoffs
 
-| Finding | Evidence | Owner phase | Consumer phases | Severity | Confidence | Resolution/status |
-|---|---|---|---|---|---|---|
-| | | | | | | |
+Add Master6 details only for material findings. Reference the review row for
+its evidence, status and action. Include business reasoning for recommendations.
+
+| Check ID | Impact and severity | Confidence | Owning phase and consumers | Business reasoning |
+|---|---|---|---|---|
+| | | | | |
 
 ## Final Reconciliation
 
-Apply Master7 “Coverage of a screen review” to reconcile the plan and the
-applicable owning-document checks, including any omitted from the plan.
-
-| Owning check and screen/operation | Source evidence and outcome | Executed result, specific blocker, or reason inapplicable |
-|---|---|---|
-| | | |
-
-| Contract/path | Producer artifact | Consumer artifact | Final source evidence | Status | Required action |
-|---|---|---|---|---|---|
-| | | | | | |
+Complete the [review rows](#review-plan) under Master7, including any missed
+checks. For each affected contract pair producer and consumer evidence with
+the final source, outcome and action in that row. Refer to an existing
+specialized contract table where it holds the comparison.
 
 ## Verification and Handoff
 
-| Check | Performed | Evidence or pending owner step |
-|---|---|---|
-| Complete scoped diff reviewed | | |
-| Stale imports/types checked | | |
-| Routes/providers/interceptors checked | | |
-| Protected GET and mutation carry Authorization through the expected interceptor chain | | |
-| Exactly one success notification per successful mutation/workflow | | |
-| Frontend/backend contracts reconciled | | |
-| Least-privileged operation, saved record/branch and filter/sort scope checked across custom and inherited endpoints | | |
-| Search survives edit-only lookup failure, expired filter overlays close and cancelled exit guard returns false | | |
-| Test signatures, visibility, project inclusion and fixture scope reviewed | | |
-| Operation mapping, latest findings, schema readiness and runtime acceptance linked from coverage | | |
-| English/Arabic translations checked | | |
-| Mapping/server-owned fields checked | | |
-| Merge markers/whitespace checked | | |
-| Scoped local build including affected test project | | |
-| Affected tests and changed-file lint (Master5) | | Command, count, outcome |
-| Browser/runtime | | |
-| Database/migration (Master7) | | Migration ID, target and history/schema/row checks, or pending owner action |
+Use the verification column for applicable checks. Add a row for a shared
+check once, naming all surfaces it covers. Check the following where relevant.
+
+- Review scoped diffs, imports, types, merge markers and whitespace.
+- Trace routes, providers, interceptor authorization for protected reads and
+  mutations, single success feedback and both failure channels.
+- Compare frontend/backend contracts, mapping and server-owned fields.
+  Check least privilege, saved record, branch and filter/sort scope on
+  custom and inherited endpoints.
+- Check search after edit-only lookup failure, expired filter overlays and
+  cancel returning false from exit guards. Verify both languages.
+- Check test signatures, visibility, project inclusion and isolated fixtures.
+  Record build targets including changed test projects, affected tests and
+  changed-file lint with commands, counts and results.
+- Link operation mapping, findings, schema readiness, migration ID, target,
+  history, schema and row checks. Distinguish runtime and owner acceptance
+  from source evidence. Name pending actions and their effect.

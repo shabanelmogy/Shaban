@@ -1,69 +1,42 @@
 # Sigma — mandatory agent entry point
 
-Last routing update: 2026-12-06. This is the entry for Codex, Claude,
-Gemini/Antigravity, Kiro and WorkBuddy; project and folder pointers point here.
+Before any Sigma task, read the entire
+[workflow core](.agents/SIGMA_WORKFLOW_RULES.md) with a file tool.
+If the core is unavailable,
+report its exact missing path and stop dependent work. Load its section files
+only at their stated triggers.
 
-## Read before Sigma work
+## Critical boundaries
 
-**Read the core of [.agents/SIGMA_WORKFLOW_RULES.md](.agents/SIGMA_WORKFLOW_RULES.md)
-completely before reviewing, planning, creating, fixing or implementing Sigma
-work.** It owns the single authority order, task modes and commands,
-permissions, evidence gates and the minimum handoff. Its section files under
-`.agents/workflow/` are read only when the task reaches them, as its table says.
-Read it with a file tool; do not assume automatic discovery loaded it. If it is
-unavailable, report the exact missing file and stop dependent work instead of
-guessing permissions.
+The core owns task modes (§2) and permissions (§4).
 
-## Critical execution boundaries (summary; companion §4 owns them)
+- A review starts with a scoped plan, preserves application source and uses
+  Master7 coverage. Plan-first stops before the audit. Under §2, `بدون تعديل`
+  requires chat only, even on packet drift. Respect phase and batch stops.
+- Implementation covers confirmed in-scope work through contracts, scoped
+  verification, reconciliation and the in-app screen guide. Pause only work
+  dependent on an unresolved material decision.
+- Verify experimental database and scope before writes or migrations.
+  Production, other databases, full reset and database drop require
+  separate explicit authorization.
+- Full suites, browser/application checks, Graphify, commits, pushes and
+  deployments require explicit requests. Never use Sigma MCP, scan the
+  whole solution, overwrite peer changes, hand-edit generated packets or
+  read retired review guides (§4).
+- Scoped experimental reads, writes, repairs, duplicate cleanup and EF
+  migrations follow §4 and Master1's clean-start rule.
+- Apply [delegation boundaries](.agents/workflow/delegation.md) before
+  assigning work. Skills and process tools grant no additional permissions.
 
-- Current Sigma data is experimental: build the correct clean-start model, with
-  no compatibility paths for old experimental rows (Master1). Scoped reads,
-  writes, repairs and experimental-duplicate deletion in verified Sigma
-  development/test databases need no repeated permission; production,
-  out-of-project databases, full reset and database drop do.
-- A review/audit starts with the tier-scaled review plan (companion §2), uses
-  Master7's coverage handoff, and is source-read-only (review artifacts allowed). A request to see the plan first
-  stops before the review. Plans display the complete applicable PLAN-00 sections, including data
-  readiness/correction and verification; a named phase
-  executes only that phase.
-- Implement/fix/refactor authorizes the confirmed in-scope work through contract
-  freeze, implementation, scoped build, affected tests and changed-file lint,
-  reconciliation and the in-app screen guide, including the scoped EF migration
-  on the verified experimental database. Pause only the slice that depends on an
-  exact missing material decision.
-- Full test suites, browser/application verification, commits, pushes and
-  deployments need an explicit request. Skills grant no extra permission.
-- Never: the Sigma MCP server, full-solution scans, unrelated refactors,
-  overwriting user/peer work, editing generated packets, automatic Graphify, or
-  reading any copy of the retired `SIGMA_FRONTEND_REVIEW_GUIDE.md` /
-  `SIGMA_BACKEND_REVIEW_GUIDE.md`.
+## Locations
 
-## Task routing
+Use the tracked [documentation root](../README.md) and this `workspace/`
+directory as the base for instructions and `reviews/`. When entering through
+a workspace link, resolve the tracked location first. For separate application
+checkouts see [repository layout](PROJECT_MAP.md#1-repository-layout).
+Do not assume an application-local directory is the tracked review store.
 
-Documentation root: `F:\My Work\Shaban Documents\Shaban\sigma-erp`.
-
-1. Choose Master1's tier (S/M/L) and the actual shape from `ui/screens/`; give
-   the tier-scaled opening disclosure (companion §3).
-2. Find the feature's existing artifacts by name — `reviews/**/<FEATURE>_*.md` —
-   instead of reading the whole review index; read `<FEATURE>_CURRENT_STATE.md`
-   first when it exists, then only the needed sections of the full review.
-3. For screen/API work apply
-   [.agents/skills/sigma-screen-refactor/SKILL.md](.agents/skills/sigma-screen-refactor/SKILL.md):
-   its gate checklist and only the canonical blocks its table routes to.
-4. Run the packet drift check before using a generated packet:
-
-```powershell
-& 'F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\Generate-SigmaRecipes.ps1' -Check
-```
-
-5. Hand off per companion §7: scoped diff per repository, and source, build,
-   tests/lint and pending runtime results reported separately.
-
-## Skills, delegation and maintenance
-
-Process skills such as Superpowers may assist within project authority. Delegate
-only under `.agents/workflow/delegation.md`. One rule has one owner; other files
-point to it. Maintenance rules and the learning protocol are in companion §9.
-
-In Arabic, start paragraphs/list items with Arabic text and keep paths and
-identifiers on separate lines (companion §8).
+For screens and APIs follow the [screen skill](.agents/skills/sigma-screen-refactor/SKILL.md)
+and the canonical sections it names. Check generated packets before use
+([commands](../recipe-system/README.md#read-only-companion-checks)).
+Follow core §§7–9 for handoff, Arabic communication and maintenance.

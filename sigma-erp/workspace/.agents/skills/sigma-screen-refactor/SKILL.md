@@ -5,36 +5,27 @@ description: Review, create, fix, or refactor Sigma Angular screens and their di
 
 # Sigma screen review and implementation
 
-A compact router, not an implementation manual. Read the workspace
-[AGENTS.md](../../../AGENTS.md) and the core of
-[SIGMA_WORKFLOW_RULES.md](../../SIGMA_WORKFLOW_RULES.md) first; they own
-authority order, modes, permissions and handoff. Each row below routes to the
-canonical block that owns the full rule — read that block, not this summary,
-before implementing. (Master1/8)
-
-Documentation root: `F:\My Work\Shaban Documents\Shaban\sigma-erp` (block paths
-below are relative to it). Find an existing feature's artifacts by name, not by
-reading the whole review index; read its `_CURRENT_STATE.md` first when present:
-
-```text
-F:\My Work\Sigma\reviews\**\<FEATURE>_*.md
-```
+Start with [AGENTS.md](../../../AGENTS.md) and the [core](../../SIGMA_WORKFLOW_RULES.md).
+Core §2 owns modes and stop points. Paths below use the [documentation root](../../../../README.md).
 
 ## 1. Select the route
 
-| Request | Route and stop condition | Owner |
-|---|---|---|
-| Review/audit | Source-read-only; report findings | Companion §2; Master1/3/4/7 |
-| Plan / shared ambiguous change | PLAN-00; inventory existing owners and open decisions; stop at the plan | Master1/4 |
-| Create or authorized fix/refactor | Discover, freeze consumed contracts, implement, test, reconcile, user guide | Master1/3/4/7 |
-| One bounded element | Tier S: the affected rule only, short report, no freeze file | Master1/5 |
-| Named phase or deferred decision | That phase / that recorded condition only | Companion §2; Master3/4 |
+Choose the [tier](../../../../master/01-governance-and-review-principles.md#proportional-process),
+check the active state and contracts (core §3), then select by impact.
 
-Pick the tier (Master1), then the UI shape from `ui/screens/00-catalog.md` and
-the simplest backend pattern from `backend/00-preamble.md` and BE13–17. A
-report's transport paging does not make it a CRUD list. A recent similar feature
-is not automatically canonical. Freeze shared API/domain contracts before
-splitting dependent work. Run the packet drift check before using a packet.
+| Requested scope | Start here | Follow when affected |
+|---|---|---|
+| Translation or label only | [UI23](../../../../ui/23-translations.md) and the actual key and consumers | UI25/27 for direction or accessible text. Check server messages only if the contract supplies them. |
+| One field or button | Its shared owner and affected rule in §3 | Trace bindings, validation, permission or payload changes to their writers and readers. |
+| Period filter | UI17 [range topic](../../../../ui/17/03-date-ranges.md) and UI4 or UI20 | Trace both endpoints, reset and query mapping. Use BE9 or BE17 where filtering is affected. |
+| Save defect | [Write contract](../../../../master/04-required-decisions-artifacts-and-contract-invariants.md#detail-and-write-contract), UI13/14 or BE3/5/8 at the failing boundary | Follow DTO, mapping, transaction and dependent state or totals. |
+| Whole UI screen | [Catalog](../../../../ui/screens/00-catalog.md), selected shape and common gates | For reports use shape 07 even with transport paging. Trace the consumed contract. |
+| API or backend | [Five patterns](../../../../backend/00-preamble.md#the-five-patterns), selected BE13–17 pattern | Follow direct consumers if the contract changes or evidence is missing. |
+| Cross-layer or shared workflow | Both affected routes and Master4 dependencies | Freeze shared contracts before dependent work. Check state transitions and downstream readers. |
+
+Use the catalog's [topic conditions](../../../../ui/screens/00-catalog.md#topic-files-when-to-open)
+and §3 as lookups. Select the approved reference for the shape. Follow
+Master2 for affected functional evidence. Check drift before packet use.
 
 ## 2. Evidence gates (tier M/L; tier S only where the element is touched)
 
@@ -43,13 +34,9 @@ splitting dependent work. Run the packet drift check before using a packet.
   state/validation/link/charge/output to Sigma source, contract and guide as matched/
   partial/missing/blocked/excluded. Frontend evidence never proves server,
   accounting or permission rules. (Master2/4/7)
-- [ ] **Loading** — trace the real route import; one visible progress owner per
-  request; routed initial/filter lookups use the page loader, dialogs local,
-  retained cache refresh silent; query-only navigation keeps pending progress.
-  (UI22; Master5)
-- [ ] **Cache** — classify every consumed read (reference cache, singleton
-  exception, direct without opt-in, operational/policy, unresolved) and trace its
-  lifecycle to the real shared source. Names/imports do not prove adoption. (UI2)
+- [ ] **Loading** — UI22 gate and Master5. Verify real route import, request
+  visibility, ownership and query-only navigation.
+- [ ] **Cache** — UI2 read classification and lifecycle at the actual source.
 - [ ] **Screen operation performance** — apply Master5 topic `05/02` for
   View, Create, Edit and Delete and record the evidence in the current review.
 - [ ] **Shared owners** — reuse/extend Sigma's PrimeNG-based owners; extract
@@ -66,9 +53,8 @@ splitting dependent work. Run the packet drift check before using a packet.
 
 ## 3. Read only the applicable owners
 
-`§Name` is a section heading in the block file or its `NN/` topic folder (the
-block file lists its topic files). For a file over 20 KB, list its
-headings first and read only the named or needed sections by line range.
+Read named sections in the block or its topic folder (core §3). Within a
+row open only the owners for the affected concerns.
 
 | Concern in scope | Blocks · key shared owners |
 |---|---|
@@ -98,18 +84,11 @@ headings first and read only the named or needed sections by line range.
 
 ## 4. Reconcile and hand off
 
-Compare final source with frozen requirements, reference coverage and every
-applicable gate. Reconcile producer/consumer types, filters, counts, shared-owner
-conformance, action/state and persistence/namespace boundaries. Review the
-scoped diff per repository; preserve unrelated work. An authorized screen
-implementation includes the owning module's bilingual in-app guide through the
-existing reader. Report source conformance, build, tests/lint and pending
-runtime acceptance separately. (Master4/5/7; UI23/29)
+Apply Master7 and [the report guide](../../workflow/artifacts-and-report.md#final-report).
+Reconcile the same checks with final evidence, including the bilingual
+guide for authorized screen work. Preserve core §2 write boundaries.
 
 ## 5. Maintain this router
 
-New verified rules go into their owning block. Add a row or keyword to the table
-above only for a new concern; never restate a block's rule here. Record the
-change in the documentation `CHANGELOG.md` (history before 2026-11-20:
-`archive/SKILL_REVISION_HISTORY.md`). Regenerate packets after canonical changes
-and rerun both checks. (Master8; companion section 9)
+Follow Master8 and core §9. Keep new lessons in the owning block and add
+only the necessary routing keyword here.

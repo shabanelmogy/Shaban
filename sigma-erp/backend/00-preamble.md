@@ -3,15 +3,16 @@
 | | |
 |---|---|
 | Status | **Draft canonical.** Binding for new work; open items in block 19 |
-| Version | 0.85 |
+| Version | 0.86 |
 | Last targeted source verification | 2026-10-23 — documentation current-state pass checked the pattern index, reference paths, ViewModel file-count rule, and report status. This was not a full source verification. |
-| Last content change | 2026-10-30 — BE18 shared quantity/hour/meter policy, explicit input-scale rejection and derived rounding; experimental-data foundation decision. Earlier verification scope remains unchanged. History in `../CHANGELOG.md` |
+| Last content change | 2026-12-14 — shared packet guidance. Source verification scope unchanged. See [history](../CHANGELOG.md). |
 | Verification boundary | Targeted source/documentation inspection only; no full source review, build, test, migration, or database run |
 
 Build order for one entity, six steps, five patterns. Open the reference file,
 copy the shape, change the names.
 
-Paths are relative to `SigmaBackend/`. This book is the single authority for
+Paths use the [backend checkout](../workspace/PROJECT_MAP.md#1-repository-layout).
+This book is the implementation authority for
 .NET work. Its companion is `SIGMA_UI_PATTERNS.md`, the Angular side of the same
 contract — the ListVM, filter-key and payload rules are shared, so a change to
 either side is a change to both.
@@ -24,15 +25,10 @@ persistence contract without confirmed source or an explicit business decision.
 
 ### Generation packets
 
-Coding models should not load this entire book when a reviewed phase or task
-packet exists. Use the generated packet under `recipe-system/generated/` and
-the approved reference named by that packet. Generated packets are derivative:
-this book remains authoritative when they disagree.
-
-`recipe-system/Generate-SigmaRecipes.ps1 -Check` verifies that each generated
-packet still carries the current fingerprints of its canonical source blocks.
-Tasks without a matching recipe use the smallest applicable block dependency
-closure from this book.
+Use [Master1's scope](../master/01-governance-and-review-principles.md#proportional-process)
+and [Master8's packet rules](../master/08-packet-generation-and-governance.md#packet-rules).
+Select the approved reference for the affected shape and open only the
+required blocks and topic files, including when no matching packet exists.
 
 ## The six steps
 

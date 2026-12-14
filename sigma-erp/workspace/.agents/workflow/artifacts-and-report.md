@@ -6,33 +6,22 @@ the short report in companion section 7.
 
 ## Required decisions and artifacts
 
-Use Master Guide block 4 and the applicable packet. Make every applicable
-decision before writing code and report its evidence. A broad feature requires:
+Apply [core §2](../SIGMA_WORKFLOW_RULES.md#2-task-modes-and-commands) before
+writing. [Master1](../../../master/01-governance-and-review-principles.md#proportional-process)
+selects the record by tier. Use the applicable [Master4 contracts](../../../master/04-required-decisions-artifacts-and-contract-invariants.md)
+and the [review table](../../../recipe-system/templates/FEATURE-REVIEW-ARTIFACTS.template.md#review-plan).
+Keep one active set of rows. A separate plan, freeze, impact analysis or
+reconciliation is justified by an explicit request, a required planning trigger
+or an independent handoff. Never overwrite a frozen decision.
 
-- Feature Review Manifest;
-- Functional Evidence Tables for supplied screenshots;
-- Grid Column and Filter contracts when a list exists;
-- Detail/Add/Update contract when an editor exists;
-- Action-state contract for risky or stateful actions;
-- Route/provider/interceptor contract;
-- final reconciliation table.
-
-If a decision cannot be made from available source, mark it Missing,
-Conflicting, or Uncertain, name the exact source or business decision required,
-and do not invent an API, field, permission, or workflow. The
-`approve reviewer assumptions` command applies only within the low-risk limits
-defined above and does not convert a genuinely Missing material decision into a
-reviewer assumption.
+Identify the exact source or owner needed for each Missing, Conflicting or
+Uncertain decision. Apply core §2 before using reviewer assumptions.
 
 ## Output artifacts
 
-Review, contract, planning, and reconciliation artifacts are written under:
-
-```text
-F:\My Work\Sigma\reviews\
-```
-
-File names below are relative to that folder.
+Use the tracked [reviews directory](../../reviews/) for all paths below.
+For a linked application workspace verify it points to this directory before
+writing. Preserve separate local records.
 
 | Artifact | File name |
 |---|---|
@@ -55,22 +44,19 @@ File names below are relative to that folder.
 - A frozen artifact is a historical record of the decision and its evidence. If
   a later instruction changes the contract, record the change and the reason
   rather than silently rewriting the earlier decision.
-- The Shaban documentation repository owns `sigma-erp/workspace/`, including
-  `AGENTS.md`, `GEMINI.md`, `PROJECT_MAP.md`, `.agents/` and `reviews/`.
-  Use the usual Sigma workspace paths for editing. They link to the same files.
-  Review instruction and artifact changes in the Shaban repository under that
-  path; review application changes in their respective repositories.
+- Review instruction and artifact diffs in the Shaban documentation
+  repository under `sigma-erp/workspace/` (companion §7).
 - Create only the artifacts the requested scope requires.
 - Every new artifact starts with a status table containing at least
   `Status` — one of `Draft`, `Frozen`, `Blocked`, `Implemented — source-only`,
   or `Closed` — and `Owner verification pending` — `yes` or `no`. Free-text
-  statuses such as "Completed" are not used. Existing artifacts are historical
-  and are not renamed or rewritten.
+  statuses such as "Completed" are not used. Preserve historical and frozen
+  evidence. Update an active review in place without rewriting prior decisions.
 
 ## Complete-plan handoff
 
-For every `Plan` or `Maintenance / Evolution Plan` request, the chat handoff and
-the plan artifact must expose every applicable PLAN-00 section. This includes
+For `Plan` or `Maintenance / Evolution Plan` expose all applicable PLAN-00
+sections in chat and in the plan when writing is allowed. This includes
 current state, scope and exclusions, reference evidence, screen and data
 readiness, correction or retention rules, impact map, ambiguity register,
 Keep/Extend/Refactor/Replace/Create/Remove decisions, target contracts,
@@ -80,35 +66,21 @@ with its reason instead of dropping it from the plan.
 
 ## Final report
 
-For a review, reconcile the [Master1 review plan](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/01-governance-and-review-principles.md#planning-a-review>) using [Master7's coverage handoff](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/07-end-to-end-reconciliation-and-final-report.md#coverage-of-a-screen-review>) before summarizing findings.
+Use [Master7 coverage](../../../master/07-end-to-end-reconciliation-and-final-report.md#coverage-of-a-screen-review)
+and core §7. Keep applicable detail in the active record and link evidence
+once. In chat-only mode include the needed evidence inline. Never link a
+nonexistent file.
 
-Report:
+| Request | Lead with | Include |
+|---|---|---|
+| Small change | Outcome | Affected files, rule, verification and pending owner check |
+| Review | Findings in severity order, or no findings in the checked scope | Impact, evidence, recommendation, limits and unresolved risks |
+| Screen implementation | Delivered behavior and material decisions | Contract changes, guide and verification, pending runtime acceptance |
+| Module or cycle | Overall status and status per stage | Cross-screen effects, high risks, reconciliation and open decisions |
 
-- Files changed.
-- Phases applied and skipped, with reasons.
-- Screenshot evidence classifications and unresolved Missing, Conflicting, or Uncertain requirements.
-- **Decisions taken**, using Master Guide block 4: for each applicable row, the decision and the evidence behind it. State the grid column list beside the ListVM property list so the match is visible.
-- Frontend changes.
-- Backend changes.
-- Contract changes.
-- AutoMapper decisions.
-- Domain-calculation decisions.
-- Migration ID, target and verification for any applied migration, or the
-  proposed name and pending schema action.
-- A suggested commit message for each affected repository (Master Guide block 7, "Suggested migration name and commit messages"). Suggest only; never commit.
-- Build, scoped test and lint commands with counts and outcomes (Master5).
-- Possible compile or runtime risks.
-- Shared extraction: what was extracted or adopted, copies left in UI30 item 39,
-  or why nothing qualified (Master5 topic `05/03` §Shared-extraction gate).
-- View, create, edit and delete performance and query findings, scoped improvements, reproducible measured
-  before/after results or pending owner measurement, and evidence-backed index
-  proposals (or justified none), costs and migration/application boundaries.
-- Manual owner-verification steps.
-- Screen user-guide content file, module guide route/menu entry, covered screen
-  topics, and source conformance/pending owner verification (Master block 7).
-- Agent utilization: roles/models used, assigned workstreams and owned files,
-  integration outcome, and the time/cost reason for delegation; or state that
-  subagents were not used because the task did not meet the delegation gate.
-- Confirmation that prohibited commands were not run.
-
-Keep the report proportional to the change. A one-element fix records only the decisions it touched; a new feature records the full table.
+For applicable checks keep producer and consumer evidence together, including
+grid columns against ListVM, mapping, business calculations, permissions,
+shared extraction or remaining copies, operation and query performance,
+index costs, and migration target and results. Distinguish measured timing
+from estimates. Identify delegated work and integration when used.
+Do not reproduce the full checklist in chat or add unrelated headings.
