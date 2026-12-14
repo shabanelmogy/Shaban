@@ -23,3 +23,6 @@ The module contains Supplier profile (UI01 / BE13), Statement, Balances Summary 
 - Earlier interceptor, statement viewer and save loading findings were reconciled in current source. For historical context see [the October full-stack audit](SUPPLIERS_FULL_STACK_REVIEW.md).
 
 Read **Method dispositions**, **Experimental data correction**, and **Verification and owner handoff** in the reconciliation for evidence and pending runtime checks.
+
+For the earlier paging amendment see [the feature review](SUPPLIERS_FEATURE_REVIEW.md#later-owner-paging-amendment--2026-10-03).
+Use the current contracts above for effective behavior.

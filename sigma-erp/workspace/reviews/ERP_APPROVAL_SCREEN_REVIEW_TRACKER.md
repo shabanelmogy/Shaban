@@ -4,10 +4,11 @@
 |---|---|
 | Status | Draft |
 | Owner verification pending | yes |
-| التاريخ | 2026-11-15 |
+| Original review | 2026-11-15 |
+| Latest source check | 2026-12-14 · [Current approval routes](#current-approval-routes) · [Scope and pending checks](ERP_APPROVAL_CURRENT_STATE.md) |
 | التفويض | تنفيذ خطة المراجعة حتى النهاية، ثم توضيح المالك أن الدورة تشمل Settings وApproval Status وإضافة الإجراء للشاشات الناقصة |
 | التقدم | مراجعة٧٧ بندًا، منها نوع عام مستبعد و٧٦ نوعًا حاليًا. رُبطت واجهات٧٣ نوعًا، وبقيت٣ أنواع بلا شاشة مستقلة مثبتة متاحة من مستندات الاعتماد المركزية |
-| آخر استكمال | [مراجعة البنود١–٧٧ بالأسماء الإنجليزية والأدلة](ERP_APPROVAL_ALL_ITEMS_SOURCE_REVIEW_20261115.md) |
+| November evidence | [مراجعة البنود١–٧٧ بالأسماء الإنجليزية والأدلة](ERP_APPROVAL_ALL_ITEMS_SOURCE_REVIEW_20261115.md) |
 | متابعة التنفيذ | جدول التغطية الموحدة أدناه هو حالة ربط الواجهة الحالية. تبقى اختبارات التشغيل والتحقق من الأثر حسب سيناريوهات كل نوع والقرارات المسجلة |
 
 استكمال ١٦ نوفمبر: نُفذ [التراجع عن مرحلة الموافقة](ERP_APPROVAL_UNAPPROVE_CONTRACT_FREEZE.md) في مالك الصفوف المشترك ومستندات الموافقة. يتطلب سببًا وتعيين المرحلة والنسخة والفرع، ويمنع بعد قرار مرحلة تالية أو اعتماد/ترحيل المصدر. تشمل قراءة القيود كل علاقات EF المباشرة، بما فيها قيدا تجهيز بيع المعدة. نجح بناء الخادم وتجميع Angular ومواصفات الجانبين؛ لم تُشغّل المواصفات أو التطبيق. التفاصيل وحدود التحقق والدليل في المطابقة المرتبطة.
@@ -19,6 +20,8 @@
 المراجع الحاكمة: ERP_APPROVAL_MAINTENANCE_EVOLUTION_PLAN.md وERP_APPROVAL_DOCUMENT_INVENTORY.md وعقد التنفيذ المجمد وملحق ربط الهوية. انطباق Approval وأثره يتطلبان قرارًا صحيحًا؛ لا يُنشأ انتقال أو ترحيل أو منع جديد لمجرد ظهور اسم في Settings.
 
 ## سجل التقدم
+
+> November progress and open questions. For current actions see [Current approval routes](#current-approval-routes).
 
 | الترتيب | النوع | اسم المستند | حالة المراجعة | الملاحظات/القرار | قبول التنفيذ |
 |---|---|---|---|---|---|
@@ -211,6 +214,8 @@
 
 رسالة مقترحة للخادم `Check saved approval revisions within native write transactions`. ورسالة مقترحة للواجهة `Show approval loading within purchasing dialogs`.
 
+> For current posting timing, use [unified invoice approval](UNIFIED_INVOICE_APPROVAL_FEATURE_REVIEW.md#current-invoice-approval). The November timing for advance tax and miscellaneous invoices below predates the draft workflow.
+
 ## استكمال مسارات الأثر وقرار الفواتير
 
 طلب المالك اختيار التوقيت المناسب في ١٥ نوفمبر ٢٠٢٦. اعتمدت هذه الدفعة **المراجعة المستقلة** للدفعات الضريبية والفواتير المتنوعة. الدفعة الضريبية تُرحّل عند توليدها من سند قبض معتمد ومؤهل. الفاتورة المتنوعة تُرحّل حسب الكاتب الحالي للفواتير اليدوية والمصادر المولدة، ومنها الورشة والمبيعات. اختيار نموذج آخر يتطلب فصل المسودة والقيد والتسوية في عقود كل مصدر. أضيف وسم من كتالوج الخادم وتوضيح بالعربية والإنجليزية في إعدادات السياسة وصفحة السجل حتى يعرف المستخدم أثر تفعيل المستويات. يتبع دفتر الأستاذ عقود المصدر الحالية.
@@ -266,91 +271,118 @@
 
 نجح بناء `SiGma.ServerAPI` في مجلد منفصل بصفر أخطاء و١٥ تحذيرًا سابقًا. نجح فحص Angular الموجّه بالقوالب `ngc --noEmit` وفحص فروق الملفات. تتضمن المواصفات حالات عرض المستويات للقارئ فقط، وبدء المحاولة، وتوجيه قرار المرحلة إلى واجهة الاعتماد المركزية مع نسخة المحاولة. لم تُشغّل تلك المواصفات أو تجربة المتصفح وقاعدة البيانات.
 
+## Current approval routes
+
+Checked 2026-12-14 against `SiGma.Helpers/Approvals/DocumentApprovalCatalog.cs` and the Angular entry points below. Count each key once, even when several screens open it. The table retains the November row IDs. The excluded Agreement row preserves its original ID.
+
+| Entry | Keys | Action owner |
+|---|---:|---|
+| Shared | 49 | `injectApprovalStatusAction` opens the status dialog. The source still owns operational effects. |
+| Shared invoice | 6 | Same dialog, with [posting on direct or final approval](UNIFIED_INVOICE_APPROVAL_FEATURE_REVIEW.md#current-invoice-approval). These two shared groups total 55. |
+| Native cycle | 14 | The screen supplies `loadContext` and `changeDecision` to `app-document-approval-cycle`. Its permissions and source conditions apply. |
+| Stock | 3 | The workflow panel shows levels. The stock action owns the movement. |
+| Receipt link | 1 | Customer Deposit opens the linked receipt. |
+| Central | 3 | Approval Documents, subject to access. No separate entry confirmed in the reviewed modules. |
+
+**Settings.** `DocumentApprovalService.WorkspaceAsync` returns the catalog. Only the policy picker in `approvals.component.ts` filters `hideFromPolicySettings`. A conditional key appears there if the tenant has either a saved policy or a workflow run for it. This preserves history and leaves Receipt and NRM available independently.
+
+**Direct decision.** In `DocumentApprovalService.cs`, `CanApproveDirectly` requires no live levels, a nonblank revision, `CanReverseWorkflow`, no actionable attempt on that revision and the source state checks. `SavePolicyAsync` refuses to enable an empty chain. Disabling a policy with retained levels does not make those levels absent. A pending attempt cannot become a direct decision by changing settings. With levels, follow the [inline decision contract](ERP_APPROVAL_INLINE_DECISION_CONTRACT_FREEZE.md) and [step reversal rules](ERP_APPROVAL_UNAPPROVE_CONTRACT_FREEZE.md).
+
+The shared dialog opts into direct approval through `allowDirectApproval`. The standalone panel defaults to false. Approval Documents supports it in the document view. The assigned inbox lists assignments and eligible first levels. The UI checks `directApproval` and `canApprove`, no rejection and no steps. `DecideAsync` checks View, ManageApproval, source scope and the preview version under lock. A direct request sends Approved with no expected order. `DocumentApprovalRun.ApproveDirectly` records actor, time and decision with policy version `direct` and creates no settings level or workflow step.
+
+**Deposit.** `CustomerDepositService.cs` resolves a visible deposit receipt directly, through the receivable cheque or from a captured instrument. Opening balances have no such link. The list requires receipt view access. A decision uses Receipt.ManageApproval and the receipt transaction branch, with tenant admin required for a missing branch. This action never approves the deposit itself.
+
+### Document keys and screen owners
+
+Paths are relative to `SiGmaAngularFrontEnd/src/app/modules/`. Conditional keys follow the Settings rule above.
+
+| ID | Key | Policy picker | Current entry | Angular source |
+|---|---|---|---|---|
+| 1 | Agreement | Excluded | Historical | [Decision](ERP_APPROVAL_AGREEMENT_001_CONTRACT_FREEZE.md) |
+| 2 | TaxAdvanceInvoice | Listed | Shared invoice | `Vouchers/Invoices/Invoice/components/list/list.component.ts` |
+| 3 | Booking | Listed | Shared | `Rental/Booking/components/list/list.component.ts` |
+| 4 | RentalAgreement | Listed | Shared | `Rental/Agreement/components/list/list.component.ts` |
+| 5 | LeaseAgreement | Listed | Shared | `Lease/LeaseAgreement/components/list/list.component.ts` |
+| 6 | SalesAgreement | Listed | Shared | `Sales/SalesAgreement/components/list/list.component.ts` |
+| 7 | TransportationAgreement | Listed | Shared | `Transportation/TransportationAgreement/components/list/list.component.ts` |
+| 8 | TripBooking | Listed | Shared | `Limousine/TripBooking/components/list/list.component.ts` |
+| 9 | PurchaseRequest | Listed | Native cycle | `Vouchers/PurchaseRequests/PurchaseRequest/components/approval-cycle/approval-cycle.component.html` |
+| 10 | PurchaseOrder | Listed | Native cycle | `Vouchers/PurchaseOrders/PurchaseOrder/components/approval-cycle/approval-cycle.component.html` |
+| 11 | GoodsReceivedNote | Listed | Native cycle | `Vouchers/GRNs/GoodsReceivedNote/components/approval-cycle/approval-cycle.component.html` |
+| 12 | PurchaseReturn | Listed | Native cycle | `Vouchers/PurchaseReturns/PurchaseReturn/components/approval-cycle/approval-cycle.component.html` |
+| 13 | Bill | Listed | Native cycle | `Vouchers/Bills/Bill/components/approval-cycle/approval-cycle.component.html` |
+| 14 | CreditNote | Listed | Native cycle | `Vouchers/CreditNote/components/lifecycle/credit-note-lifecycle-dialog.component.html` |
+| 15 | DebitNote | Listed | Native cycle | `Vouchers/DebitNotes/DebitNote/components/lifecycle/debit-note-lifecycle-dialog.component.html` |
+| 16 | Accruals | Listed | Native cycle | `Vouchers/Accruals/components/workspace/accruals-workspace.component.html` |
+| 17 | Amortization | Listed | Native cycle | `Vouchers/Amortization/components/workspace/amortization-workspace.component.html` |
+| 18 | Invoice | Listed | Shared invoice | `Vouchers/Invoices/Invoice/components/list/list.component.ts` |
+| 19 | BillingInvoice | Listed | Shared | `Billing/BillingInvoice/components/list/list.component.ts` |
+| 20 | MiscellaneousInvoice | Listed | Shared invoice | `Vouchers/Invoices/MiscellaneousInvoice/components/list/list.component.ts` · `Vouchers/Invoices/Invoice/components/list/list.component.ts` |
+| 21 | TransportationInvoice | Listed | Shared invoice | `Vouchers/Invoices/Invoice/components/list/list.component.ts` · `Transportation/TransportationInvoice/components/list/list.component.ts` |
+| 22 | LimousineInvoice | Listed | Shared invoice | `Limousine/LimousineInvoice/components/list/list.component.ts` · `Vouchers/Invoices/Invoice/components/list/list.component.ts` |
+| 23 | EquipmentRentalInvoice | Listed | Shared invoice | `Equipment Rental/EquipmentRentalInvoice/components/list/list.component.ts` · `Vouchers/Invoices/Invoice/components/list/list.component.ts` |
+| 24 | Receipt | Listed | Native cycle | `Vouchers/Receipts/Receipt/components/list/list.component.html` · `Vouchers/Receipts/Receipt/components/details/details.component.html` |
+| 25 | Payment | Listed | Native cycle | `Vouchers/Payments/Payment/components/list/list.component.html` · `Vouchers/Payments/Payment/components/details/details.component.html` |
+| 26 | JournalVoucher | Listed | Native cycle | `Vouchers/JVs/components/list/list.component.html` · `Vouchers/JVs/components/details/details.component.html` |
+| 27 | SaleOrder | Listed | Shared | `Equipment Rental/EquipmentRentalOrder/components/list/list.component.ts` |
+| 28 | CashDeposit | Listed | Shared | `Banking/Cash Deposits/CashDeposit/components/list/list.component.ts` |
+| 29 | CardTransactionBankTransfer | Listed | Shared | `Banking/Card Transactions Bank Transfers/CardTransactionBankTransfer/components/list/list.component.ts` |
+| 30 | CustomerDeposit | Conditional | Receipt link | `Vouchers/CustomerDeposit/components/list/list.component.ts` |
+| 31 | PDCReceivable | Listed | Shared | `Banking/ChequesReceivables/components/list/list.component.ts` |
+| 32 | PDCPayable | Listed | Shared | `Banking/ChequesPayables/components/list/list.component.ts` |
+| 33 | StockTransfer | Listed | Stock | `Stock/StockTransfer/components/approval-cycle/approval-cycle.component.html` |
+| 34 | ItemIssue | Listed | Stock | `Stock/ItemIssue/components/approval-cycle/approval-cycle.component.html` |
+| 35 | ItemReturn | Listed | Stock | `Stock/ItemReturn/components/approval-cycle/approval-cycle.component.html` |
+| 36 | DeliveryNote | Listed | Shared | `Equipment Rental/DeliveryNote/components/list/list.component.ts` |
+| 37 | DeliveryMovement | Listed | Shared | `Movements/DeliveryMovement/components/list/list.component.ts` |
+| 38 | NonRentalMovement | Conditional | Central | `Administration/Settings/components/approval-documents/approval-documents.component.ts` |
+| 39 | WorkshopMovement | Listed | Shared | `Movements/WorkshopMovement/components/list/list.component.ts` |
+| 40 | Asset | Listed | Shared | `Assets/asset/components/list/list.component.ts` |
+| 41 | EquipmentSalePreparation | Listed | Shared | `Sales/Fleet/components/sale-preparation/sale-preparation.component.ts` |
+| 42 | EquipmentMasterAgreement | Listed | Shared | `Equipment Rental/EquipmentMasterAgreement/components/list/list.component.ts` |
+| 43 | LeaseMasterAgreement | Listed | Shared | `Lease/LeaseMasterAgreement/components/list/list.component.ts` |
+| 44 | RentalMasterAgreement | Listed | Shared | `Rental/MasterAgreement/components/list/list.component.ts` |
+| 45 | Quotation | Listed | Shared | `Equipment Rental/EquipmentQuotation/components/list/list.component.ts` |
+| 46 | SalesQuotation | Listed | Shared | `Sales/SalesQuotation/components/list/list.component.ts` |
+| 47 | LeaseQuotation | Listed | Shared | `Lease/LeaseQuotation/components/list/list.component.ts` |
+| 48 | RentalQuotation | Listed | Shared | `Rental/RentalQuotation/components/list/list.component.ts` |
+| 49 | LimoQuotation | Listed | Shared | `Limousine/LimoQuotation/components/list/list.component.ts` |
+| 50 | VehicleExpense | Conditional | Central | `Administration/Settings/components/approval-documents/approval-documents.component.ts` |
+| 51 | VehicleServiceBooking | Listed | Shared | `Fleet/ServiceBookings/components/list/list.component.ts` |
+| 52 | Accident | Listed | Shared | `Fleet/Accidents/components/list/list.component.ts` |
+| 53 | Job | Listed | Shared | `Workshop/Job/components/list/list.component.ts` |
+| 54 | WorkOrder | Listed | Shared | `Workshop/WorkOrder/components/list/list.component.ts` |
+| 55 | JobEstimation | Listed | Shared | `Workshop/JobEstimation/components/list/list.component.ts` |
+| 56 | TimeSheet | Listed | Native cycle | `Equipment Rental/TimeSheet/components/list/list.component.html` |
+| 57 | Attendance | Listed | Shared | `HRM/Attendances/Attendance/components/list/list.component.ts` |
+| 58 | Overtime | Listed | Shared | `HRM/Overtimes/Overtime/components/list/list.component.ts` |
+| 59 | Leave | Listed | Shared | `HRM/Leaves/Leave/components/list/list.component.ts` |
+| 60 | PayrollRuns | Listed | Native cycle | `HRM/Payroll/Payrolls/components/list/list.component.html` |
+| 61 | CustomerRequest | Listed | Shared | `Administration/CustomerRequests/components/list/list.component.ts` |
+| 62 | CollectionMovement | Listed | Shared | `Movements/collectionMovement/components/list/list.component.ts` |
+| 63 | CustodyMovement | Listed | Shared | `Movements/CustodyMovement/components/list/list.component.ts` |
+| 64 | Deduction | Listed | Shared | `HRM/Deductions/Deduction/components/list/list.component.ts` |
+| 65 | DepreciationEntry | Listed | Shared | `Assets/depreciation/components/list/list.component.ts` |
+| 66 | DriverTimeSheet | Listed | Shared | `Rental/DriverTimeSheet/components/list/list.component.ts` |
+| 67 | ItemRequisition | Listed | Shared | `Stock/ItemRequisition/components/list/list.component.ts` |
+| 68 | LeaseInquiry | Listed | Shared | `Lease/LeaseInquiry/components/list/list.component.ts` |
+| 69 | NRM | Listed | Shared | `Movements/NRM/components/list/list.component.ts` |
+| 70 | Provision | Listed | Shared | `Vouchers/Provisions/Provision/components/list/list.component.ts` |
+| 71 | SalaryVoucher | Listed | Shared | `Vouchers/SalaryVouchers/SalaryVoucher/components/list/list.component.ts` |
+| 72 | StaffTimesheet | Listed | Shared | `HRM/Attendances/StaffTimesheet/components/list/list.component.ts` |
+| 73 | SupportRequest | Listed | Shared | `Support/SupportRequest/components/list/list.component.ts` |
+| 74 | TrafficFine | Listed | Shared | `Vouchers/TrafficFines/TrafficFine/components/list/list.component.ts` |
+| 75 | Transaction | Listed | Shared | `Transportation/Transaction/components/list/list.component.ts` |
+| 76 | DataEntryCorrection | Listed | Shared | `Data Entry Corrections/shared/correction-workspace.component.ts` |
+| 77 | ChangeRequestModel | Conditional | Central | `Administration/Settings/components/approval-documents/approval-documents.component.ts` |
+
 ## التغطية الموحدة من Settings إلى Approval Status — ١٥ نوفمبر ٢٠٢٦
+
+> Historical rollout counts describe actions added or reused in November. For present-day ownership use the [current register](#document-keys-and-screen-owners).
 
 طابقت هذه الدفعة الكتالوج الفعلي مع ملف الإجراء أو نافذة الحالة لكل نوع. النتيجة ٧٦ نوعًا في Settings، و٥٩ نوعًا أُضيف له الإجراء أو مدخل العملية المحفوظة، و١٤ نوعًا يستعمل نافذة قائمة رُبطت بالمراحل، وثلاثة أنواع لم تثبت لها شاشة مستقلة. يتاح عرض الأنواع الثلاثة من مستندات الاعتماد المركزية حسب منحها. بقي Agreement مستبعدًا وفق قرار البند١.
 
 كل صف مرتبط يقرأ المستويات قبل البدء ولقطة المحاولة بعده، ويتيح البدء والقرار حسب رد الخادم. قبول التشغيل لكل الصفوف معلق. أدلة التفاصيل في [سجل المالية](ERP_APPROVAL_FINANCE_ACTION_COVERAGE_20261115.md)، و[سجل العمليات](ERP_APPROVAL_OPERATIONAL_ACTION_COVERAGE_20261115.md)، و[سجل الموظفين والمخزون](ERP_APPROVAL_STAFF_STOCK_ACTION_COVERAGE_20261115.md).
-
-| البند | النوع | Settings | إجراء الشاشة أو العملية المحفوظة | دليل المصدر |
-|---|---|---|---|---|
-| 1 | Agreement | مستبعد بقرار | لا ينطبق | عقد البند١ |
-| 2 | TaxAdvanceInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/Invoice/components/list/list.component.ts>) |
-| 3 | Booking | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Rental/Booking/components/list/list.component.ts>) |
-| 4 | RentalAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Rental/Agreement/components/list/list.component.ts>) |
-| 5 | LeaseAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Lease/LeaseAgreement/components/list/list.component.ts>) |
-| 6 | SalesAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Sales/SalesAgreement/components/list/list.component.ts>) |
-| 7 | TransportationAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Transportation/TransportationAgreement/components/list/list.component.ts>) |
-| 8 | TripBooking | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Limousine/TripBooking/components/list/list.component.ts>) |
-| 9 | PurchaseRequest | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/PurchaseRequests/PurchaseRequest/components/approval-cycle/approval-cycle.component.ts>) |
-| 10 | PurchaseOrder | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/PurchaseOrders/PurchaseOrder/components/approval-cycle/approval-cycle.component.ts>) |
-| 11 | GoodsReceivedNote | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/GRNs/GoodsReceivedNote/components/approval-cycle/approval-cycle.component.ts>) |
-| 12 | PurchaseReturn | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/PurchaseReturns/PurchaseReturn/components/approval-cycle/approval-cycle.component.ts>) |
-| 13 | Bill | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Bills/Bill/components/approval-cycle/approval-cycle.component.ts>) |
-| 14 | CreditNote | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/CreditNote/components/list/list.component.ts>) |
-| 15 | DebitNote | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/DebitNotes/DebitNote/components/list/list.component.ts>) |
-| 16 | Accruals | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Accruals/components/workspace/accruals-workspace.component.ts>) |
-| 17 | Amortization | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Amortization/components/workspace/amortization-workspace.component.ts>) |
-| 18 | Invoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/Invoice/components/list/list.component.ts>) |
-| 19 | BillingInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Billing/BillingInvoice/components/list/list.component.ts>) |
-| 20 | MiscellaneousInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/MiscellaneousInvoice/components/list/list.component.ts>) |
-| 21 | TransportationInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Transportation/TransportationInvoice/components/list/list.component.ts>) |
-| 22 | LimousineInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Limousine/LimousineInvoice/components/list/list.component.ts>) |
-| 23 | EquipmentRentalInvoice | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/EquipmentRentalInvoice/components/list/list.component.ts>) |
-| 24 | Receipt | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Receipts/Receipt/components/list/list.component.ts>) |
-| 25 | Payment | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Payments/Payment/components/list/list.component.ts>) |
-| 26 | JournalVoucher | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/JVs/components/list/list.component.ts>) |
-| 27 | SaleOrder | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/EquipmentRentalOrder/components/list/list.component.ts>) |
-| 28 | CashDeposit | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Banking/Cash Deposits/CashDeposit/components/list/list.component.ts>) |
-| 29 | CardTransactionBankTransfer | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Banking/Card Transactions Bank Transfers/CardTransactionBankTransfer/components/list/list.component.ts>) |
-| 30 | CustomerDeposit | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/CustomerDeposit/components/list/list.component.ts>) |
-| 31 | PDCReceivable | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Banking/ChequesReceivables/components/list/list.component.ts>) |
-| 32 | PDCPayable | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Banking/ChequesPayables/components/list/list.component.ts>) |
-| 33 | StockTransfer | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Stock/StockTransfer/components/approval-cycle/approval-cycle.component.ts>) |
-| 34 | ItemIssue | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Stock/ItemIssue/components/approval-cycle/approval-cycle.component.ts>) |
-| 35 | ItemReturn | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Stock/ItemReturn/components/approval-cycle/approval-cycle.component.ts>) |
-| 36 | DeliveryNote | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/DeliveryNote/components/list/list.component.ts>) |
-| 37 | DeliveryMovement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Movements/DeliveryMovement/components/list/list.component.ts>) |
-| 38 | NonRentalMovement | موجود | لا توجد شاشة مستقلة مثبتة، العرض المركزي متاح | سجل التغطية المختص |
-| 39 | WorkshopMovement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Movements/WorkshopMovement/components/list/list.component.ts>) |
-| 40 | Asset | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Assets/asset/components/list/list.component.ts>) |
-| 41 | EquipmentSalePreparation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Sales/Fleet/components/sale-preparation/sale-preparation.component.ts>) |
-| 42 | EquipmentMasterAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/EquipmentMasterAgreement/components/list/list.component.ts>) |
-| 43 | LeaseMasterAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Lease/LeaseMasterAgreement/components/list/list.component.ts>) |
-| 44 | RentalMasterAgreement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Rental/MasterAgreement/components/list/list.component.ts>) |
-| 45 | Quotation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/EquipmentQuotation/components/list/list.component.ts>) |
-| 46 | SalesQuotation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Sales/SalesQuotation/components/list/list.component.ts>) |
-| 47 | LeaseQuotation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Lease/LeaseQuotation/components/list/list.component.ts>) |
-| 48 | RentalQuotation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Rental/RentalQuotation/components/list/list.component.ts>) |
-| 49 | LimoQuotation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Limousine/LimoQuotation/components/list/list.component.ts>) |
-| 50 | VehicleExpense | موجود | لا توجد شاشة مستقلة مثبتة، العرض المركزي متاح | سجل التغطية المختص |
-| 51 | VehicleServiceBooking | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Fleet/ServiceBookings/components/list/list.component.ts>) |
-| 52 | Accident | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Fleet/Accidents/components/list/list.component.ts>) |
-| 53 | Job | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Workshop/Job/components/list/list.component.ts>) |
-| 54 | WorkOrder | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Workshop/WorkOrder/components/list/list.component.ts>) |
-| 55 | JobEstimation | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Workshop/JobEstimation/components/list/list.component.ts>) |
-| 56 | TimeSheet | موجود | نافذة قائمة مربوطة بالمراحل | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Equipment Rental/TimeSheet/components/list/list.component.ts>) |
-| 57 | Attendance | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Attendances/Attendance/components/list/list.component.ts>) |
-| 58 | Overtime | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Overtimes/Overtime/components/list/list.component.ts>) |
-| 59 | Leave | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Leaves/Leave/components/list/list.component.ts>) |
-| 60 | PayrollRuns | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Payroll/Payrolls/components/list/list.component.ts>) |
-| 61 | CustomerRequest | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Administration/CustomerRequests/components/list/list.component.ts>) |
-| 62 | CollectionMovement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Movements/collectionMovement/components/list/list.component.ts>) |
-| 63 | CustodyMovement | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Movements/CustodyMovement/components/list/list.component.ts>) |
-| 64 | Deduction | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Deductions/Deduction/components/list/list.component.ts>) |
-| 65 | DepreciationEntry | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Assets/depreciation/components/list/list.component.ts>) |
-| 66 | DriverTimeSheet | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Rental/DriverTimeSheet/components/list/list.component.ts>) |
-| 67 | ItemRequisition | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Stock/ItemRequisition/components/list/list.component.ts>) |
-| 68 | LeaseInquiry | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Lease/LeaseInquiry/components/list/list.component.ts>) |
-| 69 | NRM | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Movements/NRM/components/list/list.component.ts>) |
-| 70 | Provision | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/Provisions/Provision/components/list/list.component.ts>) |
-| 71 | SalaryVoucher | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/SalaryVouchers/SalaryVoucher/components/list/list.component.ts>) |
-| 72 | StaffTimesheet | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/HRM/Attendances/StaffTimesheet/components/list/list.component.ts>) |
-| 73 | SupportRequest | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Support/SupportRequest/components/list/list.component.ts>) |
-| 74 | TrafficFine | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Vouchers/TrafficFines/TrafficFine/components/list/list.component.ts>) |
-| 75 | Transaction | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Transportation/Transaction/components/list/list.component.ts>) |
-| 76 | DataEntryCorrection | موجود | أُضيف مدخل الحالة المشترك | [المالك](<../SiGmaAngularFrontEnd/src/app/modules/Data Entry Corrections/shared/correction-workspace.component.ts>) |
-| 77 | ChangeRequestModel | موجود | لا توجد شاشة مستقلة مثبتة، العرض المركزي متاح | سجل التغطية المختص |
 
 حُسمت مطابقة إذن القراءة لنوع الدفعة الضريبية والفوترة وتحضير بيع المعدة وأمر البيع التاريخي ومسير الرواتب وقيد الإهلاك من خلال مالك كتالوج الصلاحيات. يعمل عرض السياق وقائمة المستندات ضمن فروع المشاهدة. يتطلب البدء والقرار إذن عرض المصدر ومنحة العملية وأهلية الفرع، ويظل قرار المرحلة خاضعًا للتعيين وإصدار المحاولة. تحفظ نافذة الرفض المسودة وتمنع إرسالها إذا تغير إصدار المرحلة أثناء العرض.
 

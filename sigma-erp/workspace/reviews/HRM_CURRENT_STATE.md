@@ -16,3 +16,8 @@ The [authorized correction](HRM_CURRENT_FEATURE_REVIEW.md#authorized-correction-
 **Acceptance.** Verify first payment journals by item, partial payment and void in the running deployment, then confirm the period close boundary. Finance owns decisions on zero-net accrual and any payroll-specific close prerequisite.
 
 **Frozen contracts.** [Calculation](HRM_PAYROLL_CALCULATION_CONTRACT_FREEZE.md), [disbursement](HRM_PAYROLL_DISBURSEMENT_CONTRACT_FREEZE.md), [leave salary](LEAVE_SALARY_PAYROLL_PROCESS_FRONTEND_BACKEND_CONTRACT_FREEZE.md), [settlement and slips](PAYROLL_FINAL_SETTLEMENT_PAY_SLIPS_CONTRACT_FREEZE.md), [business cycle](HRM_BUSINESS_CYCLE_CONTRACT.md).
+
+Earlier draft evidence by topic — [business logic](HRM_BUSINESS_LOGIC_FULL_STACK_REVIEW.md),
+[frontend](HRM_FRONTEND_COMPREHENSIVE_FEATURE_REVIEW.md) and
+[overrides](HRM_OVERRIDE_AND_FORWARDER_REVIEW.md). Check the current review
+and frozen decisions above before carrying a finding forward.

@@ -130,22 +130,34 @@ named-phase limits still apply. Production, out-of-project targets, full resets
 and database drops retain their separate authorization boundaries.
 
 ### Proportional process
-The artifacts follow the size of the change, not a fixed list:
+Apply [task mode and write limits](../workspace/.agents/SIGMA_WORKFLOW_RULES.md#2-task-modes-and-commands)
+first. They govern every reference to recording, copying, updating or closing
+an artifact, including templates, current-state files, the index and packets.
+For chat-only work supply the applicable evidence inline. Never claim a file
+or a persisted freeze exists when it does not.
 
-| Tier | Scope | Required |
+| Tier | Scope | Evidence and storage |
 |---|---|---|
-| **S** | One element or one rule in one screen (a label, a validator, a button state) | The fix, the scoped diff review, and a short report (files, decision, owner check). No contract-freeze file |
-| **M** | One screen or one feature end to end | Contract freeze (only the contracts the screen has), the scoped diff review, and a reconciliation section in the review artifact |
-| **L** | A new feature, a module, or a cross-cutting change (shared component, base class, policy) | The Maintenance / Evolution Plan, then the full artifact set of block 4 |
+| **S** | One isolated element or rule in one screen | Use a short reply with the affected check, evidence, decision and verification. For a fix include the scoped diff review. Record durable decisions or requested written results in the existing review where available. Otherwise a routine fix needs no file. No separate freeze or plan by default. |
+| **M** | One existing screen or feature end to end | Use one review with the applicable contract freezes and reconciliation. Separate a contract only for an independent handoff. Add a plan when requested or required below. |
+| **L** | New feature, module or shared change | Use the Maintenance / Evolution Plan and all applicable Master4 evidence. Link shared contracts and separate handoffs. A review inventories decisions and gaps without implementing them. |
 
-When in doubt, take the larger tier. A change that grows during the work moves up a tier, and the missing artifacts are added.
+When uncertain use the larger tier. Expand the affected checks and evidence
+when scope grows. A local edit that changes shared behavior needs tier L.
+Use the same evidence locations for Master2, Master4 and Master5 checks.
+Explicit planning requests retain all applicable PLAN-00 sections regardless
+of tier. An ordinary review opens with a scaled plan in the same review.
 
-Select the tier before copying a review/planning template. For tier S, record the
-small report and applicable decision in the existing review; do not require a
-separate freeze file. Tier M fills only contracts actually consumed by that
-screen. Tier L uses the plan and applicable phases. This is the entry for both
-new-screen implementation and existing-state review; it changes neither the
-user's authorization mode nor any required business decision.
+**Reading route.** Start with the affected operation and its active decisions
+(companion §3). For screen/API work follow the [skill](../workspace/.agents/skills/sigma-screen-refactor/SKILL.md#1-select-the-route).
+For S open the affected rule, direct dependencies and applicable Master2
+evidence only. For M/L use the in-scope shapes, their common gates and
+conditional topics. Backend-only work starts at the backend pattern, UI-only
+work at the UI shape. Inspect the boundary consumed by the requested layer.
+Expand reading across layers when a contract, dependency or unresolved fact
+requires it. Surface out-of-scope effects without expanding write permission.
+Reuse verified evidence for the same revision, scope and contract. Recheck
+changed inputs, disagreements and gaps against the current source.
 
 ### Whole-application review order
 
@@ -222,8 +234,12 @@ target and selection, the links, states or amounts to reconcile, or the evidence
 still needed to identify the target. Examples illustrate acceptance criteria.
 The plan must also name the full set to which each criterion applies.
 
-Show the owner the ordered scope and coverage rows in the review plan. Carry
-the same rows into Master7 “Coverage of a screen review” with their results.
+Show the owner the ordered scope and coverage rows in the review plan.
+Use one [review table](../recipe-system/templates/FEATURE-REVIEW-ARTIFACTS.template.md#review-plan)
+through Master7. Fill the scope, owner, acceptance criterion and planned
+evidence first, then add findings, action and verification in the same row.
+Link existing detailed evidence. Preserve frozen plans and contracts by
+referencing their check IDs from the active review.
 Complete source-verifiable checks during the review. Record the exact blocker
 and its effect for unresolved checks, including runtime or visual checks.
 Follow the companion's command boundary. A plan-first request presents the

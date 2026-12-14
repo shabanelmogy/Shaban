@@ -1,5 +1,43 @@
 # Sigma documentation changes
 
+## 2026-12-14 — Review navigation and checked packet reading
+
+- Master 1.33 links to the workspace authority order. UI 1.106 and backend
+  0.86 use Master1 and Master8 for packet selection and verification.
+  Existing implementation policies and historical verification dates stand.
+- A single shared notice now serves all eight packet templates. The generator
+  can return the selected instructions after a full read-only check. Each
+  run reuses block hashes and compares packet contents case-sensitively.
+- Reference checks include template and generated links, actual block IDs,
+  relative Markdown destinations and the 30-row recent-work limit.
+  [Review navigation](workspace/reviews/INDEX.md) uses one main link per row.
+  [Earlier links](workspace/reviews/Archive/README.md#earlier-index-links)
+  keep displaced evidence discoverable at its existing path.
+
+## 2026-12-14 — Task scope and review evidence
+
+- Batch 2 replaces the long Arabic command catalog with seven common requests
+  and a compatibility table. The companion distinguishes chat-only results,
+  review records, execution, no-deletion restrictions and explicit batch stops.
+- Master1 and the screen skill route reading by affected operation, layer
+  and contract. The UI catalog retains common gates for complete screens.
+- Routine tier S results can stay in chat. Master4, Master6 and Master7 use
+  Master1's storage rules. Master8 defers automated writes in chat-only mode.
+  Discovery through reconciliation now refer to the same review rows.
+
+## 2026-12-14 — Portable workspace and instruction ownership
+
+- The first documentation maintenance batch replaces workstation paths with
+  tracked relative links and explicit overrides for separate application roots.
+  Reference checks fail on missing workspace inputs. The screen skill keeps
+  its existing triggers and routes.
+- The core owns commands and permissions. Master1 owns the review opening,
+  Master2 screenshot scope, and Master8 packet maintenance (2026-10-09).
+  The migration authorization of 2026-11-17 remains in force under Master1.
+  The section split and ownership policy of 2026-11-19 remain in effect.
+  The Arabic entry links to Master2 for the functional target (2026-10-30)
+  and reference order (2026-11-02).
+
 ## 2026-12-11 — Documents tab in modal editors
 
 UI13 records the owner's decision to group attachment lists and file actions

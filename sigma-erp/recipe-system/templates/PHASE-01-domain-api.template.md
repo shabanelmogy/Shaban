@@ -11,10 +11,7 @@ Approved backend references:
 
 {{APPROVED_REFERENCES}}
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
-Each item names the block that owns its rule; this packet restates no values.
+{{PACKET_GUIDANCE}}
 
 ## Purpose
 

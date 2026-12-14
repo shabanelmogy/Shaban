@@ -1,118 +1,81 @@
 # Sigma workflow rules — live companion (core)
 
-This is the mandatory live continuation of the workspace `AGENTS.md`. Read this
-core completely before Sigma work. It owns scope, authority, modes, permissions
-and the minimum handoff. Detailed sections live in `.agents/workflow/` and are
-read **only when the task reaches them** (table below). Edit the owning rule
-where it lives; update the `AGENTS.md` summary in the same task if its meaning
-changes. Relative workspace paths resolve from `F:\My Work\Sigma`.
+Read with [AGENTS.md](../AGENTS.md).
 
-| Read this section file | When |
+| Open on demand | Trigger |
 |---|---|
-| [workflow/guides-and-packets.md](workflow/guides-and-packets.md) | Using generated packets, selecting shapes, or maintaining books/packets |
-| [workflow/implementation-rules.md](workflow/implementation-rules.md) | Any authorized source edit (frontend/backend rules, migrations, database evidence, diff and build verification) |
-| [workflow/artifacts-and-report.md](workflow/artifacts-and-report.md) | Writing a review/contract/plan artifact or a tier M/L final report |
-| [workflow/delegation.md](workflow/delegation.md) | Only when considering subagents |
+| [Guides and packets](workflow/guides-and-packets.md) | Shape selection, packet use or book maintenance |
+| [Implementation](workflow/implementation-rules.md) | Authorized source edits |
+| [Artifacts and report](workflow/artifacts-and-report.md) | Artifact writing or M/L report |
+| [Delegation](workflow/delegation.md) | Before considering subagents |
 
 ## 1. Authority order
 
-This is the single precedence list; other files point here.
+1. Explicit user instructions for this task within §4.
+2. Frozen contracts for the feature.
+3. Workspace entry and companion.
+4. Master Guide and applicable canonical UI/backend blocks.
+5. Applicable generated packet after the drift check.
+6. Screen skill. Report any rule without a level 4 owner as a defect.
+7. Approved project reference for this shape.
+8. Screenshots for functional requirements and visible content only.
+9. Labelled reviewer inference with evidence.
 
-1. The user's explicit instruction for the current task, within section 4.
-2. Frozen feature contracts for that feature.
-3. Workspace rules: `AGENTS.md` and this companion (scope, workflow, permissions,
-   evidence, reporting).
-4. Master Guide plus the applicable canonical UI/backend blocks.
-5. The applicable generated packet, after the drift check.
-6. The `sigma-screen-refactor` skill — a routing digest of level 4; it may not
-   introduce a rule that level 4 lacks (report such a rule as a defect).
-7. The approved project reference for the specific shape.
-8. Screenshots — functional requirements and visible content only.
-9. Labelled reviewer inference supported by evidence.
-
-For **facts** about current behavior, actual source wins over any document;
-report the documentation drift. Caches, tool memories, archives and historical
-records are not rule sources. Record any conflict you resolve.
+Actual source determines current behavior. Report drift and resolved conflicts.
+Caches, tool memories, archives and historical records have no rule authority.
 
 ## 2. Task modes and commands
 
-- **Read-only means source-read-only.** An unqualified review/assess/audit, a
-  `Verify`, `Existing-State Audit`, `Impact Analysis` or `Feature Review
-  end-to-end` request edits no application source, configuration or instruction
-  file. It may create/update the prescribed review artifacts. "Report only,
-  write no files" is a separate explicit instruction.
-- **Review planning.** For a review or audit, present the tier-scaled plan from
-  [Master1, Planning a review](<F:/My Work/Shaban Documents/Shaban/sigma-erp/master/01-governance-and-review-principles.md#planning-a-review>)
-  and continue the requested source review. A request to see, discuss or approve
-  the plan first (including “اعرض الخطة الأول”) selects Plan mode and stops
-  before the audit. Keep named phases within their requested boundary.
-- **Plan** produces the complete applicable plan and then stops. The response and
-  plan artifact must expose every applicable PLAN-00 section, including current
-  state, scope and exclusions, reference evidence, screen and data readiness,
-  correction or retention rules, impact map, ambiguity register, Keep/Extend/
-  Refactor/Replace/Create/Remove decisions, contracts, migration or backfill,
-  dependency-ordered slices, verification and rollback, and open decisions.
-  An applicable section may be marked `Not applicable` with its reason; it may
-  not be omitted or collapsed into an unspecified summary. **A named phase**
-  executes only that phase and stops at its handoff. A Blocked handoff stops that
-  phase with the exact decision; a later phase starts only when it is Frozen or
-  reviewer assumptions are approved.
-- **Implement / fix / refactor** (named or direct) authorizes the confirmed
-  in-scope implementation in one pass: freeze consumed contracts, implement,
-  review the scoped diff, reconcile, and deliver the in-app user guide for an
-  authorized screen. Do not stop at a plan when authorization and decisions are
-  resolved. Pause only the slice that depends on an exact Missing/Conflicting/
-  Uncertain material business, API, financial, permission or state decision.
-- **"run review and refactor direct"** / **"run make all review and refactor"**:
-  Phase 0 discovery and Phase 1 freeze, then every applicable implementation and
-  reconciliation phase in the same task.
-- **"approve reviewer assumptions"**: conservative, enumerated, source-supported,
-  low-risk implementation choices only, each recorded with evidence in the
-  contract. It never resolves a genuinely Missing API shape, field, permission,
-  business invariant, state transition or destructive-action rule.
-- **Screenshots** are functional/content evidence only; never copy their design
-  over an approved pattern. When the request asks to complete the business a
-  screenshot shows, follow Master2 "Screenshot-backed scope from the user
-  request": the request approves what the screenshot proves; the reviewer
-  resolves unprovable details with the closest correct source-supported option
-  (recorded and reported); data destruction, access restrictions and accounting
-  effects still wait for the user. Videos and written notes are workflow and
-  business-rule references.
-- Ordinary questions and questions about these instructions are not commands.
+Answer questions directly. Apply explicit limits first. A no-deletion
+request protects every file while allowing other authorized edits.
 
-| Command (English · Arabic) | Behaviour |
+- Unqualified `بدون تعديل` / `دون تعديل` means chat only. No file or data
+  changes, builds, index updates or regeneration. Report packet
+  drift and use the books. This overrides automated maintenance.
+- Review (`دون تعديل المصدر`) preserves source, configuration,
+  instructions and data. Master1 scales records. `راجع وسجل النتائج` requests
+  a written record. Master8 governs derivative packets.
+- Plan-first (اعرض الخطة الأول), discussion or freeze grants no execution.
+
+| Command | Action and stopping point |
 |---|---|
-| `Plan <feature>` · `خطط لـ <الميزة>` | Full applicable PLAN-00 plan, then stop |
-| `Review <feature>` · `راجع <الميزة>` | Present Master1's scoped plan and perform the read-only review. Apply Master7 “Coverage of a screen review” at handoff. |
-| `Review … and implement the confirmed fixes` · `راجع … ونفذ الإصلاحات المؤكدة` | Implement findings supported by guides and frozen contracts |
-| `Implement <feature>` · `نفذ <الميزة>` | Implement the frozen plan/contracts in one pass |
-| `Verify <feature>` · `تحقق من <الميزة>` | Report-only Phase 6 comparison; scoped builds and experimental-database reads allowed |
-| `Close <feature>` · `اقفل <الميزة>` | Phase 6 reconciliation and closure |
-| `Maintenance / Evolution Plan <topic>` | Full PLAN-00: current state, scope, data readiness/correction, Impact Map, Keep/Extend/Refactor/Replace/Create/Remove, contracts, implementation slices, verification and open decisions; stop at the plan |
-| `Feature Review end-to-end` | Read-only Phases 0–6 report; no source edits |
-| `Contract-First Split Review` | Freeze shared domain/API contract, then review both layers against it |
-| `Existing-State Audit` / `Impact Analysis` | Read-only inventory / impact map |
-| Phase names: `Shared discovery and contract freeze review`, `Backend review`, `Frontend review`, `Final reconciliation` | That phase only |
+| `Plan` · خطط · `Maintenance / Evolution Plan` | All applicable PLAN-00 sections, then stop ([handoff](workflow/artifacts-and-report.md#complete-plan-handoff)). |
+| `Review` · راجع · audit | Present [Master1's plan](../../master/01-governance-and-review-principles.md#planning-a-review), review read-only and reconcile under Master7. Plan-first stops before review. |
+| `Feature Review end-to-end` | Read-only phases 0–6 report. |
+| `Existing-State Audit` / `Impact Analysis` | Read-only inventory / impact map. |
+| `Shared discovery and contract freeze review` / `Backend review` / `Frontend review` / `Final reconciliation` | Named phase only. |
+| `Contract-First Split Review` | Freeze shared domain/API contracts, then review both layers. |
+| `Implement` · نفذ · fix · refactor | Execute authorized work under frozen contracts. |
+| `Review and implement confirmed fixes` · راجع وأصلح · راجع ونفذ الإصلاحات المؤكدة | Review, then implement only confirmed in-scope fixes. |
+| `Continue` · أكمل · كمل | Resume within prior scope, mode and stops. Crossing a batch stop needs an explicit request. |
+| `Verify` · تحقق | Report-only phase 6 comparison. Scoped builds and experimental database reads allowed. |
+| `Close` · اقفل | Phase 6 reconciliation and closure. |
 
-The Arabic quick reference `SIGMA_COMMAND_REFERENCE_AR.md` carries no authority
-of its own and grants nothing this file does not.
+Implement in one pass through discovery, consumed contract freeze, changes,
+scoped diff, verification, reconciliation and the authorized screen guide.
+`run review and refactor direct` and `run make all review and refactor` include
+phases 0–1 and applicable later phases. Name blockers and pause only dependent
+work for Missing, Conflicting or Uncertain business, API, financial, permission
+or state decisions. Advance only after freeze or approved assumptions.
+
+`approve reviewer assumptions` covers only enumerated conservative low-risk
+implementation choices recorded with source evidence in the contract. It cannot
+supply missing APIs, fields, permissions, invariants, transitions or destructive
+action rules.
+
+Apply [Master2's screenshot scope](../../master/02-screenshot-and-visual-evidence-policy.md#screenshot-backed-scope-from-the-user-request)
+and its reserved owner decisions. Preserve approved designs. Videos and notes
+inform workflows and business rules.
 
 ## 3. Proportional tier and opening
 
-Choose Master1's tier before anything else: **S** (one element/rule), **M** (one
-screen/feature), **L** (new feature, module or cross-cutting change). When in
-doubt take the larger tier; move up if the work grows.
+Choose [Master1's tier and reading route](../../master/01-governance-and-review-principles.md#proportional-process).
+Give its scaled opening before application source discovery without an
+approval pause. Name applicable shapes afterwards.
 
-Before application-source investigation give Master1's opening disclosure,
-scaled to the tier: tier S is one line (scope/mode, owning block, verification
-boundary); tiers M/L also name the Speed guide/explanations, Speed code as a
-separate step, relevant Odoo documents after Speed, the Sigma and process skills
-(verified availability) and planned versus actually read sources. It adds no
-approval gate. Name the selected UI/backend shapes after discovery.
-
-**Read sections, not whole files.** For a block, packet or review over 20 KB,
-list its headings first and read only the needed sections by line range. Read a
-feature's `<FEATURE>_CURRENT_STATE.md` before its full review (Master8).
+Find `reviews/**/<FEATURE>_*.md` by name. Read `<FEATURE>_CURRENT_STATE.md`
+first if present, then active contracts and relevant sections. Above 20 KB
+list headings first and read only needed ranges.
 
 ## 4. Permissions
 
@@ -130,74 +93,43 @@ contracts are frozen, and modifying approved reference modules outside explicit
 scope. Skills and documents grant no extra permission. Verify the actual
 database target and bounded scope before any database write and record what ran.
 
-**Experimental data (Master1 owns).** Current Sigma data is experimental: build
-the correct clean-start model; never add compatibility paths, fallbacks or
-weakened validation to keep old experimental rows working.
+Apply Master1's clean-start rule.
 
 ## 5. Evidence gates for screen/API work
 
-Apply the gate checklist in the `sigma-screen-refactor` skill (section 2); each
-gate names the block that owns it. Keep tier S limited to the affected element.
+Use [the screen skill](skills/sigma-screen-refactor/SKILL.md) §2 and its
+named owners. Limit tier S to the affected element.
 
 ## 6. Scope
 
-Review/change only the requested feature and its directly related Angular
-and/or .NET files (backend-only and frontend-only scopes are valid). Preserve
-architecture, API conventions, confirmed permissions and invariants, RTL,
-responsive, light and dark themes unless the instruction or a frozen contract
-changes them; then update every in-scope producer and consumer together.
-Within scope, inspect and update the directly related routing, list, details,
-forms/modals, templates, styles, typed models, payloads, services, translations,
-permissions, loading/empty/validation/error states, confirmations, endpoints,
-entities, EF configuration, DTOs, mappings, transactions and domain calculations.
-Preserve unrelated user and peer changes in the working tree.
+Stay within the requested feature and layers, including their direct dependencies.
+Preserve architecture, API conventions, permissions, invariants, RTL, responsive
+layouts and themes unless changed by instruction or contract.
+Update all in-scope producers and consumers together. Preserve unrelated changes.
 
 ## 7. Minimum handoff (every implementation)
 
-- Review the complete scoped diff in each actual repository
-  (`SiGmaAngularFrontEnd`, `SigmaBackend`); the workspace root is not a Git
-  repository. Instruction, book and review-artifact changes (including
-  `reviews/`, reached through the workspace link) belong to the Shaban
-  documentation repository under `sigma-erp/`; review that diff too. Use a
-  per-command `git -c safe.directory=<repo> -C <repo>` if ownership protection
-  blocks a read; never change global Git config.
-- Report separately: source conformance, build (target + outcome), tests and
-  lint (command + count + outcome), and anything pending (runtime, browser,
-  visual, SQL timing). Never describe an unexecuted step as done.
-- Tier S report: files changed, the decision and its owning block, verification
-  results, owner check. Tier M/L: the full report in
-  `workflow/artifacts-and-report.md`.
-- Suggest (never run) a commit message per affected repository.
+Review each affected repository's scoped diff, including documentation.
+Separate source findings, build targets, tests and lint (commands, counts,
+outcomes) and pending runtime, browser, visual or SQL checks. Never claim
+unrun checks. Suggest a commit per repository without committing.
+
+Tier S names files, decision, owner block, verification and owner check.
+M/L use [report guide](workflow/artifacts-and-report.md#final-report).
 
 ## 8. Communication
 
-When responding in Arabic, start every paragraph and list item with Arabic text;
-write complete Arabic questions with short, unambiguous Arabic choices; keep
-paths, identifiers and code on their own lines or in fenced blocks rather than
-inside right-to-left sentences; use Arabic action names in progress and final
-reports. This governs communication only, not application language. Keep
-progress and reports proportional to the work.
-
-**Files are English (owner decision, 2026-11-19).** Write every agent-facing file
-— review, contract, plan and current-state artifacts, `reviews/INDEX.md`
-rows, canonical blocks and instructions — in English. Only replies to the owner
-are Arabic. The in-app user guide stays bilingual (Master7). Existing Arabic
-artifacts are not translated retroactively (Master8).
+Reply proportionally in Arabic. Start paragraphs and list items in Arabic.
+Separate paths, identifiers and code. Use Arabic actions, full questions
+and clear short options. Agent files use English (Master8). Preserve old
+Arabic records and bilingual in-app guides.
 
 ## 9. Maintaining these instructions
 
-- One rule, one owner. Other files carry a one-line pointer, never a restated
-  copy. Dated "owner instruction" history goes to `CHANGELOG.md`.
-- **Learning protocol.** Verified reusable guidance goes into its owning
-  canonical block. The skill receives only a routing pointer (a table row or
-  keyword) when a new concern appears; the change is recorded in `CHANGELOG.md`.
-  If the book cannot be updated in the task, report it as pending promotion.
-  Feature decisions stay in feature contracts.
-- After changing books, templates or the manifest: regenerate packets, review
-  their meaning, and rerun both checks (the reference check also enforces the
-  size budgets):
+Update the owning block and affected entry summary. For reusable lessons
+add only a skill pointer and record the change in `CHANGELOG.md`. Report
+pending promotion if blocked. Keep feature decisions in feature contracts.
 
-```powershell
-& 'F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\Generate-SigmaRecipes.ps1' -Check
-& 'F:\My Work\Shaban Documents\Shaban\sigma-erp\recipe-system\Check-BookReferences.ps1'
-```
+Apply [Master8](../../master/08-packet-generation-and-governance.md#packet-rules)
+and run [both checks](../../recipe-system/README.md#read-only-companion-checks)
+after book, template or manifest changes.

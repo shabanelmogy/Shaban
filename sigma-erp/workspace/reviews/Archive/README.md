@@ -17,8 +17,10 @@ evidence they hold, and never reopen or rewrite them — a later change gets its
 | `SIGMA_MASTER_DETAIL_MAINTENANCE_EVOLUTION_PLAN.md` | Implemented — source-only (M1–M4) |
 | `SIGMA_BOOKS_COMPLETION_MAINTENANCE_EVOLUTION_PLAN.md` | Implemented — source-only (R1–R8) |
 
-The two documentation-system plans stay in `reviews/`: owner steps (D7, the version-control move
-of the instruction layer) are still open.
+The November 19 [version-control handoff](../SIGMA_DOCUMENTATION_SYSTEM_VERSION_CONTROL_HANDOFF.md)
+records completion of the earlier D7 transfer. Follow the
+[current documentation state](../SIGMA_DOCUMENTATION_SYSTEM_CURRENT_STATE.md)
+for current ownership and remaining checks.
 
 ## تحديث الأرشفة — 2026-10-23
 
@@ -30,3 +32,19 @@ of the instruction layer) are still open.
 ابدأ العمل الحالي من [فهرس المراجعات الجارية](../INDEX.md)، والقرارات المؤجلة
 من [فهرس القرارات](../Deferred/README.md). العقود والخطط المفتوحة لا تُنقل
 لمجرد قِدم تاريخها.
+
+## Earlier index links
+
+These entries left the recent-work table on 2026-12-14. Their files remain
+in place. Leaving the table does not close an outstanding contract or decision.
+
+- Rental settlement — [first delivery](../Rental/RENTAL_SETTLEMENT_FIRST_DELIVERY_CONTRACT_FREEZE.md),
+  [plan](../Rental/RENTAL_SETTLEMENT_MAINTENANCE_EVOLUTION_PLAN.md) and
+  [impact analysis](../Rental/RENTAL_SIDEBAR_FINANCIAL_IMPACT_ANALYSIS.md).
+- Broker settings — [contract and reconciliation](../BROKER_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
+
+## Historical evidence retained in place
+
+- The [closed October voucher review](../JVS_FULL_STACK_REVIEW.md) is historical.
+  Use [the current voucher record](../JVS_CURRENT_STATE.md) for later decisions
+  and pending acceptance.

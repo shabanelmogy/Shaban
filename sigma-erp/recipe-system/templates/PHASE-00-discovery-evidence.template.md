@@ -12,13 +12,11 @@ Approved references, when a shape is already known:
 
 {{APPROVED_REFERENCES}}
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
-Each step names the block that owns its rule; this packet restates no values.
+{{PACKET_GUIDANCE}}
 
-For a review, carry forward the owner-facing coverage map from Master1
-“Planning a review”. Apply the workspace command boundary before starting discovery.
+Apply companion §2 before discovery. Use Master1's planning columns in the
+active review and link the applicable manifest evidence below. Carry the same
+check IDs through Phase 6. Present them inline for chat-only requests.
 
 ## Purpose
 

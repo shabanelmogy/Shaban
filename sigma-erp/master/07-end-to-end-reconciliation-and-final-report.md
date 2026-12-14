@@ -167,7 +167,11 @@ a result. Use Master1's review map, the selected UI and backend shapes and
 their routed topics, Master4 decisions, Master5 gates, feature amendments and
 the comparisons above. Keep an explicitly narrowed review within its scope.
 
-In the existing review, pair each applicable check with its screen or operation,
+Complete [Master1's plan rows](01-governance-and-review-principles.md#planning-a-review)
+in place, adding any missed checks. For a frozen plan reference its row IDs
+in the active review. In chat-only mode present the results inline. Preserve
+the planned criterion and distinguish findings from fixes and executed checks.
+Pair each applicable check with its screen or operation,
 owner, evidence and outcome: source match, finding, executed check with result,
 or pending with the exact missing evidence and its effect. Explain exclusions.
 Match the results back to both inventories in Master1 “Planning a review”.
@@ -182,11 +186,14 @@ from the row. For stored-data checks, record the actual target, selection and
 result, or mark the check pending. Group checks only when the named screens
 share the evidence. Resolve each missing row or identify its blocker and
 describe the affected coverage as partial. In the
-owner-facing reply link the coverage record and state material outcomes,
+owner-facing reply link the coverage record when written and state material outcomes,
 including the override/forwarder decisions and screen data readiness or
 correction results, even when the decision was to retain behavior or rows.
 
-Report proportionally:
+Keep the applicable details below in the same record. For the owner use the
+[report for the request](../workspace/.agents/workflow/artifacts-and-report.md#final-report)
+and surface material decisions, gaps and unverified outcomes. Avoid repeating
+evidence already linked. Tier S follows Master1's short handoff.
 
 - files changed;
 - phases applied and skipped, with reasons;

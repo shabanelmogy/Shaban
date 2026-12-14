@@ -1,9 +1,7 @@
 # PHASE 6: Final Reconciliation
 
 Use this packet after every applicable focused phase. It is mandatory for a
-broad feature review or implementation. It is a checklist: each item names the
-block that owns the rule. Read that block (or its topic file) for the rule
-itself; this packet restates no values.
+broad feature review or implementation.
 
 ## Canonical provenance
 
@@ -13,9 +11,7 @@ Approved references used by prior phases:
 
 {{APPROVED_REFERENCES}}
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
+{{PACKET_GUIDANCE}}
 
 ## Purpose
 
@@ -94,12 +90,10 @@ Record each as match, finding or Uncertain, with actual symbols.
 
 ### Reconciliation table
 
-Apply Master7 “Coverage of a screen review” and link the completed coverage
-rows from the owner-facing handoff.
-
-| Contract/path | Producer artifact | Consumer artifact | Final source evidence | Status | Required action |
-|---|---|---|---|---|---|
-| | | | | | |
+Complete the existing Master1 review rows under Master7. Pair each contract
+or path with producer and consumer evidence, final source, status, action and
+verification. Add missing checks once. Reference frozen inputs without edits.
+Link the completed rows at handoff or supply them inline under companion §2.
 
 ### Scoped source review
 

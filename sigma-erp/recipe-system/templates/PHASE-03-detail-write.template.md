@@ -1,9 +1,7 @@
 # PHASE 3: Detail and Write Path
 
 Use this packet for Create, Edit, and View behavior from detail loading through
-Save, discard, and parent refresh. It is a checklist: each item names the block
-that owns the rule. Read that block (or its topic file) for the rule itself; this
-packet restates no values.
+Save, discard, and parent refresh.
 
 Select the editor with UI13's decision rule (modal or routed editor); ordered
 step workflows follow UI12. Create, Edit, and View share that editor with an
@@ -35,9 +33,7 @@ validation, state, payload and persistence):
 
 Fleet/VehicleService is routed and is not a modal reference.
 
-The Master Guide and canonical books are authoritative; this packet is
-derivative. Run recipe `-Check` before use and follow Master8 for drift. Preserve
-unrelated changes; source-read-only review still forbids application-source edits.
+{{PACKET_GUIDANCE}}
 
 ## Purpose
 

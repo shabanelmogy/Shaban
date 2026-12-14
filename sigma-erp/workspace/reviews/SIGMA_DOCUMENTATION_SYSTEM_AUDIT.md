@@ -1252,3 +1252,187 @@ compared with the independent SHA-256 manifest. Packet check: eight OK.
 Reference check: zero findings. The archived baseline copy retains its
 pre-existing trailing blank line. The [handoff](SIGMA_DOCUMENTATION_SYSTEM_VERSION_CONTROL_HANDOFF.md)
 records the installed layout, recovery directory and full revisions.
+
+## 2026-12-14 Documentation batch 1
+
+| Item | Value |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+| Scope | Baseline, portable paths and instruction ownership (steps 0–2) |
+| Baseline | Shaban revision `cc14972` plus the pre-existing review index row and two JVS changes |
+
+### Baseline and result
+
+These are bytes of the same selected inputs in each revision. They do not
+measure model tokens or full task cost.
+
+| Selected inputs | Before | After |
+|---|---:|---:|
+| Entry and core | 17292 | 10435 |
+| Entry, core and screen router | 26044 | 19081 |
+| Entry, core and packet guidance | 24310 | 14582 |
+| Arabic README | 18618 | 7767 |
+
+The command table, permission boundaries and tier model stay in force.
+Master1 owns the opening, Master2 screenshot scope, and Master8 drift handling.
+The implementation checklist retains the detailed producer and consumer scope.
+The core's permission table and prohibitions matched the baseline byte for byte.
+The command catalog and task selection logic remain for a later batch.
+
+### Verification and retention
+
+- The reference checker initially reported seven broken links and silently
+  skipped missing instruction inputs. The tracked workspace check now resolves
+  all checked references with 25 current-state files. It also passed via a
+  session-local PowerShell drive from the application workspace. A separate
+  in-memory relocation check resolved 144 Markdown file links in changed
+  operational documents. No checkout was moved.
+- Missing skill, entry set and workspace failed explicitly. The checker
+  rejected the repository root and an out-of-scope path. The translation
+  checker rejected unavailable vocabulary roots and matched explicit vs
+  discovered paths for `job` (351 English and 351 Arabic keys).
+- Regenerated `PLAN-00` and `PHASE-00` through `PHASE-06`. All eight passed
+  `-Check`. Only fingerprints changed. Master8 preserves drift handling,
+  UI3 and BE19 point to the same records, and UI23 keeps block-scoped parity.
+  Approved references, task steps and outputs are unchanged.
+- The 16 separate local files cover reports, approvals and sidebar work.
+  Some reference both checkout layouts and overlap the reports menu review.
+  Matching topics do not establish identical contracts. No files were merged,
+  moved or deleted. The previous index content matches its starting hash after
+  accounting for the README link correction. Both JVS files are unchanged.
+- No application changes, database work, browser checks or commits. Keep
+  batches 2 and 3 pending owner review. For rollback revert only this batch's
+  hunks, preserving the index row and both existing JVS changes.
+
+## 2026-12-14 Documentation batch 2
+
+| Item | Value |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+| Scope | Reading routes, commands, task size and review handoff (steps 3–5) |
+| Baseline | Working copy after batch 1, including the existing review changes |
+
+### Results
+
+The Arabic reference went from 15,381 to 4,848 bytes. The entry and core
+together went from 10,435 to 10,288 bytes. Adding the screen skill changes
+the comparison from 19,081 to 18,505 bytes. These are selected file sizes.
+Actual task reading volume, runtime and token use were not measured.
+
+| Check | Evidence and decision | Verification and limits |
+|---|---|---|
+| Scope | Core §2 separates no writes, source review and no deletion. Continuing respects the previous mode and stops. | Checked seven primary requests, previous entry points and the unchanged permission table. |
+| Reading | Master1, the catalog and the skill route local labels, field state, range filters, writes, reports, APIs and cross-layer work to applicable owners. | Reviewed the documented paths and links. Functional reference checks remain applicable. No application task ran. |
+| Evidence | Master1 and Master7 use the same active rows for criteria, results, action and verification. Frozen inputs retain their IDs. | Checked the planning and review templates, retained contract sections, discovery and final handoff. |
+| Packets | Regenerated PLAN-00 and PHASE-00 through PHASE-06. | All eight passed synchronization. PHASE-00 carries the plan IDs and PHASE-06 finishes those rows. Only fingerprints changed in the other six. |
+
+The skill validator used the available JS YAML parser for frontmatter because
+PyYAML was unavailable. No new dependency was installed. The review index,
+JVS work and separate local records were left in place. Batch 3, including
+live task comparisons, remains pending owner review.
+
+## 2026-12-14 Documentation batch 3
+
+| Item | Value |
+|---|---|
+| Status | Implemented — source-only |
+| Owner verification pending | yes |
+| Scope | Review navigation, books, packets, archive pointers and checks (steps 6–8) |
+| Baseline | Working copy after batch 2 for retention. Shaban `cc14972` for the three-batch text comparison. |
+
+### Review navigation and retention
+
+The pre-batch index had 31 recent rows and 46 linked Markdown files. The new
+index contains 30 rows, one primary link each, including this documentation
+round. Eighteen rows lead to state summaries. All 46 previous destination
+files remain reachable directly, through a primary record or through the
+[earlier index links](Archive/README.md#earlier-index-links). The December 13
+voucher review remains in [the current voucher state](JVS_CURRENT_STATE.md).
+The oldest two entries retain their evidence paths. No file was relocated
+or deleted and no historical review was marked complete.
+
+The inventory covered 1,294 Markdown documents under reviews outside Archive,
+evidence and .snapshots. Of 41 files ending in `_REVIEW.md` over 40 KiB,
+24 had direct links from state summaries before this batch and 29 do now.
+The five additional links are the December subscription review, three HRM
+drafts and the earlier Suppliers review. A link to an older decision is
+navigation only. It neither promotes the draft nor certifies current behavior.
+
+| Remaining large records | Count | Treatment |
+|---|---:|---|
+| [Closed voucher review](JVS_FULL_STACK_REVIEW.md) | 1 | Historical pointer in the archive. Preserve original file and pending verification flag. |
+| [Angular architecture](ANGULAR_21_ARCHITECTURE_FEATURE_REVIEW.md) | 1 | Frozen. Preserve the handoff and use its governing sections. |
+| [Customers](CUSTOMER_COMPREHENSIVE_FRONTEND_REVIEW.md), [repositories](REPOS_COMPREHENSIVE_FEATURE_REVIEW.md), [backend](SIGMA_BACKEND_FULL_PROJECT_FEATURE_REVIEW.md) | 3 | Draft. Keep discoverable and recheck before promotion. |
+| [Common settings](COMMON_SETTINGS_FEATURE_REVIEW.md), [item issue](ITEM_ISSUE_FEATURE_REVIEW.md), [receivables aging](RECEIVABLE_AGE_ANALYSIS_FEATURE_REVIEW.md), [settings layout](SETTINGS_LAYOUT_FEATURE_REVIEW.md), [shared loading](SHARED_LOADING_UNIFICATION_FEATURE_REVIEW.md), [account types](Accounts/ACCOUNT_TYPES_FEATURE_REVIEW.md), [financial report settings](Accounts/FINANCIAL_REPORT_SETTINGS_FEATURE_REVIEW.md) | 7 | Source-only. Retain the open verification boundary. |
+
+For the 11 non-closed records use section lookup until their next recorded
+feature round, then update the appropriate summary under Master8. The review
+does not create parallel summaries or rewrite business decisions.
+
+### Books and packets
+
+The inventory found 13 master, 97 UI and 30 backend Markdown files.
+All 60 numbered entries including preambles are contiguous. No file exceeded
+the 30 KiB advisory limit. The Master preamble's partial precedence list now
+points to companion §1. Both pattern books use the same packet rules.
+Historical source verification dates were preserved.
+
+Regenerated PLAN-00 and PHASE-00 through PHASE-06 after the book and template
+changes. Eight packets passed `-Check`. Their phase headings, 228 source
+entries and approved reference lists were checked against the original
+headings and current manifest. The shared notice is generated once per
+packet. The optional checked view retains the entire task body and approved
+references. Only generated metadata and fingerprint detail are omitted.
+Per-run caching does not persist across calls.
+
+### Token measurements
+
+Local BPE counts use the public `o200k_base` ranks with SHA-256
+`446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d`,
+LF normalization and separate files. No project content was uploaded.
+The index comparison uses the committed version, distinct from the 31-row
+working copy. The first two rows overlap. Do not sum these inputs.
+
+| Selected text | Baseline tokens | Final tokens |
+|---|---:|---:|
+| Mandatory entry and core | 3,783 | 2,148 |
+| Entry, core and screen skill | 5,908 | 4,110 |
+| Arabic commands | 3,246 | 923 |
+| Documentation README | 3,574 | 1,668 |
+| Artifact and report guidance | 1,360 | 1,086 |
+| Review index | 1,622 | 1,279 |
+
+| Packet | Full current file | Checked instructions |
+|---|---:|---:|
+| PLAN-00 | 3,037 | 2,197 |
+| PHASE-00 | 2,691 | 1,754 |
+| PHASE-01 | 2,887 | 1,440 |
+| PHASE-02 | 4,119 | 2,028 |
+| PHASE-03 | 4,637 | 2,239 |
+| PHASE-04 | 3,265 | 1,511 |
+| PHASE-05 | 2,720 | 1,531 |
+| PHASE-06 | 3,140 | 1,701 |
+| Total for comparison only | 26,496 | 14,401 |
+
+Read only the applicable packet. The comparison does not measure model
+billing, application speed, total task time or real conversation token use.
+
+### Verification and open limits
+
+| Check | Evidence | Result |
+|---|---|---|
+| Bounded label and date range | Workshop Job list label and both locale keys. Period control and request endpoints in `list.component.ts` lines 411 and 424–425. | UI23 and UI17 routes located. |
+| List and modal | Administration Branches list line 61, details line 1 and BranchService. | Screen 01 and BE13 locations verified. |
+| Routed editor and action | Job editor `EditableRows` and close-job dialog with invalid-form handling. | Screens 02 and 09 routes located. |
+| Accounting report and posting | Trial Balance report config and date pair, InvoiceService and InvoiceActionService approval methods. | Screen 07, report and financial action references identified. No transaction executed. |
+| Command boundaries | Review without writes, plan-first, named stops, no deletion and continuation. | Instruction checks only. The permission table and prohibitions match the baseline. |
+| Index regression | In-memory cases for 30 and 31 rows, two links, empty target and missing table. | Valid table passed. Four invalid inputs rejected. |
+| Checked reading | Compared all eight responses against full task bodies and reference lists. Three invalid option combinations and case-only drift in a different packet tested in memory. | Invalid calls rejected. Drift prevented delivery of the requested view. |
+| Compatibility | Reference checks and checked reading on PowerShell 7 and Windows PowerShell. | Passed. No full application scan, build, browser session, migration, data change, commit or deployment. |
+
+These are routing probes and document checks. They do not validate business
+behavior, full agent execution on a live feature or owner acceptance. The
+16 application-local records remain separate. Preserve pre-existing voucher
+work and prior batches when reverting any scoped changes.

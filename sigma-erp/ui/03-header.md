@@ -54,7 +54,7 @@ the same shared title/filter alignment for a direct title and nested tab filters
 OpeningBalances adopts it across all eight tabs. Features add no local width or card
 style overrides. This general owner request supersedes the earlier scoped
 report alignment decision; source-only evidence is recorded in
-`F:/My Work/Sigma/reviews/Archive/Completed/2026-10-23/SHARED_TITLE_FILTER_CARD_FEATURE_REVIEW.md`.
+[the archived review](../workspace/reviews/Archive/Completed/2026-10-23/SHARED_TITLE_FILTER_CARD_FEATURE_REVIEW.md).
 
 **Equal card widths.** All full-width cards and
 region frames on the same layout level in a page share the same available width

@@ -15,17 +15,14 @@ Rules for building screens live in `AGENTS.md`, the canonical books, and the
 
 ## 1. Repository layout
 
-```text
-F:\My Work\Sigma
-├── SiGmaAngularFrontEnd/       Angular web application
-├── SigmaBackend/               .NET backend solution
-├── reviews/                    review and contract artifacts
-└── PROJECT_MAP.md              This map
-```
+Use the application roots supplied for the task. Otherwise look for
+`SiGmaAngularFrontEnd/` and `SigmaBackend/` (also checked out as `SiGma/`)
+under the selected application workspace. The examples below use `SigmaBackend`
+for either checkout. Verify each repository root separately.
 
-The workspace root is not a Git repository. Each application folder is its own
-repository: `F:\My Work\Sigma\SiGmaAngularFrontEnd` and
-`F:\My Work\Sigma\SigmaBackend`.
+The [documentation repository](../README.md) owns this map and
+[the review index](reviews/INDEX.md). An application-local `reviews/` directory
+may contain separate records. Verify its target before treating it as a link.
 
 ### Hosted customer demo (2026-12-14)
 

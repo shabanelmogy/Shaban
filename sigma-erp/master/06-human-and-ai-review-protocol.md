@@ -53,7 +53,9 @@ Every material finding records:
 
 ### Handoff rules
 
-- Phase outputs are artifacts, not prose-only summaries.
+- Use Master1's proportional process for phase outputs. Link named rows in
+  the existing review for a shared handoff. In no-write mode give the same
+  evidence inline without creating artifacts.
 - Downstream reviewers consume frozen tables rather than rediscovering fields.
 - A changed upstream contract invalidates affected downstream reviews.
 - Mark the affected artifacts stale and rerun their checks.

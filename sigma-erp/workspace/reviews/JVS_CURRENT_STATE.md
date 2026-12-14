@@ -1,9 +1,13 @@
 | Item | Value |
 |---|---|
-| Status | Draft |
+| Status | Implemented — source-only |
 | Owner verification pending | yes |
 
 # Journal Vouchers current state
+
+The [December 13 implementation](JVS_END_TO_END_FULL_STACK_REVIEW.md#implementation-verification) covers the register, editor, decisions and settlement. Bill reservations now reduce capacity in both directions. JV refreshes balances, preserves decimal text and requests explicit confirmation before using a held deposit to create a receipt and post a journal. The shared allocation header coexists with document-specific rules. Generic opening lines remain usable in both directions with the existing staff restriction. The older opening rule still needs owner reconciliation.
+
+The API built with 13 warnings outside the edits. Angular compilation and scoped lint passed. All 90 focused Angular tests and 14 JV backend cases passed. An isolated build excluded RequiredExecutionBranchMigrationTests.cs because the standard test project cannot resolve `updateauth`. Live SQL, concurrency, role walkthroughs and visual output remain pending. No schema or historical data changes. The October closed review remains historical.
 
 The December 7 [group review](JOURNALS_AND_ADJUSTMENTS_FULL_STACK_REVIEW.md#stored-data-reconciliation) traced the register, editor, manual decisions, source-owned journals, allocations and downstream report selection. All 66 live experimental headers in subscription 1007 had lines and balanced debits/credits. Twenty-three non-void posted headers still carry Pending. Trace source and decision history before any correction. No application or data change was made.
 

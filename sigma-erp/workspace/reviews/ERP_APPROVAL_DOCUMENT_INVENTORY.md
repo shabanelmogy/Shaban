@@ -1,5 +1,7 @@
 # ERP approval document inventory
 
+Current source, 2026-12-14 · See the [screen register](ERP_APPROVAL_SCREEN_REVIEW_TRACKER.md#current-approval-routes) for the 76 catalog keys and the conditional policy picker. The November observations about an unfiltered picker and the original 77 rows below are historical.
+
 ## خط أساس الجرد وتحديث البند١ — ١٥ نوفمبر ٢٠٢٦
 
 الجرد الأصلي يحفظ ترتيب ٧٧ بندًا. بعد تنفيذ البند١، يرسل مصدر Settings عدد ٧٦ نوعًا. يربط [تقرير المراجعة المحدث](ERP_APPROVAL_ALL_ITEMS_SOURCE_REVIEW_20261115.md) الأسماء الإنجليزية بالشاشات ومفاتيح المستندات ومسارات الموافقة. الجدول أدناه يوثق خط الأساس السابق. القبول التشغيلي والتأكد من خيارات الخادم الفعلي معلقان.
