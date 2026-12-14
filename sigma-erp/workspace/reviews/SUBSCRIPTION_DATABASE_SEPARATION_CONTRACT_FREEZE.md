@@ -1,0 +1,7 @@
+# Subscription database separation
+
+Owner request on 2026-12-13 covers the experimental SubscriptionAPI store, its data and configuration and retirement of its tables in the ERP database. The current hosted source is db_a82a9c_sigmaoperations1. Security stays on db34823. The hosting login has no CREATE ANY DATABASE grant. The target needs a dedicated, verified development database. LocalDB requires an explicit change to the hosted development policy.
+
+Keep the API surface, authorization, tenant and company identifiers, identity links, history, prices and recorded financial facts unchanged. Require ConnectionStrings__SubscriptionConnStr independently of ConnStr. No model change or pending performance migration is part of the move.
+
+Match the 26 tables mapped by SiGmaSubscriptionDbContext plus __SigmaSubscriptionMigrationsHistory only. Check for external dependencies, preserve all rows including soft deletes, keys, identity counters, indexes and trusted constraints. Preserve a restorable copy outside Git. Verify the target, exact row contents and schema before switching. Prevent concurrent writes for the final comparison. Retire only the matched source tables after validation and a successful configuration switch. On failed validation retain the source. Revert configuration only while the source remains authoritative. After retirement restore the latest data from the dedicated database before any reversal.

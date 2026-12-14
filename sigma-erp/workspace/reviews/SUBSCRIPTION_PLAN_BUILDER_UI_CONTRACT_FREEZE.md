@@ -1,0 +1,3 @@
+# Subscription plan builder UI
+
+2026-12-13. Scope covers the existing creation, edit, read-only and copy routes for a single catalogue product. Preserve the three stages, typed reactive form, API routes and payload, public plan card, existing catalogue permissions, quotas and pricing rules. Keep feature creation separate from plan save. Navigation should keep progress and controls accessible on small screens. Validate direct forward navigation and final submission, expose corrections and offer discard confirmation from the page back button. Language and theme come from the existing portal. Check creation and read-only with live GETs, editable draft and save with isolated data. No writes to business records or deployment.

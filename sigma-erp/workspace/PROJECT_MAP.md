@@ -27,8 +27,18 @@ The workspace root is not a Git repository. Each application folder is its own
 repository: `F:\My Work\Sigma\SiGmaAngularFrontEnd` and
 `F:\My Work\Sigma\SigmaBackend`.
 
-The frontend and backend are separate applications in the same workspace.
-They communicate through HTTP APIs exposed by `SiGma.ServerAPI`.
+### Hosted customer demo (2026-12-14)
+
+The current demo uses HTTP on all five sites. The ERP frontend (Site75) calls
+Security (Site81) for login and ServerAPI (Site74) for ERP operations. The
+customer portal (Site14) calls Security (Site81) directly for login and
+SubscriptionAPI (Site10) directly for public plans and portal operations.
+
+The shared solution contains both Angular publish projects. The Site75 project
+builds the sibling frontend repository. Site14 builds the Angular workspace in
+`SigmaBackend/SiGmaCustomerPortal`. For the publish order, environment selection,
+expected requests and troubleshooting, see
+`SigmaBackend/SiGmaCustomerPortal/DEPLOYMENT-AR.md` in the application workspace.
 
 ## 2. System flow
 

@@ -1,0 +1,3 @@
+# Customer portal catalogue detail screen
+
+Scope limited to the Angular product page at /admin/catalogue/:productId and its inline feature view. Retain the existing catalogue permission, confirmations, routes, queries, paging, independent errors, draft restrictions and API models. Preserve the product context and back link. Default to plans, with edition and module views, a separate product actions disclosure, contextual creation and inline feature details. Display name, code, edition, period, visibility and active state from ProductPlanRow, using id and canRemove for actions and canEdit for feature editing. No client filtering or sorting of server pages. Test mobile and desktop in both directions. No business, storage or pricing changes.

@@ -1,0 +1,2 @@
+# Hosted site HTTPS update
+2026-12-14. The owner moved all five temporary domains to HTTPS and will upload and try the apps. Retain HostedDevelopment and per-project appsettings.json. Update schemes in the public clients, CORS, service links and IIS redirects, keep the direct browser routes and Swagger, and remove the test-only HTTP allowance. Preserve SQL, credentials, roles, ports and existing local edits. Only scoped offline builds and tests. No deployment or running services.

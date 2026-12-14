@@ -1,0 +1,3 @@
+# Hosted development site wiring
+
+2026-12-13. Owner supplied five temporary hosts, clarified this is still development and will supply hosted database settings independently. Target the existing Production build profiles, preserve local profiles and existing HTTPS requirements. Use ERP site 75 over HTTP and its API site 74 over HTTP for the current browser profile. Use the validated HTTPS origins at Security 81, SubscriptionAPI 10 and portal 14. Keep the ERP provisioning client on HTTPS with its binding pending. No database writes, deployment, secret provisioning or authentication tests on hosted sites. Verify scoped builds, IIS routing, environment mappings and the changed CORS behavior.

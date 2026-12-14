@@ -1,0 +1,2 @@
+# Subscription product display name
+2026-12-13. Change the verified local SiGmaSubscriptions Product 1 name from SiGma ERP to 7STARSS ERP and use the same name on first seed, in public and operator portal copy and in ERP help and messages. Keep identifiers, product relationships, domains, translation keys, permissions, other records and business rules. Verify catalogue and builder in both languages, seed with isolated data and compile the edited interfaces. No production changes.

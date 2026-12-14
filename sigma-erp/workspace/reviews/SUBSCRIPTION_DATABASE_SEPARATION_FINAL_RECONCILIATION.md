@@ -1,0 +1,18 @@
+# Subscription database separation
+
+Completed on 2026-12-13 for the experimental development environment. The owner chose LocalDB and explicitly requested source retirement after verification, superseding the previous hosted-only choice. See [scope and checks](SUBSCRIPTION_DATABASE_SEPARATION_CONTRACT_FREEZE.md).
+
+| Area | Evidence |
+| --- | --- |
+| Scope | Matched all 26 mapped tables in SiGmaSubscriptionDbContext plus __SigmaSubscriptionMigrationsHistory. No external FK, SQL expression or synonym links found. The source held 42 data rows, including 3 tenants and 3 subscriptions, plus 2 migration entries. The pending performance-index migration was left pending. |
+| Transfer | Created SiGmaSubscriptions on (localdb)\MSSQLLocalDB. Paused the local SubscriptionAPI including the expiry worker. Locked all source tables, captured a fresh snapshot and loaded an empty target transactionally. Compared generated SQL ordinally, including all rows, identity counters, 27 primary keys, 32 secondary indexes and 25 trusted foreign keys. DBCC CHECKDB returned no errors. |
+| Configuration | The ignored SiGma.SubscriptionAPI/appsettings.Local.json selects LocalDB via SubscriptionConnStr. Creation and seeding remain off, expiry sweep on. Removed the fallback to ConnStr in DependencyResolver.cs. Three test fixtures supply an explicit isolated key. Added SubscriptionDatabaseConfigurationTests. Updated both service and portal READMEs. Security stays on db34823. |
+| Verification | The scoped dotnet test build passed 37 cases in SubscriptionDatabaseConfigurationTests, ErpSubscriptionAccessEndpointTests, PortalAuthorizationTests and LegacyFinancialRoutesTests. The SubscriptionAPI debug build passed with zero warnings or errors. Restarted the local API on 7142 and 5072. Verified the API process had SQL sessions on the target. |
+| Retirement | Under exclusive table locks on both copies the source and target matched both recovery snapshots. Dropped 25 internal FK constraints and the 27 named tables in a single ERP transaction. Verified the other 447 table IDs, schema IDs, names and ERP migration history before commit. Fresh hosted read confirmed zero matched tables and 447 remaining in db_a82a9c_sigmaoperations1. |
+| Runtime | Before and after retirement, portal login and 14 authenticated HTTP reads passed via the portal proxy. The public and registration plans and the three ERP entitlement responses matched pre-move status and body hashes. Two subscriptions had expired on December 6 and one was active. Post-commit target contents still matched the cutover snapshot. No browser inspection, new company registration, billing write or complete ERP workflow was performed in this database task. No UI, API contract, mapper, domain rule or schema migration change. |
+
+## Recovery
+
+The encrypted snapshots and PowerShell helpers are in %LOCALAPPDATA%/SiGma/Backups/Subscriptions/20261213 under the same Windows account. Test-SubscriptionArchive.ps1 restored the initial snapshot inside a rolled-back temporary LocalDB transaction with exact comparison and zero remaining test tables. The cutover snapshot matched it exactly.
+
+For disaster recovery use the original Windows account and an empty dedicated SQL Server database. Load SubscriptionArchive.ps1 and use Read-SigmaArchive on subscriptions-cutover.sql.dpapi in memory. Execute the returned SQL in one transaction, compare Get-SigmaSubscriptionArchive with the original text before commit and run CHECKDB. The snapshot covers only the cutover. For a planned move, freeze writes and capture current data first. Change the API connection only after verification. Never switch back to the old ERP connection without restoring the current tables first.

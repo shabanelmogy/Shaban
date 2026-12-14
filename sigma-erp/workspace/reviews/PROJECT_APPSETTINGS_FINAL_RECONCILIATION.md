@@ -1,0 +1,8 @@
+# One settings file per project
+2026-12-13. The [corrected owner scope](PROJECT_APPSETTINGS_CONTRACT_FREEZE.md) supersedes the single cross-project interpretation. No shared settings file or generator remains.
+
+Each of the three services and both frontends has exactly one appsettings.json. ERP uses src/environments and the other four use their project root. The three named sections follow the existing environment selections. Common database connections stay at the root, preserving the current owner edit. Each private local integration key and Security operator grants were migrated to the standard per-project .NET user secrets store. The previous local and environment files were archived outside the repositories following comparison. Do not commit database passwords or place them in browser configuration.
+
+Release outputs for all three APIs contain a single settings file matching the respective source by hash. ServerAPI Release succeeded and filtered dotnet test in SiGma.Platform.Tests built Security and SubscriptionAPI and passed 48 tests. Both npm run build:hosted builds succeeded, with existing stylesheet size warnings on ERP. Verified the actual ERP bundle endpoints, 61 IIS rewrites per profile and the three environment selections. Node proxy and IIS tests passed 27/27. Scoped npx eslint passed on both sets of four edited files. No deployment, application restart, live SQL access or hosted authentication was performed. User should verify host overrides and keep public HTTP limited to disposable test data.
+
+Suggested messages by repository are “Read ERP environment URLs from a single settings file”, “Consolidate API and portal settings per project”, and “Record per-project settings verification”.

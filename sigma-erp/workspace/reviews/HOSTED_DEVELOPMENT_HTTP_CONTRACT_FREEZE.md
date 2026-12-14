@@ -1,0 +1,2 @@
+# Hosted development HTTP configuration
+2026-12-13. Supersedes the scheme assumption in HOSTED_DEVELOPMENT_SITES_CONTRACT_FREEZE after the owner explicitly specified HTTP for all five temporary sites. Keep standard production HTTPS requirements and local defaults. Provide isolated HostedDevelopment builds with HTTP destinations for the named hosts only. Use synthetic test data and isolated disposable settings only. The owner configures hosted databases. No publication or hosted authentication. Verify with local builds, static routing checks and focused tests.

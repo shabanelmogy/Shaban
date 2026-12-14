@@ -1,0 +1,3 @@
+# Customer portal navigation and identity
+
+2026-12-13. Owner requested the ERP brand and an item-level review to improve UI and UX. Pre-change Chrome verified 20 permitted links in six groups, correct page headings and active states. The menu only matched localized label substrings, missing common plan, invoice and customer searches. Keep every existing grant, destination, mode, sign-in redirect and mobile drawer. Display the ERP logo and mark from the existing frontend, preserving originals. Improve discoverability through clear names, grouped workflow order, bilingual search terms, keyboard and mobile behavior. Retain commercial and tenant records and network identifiers. No API or database change.

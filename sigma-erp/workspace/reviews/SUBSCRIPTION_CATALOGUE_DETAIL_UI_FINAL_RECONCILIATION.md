@@ -1,0 +1,7 @@
+# Catalogue product screen reconciliation
+
+[Scope](SUBSCRIPTION_CATALOGUE_DETAIL_UI_CONTRACT_FREEZE.md) implemented on 2026-12-13 for SiGmaCustomerPortal. The product route opens Plans. Name and code, edition, billing period, availability and actions use the existing ProductPlanRow. Features expand under their plan. Product actions have their own disclosure and existing confirmation. The active section controls creation. Edition and module actions retain existing guards. The platform guide, Arabic and English text and shared icon paths were updated.
+
+Browser evidence exposed a routing gap beyond the initial presentation change. The controller and catalogue service already agreed on product-scoped GET plan-builder-options, POST plans/compose and GET and PUT plans/{id}/compose. The shared development and IIS route list now includes these exact paths and methods. Angular development was restarted on port 4201. No changes to roles, backend, storage, financial logic or actual plan data.
+
+The production Angular build and scoped ESLint passed. All 11 Catalogue tests and 26 local proxy and IIS tests passed. Isolated Chrome verification covered Arabic and English, both themes, viewports from 320 to 1440px, catalogue sections, feature expansion and product actions. All three published-product plan detail links opened in read-only mode. Create and clone opened editable forms. No live save, deletion, publication, deployment or archive was performed. Owner can review /admin/catalogue/1.
