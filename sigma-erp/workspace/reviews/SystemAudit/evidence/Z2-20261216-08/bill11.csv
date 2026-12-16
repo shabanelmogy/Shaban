@@ -1,0 +1,7 @@
+"path","status","ok","ms","id","branch","lines","tax","total","due","debit","credit"
+"Authorization/me","200","True","27067",,,,,,,,
+"Bill/GetById/11","200","True","2882","11","2","1","0","1000",,,
+"Bill/GetByWithNavigationsId/11","200","True","922","11","2","1","0","1000",,,
+"Bill/11/allocation","409","False","1063",,,,,,,,
+"Bill/11/journal","200","True","1015",,,"2",,,,"1000","1000"
+"Bill/GetById/11","200","True","836","11","2","1","0","1000",,,

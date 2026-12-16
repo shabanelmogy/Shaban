@@ -1,5 +1,22 @@
 # Sigma documentation changes
 
+## 2026-12-16 — Phase two audit
+
+- Recorded [trial deployment and bill 11 verification](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08). Removed the bill detail demo exclusion. External and financial review remain open.
+
+- Recorded [cycle 07](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) with net receipts, stock valuation, navigation, print, posted tax, discount and period checks. Confirmed D03 and separated [external review](workspace/reviews/SystemAudit/PHASE_TWO_EXTERNAL_REVIEW_AR.md) from the local results.
+
+- Recorded [cycle 06](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06) with advance funding, competing allocations, reversal, tax output, detail navigation and A4 checks. Classified the [remaining hosted invoice records](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#review-06) without changing them.
+
+- Added [historical corrections](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md) to every phase. Recorded [cycle 05](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05), independent journal line branches, trial-only assignments, reconciliation and remaining exceptions.
+- Recorded [cycle 04](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) with SQL Server races, bill access and detail fixes, responsive checks and A4 output. Both phases remain open.
+
+- Recorded the rental rebilling decision, both bill allocation retests and partial evidence for 13 scenarios in [cycle 03](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03).
+
+- Recorded [cycle 02](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) with local fixes for sales reporting and order drafts, fixture corrections and rental lifecycle evidence. Both phases remain open.
+
+- Started [billing, collections and purchasing](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md) with isolated results and six open findings. Preserved the pending phase one finance decision.
+
 ## 2026-12-15 — Voucher fixes and retest
 
 - Added [Cycle 12](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-12), matching all 17 failed permission checks to successful retests and recording the offline voucher store preview.

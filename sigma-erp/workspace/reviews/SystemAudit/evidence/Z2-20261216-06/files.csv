@@ -1,0 +1,7 @@
+"file","sha256"
+"SigmaBackend/SiGma.Business/Services/Vouchers/ReceiptsAndPayments/Payments/TaxAdvanceService.cs","E6C06C36F149A84345570D8E2CA1CFFEA9F3E307BBB103DA7A556A241FF1650E"
+"SigmaBackend/tests/SiGma.BranchAccess.Tests/TaxAdvanceServiceTests.cs","51DA2DCCB25E7652DB821991F83DB507A4AA5D8DA64EC70DD5146C865C943CBB"
+"SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/Invoice/components/tax-advance-details/tax-advance-details.component.ts","3F797EBD8968A0FC57FD6D09FEF382C5FAD8E7896C6F60BBF32DE0CE48ED5739"
+"SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/Invoice/components/tax-advance-details/tax-advance-details.component.spec.ts","419B57ECD8D1EF5CFF2ED1D0D83714E7C3DF3B08DD6453C55687284DA1DBE15D"
+"SiGmaAngularFrontEnd/src/app/modules/Vouchers/Invoices/Invoice/components/tax-advance-details/tax-advance-details.component.scss","A5B00B0FFE5DF75F2E8D71334617B20F0EE5EE095289F59AFEB0342BE77E215C"
+"SiGmaAngularFrontEnd/src/app/modules/UserGuide/content/invoice-guide.ts","D45A29A37688097E951530C9F1F75F163BAB826DC0E38C8F69B1A12DDF7BB487"

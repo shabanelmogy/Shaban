@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-15 · phase one voucher pilot in progress |
+| Baseline | 2026-12-16 · phase two started, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -209,3 +209,101 @@ Retest with the original data shape, permissions, language and environment. Reta
 | TEST-V24 | The graph validates all grant targets and separates the single bill capacity filter from assignment traversal. One prior failure and six new tests passed. [Request matrix](evidence/Z1-20261215-12/bill-filter.txt) | Local test correction verified. Runtime grants unchanged. |
 | TEST-V25 | All nine reset endpoints preserved the baseline permission options. TenantAdmin and three ordering checks passed too. | Local test correction verified, 13/13. |
 | DR-V26 | [Model preview](DATA_RESET_COVERAGE.md#voucher-ownership-12) includes payment settings in transactions, distinguishes approval policy from assignments, and flags an indirect receipt child. | Data owner review pending. No reset or observed deletion. Verify the intended retention rules before any execution. |
+
+<a id="wave-two-01"></a>
+## Phase two · Z2-20261216-01
+
+[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All six were open at the end of cycle 01. See [cycle 02](#wave-two-02) and [cycle 03](#wave-two-03) for subsequent decisions. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
+
+| Finding and priority | Evidence and diagnosis | Required retest and owner |
+| --- | --- | --- |
+| B-01 · S2 · Report evidence | B01 failed 3 of 6 InvoiceSaleReportTests. Both contact variants expected credit −20 and debit +5 with revenue −15. The missing original amount case expected a controlled refusal. All three threw “Nullable object must have a value” during EF InMemory materialization at SalesReportsService.InvoiceSaleRead.cs line 61. InvoiceSaleSources.cs lines 50–83 include optional joins. SQL translation passed. The exact nullable expression and relational impact remain unverified. | Reporting and QA to isolate missing agreement and vehicle joins on a relational fixture, then verify totals, currency refusal and both contacts. |
+| B-02 · S3 · Rental fixture | B01 RentalWave2AuditTests.cs line 591 expected a manual 4200 fallback. Master 85 lacks QuotationId. RentalAgreementService.cs line 2722 rejects it with RentalAgreementMasterPriceSourceInvalid. The separate signed price guard passed. | Rental QA to test missing quotation as rejection and use a matching approved quotation line for success. Keep the [signed price rule](../Rental/RENTAL_PRICE_AND_PAYER_SETTLEMENT_CONTRACT_FREEZE.md). |
+| B-03 · S3 · Supplier receipt fixture | Both SupplierReceipt and AdvanceReceipt variants stopped in SeedSupplierReceiptTargetsAsync before calling the reader. PaymentApprovalLog.CreatedBy was missing after seeding the approval lifecycle. The expected due of 60 on 100 with 40 allocated remains untested here. | Finance QA to populate audit metadata in the test fixture and recheck both variants with branch and approval exclusions. |
+| B-04 · S2 · Blocked purchase test build | B03 generated 26 TS2322 and 12 TS2345 diagnostics in [five files](evidence/Z2-20261216-01/compile.csv). Numeric inputs and expected values conflict with string-valued money contracts, including unitPrice and discount. No tests ran in B03. | Procurement UI QA to verify the contracts, update fixture types and expected values where justified and run all 65 files. Retain exact decimal assertions. |
+| B-05 · S2 · Embedded order | B04 and B05 both failed lease-quotation-source-access.spec.ts lines 269 and 336. Actor replacement gave two cancellation notifications instead of one. canAddDocument remained false after media grants. The component merges cancellation signals and also requires editability. The exact trigger needs isolation. | Purchase UI owner to distinguish notification count from stale publication, and source readiness from media permission. Repeat both cases before and after source load. No unauthorized write demonstrated. |
+| B-06 · S2 · Conflicting void rules | The [earlier policy](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retains charge consumption after void. InvoiceActionService.cs lines 643–644 and 698–710 release the charge and fine on rental void. This is a source discrepancy. B06 only tested unconsumed events. | Billing and Finance to reconcile the effective rule, then test void versus unapprove, reversal history and single reissue. No change to source or historical data. |
+
+<a id="wave-two-02"></a>
+## Phase two · Z2-20261216-02
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-02) · [Fixes and evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) · 16 December 2026. Local results only. The original failed attempts above remain the baseline.
+
+| Finding | Retest | Disposition |
+| --- | --- | --- |
+| B-01 | B07 reproduced the error on SQLite. B08 and B10 checked original amounts, missing evidence and both optional agreement paths. | Local fix verified. Real SQL Server execution remains pending. |
+| B-02 | B08 and B10 checked rejection without a quotation and 3900 on the approved line. | Fixture corrected. Pricing unchanged. |
+| B-03 | B08 and B10 returned 60 for both supplier receipt variants. | Fixture corrected. No change to approval or balances. |
+| B-04 | B11 and B12 compiled the five purchase specs and ran them with the original selection. | Local fix verified. |
+| B-05 | B11 and B12 observed one cancellation, a closed subscription and media readiness only after source completion. | Local fix verified. |
+| B-06 | B09 and B10 distinguished the retained unapproved charge from the released voided charge. B14 reissued once and rejected a replay. | Open for Billing and Finance to confirm whether void should release the source. Current behavior preserved. |
+| B-07 · S2 · Unsaved order | B11 exposed a lost dirty flag before save and after capacity rejection. B11 final and B12 retained both the quantity and dirty state. | Local fix verified. Check the browser exit prompt during device testing. |
+
+<a id="wave-two-03"></a>
+## Phase two · Z2-20261216-03
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-03) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 December 2026
+
+| Finding | Reproduction and retest | Disposition |
+| --- | --- | --- |
+| B-06 · Rental void | Owner confirmed release of periods and charges on eligible void. A new invoice consumed the released period once. The original flagged journal and item history remained. Unapproval kept charge consumption. | Decision resolved. Updated contracts and guide. No invoice runtime change or retrospective rewrite. |
+| B-08 · S2 · Payables · Pending debit note | A pending 30 on a bill of 42 was ignored in both Allocation and Allocate Supplier Debit. Each accepted a stale request for 42 in isolation. This could consume the reserved balance and obstruct note approval. The shared pending-note query now limits both workflows to 12. Stale saves returned 409, with no link. After applying 12, releasing the hold allowed the final 30. | Local correction verified in both directions. Check concurrent edits on SQL Server and the amount shown to each operator before acceptance. No live financial loss established. |
+
+<a id="wave-two-04"></a>
+## Phase two · Z2-20261216-04
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-04) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) · 16 December 2026
+
+| Finding | Reproduction | Local retest |
+| --- | --- | --- |
+| B-09 · S2 · Supplier bill detail | EF failed to translate the optional schedule, even for an ordinary bill. | Scoped plan projection. Four detail reads returned 200 and two effective installments were ordered correctly. |
+| B-10 · S2 · Bill editor | The route requested Asset.Lookup but the editor calls AssetType/GetSelect. | Corrected create and edit dependencies. Create loaded with the actual lookup permission. Direct create without it was denied. Edit was checked in source only. |
+| B-11 · S3 · Allocation availability | Posted due was fully reserved yet the bill still offered Allocation. | Batched pending amounts now inform CanAllocate. Both reserved bills hid the action while an eligible bill retained it. |
+| B-12 · S2 · Landscape | Filters displaced results. Fields shrank to 4–5 pixels and the saved table showed only paging. | Short-screen filter option, scrollable editor and minimum table height restored search, fields, first row and footer. |
+| B-13 · S3 · Print | Bill controls appeared on paper and rental dates wrapped within narrow cells. | Suppressed marked controls and applied a landscape page to rental lines. Matching render hashes on both widths. |
+| B-14 · S3 · Arabic invoice | Amount and amount plus tax were labelled as quantities. Old database text persisted after compilation. | Corrected the two Arabic keys and verified the release catalog import on the local copy. Existing installations require their matching catalog. |
+
+<a id="wave-two-05"></a>
+## Phase two · Z2-20261216-05
+
+[Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-05)
+
+| Finding | Reproduction and effect | Local retest |
+| --- | --- | --- |
+| B-15 · S2 · Goods credit balance | After matching 12 of 30, the return read only the original financial selections. Both reads and filters implied 30 remained while billing correctly offered 18. | Batched live journal links and server filters. Partial, full, deleted and voided matches tested. List and credit view display server balances. No new posting or change to historical selections. |
+| B-16 · S2 · Goods return mobile | The container breakpoint did not activate. At 390 px the collection had only 4 px usable width. | Explicit size container and stacked scrollable rows. Final table width 346 px. Desktop and short landscape rechecked. |
+
+[Legacy exceptions](DATA_CORRECTION_REGISTER.md#pending) stay open. A valid independent line branch is not a defect. No application release has been made.
+
+<a id="wave-two-06"></a>
+## Phase two · Z2-20261216-06
+
+[Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-06)
+
+| Finding | Reproduction and impact | Local verification |
+| --- | --- | --- |
+| B-17 · S2 · Wrong advance on navigation | Move from 152 to cancelled 150 and then 148. The reused component showed 152 and could print the wrong values. | Observe route identity, clear details and tab, cancel prior work and guard print. Targeted red/green check and 12 final views. |
+| B-18 · S3 · Incorrect lookup guidance | Missing ID or absent journal reference prompted opposite-sign allocation. | Localized lookup and reconciliation messages separated. Both branches tested. Invalid lookup then valid read verified in Chrome. |
+| B-19 · S2 · Truncated print description | Receipt number cut short inside a fixed-height field even on A4. | Print-only wrapping. Full descriptions, one page each and matching rasters per invoice on two widths. |
+
+Local fixes await deployment verification. [Historical exceptions](DATA_CORRECTION_REGISTER.md#review-06) remain open.
+
+<a id="wave-two-07"></a>
+## Phase two · Z2-20261216-07
+
+[Cases](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-07)
+
+| Finding | Reproduction and impact | Local verification |
+| --- | --- | --- |
+| B-20 · S2 · Outstanding quantity omitted | Non-null receipt sum skipped subtraction of physical returns. Order 1 vanished from the outstanding list. | Grouped the sum before subtraction. Draft, approval and credit regression. SQL Server returned 7 received, 3 pending in all modes. |
+| B-21 · S2 · Previous return note visible | Opening an invalid return kept the prior note. A pending response could also prevent the new read. | Cancel reads and reset details, tab and form on ID change. Three sizes and a delayed-response test. |
+| B-22 · S2 · Cropped receipt status | The eleventh column exceeded portrait width. | Both landscape print captures show the full label. XLSX data matched. |
+
+Hosted retest pending. No deployment in this cycle.
+
+**B-09 hosted follow-up.** The deployed trial still returned HTTP 500 on bill 11 for both detail routes. [The PR service read both successfully](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) against the same trial data. The allocation endpoint showed 500 due. Exclude the detail screen from the demo until a matched deployed build is verified. The initial sign-in 503 cleared on retry. Root cause unconfirmed.
+
+<a id="wave-two-08"></a>
+## Phase two · Z2-20261216-08
+
+**B-09 · Hosted retest passed for bill 11.** After deployment both detail endpoints returned 200. The [desktop and mobile views](evidence/Z2-20261216-08/views.csv) displayed the saved amount. The [409 on the allocation chooser](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) is consistent with the pending reservation. The demo exclusion for these bill details is lifted. External and financial reviews remain open.

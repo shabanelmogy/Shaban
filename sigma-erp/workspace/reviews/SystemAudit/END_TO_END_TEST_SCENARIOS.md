@@ -41,7 +41,7 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 استحقاق فوري ثم 4 يناير التالي على المسار الدوري. عدّل الأجل بعد الترحيل وطابق الاستحقاق القديم وكشف العميل.
 
-المرجع — [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t02"></a>
 
@@ -49,15 +49,17 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 تتغير علامة التجاوز عند تجاوزه فقط. الصفر بلا سقف حسب عقد الإيجار. افحص تغير التعرض بعد المعاينة وأثره على إعادة التحقق.
 
-المرجع — [X02](CROSS_SCREEN_IMPACT_REGISTER.md#x02). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X02](CROSS_SCREEN_IMPACT_REGISTER.md#x02). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t03"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T03 · جهتان في عقد واحد وسائق مستقل ضريبيًا. جرّب رقم فوترة ثم فراغه
 
 طابق التصنيف ونسبة كل مستفيد والرقم البديل للشركة وتوازن القيد. يبقى الفرق بين الصفري والمعفى في البيانات والمخرجات.
 
-المرجع — [X03](CROSS_SCREEN_IMPACT_REGISTER.md#x03). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X03](CROSS_SCREEN_IMPACT_REGISTER.md#x03). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t04"></a>
 
@@ -65,7 +67,7 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 اثبت أسبقية الخاص ثم العام في Lease وحماية الفترات المستهلكة. قارن المقدم واللاحق دون فجوة أو تكرار.
 
-المرجع — [X04](CROSS_SCREEN_IMPACT_REGISTER.md#x04). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X04](CROSS_SCREEN_IMPACT_REGISTER.md#x04). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t05"></a>
 
@@ -73,23 +75,27 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 افحص منع العملة الأجنبية في مسار الإنشاء الحالي دون قيد جزئي، ورفض تبديل العميل لعملة مختلفة عند التعديل، وتوليد الإيجار بالأساسية.
 
-المرجع — [X05](CROSS_SCREEN_IMPACT_REGISTER.md#x05). النتيجة — تنفيذ جزئي على سندات القبض والصرف فقط بواسطة Codex يوم 14 ديسمبر 2026. [اختبار العملة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#variant-follow-up).
+المرجع — [X05](CROSS_SCREEN_IMPACT_REGISTER.md#x05). النتيجة — تنفيذ جزئي على سندات القبض والصرف فقط بواسطة Codex يوم 14 ديسمبر 2026. [اختبار العملة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#variant-follow-up). [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t06"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T06 · خصم عميل 10% مع سعر 100 وبدون خصم يدوي ثم بخصم يدوي موجب
 
 تحقق من تطبيق افتراضي العميل مرة واحدة عند توافر شروطه. افصل قيمة الخصم اليدوي عن نسبة العميل وتحقق من بنود الفاتورة.
 
-المرجع — [X06](CROSS_SCREEN_IMPACT_REGISTER.md#x06). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X06](CROSS_SCREEN_IMPACT_REGISTER.md#x06). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t07"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T07 · مخالفة وعبور سالك ودرب لكل مستفيد، مرجع مكرر ورسم ثابت أو نسبي
 
 لا يتكرر الحدث. تأكد من قيمة الرسم المحفوظة والطريقة المستقلة أو المجمعة بعد تغيير البطاقة وراجع قيود العكس.
 
-المرجع — [X07](CROSS_SCREEN_IMPACT_REGISTER.md#x07). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X07](CROSS_SCREEN_IMPACT_REGISTER.md#x07). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t08"></a>
 
@@ -97,7 +103,7 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 افحص إنشاء طلب البريد عند الطلب مرة واحدة والوجهة المحفوظة ومصير المحاولة الفاشلة. لا ترسل لعميل فعلي.
 
-المرجع — [X08](CROSS_SCREEN_IMPACT_REGISTER.md#x08). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X08](CROSS_SCREEN_IMPACT_REGISTER.md#x08). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t09"></a>
 
@@ -105,15 +111,17 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 تحقق من مفتاح التجميع في نفس الفرع ومن الفصل باختلاف الفرع أو المشروع، والرجوع إلى العقد عند غياب المشروع.
 
-المرجع — [X09](CROSS_SCREEN_IMPACT_REGISTER.md#x09). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X09](CROSS_SCREEN_IMPACT_REGISTER.md#x09). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t10"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T10 · غيّر تجميع الرسوم مع الحفاظ على البنود نفسها
 
-تحقق من حفظ الخيار ومنع دمج قيم متعارضة. نتيجة شكل الطباعة تنتظر قرار D03.
+تحقق من حفظ الخيار ومنع دمج قيم متعارضة. اعتمد المالك [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) بالإبقاء على العرض والتجميع والقيود الحالية. [توثيق القرار](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07).
 
-المرجع — [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t11"></a>
 
@@ -171,11 +179,13 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 <a id="t17"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T17 · فاتورة مقدم مستقلة بمبلغ 100. حصّل 40 ثم 60 ورحّل، خصص 70 ثم حاول 31
 
 قبل اكتمال التحصيل لا حفظ، والمتبقي بعد التخصيص 30. لا تخصيص زائد أو مزدوج. اختبر العكس ومصدر السند كحالتين مستقلتين.
 
-المرجع — [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17). النتيجة — تنفيذ جزئي بواسطة Codex يوم 14 ديسمبر 2026. [إعادة طلب تخصيص دفعة مقدمة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#extended-tests).
+المرجع — [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17). النتيجة — تنفيذ جزئي بواسطة Codex يوم 14 ديسمبر 2026. [إعادة طلب تخصيص دفعة مقدمة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#extended-tests). [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex. · [Z2-06](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06)
 
 <a id="t18"></a>
 
@@ -203,11 +213,13 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 <a id="t21"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T21 · طلب شراء ثم استلام جزئي وفاتورة مورد ومرتجع وسداد
 
 طابق الكميات والمخزون والتكلفة والضريبة والذمم والقيد. تحقّق من منع تكرار المصدر بعد إعادة المحاولة.
 
-المرجع — [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t22"></a>
 
@@ -355,11 +367,13 @@ Separate the accrual and disbursement. Check remaining payable by employee and p
 
 <a id="t38"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T38 · Advance allocation → bridge → remaining credit
 
 Simulate a lost reply after one committed allocation. Distinguish replay from a new allocation of the same amount by business reference.
 
-[X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [Attempt status](QA_EXECUTION_TRACKER.md#qt38)
+[X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [Attempt status](QA_EXECUTION_TRACKER.md#qt38) · [Allocation and replay](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06)
 
 <a id="t39"></a>
 

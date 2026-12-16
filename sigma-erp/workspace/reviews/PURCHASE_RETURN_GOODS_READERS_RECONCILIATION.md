@@ -2,7 +2,7 @@
 
 | Item | Value |
 |---|---|
-| Status | Implemented — source-only |
+| Status | Implemented · local net receipt report verified in cycle 07 |
 | Owner verification pending | yes |
 | Date | 2026-10-25 |
 
@@ -60,3 +60,7 @@ browser or commit operation was performed.
 - Producer-side capacity, approval/reversal guards, bill consumption and schema
   are owned by the root workstream and must be reconciled with these readers in
   final integration.
+
+## 16 December 2026 · Runtime follow-up
+
+[Cycle 07](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) reproduced a missed subtraction in GetGrnPendingReportAsync. Grouping the nullable receipt sum before subtracting approved returns restored the outstanding line. Draft, approval, credit, replacement, totals, stock carry, print and export were checked locally. Historical linkage remains under [separate review](SystemAudit/DATA_CORRECTION_REGISTER.md#review-07).

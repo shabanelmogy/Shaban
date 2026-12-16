@@ -60,3 +60,10 @@ Use [FX03–FX06](EXECUTION_READINESS.md#fixtures) and the [voucher variants](VO
 | Report and reconcile | Reopen after refresh. Tie each affected account and document ID to the subledger, ledger, trial balance and applicable output. Show an explicit reason for each unavailable operation. |
 
 Record one [run](QA_EXECUTION_TRACKER.md#attempts) per case, subtype, operation and variant. Capture before/after balances, debit and credit by account, signed variance, precision, source, journal and settlement IDs, and reviewer. No unexplained difference is acceptable. An unresolved accounting decision blocks that case. Finance confirms the expected entry independently of the application output.
+
+<a id="mixed-branches"></a>
+## Independent line branches · 16 December 2026
+
+[Decision D22](BUSINESS_RULES_DECISION_REGISTER.md#d22) · [Trial observation](DATA_CORRECTION_REGISTER.md#mixed) · [Five relational tests](evidence/Z2-20261216-05/branches.csv)
+
+Verify the authorized line branch separately from the invoice and journal headers. Save and reopen a mixed journal. Preserve the line branch through edit and print. Require balance across the complete entry. Check a restricted report by permitted lines and the whole-document read under each role. A missing line branch may follow the applicable header fallback. Preserve explicit values. Keep source-specific allocation restrictions. The local tests exercised read scope. Interactive edit, output and role acceptance remain open.

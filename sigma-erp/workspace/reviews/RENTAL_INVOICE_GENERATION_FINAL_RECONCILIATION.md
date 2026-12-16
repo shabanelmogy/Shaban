@@ -1,5 +1,7 @@
 # Rental invoice generation — final reconciliation
 
+> Historical review. The [16 December 2026 decision](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) supersedes the retained-consumption statements below. An eligible rental void releases the period and charges while retaining history. Unapproval alone keeps the reservation.
+
 | Item | Value |
 |---|---|
 | Status | Implemented — source-only |
