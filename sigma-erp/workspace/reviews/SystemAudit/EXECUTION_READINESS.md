@@ -1,0 +1,75 @@
+# Start a review cycle
+
+| Item | Value |
+| --- | --- |
+| Status | Draft |
+| Owner verification pending | yes |
+| Baseline | 2026-12-15 · phase one voucher pilot in progress |
+
+[Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+
+<a id="start"></a>
+
+## One entry checklist
+
+Use this list for the [first run](QA_EXECUTION_TRACKER.md#pilot) and [regression selection](REGRESSION_TEST_MATRIX.md). It owns the order for both. A source review may proceed while a runtime dependency is unavailable. Apply only the relevant rows to an isolated local slice and record exclusions. No item authorizes a deployment, data write or reset.
+
+| Order | Owner | Required evidence before the dependent check |
+| --- | --- | --- |
+| 0 · Identify | Release lead | Issue a cycle ID, name the operators and record the permitted scope. Freeze the actual Angular, ERP, portal, Security and SubscriptionAPI revisions or package IDs, effective origins, tenant, clock, currency and database aliases. Compare the [source snapshots](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#baseline-revisions) with the candidate. |
+| 1 · Environment | Platform QA | [I01](INTEGRATION_TEST_MATRIX.md#i01), [I12](INTEGRATION_TEST_MATRIX.md#i12), [I09](INTEGRATION_TEST_MATRIX.md#i09). Confirm profile, package, routing and transport on all participating sites. Compare profiles from approved artifacts only. An unavailable production comparison keeps production acceptance open. |
+| 2 · Identity and data | Platform QA | For the five-site run check [I02](INTEGRATION_TEST_MATRIX.md#i02), [I03](INTEGRATION_TEST_MATRIX.md#i03), [I08](INTEGRATION_TEST_MATRIX.md#i08) and [I07](INTEGRATION_TEST_MATRIX.md#i07). Prove access with a known record, scoped counts and a second tenant control. Stop affected work on isolation failure. |
+| 3 · Environment variants | Service owners | Run [I04](INTEGRATION_TEST_MATRIX.md#i04) and [I05](INTEGRATION_TEST_MATRIX.md#i05) in isolated outage and entitlement scenarios. Add [I10](INTEGRATION_TEST_MATRIX.md#i10) for a build change, [I06](INTEGRATION_TEST_MATRIX.md#i06) and [I11](INTEGRATION_TEST_MATRIX.md#i11) for provisioning and recovery. Keep these variants independent of normal login. |
+| 4 · Operation | Module and data owners | Freeze the applicable operations, child modes and control variants under [G1–G3](QA_ACCEPTANCE_CRITERIA.md). Name each source, consumer, setting, historical record and data owner. Resolve relevant [decisions](BUSINESS_RULES_DECISION_REGISTER.md). Confirm fixtures, a known recovery point and an isolated notification stub. |
+| 5 · Work order | QA lead | Review Payment, then Receipt, deposits, advances, finance reconciliation and the remaining waves. Run the [pilot](QA_EXECUTION_TRACKER.md#pilot) and applicable [extensions](VOUCHER_QA_VARIANTS.md). Give each variant one ID and each attempt a fresh run ID. Reconcile with [G4–G6](QA_ACCEPTANCE_CRITERIA.md) before sign-off. |
+
+| Cycle ID | Candidate and profile | Named leads and scope | Gate results and exclusions | Fixture, recovery point and proof | Open dependencies | Decision and UTC |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Z0-20261214-01](PHASE_ZERO_AUDIT_RESULTS.md) | Angular 88c9d3f1 and backend a177d6a8 with three test edits | Codex · isolated checks only | Steps 0–1 partial, live steps 2–5 pending | Synthetic test stores only, [attempt log](QA_EXECUTION_TRACKER.md#zero-runs) | ENV-02, effective plan scope | Isolated checks only · 2026-12-14 17:56 UTC |
+| [Z0-20261214-02](PHASE_ZERO_AUDIT_RESULTS.md#runtime) | Same revisions · Development and hosted public checks | Codex · two synthetic tenant identities and portal operator | Steps 0–3 covered for selected variants, hosted checks partial | [Isolated LocalDB](PHASE_ZERO_AUDIT_RESULTS.md#isolation) · fresh fixture recreation, no destructive recovery | ENV-02 applies to hosting | Local results retained, hosted acceptance open · 2026-12-14 18:13 UTC |
+| [Z0-20261214-03](PHASE_ZERO_AUDIT_RESULTS.md#hosted) | HostedDevelopment and isolated local follow-up | Codex · owner-confirmed test accounts | Hosted login and data checked. I12 failed. | Hosting limited to session and reads. Local numbering fixture restored. | Independent production destinations, browser path and DEF-Z01 | Trial results only · 2026-12-14 18:32 UTC |
+| [Z0-20261214-04](PHASE_ZERO_AUDIT_RESULTS.md#closure) | 88c9d3f1 / a177d6a8 · local and hosted trial | Codex · owner-approved scope | I07 local, I09 Edge, [I08 evidence](PHASE_ZERO_AUDIT_RESULTS.md#trial-session) | Local report fixtures removed and actors locked. Hosted session and reads only. | Production deferred · I12 and ENV-02 | Trial closed · 2026-12-14 19:22 UTC |
+| [Z1-20261214-01](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md) | a177d6a8 plus three existing fixture edits · local SQL | Codex · Payment and Receipt services | Prior trial baseline, G1–G3 partial. No new hosted or UI run. | [Synthetic transactions and rollback](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#setup) | [ENV-V01, ENV-V02, OBS-V03](DEFECT_REGISTER.md#voucher-triage) | Continue isolated checks · 2026-12-14 19:42 UTC |
+| [Z1-20261214-02](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-02) | Same a177d6a8 backend and 88c9d3f1 Angular | Codex · extended wave checks | Local service and Chrome component evidence only | [80 transaction attempts rolled back, 41 tables empty](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#isolation-02) | [Test fixtures, D17 and D18](DEFECT_REGISTER.md#wave-one-follow-up) | Continue review · 2026-12-14 21:35 UTC |
+| [Z1-20261214-03](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-03) | Same backend and Angular candidates | Codex · registers and financial output | SQL and isolated Chrome components | [Rollback and scope](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#isolation-03) | [Open triage](DEFECT_REGISTER.md#wave-one-follow-up) | Continue review · 2026-12-14 21:50 UTC |
+| [Z1-20261215-04](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-04) | Same backend and Angular candidates | Codex · cheques, bank matching and vouchers | Local SQL, in-memory and intercepted Chrome components | [51 rollbacks and 51 empty tables](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#isolation-04) | [Treasury and Finance review](DEFECT_REGISTER.md#banking-review) | Continue review · 2026-12-15 07:15 UTC |
+| [Z1-20261215-05](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-05) | Backend a177d6a8 and Angular 88c9d3f1 with local changes | Codex · fixes, regression and finance samples | Isolated SQL, in-memory, SQLite and scoped Chrome | [68 rollback markers, no remaining voucher rows, LocalDB stopped](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#review-05) | [Retests](DEFECT_REGISTER.md#fixes-05) · D06 priority change deferred | Independent review pending · 2026-12-15 |
+| [Z1-20261215-06](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-06) | a177d6a8 and 88c9d3f1 plus local changes | Codex · local Chrome and statement reconciliation | Three isolated LocalDB copies, six synthetic profiles | Baseline preserved, copied records retained, temporary profiles disabled | [UI and reporting](DEFECT_REGISTER.md#retest-06) | Pending independent review · 2026-12-15 |
+| [Z1-20261215-07](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-07) | a177d6a8 and 88c9d3f1 plus local changes | Codex · SQL Server LocalDB and Chrome | Isolated copies, three synthetic profiles and one separate restored ERP database | Test identities disabled. Volume transactions rolled back. Conflicting writes retained only on the restored copy. | [D21 and performance](DEFECT_REGISTER.md#retest-07) | Pending independent review · 2026-12-15 |
+| [Z1-20261215-08](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-08) | Backend a177d6a8 with changes, then 2424bed0 observed during testing. Angular 88c9d3f1 with changes | Codex · local recovery and Chrome | Separate restored ERP, isolated local identity and plans, guarded rollback runs | Synthetic transactions only. No hosted access. | [Receipt options and load](DEFECT_REGISTER.md#retest-08) | Open until Finance acceptance · 2026-12-15 |
+| [Z1-20261215-09](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-09) | Angular 88c9d3f1 with edits, backend 2424bed0 then d4bb5b07 observed | Codex · simulated touch and desktop | Local synthetic editor and viewer. No hosted access. | Locked after use, PF04 rolled back | [UI-V21 and UI-V22](DEFECT_REGISTER.md#retest-09) | Open · 2026-12-15 |
+| [Z1-20261215-10](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-10) | Angular 88c9d3f1 and backend d4bb5b07 with edits | Codex · local desktop and simulated touch | Synthetic editor and viewer, isolated LocalDB | Locked, restored counts and stopped | [Retests](DEFECT_REGISTER.md#retest-10) | Open · 2026-12-15 |
+| [Z1-20261215-11](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-11) | Same local build as Cycle 10 | Codex · regression and service checks | Isolated QAErp and temporary in-memory fixtures | Two rollbacks, no residual rows, LocalDB stopped | [Findings](DEFECT_REGISTER.md#retest-11) | Open · 2026-12-15 |
+| [Z1-20261215-12](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-12) | Backend d4bb5b07 with local test edits | Codex · metadata and permissions | In-memory tests and offline SQL Server model | No database connection or reset | [Data-owner review](DEFECT_REGISTER.md#retest-12) | Open · 2026-12-15 |
+| CYCLE-{id} | revision set and environment alias | release, QA, data, business | per step and I ID | reference and owner | blocker ID and affected runs | pending until recorded |
+
+<a id="dependencies"></a>
+
+## Dependency register
+
+| ID | Evidence and effect | Owner and exit proof |
+| --- | --- | --- |
+| <a id="env01"></a>ENV-01 | The [earlier compilation blocker](../PAYMENTS_AND_RECEIPTS_20261211_FULL_STACK_REVIEW.md) was reproduced at a177d6a8. Resolved locally in the test project. [Retest](PHASE_ZERO_AUDIT_RESULTS.md#tests) passed 44/44 including both branch, two Payment and eight Receipt tests. | Backend test owner to review the three fixture changes. The automated selection compiles without exclusions. [Service pilot](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md) started. Interactive checks remain open. |
+| ENV-02 | [Trial separation verified](PHASE_ZERO_AUDIT_RESULTS.md#hosted) by deployment settings, SQL and owner confirmation. [Hosted reads](PHASE_ZERO_AUDIT_RESULTS.md#host-login) passed. | Release and data owners confirm separate Production destinations and recovery evidence before transition. [I09 passed on Edge](PHASE_ZERO_AUDIT_RESULTS.md#edge-trial). Production checks resume before transition. |
+| ENV-03 | [D06](BUSINESS_RULES_DECISION_REGISTER.md#d06) governs conflicting centers. [D15](BUSINESS_RULES_DECISION_REGISTER.md#d15) needs an approved way to distinguish retry and second allocation. | Finance and engineering record the decision, scope, owner and date before accepting disputed results. Independent calculations can proceed. |
+| ENV-04 | [D12](BUSINESS_RULES_DECISION_REGISTER.md#d12) has no approved service target. | Operations signs the [measurement record](PERFORMANCE_AND_RECOVERY.md#targets) per workload. Baseline capture can proceed independently. |
+| ENV-05 | [Unavailable flows](END_TO_END_TEST_SCENARIOS.md#boundaries), simulations and generic CSV previews cannot prove persistence. | Module owner supplies the connected operation and its evidence or signs a dated scoped exclusion. Keep the preview result separate. |
+
+<a id="fixtures"></a>
+
+## Synthetic fixture manifest
+
+These are reproducible inputs for an authorized isolated copy. Cycle 02 used [limited variants](PHASE_ZERO_AUDIT_RESULTS.md#sessions) of FX01, FX02 and FX07. The complete fixture set remains pending. Record real test IDs only in the protected evidence store. Replace examples if local contracts require another precision, workflow or calendar.
+
+| ID | Starting state | Control and reset between attempts |
+| --- | --- | --- |
+| FX01 | Company Alpha has branches A and B. Beta has branch C. Duplicate display names and document numbers across companies with distinct internal IDs. | Compare visible counts and stable IDs for A, B and C after a normal company switch. B tests branch scope, C tests company scope. |
+| FX02 | Separate test identities for preparer, approver, read-only reviewer, A-only operator, B-only operator, Beta operator and portal operator. Include an unassigned approver and one missing each required grant in turn. | Record the effective role snapshot, branch and operation. Compare permitted, denied and empty results independently. No credentials in evidence. |
+| FX03 | Alpha A, two-decimal base currency, funding 200, supplier bill 100 outstanding, customer invoice 100 outstanding. Separate linked method and bank accounts with distinguishable IDs. | Use fresh 200 for each direction. Payment of 60 gives 140, receipt of 60 gives 260. Each allocated target has 40 open. Check the unaffected party and control branch. |
+| FX04 | Separate unallocated payment 100, eligible bill 60 and manual JV credit 40. Add a competing hold of 10 in a second copy. Advance and eligible target each have 100 available. | Keep reserved and settled capacity separate. Capture source, target, journal and settlement keys before each retry. |
+| FX05 | Open December and closed November of a synthetic year. Include both month boundaries, one permitted alternate currency, a dated rate, a later rate, a missing rate and a prohibited currency. | Freeze business timezone, posting date, rate direction and scale. Never reopen a real period for testing. |
+| FX06 | Clone a historical posted document, pending legacy draft, cancelled document, missing purpose, ambiguous journal, old GRN-only draft and retained policy with an in-flight attempt. | Compare stored snapshots before and after a master change. Keep unknown legacy ownership unresolved. See [compatibility](PERFORMANCE_AND_RECOVERY.md#history). |
+| FX07 | Two trial companies, active and expired terms, two plans, one draft quote, one resumable registration, recorded invoice and usage rows plus a tenant with no usage. | Isolate provisioning, delivery and funding. Record registration reference, counts and mapped resources. No live renewals or charges. |
+| FX08 | Single approved source, pending draft, rejected attempt, active settlement, stale editor and cancelled source in separate copies. | Compare balances, status, journal and output for each lifecycle row. Include linked and opening deposits separately. |
+
+Before each independent run compare fixture counts, balances and last accepted revision with the manifest. After failure preserve the trace and quarantine the copy. Use a fresh verified clone or approved isolated recovery, reconcile controls and record the restored state. Never use application Data Reset to clean up a test.

@@ -13,14 +13,14 @@ covers Security, SubscriptionAPI and the portal. Read sections 12–15 in order
 for the corrective waves and [remaining production actions](SUBSCRIPTION_SECURITY_COMPREHENSIVE_FULL_STACK_REVIEW.md#pre-production-actions-remaining-outside-development-scope)
 for configuration, migration, dependency and operational acceptance work.
 Earlier isolated checks covered 52 Angular, 79 platform .NET and 18 proxy/IIS
-cases, portal and CustomerMVC builds, portal lint and eight packets. Keep those
-results separate from later verification and operational acceptance.
+cases, portal and CustomerMVC builds, portal lint and eight packets. These earlier
+checks do not establish current acceptance.
 
 ## Current contracts
 
 The Angular 21 public site and operator portal cover plans, onboarding,
 companies, quotes, subscription operations, usage, recorded finance,
-audit and status counts. CustomerMVC remains available. Security
+audit and status counts. As of 2026-12-14, [temporary CustomerMVC](SystemAudit/PLATFORM_QA_MATRIX.md#mvc) awaits removal outside active QA. Security
 authenticates individual operators and revalidates grants. SubscriptionAPI
 owns protected actions, the durable registration reference and orchestration.
 The active portal token uses `window.sessionStorage` (`sigma.portal.session.v1`),
@@ -36,7 +36,7 @@ ERP now reads subscription data through SubscriptionAPI. Check
 `ConnectionStrings:SubscriptionConnStr` and host overrides as described in the
 SubscriptionAPI README.
 
-The enabled operating scope is ready for review after configuration of a verified environment. Browser and visual review, effective IIS and TLS routing, and the linked registration and ERP journey still need operational acceptance. Read-only finance and advisory usage are available. Actual billing, settlement and refunds need their approved issuer, currency, tax, pricing and settlement authority. Paid lifecycle changes and hard quota enforcement remain outside the implemented contracts.
+Verify the environment, browser layouts, IIS and TLS routing, and registration through ERP before acceptance. Read-only finance and advisory usage are available. Actual billing, settlement and refunds need their approved issuer, currency, tax, pricing and settlement authority. Paid lifecycle changes and hard quota enforcement remain outside the implemented contracts.
 
 The portal Operations overview now includes recorded Active and Trial subscriptions by plan. ERP ServerAPI can enforce an active commercial term and configured module-to-resource mappings through a protected SubscriptionAPI read. The rollout setting and each target's resource map still need to be configured and verified. See [ERP plan access and portal cutover](SUBSCRIPTION_ERP_PLAN_ACCESS_CONTRACT_FREEZE.md).
 

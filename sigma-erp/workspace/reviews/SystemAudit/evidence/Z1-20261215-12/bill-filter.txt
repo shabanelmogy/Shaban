@@ -1,0 +1,21 @@
+Catalog False 2361
+LOOP True Bill.View -> Bill.Allocate -> Bill.View
+Catalog True 2361
+CHECK capacity=False supplier=False branch=False allocate=False called=False
+CHECK capacity=False supplier=False branch=False allocate=True called=False
+CHECK capacity=False supplier=False branch=True allocate=False called=False
+CHECK capacity=False supplier=False branch=True allocate=True called=False
+CHECK capacity=False supplier=True branch=False allocate=False called=False
+CHECK capacity=False supplier=True branch=False allocate=True called=False
+CHECK capacity=False supplier=True branch=True allocate=False called=True
+CHECK capacity=False supplier=True branch=True allocate=True called=True
+CHECK capacity=True supplier=False branch=False allocate=False called=False
+CHECK capacity=True supplier=False branch=False allocate=True called=False
+CHECK capacity=True supplier=False branch=True allocate=False called=False
+CHECK capacity=True supplier=False branch=True allocate=True called=False
+CHECK capacity=True supplier=True branch=False allocate=False called=False
+CHECK capacity=True supplier=True branch=False allocate=True called=False
+CHECK capacity=True supplier=True branch=True allocate=False called=False
+CHECK capacity=True supplier=True branch=True allocate=True called=True
+ALLOCATE view=True called=True
+ALLOCATE view=False called=False

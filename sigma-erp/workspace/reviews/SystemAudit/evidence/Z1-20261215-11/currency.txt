@@ -1,0 +1,8 @@
+FX broken=False originals=False oneBranch=True open=50.50 close=56.00 sections=0 incomplete=False
+FX broken=False originals=True oneBranch=True open=50.50 close=56.00 sections=1 incomplete=False
+FX broken=False originals=False oneBranch=False open=50.50 close=70.00 sections=0 incomplete=False
+FX broken=False originals=True oneBranch=False open=50.50 close=70.00 sections=1 incomplete=False
+FX broken=True originals=False oneBranch=True open=50.50 close=56.00 sections=0 incomplete=False
+FX broken=True originals=True oneBranch=True open=50.50 close=56.00 sections=0 incomplete=True
+FX broken=True originals=False oneBranch=False open=50.50 close=70.00 sections=0 incomplete=False
+FX broken=True originals=True oneBranch=False open=50.50 close=70.00 sections=0 incomplete=True

@@ -1,5 +1,64 @@
 # Sigma documentation changes
 
+## 2026-12-15 — Voucher fixes and retest
+
+- Added [Cycle 12](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-12), matching all 17 failed permission checks to successful retests and recording the offline voucher store preview.
+- Added [Cycle 11](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-11) covering controlled SQL grant limits, synthetic original-currency evidence, the nine pilot rows and expanded test results.
+- Added [Cycle 10](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-10), mobile retests, ledger timings, 150 matched reads and the [independent review sheet](workspace/reviews/SystemAudit/PHASE_ONE_FINANCE_REVIEW_AR.md). Phase one remains open.
+
+- Recorded [mobile and desktop findings](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-09), two open S2 layout defects and ledger timeout diagnostics. Independent Finance approval remains pending.
+
+- Added [cheque and interruption evidence](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-08), T27 branch numbering and the receipt method eligibility correction. Added the [Finance reconciliation](workspace/reviews/SystemAudit/PHASE_ONE_FINANCE_RECONCILIATION.md) with 150 statement reads and 22 posted journals. Financial approval remains open.
+
+- Recorded [supplier cutoff and performance checks](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-07), two conflicting writes and a restore on isolated synthetic data.
+
+- Recorded [interactive voucher checks](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-06) for branch isolation, currency access, decisions, display language, print, exports and statement balances.
+
+- Added [local evidence for all 28 voucher variants](workspace/reviews/SystemAudit/VOUCHER_QA_VARIANTS.md) and the [independent reconciliation worksheet](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#review-05). Recorded the inactive cost center fix and owner deferral of precedence in D06.
+
+- Recorded [phase-one fixes](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-05) and [updated decisions](workspace/reviews/SystemAudit/BUSINESS_RULES_DECISION_REGISTER.md#d17) for cheque dates, receipt funding, cancelled card batches, tax and request replay.
+
+## 2026-12-15 — Phase one banking review
+
+- Added [cheque and card diagnostics, six bank matches and seven further voucher passes](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-04). Recorded [unresolved findings](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#banking-review) and linked the evidence to the affected checks and decisions.
+
+## 2026-12-14 — Voucher output and branch checks
+
+- Recorded [Arabic and English register exports, trial balance and branch report diagnostics](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-03). Updated the [tracker](workspace/reviews/SystemAudit/QA_EXECUTION_TRACKER.md#wave-one-output) and preserved unresolved fixture and owner decisions.
+
+## 2026-12-14 — Phase one follow-up
+
+- Added [SQL, backend and browser component evidence](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-02), [diagnostics](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#wave-one-follow-up) and pending decisions D17–D18. Preserved failed attempts and the trial-only boundary.
+
+## 2026-12-14 — Phase one voucher pilot started
+
+- Recorded the [local SQL postings, settlement controls and ledger checks](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md), [attempts](workspace/reviews/SystemAudit/QA_EXECUTION_TRACKER.md#voucher-runs) and [open findings](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#voucher-triage). The automated selection passed 71/81. No application or test source changes.
+
+## 2026-12-14 — Phase zero closed for trial use
+
+- Recorded [two-company Excel comparisons](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md#export-check), [hosted ERP browser checks](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md#edge-trial) and the [trial decision](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md#trial-exit). Production work was deferred with the original I12 failure retained. No application code, settings or deployment changed.
+
+## 2026-12-14 — Hosted trial and phase zero follow-up
+
+- Recorded [hosted login and data](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md#hosted), dual-tab settings isolation, recovery and renewal. Tracked the trial HTTP origin found in the production ERP artifact. No application code or deployment changes.
+
+## 2026-12-14 — Five-site validation
+
+- Added [runtime evidence](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md#runtime) for the dedicated LocalDB instance, five local processes, public HTTP checks, tenant switching, outage recovery and translation import. Tracked incomplete cases and hosted verification separately. No application source changes in this cycle.
+
+## 2026-12-14 — Phase zero checks
+
+- Recorded [phase zero evidence](workspace/reviews/SystemAudit/PHASE_ZERO_AUDIT_RESULTS.md), 21 root reviews, configuration checks, three test harness fixes and isolated retests. Live five-site verification and owner acceptance remain pending.
+
+## 2026-12-14 — System audit and QA planning
+
+- Unified the [entry checklist](workspace/reviews/SystemAudit/EXECUTION_READINESS.md), fixture manifest and [module dashboard](workspace/reviews/SystemAudit/QA_PROGRESS_DASHBOARD.md). Added voucher, lifecycle, active portal, compatibility, recovery and proposed performance checks. Kept the ten temporary CustomerMVC views in a [retirement inventory](workspace/reviews/SystemAudit/PLATFORM_QA_MATRIX.md#mvc) outside active QA counts. Separated pilot IDs from historical findings and reconciled the four direct approval exceptions at a177d6a8. Runtime verification and performance targets remain pending.
+
+- Completed the [root impact index](workspace/reviews/SystemAudit/CROSS_SCREEN_IMPACT_REGISTER.md#root-traces) for all 260 ERP roots. Added source references and [200 focused QA variants](workspace/reviews/SystemAudit/QA_EXECUTION_TRACKER.md#variants) across 400 registrations, including reverse references and regression selection. Moved vehicle financing reports to wave 6. Documented unavailable operations and preview limits. No tests were executed.
+
+- Linked the [audit plan](workspace/reviews/SystemAudit/FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) to the execution ledger, defect history, four test matrices and acceptance gates. Added a separate Payment path, proposed dependency checks for every first-wave root, a discovery queue for 28 groups and store-level reset decisions. All execution evidence is still pending.
+- Pinned code evidence to the original ERP revisions, replaced the unavailable approval attachment with scoped current references and compacted the JV summary.
+
 ## 2026-12-14 — Review navigation and checked packet reading
 
 - Master 1.33 links to the workspace authority order. UI 1.106 and backend
@@ -550,7 +609,7 @@ access, active branch and retained-line validation, authorized filter and
 paging scope, nested exit ownership, report query and print identity, and
 fixtures that reach the intended guard. The phase templates route these checks
 and reuse BE6 for actual HTTP actions. Source findings remain tracked in the
-[Item Issue review](<F:/My Work/Sigma/reviews/Authorization/AUTHORIZATION_159_SOURCE_REVIEW_20261113.md>).
+[Item Issue review](workspace/reviews/Authorization/AUTHORIZATION_159_SOURCE_REVIEW_20261113.md).
 
 ## 2026-11-13 — Authorization review contract
 

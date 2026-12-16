@@ -1,0 +1,129 @@
+list HEIGHT Receipt 320 base 225
+list TAP Receipt 320 base ok 2
+list HEIGHT Receipt 375 base 397
+list TAP Receipt 375 base ok 2
+list HEIGHT Receipt 667 base 83
+list TAP Receipt 667 base ok 2
+list HEIGHT Receipt 844 base 70
+list TAP Receipt 844 base ok 2
+list HEIGHT Receipt 1280 base 286
+list TAP Receipt 1280 base ok 2
+list HEIGHT Payment 320 base 193
+list TAP Payment 320 base ok 2
+list HEIGHT Payment 375 base 397
+list TAP Payment 375 base ok 2
+list HEIGHT Payment 667 base 83
+list TAP Payment 667 base ok 2
+list HEIGHT Payment 844 base 70
+list TAP Payment 844 base ok 2
+list HEIGHT Payment 1280 base 286
+list TAP Payment 1280 base ok 2
+list HEIGHT CustomerDeposit 320 base 183
+list TAP CustomerDeposit 320 base ok 2
+list HEIGHT CustomerDeposit 375 base 397
+list TAP CustomerDeposit 375 base ok 2
+list HEIGHT CustomerDeposit 667 base 83
+list TAP CustomerDeposit 667 base ok 2
+list HEIGHT CustomerDeposit 844 base 70
+list TAP CustomerDeposit 844 base ok 2
+list HEIGHT CustomerDeposit 1280 base 286
+list TAP CustomerDeposit 1280 base ok 2
+keys FILTERFOCUS en Receipt true
+keys KEY en Receipt 2
+keys DRAWER en Receipt true false true
+keys PAGER en Receipt 5
+keys FILTERFOCUS en Payment true
+keys KEY en Payment 2
+keys DRAWER en Payment true false true
+keys PAGER en Payment 5
+keys FILTERFOCUS en CustomerDeposit true
+keys KEY en CustomerDeposit 2
+keys DRAWER en CustomerDeposit true false true
+keys PAGER en CustomerDeposit 5
+keys FILTERFOCUS ar Receipt true
+keys KEY ar Receipt 2
+keys DRAWER ar Receipt true false true
+keys PAGER ar Receipt 5
+keys FILTERFOCUS ar Payment true
+keys KEY ar Payment 2
+keys DRAWER ar Payment true false true
+keys PAGER ar Payment 5
+keys FILTERFOCUS ar CustomerDeposit true
+keys KEY ar CustomerDeposit 2
+keys DRAWER ar CustomerDeposit true false true
+keys PAGER ar CustomerDeposit 5
+night TAP rregister en 667 2
+night TAP rregister en 844 2
+night TAP pregister en 667 2
+night TAP pregister en 844 2
+night TAP deposits en 667 2
+night TAP deposits en 844 2
+night TAP rregister ar 667 2
+night TAP rregister ar 844 2
+night TAP pregister ar 667 2
+night TAP pregister ar 844 2
+night TAP deposits ar 667 2
+night TAP deposits ar 844 2
+diag4 HIT 320 true
+diag4 HIT 375 true
+diag4 HIT 667 true
+diag4 HIT 430 true
+diag4 HIT 844 true
+diag4 HIT 768 true
+diag4 HIT 1280 true
+finalmatrix TAB true
+finalmatrix KEEP rnew true en 35.17
+finalmatrix TAB true
+finalmatrix KEEP pnew true en QA09
+finalmatrix TAB true
+finalmatrix KEEP rnew true ar 35.17
+finalmatrix TAB true
+finalmatrix KEEP pnew true ar QA09
+finalmatrix TAB true
+finalmatrix KEEP rnew false en 35.17
+finalmatrix TAB true
+finalmatrix KEEP pnew false en QA09
+finalmatrix TAB true
+finalmatrix KEEP rnew false ar 35.17
+finalmatrix TAB true
+finalmatrix KEEP pnew false ar QA09
+finalreports AMT true en 200 40 585 1
+finalreports HIT en 320 true
+finalreports HIT en 375 true
+finalreports HIT en 667 true
+finalreports HIT en 844 true
+finalreports XLSX outstanding true en 1 2 true
+finalreports PRINT outstanding true en 1 visible
+finalreports ADVANCE true en true
+finalreports LEDGER true en 200 7
+finalreports XLSX ledger true en 7 8 false
+finalreports PRINT ledger true en 7 visible
+finalreports AMT true ar 200 40 585 1
+finalreports HIT ar 320 true
+finalreports HIT ar 375 true
+finalreports HIT ar 667 true
+finalreports HIT ar 844 true
+finalreports XLSX outstanding true ar 1 2 true
+finalreports PRINT outstanding true ar 1 visible
+finalreports ADVANCE true ar true
+finalreports LEDGER true ar 200 7
+finalreports XLSX ledger true ar 7 8 false
+finalreports PRINT ledger true ar 7 visible
+finalreports AMT false en 200 40 585 1
+finalreports HIT en 1280 true
+finalreports HIT en 1440 true
+finalreports XLSX outstanding false en 1 2 true
+finalreports PRINT outstanding false en 1 visible
+finalreports ADVANCE false en true
+finalreports LEDGER false en 200 7
+finalreports XLSX ledger false en 7 8 false
+finalreports PRINT ledger false en 7 visible
+finalreports AMT false ar 200 40 585 1
+finalreports HIT ar 1280 true
+finalreports HIT ar 1440 true
+finalreports XLSX outstanding false ar 1 2 true
+finalreports PRINT outstanding false ar 1 visible
+finalreports ADVANCE false ar true
+finalreports LEDGER false ar 200 7
+finalreports XLSX ledger false ar 7 8 false
+finalreports PRINT ledger false ar 7 visible

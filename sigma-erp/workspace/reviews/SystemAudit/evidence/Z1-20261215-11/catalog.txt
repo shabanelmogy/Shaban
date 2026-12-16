@@ -1,0 +1,7 @@
+Catalog False 2361
+LOOP True Bill.View -> Bill.Allocate -> Bill.View
+Catalog True 2361
+CHECK capacity=False allocate=False called=True
+CHECK capacity=False allocate=True called=True
+CHECK capacity=True allocate=False called=False
+CHECK capacity=True allocate=True called=True
