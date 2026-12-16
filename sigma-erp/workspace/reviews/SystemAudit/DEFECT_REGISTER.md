@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-15 · phase one voucher pilot in progress |
+| Baseline | 2026-12-16 · phase two started, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -209,3 +209,17 @@ Retest with the original data shape, permissions, language and environment. Reta
 | TEST-V24 | The graph validates all grant targets and separates the single bill capacity filter from assignment traversal. One prior failure and six new tests passed. [Request matrix](evidence/Z1-20261215-12/bill-filter.txt) | Local test correction verified. Runtime grants unchanged. |
 | TEST-V25 | All nine reset endpoints preserved the baseline permission options. TenantAdmin and three ordering checks passed too. | Local test correction verified, 13/13. |
 | DR-V26 | [Model preview](DATA_RESET_COVERAGE.md#voucher-ownership-12) includes payment settings in transactions, distinguishes approval policy from assignments, and flags an indirect receipt child. | Data owner review pending. No reset or observed deletion. Verify the intended retention rules before any execution. |
+
+<a id="wave-two-01"></a>
+## Phase two · Z2-20261216-01
+
+[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All findings open. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
+
+| Finding and priority | Evidence and diagnosis | Required retest and owner |
+| --- | --- | --- |
+| B-01 · S2 · Report evidence | B01 failed 3 of 6 InvoiceSaleReportTests. Both contact variants expected credit −20 and debit +5 with revenue −15. The missing original amount case expected a controlled refusal. All three threw “Nullable object must have a value” during EF InMemory materialization at SalesReportsService.InvoiceSaleRead.cs line 61. InvoiceSaleSources.cs lines 50–83 include optional joins. SQL translation passed. The exact nullable expression and relational impact remain unverified. | Reporting and QA to isolate missing agreement and vehicle joins on a relational fixture, then verify totals, currency refusal and both contacts. |
+| B-02 · S3 · Rental fixture | B01 RentalWave2AuditTests.cs line 591 expected a manual 4200 fallback. Master 85 lacks QuotationId. RentalAgreementService.cs line 2722 rejects it with RentalAgreementMasterPriceSourceInvalid. The separate signed price guard passed. | Rental QA to test missing quotation as rejection and use a matching approved quotation line for success. Keep the [signed price rule](../Rental/RENTAL_PRICE_AND_PAYER_SETTLEMENT_CONTRACT_FREEZE.md). |
+| B-03 · S3 · Supplier receipt fixture | Both SupplierReceipt and AdvanceReceipt variants stopped in SeedSupplierReceiptTargetsAsync before calling the reader. PaymentApprovalLog.CreatedBy was missing after seeding the approval lifecycle. The expected due of 60 on 100 with 40 allocated remains untested here. | Finance QA to populate audit metadata in the test fixture and recheck both variants with branch and approval exclusions. |
+| B-04 · S2 · Blocked purchase test build | B03 generated 26 TS2322 and 12 TS2345 diagnostics in [five files](evidence/Z2-20261216-01/compile.csv). Numeric inputs and expected values conflict with string-valued money contracts, including unitPrice and discount. No tests ran in B03. | Procurement UI QA to verify the contracts, update fixture types and expected values where justified and run all 65 files. Retain exact decimal assertions. |
+| B-05 · S2 · Embedded order | B04 and B05 both failed lease-quotation-source-access.spec.ts lines 269 and 336. Actor replacement gave two cancellation notifications instead of one. canAddDocument remained false after media grants. The component merges cancellation signals and also requires editability. The exact trigger needs isolation. | Purchase UI owner to distinguish notification count from stale publication, and source readiness from media permission. Repeat both cases before and after source load. No unauthorized write demonstrated. |
+| B-06 · S2 · Conflicting void rules | The [earlier policy](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retains charge consumption after void. InvoiceActionService.cs lines 643–644 and 698–710 release the charge and fine on rental void. This is a source discrepancy. B06 only tested unconsumed events. | Billing and Finance to reconcile the effective rule, then test void versus unapprove, reversal history and single reissue. No change to source or historical data. |

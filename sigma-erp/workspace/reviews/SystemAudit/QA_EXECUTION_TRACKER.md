@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-15 · phase one voucher pilot in progress |
+| Baseline | 2026-12-16 · phase two started, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -43,27 +43,27 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 
 | Case | Scope | Related checks | Proposed lead | Status | Run IDs |
 | --- | --- | --- | --- | --- | --- |
-| <a id="qt01"></a>[T01](END_TO_END_TEST_SCENARIOS.md#t01) | Periodic due date | [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Not Run | — |
-| <a id="qt02"></a>[T02](END_TO_END_TEST_SCENARIOS.md#t02) | Credit exposure boundary | [X02](CROSS_SCREEN_IMPACT_REGISTER.md#x02) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Receivables | Not Run | — |
-| <a id="qt03"></a>[T03](END_TO_END_TEST_SCENARIOS.md#t03) | Beneficiary tax split | [X03](CROSS_SCREEN_IMPACT_REGISTER.md#x03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Finance | Not Run | — |
-| <a id="qt04"></a>[T04](END_TO_END_TEST_SCENARIOS.md#t04) | February and lease schedule | [X04](CROSS_SCREEN_IMPACT_REGISTER.md#x04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Not Run | — |
-| <a id="qt05"></a>[T05](END_TO_END_TEST_SCENARIOS.md#t05) | Document currency eligibility | [X05](CROSS_SCREEN_IMPACT_REGISTER.md#x05) · [D02](BUSINESS_RULES_DECISION_REGISTER.md#d02) · [A16](ACCOUNTING_VALIDATION_MATRIX.md#a16) | Finance | Open | [V22](#wave-one-follow-up) |
-| <a id="qt06"></a>[T06](END_TO_END_TEST_SCENARIOS.md#t06) | Automatic and manual discount | [X06](CROSS_SCREEN_IMPACT_REGISTER.md#x06) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Not Run | — |
-| <a id="qt07"></a>[T07](END_TO_END_TEST_SCENARIOS.md#t07) | Fine and toll event replay | [X07](CROSS_SCREEN_IMPACT_REGISTER.md#x07) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Fleet | Not Run | — |
-| <a id="qt08"></a>[T08](END_TO_END_TEST_SCENARIOS.md#t08) | Simulated email delivery | [X08](CROSS_SCREEN_IMPACT_REGISTER.md#x08) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Not Run | — |
-| <a id="qt09"></a>[T09](END_TO_END_TEST_SCENARIOS.md#t09) | Branch and project grouping | [X09](CROSS_SCREEN_IMPACT_REGISTER.md#x09) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Not Run | — |
-| <a id="qt10"></a>[T10](END_TO_END_TEST_SCENARIOS.md#t10) | Charge grouping and print | [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10) · [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Not Run | — |
+| <a id="qt01"></a>[T01](END_TO_END_TEST_SCENARIOS.md#t01) | Periodic due date | [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt02"></a>[T02](END_TO_END_TEST_SCENARIOS.md#t02) | Credit exposure boundary | [X02](CROSS_SCREEN_IMPACT_REGISTER.md#x02) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Receivables | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt03"></a>[T03](END_TO_END_TEST_SCENARIOS.md#t03) | Beneficiary tax split | [X03](CROSS_SCREEN_IMPACT_REGISTER.md#x03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Finance | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt04"></a>[T04](END_TO_END_TEST_SCENARIOS.md#t04) | February and lease schedule | [X04](CROSS_SCREEN_IMPACT_REGISTER.md#x04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt05"></a>[T05](END_TO_END_TEST_SCENARIOS.md#t05) | Document currency eligibility | [X05](CROSS_SCREEN_IMPACT_REGISTER.md#x05) · [D02](BUSINESS_RULES_DECISION_REGISTER.md#d02) · [A16](ACCOUNTING_VALIDATION_MATRIX.md#a16) | Finance | Open | [V22](#wave-one-follow-up) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt06"></a>[T06](END_TO_END_TEST_SCENARIOS.md#t06) | Automatic and manual discount | [X06](CROSS_SCREEN_IMPACT_REGISTER.md#x06) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt07"></a>[T07](END_TO_END_TEST_SCENARIOS.md#t07) | Fine and toll event replay | [X07](CROSS_SCREEN_IMPACT_REGISTER.md#x07) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Fleet | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt08"></a>[T08](END_TO_END_TEST_SCENARIOS.md#t08) | Simulated email delivery | [X08](CROSS_SCREEN_IMPACT_REGISTER.md#x08) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt09"></a>[T09](END_TO_END_TEST_SCENARIOS.md#t09) | Branch and project grouping | [X09](CROSS_SCREEN_IMPACT_REGISTER.md#x09) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
+| <a id="qt10"></a>[T10](END_TO_END_TEST_SCENARIOS.md#t10) | Charge grouping and print | [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10) · [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
 | <a id="qt11"></a>[T11](END_TO_END_TEST_SCENARIOS.md#t11) | Tariff and block timing | [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11) · [D04](BUSINESS_RULES_DECISION_REGISTER.md#d04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Rental | Not Run | — |
 | <a id="qt12"></a>[T12](END_TO_END_TEST_SCENARIOS.md#t12) | Agreement attachments | [X12](CROSS_SCREEN_IMPACT_REGISTER.md#x12) · [D05](BUSINESS_RULES_DECISION_REGISTER.md#d05) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Not Run | — |
 | <a id="qt13"></a>[T13](END_TO_END_TEST_SCENARIOS.md#t13) | Approval and posting failure | [X13](CROSS_SCREEN_IMPACT_REGISTER.md#x13) · [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) · [R03](REGRESSION_TEST_MATRIX.md#r03) | Finance | Open | [V19](#wave-one-follow-up) · [V41](#wave-one-banking) |
 | <a id="qt14"></a>[T14](END_TO_END_TEST_SCENARIOS.md#t14) | Two HR settings editors | [X14](CROSS_SCREEN_IMPACT_REGISTER.md#x14) · [D07](BUSINESS_RULES_DECISION_REGISTER.md#d07) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Not Run | — |
 | <a id="qt15"></a>[T15](END_TO_END_TEST_SCENARIOS.md#t15) | Receipt funding and branch | [X15](CROSS_SCREEN_IMPACT_REGISTER.md#x15) · [A02](ACCOUNTING_VALIDATION_MATRIX.md#a02) · [R02](REGRESSION_TEST_MATRIX.md#r02) · [D16](BUSINESS_RULES_DECISION_REGISTER.md#d16) | Treasury | Open | [V02–V05, V07](#voucher-runs) · [V16–V18](#wave-one-follow-up) · [V23–V26, V29](#wave-one-output) · [V33, V36, V38, V41](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Cycle 06](#wave-one-live) · [Cycle 08](#wave-one-recovery) |
 | <a id="qt16"></a>[T16](END_TO_END_TEST_SCENARIOS.md#t16) | Deposit and receipt link | [X16](CROSS_SCREEN_IMPACT_REGISTER.md#x16) · [A04](ACCOUNTING_VALIDATION_MATRIX.md#a04) · [R04](REGRESSION_TEST_MATRIX.md#r04) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Treasury | Open | [V01](#voucher-runs) · [V16](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Cycle 06](#wave-one-live) |
-| <a id="qt17"></a>[T17](END_TO_END_TEST_SCENARIOS.md#t17) | Advance collection and allocation | [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17) · [A03](ACCOUNTING_VALIDATION_MATRIX.md#a03) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Finance | Open | [V11](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) |
+| <a id="qt17"></a>[T17](END_TO_END_TEST_SCENARIOS.md#t17) | Advance collection and allocation | [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17) · [A03](ACCOUNTING_VALIDATION_MATRIX.md#a03) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Finance | Open | [V11](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
 | <a id="qt18"></a>[T18](END_TO_END_TEST_SCENARIOS.md#t18) | Payroll accrual and payment | [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Not Run | — |
 | <a id="qt19"></a>[T19](END_TO_END_TEST_SCENARIOS.md#t19) | Cost center precedence | [X19](CROSS_SCREEN_IMPACT_REGISTER.md#x19) · [D06](BUSINESS_RULES_DECISION_REGISTER.md#d06) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Finance | Open | [V51](#wave-one-fixes) |
 | <a id="qt20"></a>[T20](END_TO_END_TEST_SCENARIOS.md#t20) | Settings isolation and draft | [D08](BUSINESS_RULES_DECISION_REGISTER.md#d08) · [D10](BUSINESS_RULES_DECISION_REGISTER.md#d10) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Administration | Pass (local) | [H07](#hosted-runs) |
-| <a id="qt21"></a>[T21](END_TO_END_TEST_SCENARIOS.md#t21) | Purchasing through settlement | [R06](REGRESSION_TEST_MATRIX.md#r06) | Procurement | Not Run | — |
+| <a id="qt21"></a>[T21](END_TO_END_TEST_SCENARIOS.md#t21) | Purchasing through settlement | [R06](REGRESSION_TEST_MATRIX.md#r06) | Procurement | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
 | <a id="qt22"></a>[T22](END_TO_END_TEST_SCENARIOS.md#t22) | Rental through collection | [R05](REGRESSION_TEST_MATRIX.md#r05) | Rental | Not Run | — |
 | <a id="qt23"></a>[T23](END_TO_END_TEST_SCENARIOS.md#t23) | Unclassified store detection | [D09](BUSINESS_RULES_DECISION_REGISTER.md#d09) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Data owner | Not Run | — |
 | <a id="qt24"></a>[T24](END_TO_END_TEST_SCENARIOS.md#t24) | Tenant and protected record preview | [D09](BUSINESS_RULES_DECISION_REGISTER.md#d09) · [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Data owner | Not Run | — |
@@ -80,7 +80,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt35"></a>[T35](END_TO_END_TEST_SCENARIOS.md#t35) | Cash receipts → deposit → reconciliation | [X26](CROSS_SCREEN_IMPACT_REGISTER.md#x26) · [A10](ACCOUNTING_VALIDATION_MATRIX.md#a10) | Treasury | Open | [V17](#wave-one-follow-up) · [V35](#wave-one-banking) |
 | <a id="qt36"></a>[T36](END_TO_END_TEST_SCENARIOS.md#t36) | Journal lines → approval → effective ledger | [X27](CROSS_SCREEN_IMPACT_REGISTER.md#x27) · [A11](ACCOUNTING_VALIDATION_MATRIX.md#a11) · [D13](BUSINESS_RULES_DECISION_REGISTER.md#d13) | General ledger | Open | [V11](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Cycle 08](#wave-one-recovery) |
 | <a id="qt37"></a>[T37](END_TO_END_TEST_SCENARIOS.md#t37) | Approved payroll → salary voucher → staff ledger | [X28](CROSS_SCREEN_IMPACT_REGISTER.md#x28) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) | Payroll | Open | [V11–V12, V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) |
-| <a id="qt38"></a>[T38](END_TO_END_TEST_SCENARIOS.md#t38) | Advance allocation → bridge → remaining credit | [X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D15](BUSINESS_RULES_DECISION_REGISTER.md#d15) | Receivables | Open | [V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) |
+| <a id="qt38"></a>[T38](END_TO_END_TEST_SCENARIOS.md#t38) | Advance allocation → bridge → remaining credit | [X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D15](BUSINESS_RULES_DECISION_REGISTER.md#d15) | Receivables | Open | [V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) |
 | <a id="qt39"></a>[T39](END_TO_END_TEST_SCENARIOS.md#t39) | Workshop job → work order → stock usage | [X30](CROSS_SCREEN_IMPACT_REGISTER.md#x30) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Workshop | Open | [V21](#wave-one-follow-up) · [V40](#wave-one-banking) · [Cycle 05](#wave-one-fixes) |
 | <a id="qt40"></a>[T40](END_TO_END_TEST_SCENARIOS.md#t40) | Store transfer → destination balance | [X31](CROSS_SCREEN_IMPACT_REGISTER.md#x31) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Inventory | Not Run | — |
 | <a id="qt41"></a>[T41](END_TO_END_TEST_SCENARIOS.md#t41) | Lease quote → accepted terms → billing | [X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Not Run | — |
@@ -611,6 +611,20 @@ Same [candidate and SQL guard](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#setup). New ca
 | V88 | T29, A01, TEST-V23 and TEST-V24 | 56/56 including all 17 previously failing catalogue cases. | [Test names](evidence/Z1-20261215-12/retest.csv) · [Bill filters](evidence/Z1-20261215-12/bill-filter.txt) |
 | V89 | TEST-V25 | Reset access and order 4/13 initially, 13/13 on retest. | [Test names](evidence/Z1-20261215-12/retest.csv) |
 | V90 | G3, DR-01, DR-03, DR-04 | Offline preview of 52 selected stores. Data owner decisions pending. | [Register](DATA_RESET_COVERAGE.md#voucher-ownership-12) |
+
+<a id="wave-two-01"></a>
+### Z2-20261216-01 · Billing and procurement
+
+Codex · 16 December 2026 · [Builds, expected values and limits](PHASE_TWO_BILLING_AUDIT_RESULTS.md) · [Open issues](DEFECT_REGISTER.md#wave-two-01). The [phase one decision](PHASE_ONE_FINANCE_REVIEW_AR.md) remains pending.
+
+| Run | Selection | Outcome | Evidence |
+| --- | --- | --- | --- |
+| B01 | Isolated .NET billing and downstream readers | Fail · 252 passed, six failed, zero skipped | [258 cases](evidence/Z2-20261216-01/backend.csv) · B-01 through B-03 |
+| B02 | Month close, invoiced intervals | Pass · all three gap and coverage variants | [Accrual rows](evidence/Z2-20261216-01/backend.csv) |
+| B03 | Angular build, 65 files | Blocked · 38 type errors in five files | [Locations](evidence/Z2-20261216-01/compile.csv) · B-04 |
+| B04 | Remaining 60 files | Fail · 196 passed, two failed | [Selection](evidence/Z2-20261216-01/angular.csv) · B-05 |
+| B05 | Embedded order file alone | Fail · same two failures in 13 checks, already counted in B04 | [Reproduction](DEFECT_REGISTER.md#wave-two-01) |
+| B06 | Billing and lease service comparisons | Pass · 25 distinct comparisons | [Expected and observed](evidence/Z2-20261216-01/billing.csv) · void and print decisions separate |
 
 ### Template for subsequent runs
 

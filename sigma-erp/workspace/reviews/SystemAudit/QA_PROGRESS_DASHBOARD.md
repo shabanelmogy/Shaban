@@ -4,11 +4,11 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-15 · phase one voucher pilot in progress |
+| Baseline | 2026-12-16 · phase two started, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## Current position · 2026-12-15
+## Current position · 2026-12-16
 
 [Phase zero results](PHASE_ZERO_AUDIT_RESULTS.md) · Reviewed 21 roots and 68 registrations. Phase zero results across runs include 334 BranchAccess, 56 platform and 29 portal checks passing. The final targeted rerun passed 44/44, including all five earlier failures. [Attempt history](QA_EXECUTION_TRACKER.md#zero-runs) separates test repairs from product outcomes. [Cycle 02](PHASE_ZERO_AUDIT_RESULTS.md#runtime) ran all five local components and public site checks. [Cycle 03](PHASE_ZERO_AUDIT_RESULTS.md#hosted) verified hosted trial login and data. The separate 16-case report selection passed. [Cycle 04](PHASE_ZERO_AUDIT_RESULTS.md#closure) closed the trial baseline with two verified exports and hosted Edge checks. I12 remains a failed Production check with work deferred by the owner. No module acceptance or business pass rate yet. Counts below track operation definitions only.
 
@@ -28,10 +28,12 @@
 
 [Cycle 10](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-10) · Both [S2 mobile findings](DEFECT_REGISTER.md#retest-10) passed local retests. PF04 remains under observation. [Independent Finance review](PHASE_ONE_FINANCE_REVIEW_AR.md) and acceptance-device checks remain open.
 
+[Phase two, cycle 01](PHASE_TWO_BILLING_AUDIT_RESULTS.md) · T01–T04, T06–T10 and T21 moved from Not Run to Open. T05, T17 and T38 retain their earlier evidence and remain open. Six .NET failures, two repeated Angular failures and five blocked spec files are recorded in the [findings](DEFECT_REGISTER.md#wave-two-01). No phase one sign-off.
+
 | Scope | Definitions or rows | Current status | Authoritative ledger |
 | --- | ---: | --- | --- |
 | ERP inventory | 260 roots, 28 groups | Open | [Screens](SYSTEM_SCREEN_REVIEW_TRACKER.md) |
-| Core | 45 business, 16 accounting, 12 integration, 8 UI | 29 Not Run · 41 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
+| Core | 45 business, 16 accounting, 12 integration, 8 UI | 19 Not Run · 51 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
 | ERP extensions | 200 K variants | 200 Not Run | [Root variants](QA_EXECUTION_TRACKER.md#variants) |
 | Voucher pilot | 9 PILOT and 28 VQ rows | 9 PILOT rows awaiting acceptance · 28 local VQ samples passed | [Pilot](QA_EXECUTION_TRACKER.md#pilot) and [voucher variants](VOUCHER_QA_VARIANTS.md) |
 | Approval | 76 LC rows | 12 Open · 64 Not Run | [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) |

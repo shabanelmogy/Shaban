@@ -1,5 +1,9 @@
 # Sigma documentation changes
 
+## 2026-12-16 — Phase two audit
+
+- Started [billing, collections and purchasing](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md) with isolated results and six open findings. Preserved the pending phase one finance decision.
+
 ## 2026-12-15 — Voucher fixes and retest
 
 - Added [Cycle 12](workspace/reviews/SystemAudit/PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-12), matching all 17 failed permission checks to successful retests and recording the offline voucher store preview.

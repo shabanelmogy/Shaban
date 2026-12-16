@@ -40,6 +40,8 @@
 
 ## ابدأ من هنا
 
+بدأت [المرحلة الثانية](PHASE_TWO_BILLING_AUDIT_RESULTS.md) يوم 16 ديسمبر 2026. راجع [محاولات التنفيذ](QA_EXECUTION_TRACKER.md#wave-two-01) و[الملاحظات المفتوحة](DEFECT_REGISTER.md#wave-two-01). تظل المرحلة الأولى مفتوحة إلى حين [الاعتماد المالي المستقل](PHASE_ONE_FINANCE_REVIEW_AR.md).
+
 [Start checklist](EXECUTION_READINESS.md#start) · [Progress dashboard](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Document lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Customer portal](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md)
 
 | المطلوب | أين نتابعه | نتيجة هذه الجولة |
