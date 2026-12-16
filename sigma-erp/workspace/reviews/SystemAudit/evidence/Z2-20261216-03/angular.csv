@@ -1,0 +1,6 @@
+"file","sha256"
+"src/app/modules/Vouchers/Bills/Bill/components/details/details.component.spec.ts","354d407e417c9fbfa45740a50d70e5d3d2ccc44b6a151cdd9ed20143c89b33e1"
+"src/app/modules/Vouchers/Bills/Bill/components/details/multiple-purchase-orders.spec.ts","e5d1e04c05eff063eb5fb450f431f43c22eb493217af0d0d19dcddaebee0f303"
+"src/app/modules/Vouchers/Bills/Bill/components/list/list.component.spec.ts","638ca38c705351f129bd2debcf1ebfdf2b8be95a7a570105523041c68062f737"
+"src/app/modules/Vouchers/Bills/Bill/components/loan-plan/loan-plan-revoke.spec.ts","1a37061155145c11d1e710087a1a4dfa3532b80bc1bef5a0d89ae8a8266c3131"
+"src/app/modules/Vouchers/Amortization/plans/amortization-plan-list.component.spec.ts","cdca87b160505f16ab02a3987a410f2079df534ef95b342e84ba02faf8c69efe"

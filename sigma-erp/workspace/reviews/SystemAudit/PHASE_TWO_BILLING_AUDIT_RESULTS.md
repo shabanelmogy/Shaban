@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-02](#cycle-02) · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-03](#cycle-03) · 16 December 2026 · Codex |
 | Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-01) · [Findings](DEFECT_REGISTER.md#wave-two-01) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-03) · [Findings](DEFECT_REGISTER.md#wave-two-03) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -42,7 +42,7 @@ The [customer billing policy](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.
 | [T04](END_TO_END_TEST_SCENARIOS.md#t04) | Lease-specific calendar months covered 10 Jan to 10 Mar 2028 in three adjacent periods. On 29 Feb, post showed one due and advance showed two. Removing both overrides gave two date-to-date periods. B01 rejected duplicate or stale lease generation. | Change the rule after a consumed February period and reconcile stored quantities and totals. |
 | [T05](END_TO_END_TEST_SCENARIOS.md#t05) | The partner currency lookup and eight miscellaneous invoice scope checks passed. MiscellaneousInvoiceService.cs lines 78–81 and 152–162 check base currency on create and currency changes on edit. Rental generation selects the base at lines 360–366. | Execute the missing, base and foreign preference create/edit matrix and prove rejection leaves no journal. |
 | [T06](END_TO_END_TEST_SCENARIOS.md#t06) | With customer discount 10% and gross 100, stored discounts 10 and 7 produced 90 and 93. RentalAgreementService.cs lines 2662–2674 read the default only when enabled and the discount is zero. | Exercise initial contract creation, manual override and reapproval. The calculation started with a saved discount. |
-| [T07](END_TO_END_TEST_SCENARIOS.md#t07) | Three stored events of 20 produced 23, 22 and 23 after changing current surcharge values. Including rent 100 gave 168 and four items. Duplicate selection failed. | Prove duplicate reference at registration, driver billing, reversal and reissue. Resolve [B-06](DEFECT_REGISTER.md#wave-two-01) before signing off void behavior. |
+| [T07](END_TO_END_TEST_SCENARIOS.md#t07) | Three stored events of 20 produced 23, 22 and 23 after changing current surcharge values. Including rent 100 gave 168 and four items. Duplicate selection failed. | Prove duplicate reference at registration, driver billing, reversal and reissue. See [B-06](DEFECT_REGISTER.md#wave-two-03) for the later decision. |
 | [T08](END_TO_END_TEST_SCENARIOS.md#t08) | Opt-out and opt-in, including an invalid-domain test recipient, reached the invoice snapshot. QueueAsync checks the generation transaction and existing invoice key. | Exercise the outbox, duplicate commit and failed transport using a fake delivery service. No mail was sent. |
 | [T09](END_TO_END_TEST_SCENARIOS.md#t09) | Six agreements gave five groups. Only 231 and 232 shared both project and branch. A second project, another branch and two missing projects each stayed separate. Every group showed batch exposure 600. | Repeat with a branch-limited actor and reconcile generated documents. |
 | [T10](END_TO_END_TEST_SCENARIOS.md#t10) | ClubInvoicingCharges reached both snapshots without changing the 100 total. RentalInvoiceGenerationService.cs lines 229–230 compare group policies. | Exercise conflicting inputs. Printed grouping awaits [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03). |
@@ -95,7 +95,7 @@ The six original .NET failures passed on retest. All 65 Angular specifications c
 
 ### B-06 · Rental invoice lifecycle
 
-The [row action decision](../INVOICE_ROW_ACTIONS_CONTRACT_FREEZE.md) specifies flag-only void without a reversing journal. The [earlier period guidance](../RENTAL_INVOICE_GENERATION_FINAL_RECONCILIATION.md) and [charge guidance](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retain consumption after void. Current code releases the source. The financial rule remains open. No runtime change was made to invoicing or posting.
+The [row action decision](../INVOICE_ROW_ACTIONS_CONTRACT_FREEZE.md) specifies flag-only void without a reversing journal. The [earlier period guidance](../RENTAL_INVOICE_GENERATION_FINAL_RECONCILIATION.md) and [charge guidance](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retain consumption after void. Current code releases the source. The rule was open at this point and was confirmed in [cycle 03](#cycle-03). No runtime change was made to invoicing or posting.
 
 | Operation on rental invoice 611 | Observed state |
 | --- | --- |
@@ -115,3 +115,63 @@ The fixture uses EF InMemory, a test unit of work, an open test period, fixed ac
 - Local SHA-256 prefixes for B07–B12 are D63048BB89CF, 2594610236D5, 26A46A5CF8E3, 13C8F681DB4A, C9CE587505CD and 06BC9F48B152. B13 build is 33B3652D1AEB. B14 results are 93BF7BD7B775 and 9E51E77CFD38. Raw logs stay outside version control.
 
 Phase two remains open. The 25 prior service comparisons were not rerun or added to these totals. D03, operational roles, device checks, historical records and live-store ownership remain separate gates. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) still awaits independent financial review.
+
+
+<a id="cycle-03"></a>
+## Cycle 03 · Rebilling decision and remaining cases
+
+16 December 2026 · Z2-20261216-03 · The owner confirmed B-06. When an eligible rental invoice is voided, release its periods and supplementary charges for a single live replacement. Preserve the original invoice, flagged journal and historical rows. Unapproval alone retains the reservation. Existing allocation, settlement and period gates remain in force. This decision applies to rental invoices only.
+
+| Concern | Owning rule and reference | Verification target |
+| --- | --- | --- |
+| Source release and accounting | BE15, InvoiceActionService.ReleaseRentalSourcesAsync, RentalSettlementPhasesTests | History, periods, event identity, one replacement, replay and independent outstanding items |
+| Billing policy and lease coverage | BE8, BE15, RentalInvoiceGenerationService.BuildPreviewAsync and LeaseInvoiceSourceService.ReadAsync | Saved terms, exposure, branch boundaries, charges, consumed coverage and totals |
+| Email and amounts | BE5, BE15, RentalInvoiceEmailService, TaxAdvanceService and MiscellaneousInvoiceService | Disposable fixtures, no real recipient, single claim, rejected operations without new financial effects |
+| Purchasing and guidance | BE8, Master5 and the invoice guide for /Invoice/rental/create | Trace current reservations, check changed source and keep both guide languages consistent |
+
+Only isolated EF fixtures are allowed for these runs. No change to financial policy outside the confirmed decision, no external sending and no hosted writes.
+
+### What changed
+
+[Run history](QA_EXECUTION_TRACKER.md#wave-two-03) · [Findings](DEFECT_REGISTER.md#wave-two-03) · [First observations](#cases) · [Prior fixes](#cycle-02)
+
+The combined regression passed 93/93 backend checks with no skips in 4 min 14 s. This includes 19 new variants with the Billing_ prefix. The selected Angular checks passed 20/20. These are local test counts across 13 partial scenarios. No screen has been accepted.
+
+**B-06** is resolved for rental billing. The earlier wording is superseded in the [customer policy](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md), [generation contract](../RENTAL_INVOICE_GENERATION_API_CONTRACT_FREEZE.md), [current state](../RENTAL_INVOICE_CURRENT_STATE.md) and [historical reconciliation](../RENTAL_INVOICE_GENERATION_FINAL_RECONCILIATION.md). The English and Arabic invoice guide now describes the same behavior. Generation, posting and void code were unchanged.
+
+**B-08** was reproduced through both bill allocation services. After a user loaded 42, a pending counter-payable debit note reserved 30. Both saves still accepted 42. The payment and debit note workflows already recognized that reservation. BillService.Allocation and BillService.SupplierDebitAllocation now use the same pending-note query as BillPayableCapacityReader. The chooser and the save inside the current transaction both subtract the pending amount. Existing treatment of posted payments, source journal history, account, branch and currency remains in place. Each affected load adds a single pending-note query for the eligible target IDs. No per-bill query loop, index or migration was added. Target-store latency has not been measured. The bill register continues to show posted due. The bilingual bill guide explains why a smaller amount can be available for allocation.
+
+### Observed outcomes
+
+| Case | Isolated test and result | Limit |
+| --- | --- | --- |
+| T01 · B-06 | Generated a 100 period from 19 to 20 December. After setting the original journal to approved and posted, changed terms to 15 days, voided and generated once more. Original due 20 December 2026, replacement due 4 January 2027. Replay failed. Two headers and two journals remained, including the posted voided original, with one historical and one live item. | Posted state supplied in setup. Customer statement and simultaneous generation still need operational checks. |
+| T02 | At exposure 100 and limit 100 there was no warning. A newly seeded balanced journal raised exposure to 120 without a settings edit. Generation with the old preview returned 409. Only the seeded journal remained. Refresh showed the warning. | Sequential stale preview. |
+| T03, T07 | Registered Fine, Salik and Darb for both recipients. Six whitespace-padded duplicate references returned 409. Each payer had 23 + 22 + 23. Customer rent 100 brought the exempt draft to 168. Driver draft was zero-rated at 68. Distinct tax IDs and six event links matched. The charge void versus unapprove cases were also selected again. | Drafts only. Posted tax output, external traffic fine linkage and post-settlement restrictions require further evidence. |
+| T04 | Seeded the previously calculated 1 February to 1 March 2028 lease item. After removing the lease override and changing the common rule, only 10 January to 1 February and 1 to 10 March remained. Combined amount stayed 2400 with the same tax. | Source reader with a saved consumed period. |
+| T05 | Missing and AED preferences allowed base-currency miscellaneous creation. A switch to a USD customer kept the original customer and journal. USD creation failed with no document or journal. Rental generation retained the base currency in all three variants. | No foreign posting or conversion. |
+| T06 | New daily agreements at 100 saved discount 10 when no manual discount was supplied and retained 7 when entered. | Initial save only. Reapproval and invoice output remain separate. |
+| T08 | SQLite rollback left no queue row. Repeated queueing in one transaction and after commit retained one row and the initial recipient. Delivery inside the transaction was refused. Simulated acceptance, ambiguous response and preflight failure persisted Sent, Uncertain and Failed with 1, 1 and 0 attempts. Replaying attempted deliveries did not call the transport again. | Fake transport only. No external recipient or SMTP connection. |
+| T09 | A branch 10 user could not generate a stale batch containing branch 20. Five visible agreements produced four invoices totalling 500. Only 231 and 232 merged. Replaying generated IDs and amounts on SQLite returned both lines. Moving one line to branch 20 in setup hid the entire group. | Separate generation and SQL read fixtures. |
+| T10 | Conflicting print flags injected at the source boundary returned RentalInvoiceGroupIncompatible before any invoice or journal. | [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) is open for printed grouping. |
+| T17, T38 | Standalone funding of 40 blocked allocation. A further 60 made the advance eligible. A separate receipt-origin variant used one linked receipt of 100. Each allocation of 70 produced balanced bridge totals of 70, tax debit 3.33 and 30 remaining. Reload and replay by the same request ID kept 30. A further 31 failed. Cancellation was refused until enabled, restored 100 and kept the bridge voided on replay. A new request ID for 70 left 30. | Seeded posted documents and funding links. Discarded the response and cleared tracking to simulate retry. No network interruption or durability claim. |
+| T21 | See the reconciliation below. | [R06](REGRESSION_TEST_MATRIX.md#r06) remains partial. |
+
+### T21 · Procurement and settlement
+
+1. Seeded approved request and order for ten, receipt for six and a posted bill for four at 10 plus 2 input tax. Receipt availability fell from six to two for invoicing. The return picker distinguished two unbilled and four billed units.
+2. Saved a physical return of three. A duplicate reservation returned 409. Stock remained six until approval and fell to three once. The credit for those three could be created only once. Approval left stock at three and posted supplier debit 31.50, inventory credit 30 and tax credit 1.50.
+3. The [goods return contract](../PURCHASE_RETURN_GOODS_CONTRACT_FREEZE.md) requires explicit matching. After credit approval the bill still showed 42, with 31.50 available as a separate debit source. Applying it once left 10.50. The posted supplier payment supplied by the fixture then allocated 10.50. Repeating the match and payment failed. No payment capacity or eligible target remained. One link matched the payment line.
+4. In two independent B-08 variants a pending reservation on a bill of 42 restricted the available amount to 12. The old request returned 409 and created no link. Applying 12 succeeded. Another 0.01 was refused. Marking the note void in setup released 30. Applying that brought actual links to 42. This did not exercise the debit note void command.
+
+The test uses service calls for goods return, credit, approval, bill matching and payment allocation. Upstream documents, payment posting and opening ledger lines are fixtures. The branch stock reader checks quantity. The amount checks reconcile the posted bill and credit, without claiming independent inventory costing, a paid-before-return scenario or a complete operator journey.
+
+### Reproduction and boundaries
+
+- [Application manifest](evidence/Z2-20261216-03/files.csv) identifies the ten application files changed or extended in this cycle by local byte hash and base commit. Prior cycle changes are still present. Only documentation and sanitized evidence belong to the documentation PR.
+- Use the cycle 01 dotnet test command with the full classes in the [result list](evidence/Z2-20261216-03/backend.csv), except RentalSettlementPhasesTests limited to Billing_ and Rental_charge_is_released, and RentalWave2AuditTests limited to Billing_. Join the fully qualified prefixes with OR. The focused rebuild recorded 44 warnings including the existing BillService.UpdateCoreAsync warning. No edits to the schema or live data.
+- The first compile needed test imports. In two attempts the InMemory provider could not run the keyless ownership UNION for T09. Read generated keys and totals separately and exercise the mapped read on relational SQLite. No production query or permission change was needed. The procurement test initially assumed automatic credit matching. After adding explicit matching, the test needed the actual BillService dependency at payment allocation. Both setup issues were resolved before reproducing B-08.
+- Angular used the same temporary selection procedure as cycle 01 with [five specs](evidence/Z2-20261216-03/angular.csv) and one build worker. Chrome Headless 159 reported 20 successes, with a Node deprecation warning. ESLint on invoice-guide.ts and bills-topic.ts and ng build --configuration development --source-map=false to a temporary directory passed. This covers compilation and selected components. No device or visual acceptance.
+- All fixtures use disposable EF InMemory or SQLite. No SQL Server writes, hosted tests, email delivery, migration or deployment. The first and second cycles are separate baselines. No repeated attempt is added to this run.
+
+Phase two remains open for D03, operator and device checks, concurrency on the target provider, historical data, costing and final output reconciliation. [Independent financial review of phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open.

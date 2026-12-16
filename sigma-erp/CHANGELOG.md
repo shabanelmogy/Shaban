@@ -2,6 +2,8 @@
 
 ## 2026-12-16 — Phase two audit
 
+- Recorded the rental rebilling decision, both bill allocation retests and partial evidence for 13 scenarios in [cycle 03](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03).
+
 - Recorded [cycle 02](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) with local fixes for sales reporting and order drafts, fixture corrections and rental lifecycle evidence. Both phases remain open.
 
 - Started [billing, collections and purchasing](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md) with isolated results and six open findings. Preserved the pending phase one finance decision.

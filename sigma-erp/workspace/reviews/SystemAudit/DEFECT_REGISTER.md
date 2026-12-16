@@ -213,7 +213,7 @@ Retest with the original data shape, permissions, language and environment. Reta
 <a id="wave-two-01"></a>
 ## Phase two · Z2-20261216-01
 
-[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All six were open at the end of cycle 01. See [cycle 02](#wave-two-02) for current dispositions. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
+[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All six were open at the end of cycle 01. See [cycle 02](#wave-two-02) and [cycle 03](#wave-two-03) for subsequent decisions. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
 
 | Finding and priority | Evidence and diagnosis | Required retest and owner |
 | --- | --- | --- |
@@ -238,3 +238,13 @@ Retest with the original data shape, permissions, language and environment. Reta
 | B-05 | B11 and B12 observed one cancellation, a closed subscription and media readiness only after source completion. | Local fix verified. |
 | B-06 | B09 and B10 distinguished the retained unapproved charge from the released voided charge. B14 reissued once and rejected a replay. | Open for Billing and Finance to confirm whether void should release the source. Current behavior preserved. |
 | B-07 · S2 · Unsaved order | B11 exposed a lost dirty flag before save and after capacity rejection. B11 final and B12 retained both the quantity and dirty state. | Local fix verified. Check the browser exit prompt during device testing. |
+
+<a id="wave-two-03"></a>
+## Phase two · Z2-20261216-03
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-03) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 December 2026
+
+| Finding | Reproduction and retest | Disposition |
+| --- | --- | --- |
+| B-06 · Rental void | Owner confirmed release of periods and charges on eligible void. A new invoice consumed the released period once. The original flagged journal and item history remained. Unapproval kept charge consumption. | Decision resolved. Updated contracts and guide. No invoice runtime change or retrospective rewrite. |
+| B-08 · S2 · Payables · Pending debit note | A pending 30 on a bill of 42 was ignored in both Allocation and Allocate Supplier Debit. Each accepted a stale request for 42 in isolation. This could consume the reserved balance and obstruct note approval. The shared pending-note query now limits both workflows to 12. Stale saves returned 409, with no link. After applying 12, releasing the hold allowed the final 30. | Local correction verified in both directions. Check concurrent edits on SQL Server and the amount shown to each operator before acceptance. No live financial loss established. |
