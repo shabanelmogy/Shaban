@@ -2,6 +2,8 @@
 
 ## 2026-12-16 — Phase two audit
 
+- Recorded [trial deployment and bill 11 verification](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08). Removed the bill detail demo exclusion. External and financial review remain open.
+
 - Recorded [cycle 07](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) with net receipts, stock valuation, navigation, print, posted tax, discount and period checks. Confirmed D03 and separated [external review](workspace/reviews/SystemAudit/PHASE_TWO_EXTERNAL_REVIEW_AR.md) from the local results.
 
 - Recorded [cycle 06](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06) with advance funding, competing allocations, reversal, tax output, detail navigation and A4 checks. Classified the [remaining hosted invoice records](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#review-06) without changing them.

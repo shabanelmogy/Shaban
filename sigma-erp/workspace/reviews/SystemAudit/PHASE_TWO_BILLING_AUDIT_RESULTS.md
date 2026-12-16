@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-07](#cycle-07) · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-08](#cycle-08) · 16 December 2026 · Codex |
 | Decision | Local run recorded separately. [External acceptance](PHASE_TWO_EXTERNAL_REVIEW_AR.md) remains open. D03 confirmed. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-07) · [Findings](DEFECT_REGISTER.md#wave-two-07) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-08) · [Findings](DEFECT_REGISTER.md#wave-two-08) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -376,3 +376,24 @@ Hosted bill 11 detail returned 500 on both routes. Allocation returned 200 with 
 [Statement comparison](evidence/Z2-20261216-07/statement.csv) · Both 3 December debits of 1050 are represented in order as limousine then advance. The initial text date filter missed parsed DateTime values. The corrected comparison returned HTTP 200 for each view and cutoff. At 10 December both were outstanding in full. On 11 December the limousine allocation reached 100 and outstanding became 950. The advance stayed at 1050. Ledger mode retained the original debit with a separate allocation and a fourth transaction. Do not treat the ledger debit as the outstanding amount.
 
 **Local conclusion.** The selected phase two run is complete. The three fixes passed their local retests. [External checks](PHASE_TWO_EXTERNAL_REVIEW_AR.md) and financial acceptance remain open. No deployment, merge or approval of a complete module.
+
+<a id="cycle-08"></a>
+## Cycle 08 · Trial deployment and hosted bill 11
+
+16 December 2026 · Z2-20261216-08 · B54–B56 · Owner requested merge, deployment and retest, with external and financial approval explicitly open.
+
+### B54 · Merge and release
+
+Merged [backend #20](https://github.com/hhelwany/SiGma/pull/20) into Test at eb91a95a and [frontend #43](https://github.com/hhelwany/SiGmaAngularFrontEnd/pull/43) into master at 7104abf3. Verified that the resulting trees equal 31e1c683 and 0bba079e respectively. Staged the two affected sites using the project publish functions for HostedDevelopment. The staging build reported 13 C# warnings and seven Angular warnings. No schema change or reconfiguration of other sites.
+
+Web Deploy at about 22:33 and 22:35 Cairo time returned 17 changes for site 74 and 1266 for site 75 with zero deployment warnings. The site 75 entry point changed from main-LDMISHZY.js to main-DVZAH3XW.js. The [14 initial JS and CSS resources](evidence/Z2-20261216-08/assets.csv) served after publication matched the staged files by SHA-256.
+
+### B55 · API and trial data
+
+[Hosted reads](evidence/Z2-20261216-08/bill11.csv) · Login via 81 and read-only ERP access at 74. First current-access read took 27.067 seconds. Bill/GetById/11 returned 200 in 2882 ms and 836 ms on repeat. The navigation variant returned 200 in 922 ms. Both found one line for branch 2, total 1000, tax 0. The journal had two lines totalling 1000 debit and 1000 credit. The previous 500 did not recur.
+
+The allocation chooser correctly refused a new allocation (409). Read-only reconciliation showed posted bill journal 69, posted matching journal 117 for 500, and pending debit note 29 reserving 500 with unposted journal 89. Outstanding is 500. Available to allocate is zero. No financial write, posting, cancellation or data repair performed.
+
+### B56 · Published screen
+
+[Chrome views](evidence/Z2-20261216-08/views.csv) at 22:36 Cairo time. Signed in through the hosted login form and opened Bill/details/11 at 1440×900. Reloaded at 390×844. Both detail responses succeeded and reported canAllocate false. The detail fields and 1000 total were visible with no horizontal page overflow. This resolves the hosted B-09 demo exclusion for this document. Viewports were emulated. [External review](PHASE_TWO_EXTERNAL_REVIEW_AR.md), independent financial sign-off for both phases and the other historical exceptions remain open.

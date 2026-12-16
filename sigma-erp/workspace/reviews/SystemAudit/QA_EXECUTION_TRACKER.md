@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two cycle 07, external and phase one acceptance open |
+| Baseline | 2026-12-16 · phase two cycle 08, external and phase one acceptance open |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -720,6 +720,17 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 | B51 | T17, T38 | Closed month blocked reversal, reopening restored 100 | [Tests](evidence/Z2-20261216-07/backend.csv) |
 | B52 | T10 and regression | D03 confirmed. 89/89 backend and 5/5 Angular | [Files](evidence/Z2-20261216-07/files.csv) |
 | B53 | Hosted trial | Limousine and advance verified. Bill 11 failed on host only | [GET](evidence/Z2-20261216-07/hosted.csv) · [Statement](evidence/Z2-20261216-07/statement.csv) |
+
+<a id="wave-two-08"></a>
+### Z2-20261216-08 · Hosted retest
+
+Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) · [B-09](DEFECT_REGISTER.md#wave-two-08) · [Outstanding approvals](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
+| Attempt | Scope | Observed result | Evidence |
+| --- | --- | --- | --- |
+| B54 | Trial 74 and 75 | Two packages published, 14 entry assets matched | [Assets](evidence/Z2-20261216-08/assets.csv) |
+| B55 | T21 · Bill 11 | Both detail routes 200. Debit and credit 1000 each. No available allocation | [API](evidence/Z2-20261216-08/bill11.csv) |
+| B56 | Hosted Chrome | Detail and total visible at both widths | [Views](evidence/Z2-20261216-08/views.csv) |
 
 ### Template for subsequent runs
 

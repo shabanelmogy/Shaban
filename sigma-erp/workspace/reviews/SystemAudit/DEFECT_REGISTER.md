@@ -302,3 +302,8 @@ Local fixes await deployment verification. [Historical exceptions](DATA_CORRECTI
 Hosted retest pending. No deployment in this cycle.
 
 **B-09 hosted follow-up.** The deployed trial still returned HTTP 500 on bill 11 for both detail routes. [The PR service read both successfully](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) against the same trial data. The allocation endpoint showed 500 due. Exclude the detail screen from the demo until a matched deployed build is verified. The initial sign-in 503 cleared on retry. Root cause unconfirmed.
+
+<a id="wave-two-08"></a>
+## Phase two · Z2-20261216-08
+
+**B-09 · Hosted retest passed for bill 11.** After deployment both detail endpoints returned 200. The [desktop and mobile views](evidence/Z2-20261216-08/views.csv) displayed the saved amount. The [409 on the allocation chooser](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) is consistent with the pending reservation. The demo exclusion for these bill details is lifted. External and financial reviews remain open.
