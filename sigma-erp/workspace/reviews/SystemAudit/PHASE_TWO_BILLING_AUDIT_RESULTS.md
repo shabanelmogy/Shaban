@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-03](#cycle-03) · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-04](#cycle-04) · 16 December 2026 · Codex |
 | Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-03) · [Findings](DEFECT_REGISTER.md#wave-two-03) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-04) · [Findings](DEFECT_REGISTER.md#wave-two-04) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -175,3 +175,52 @@ The test uses service calls for goods return, credit, approval, bill matching an
 - All fixtures use disposable EF InMemory or SQLite. No SQL Server writes, hosted tests, email delivery, migration or deployment. The first and second cycles are separate baselines. No repeated attempt is added to this run.
 
 Phase two remains open for D03, operator and device checks, concurrency on the target provider, historical data, costing and final output reconciliation. [Independent financial review of phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open.
+
+
+<a id="cycle-04"></a>
+## Cycle 04 · Local runtime, concurrency and print
+
+16 December 2026 · Z2-20261216-04 · The owner requested browser, concurrency and printing checks plus fixes. Keep the [rental decision](#cycle-03) and [phase one review](PHASE_ONE_FINANCE_REVIEW_AR.md) unchanged. No deployment.
+
+| Concern | Rule and reference | Verification |
+| --- | --- | --- |
+| Detail and loan schedule | BE7, BE15, BillService.LoadSavedInstallmentsAsync, BillProfiler | Keep the authorized bill as owner. Filter the optional plan and effective rows without changing the response contract. Check relational translation and runtime reads. |
+| Lookups and routes | UI26, BE8, purchaseRequestAccess and AssetTypeService | Match the editor and action dependencies to the actual resource. Keep server authorization in place. |
+| Concurrent saves | BE15, BillPayableCapacityReader and AllocateBillCoreAsync | Two scoped users on a separate LocalDB copy. Compare status, allocation links and totals. |
+| Viewports and print | UI1, UI13, UI20, ReportPrintSession | Inspect routes, action reachability, paper and restoration in both directions. Preserve existing print grouping pending D03. |
+
+**Viewport contract before edits.** Use the short-screen option of the existing FilterPanel as in Receipt for the affected registers and candidate readers. Keep the Bill editor tabs, totals, footer, validation, access and one parent form. Place type selection in the scrollable Basic pane and keep the saved type visible in read mode. UI21 assigns print visibility to styles.scss under ReportPrintService. Existing no-print markers must suppress controls on paper. No change to fields, tax, document ordering or D03.
+
+### Runtime scope and repeatability
+
+Codex · 16 December 2026 · [Run ledger](QA_EXECUTION_TRACKER.md#wave-two-04) · [Defects](DEFECT_REGISTER.md#wave-two-04) · [Application files](evidence/Z2-20261216-04/files.csv).
+
+- Restored separate checksum / COPY_ONLY LocalDB copies for ERP, identity and subscriptions. Checked all six physical files and guarded setup against the wrong instance, database, tenant or branch. No writes to the source databases or hosting. No deployment, migration or outbound mail.
+- Used two test identities without tenant administration in branch 1 of tenant 47001. The editor had AssetType.Lookup. The other account had Asset.Lookup without AssetType.Lookup. These are synthetic permission profiles. Actual operator grants still need review. Angular development output used local port 4288 with only the service port mappings changed in memory. Server, identity and subscription endpoints used local HTTPS on 7218, 7220 and 7242. Browser requests outside that set were blocked. API scripts used the system certificate store after the first certificate error. No certificate validation bypass or production settings change.
+- [Eight focused backend tests](evidence/Z2-20261216-04/backend.csv) passed. The initial relational fixture passed 7/8. SQLite cannot execute the separate lifecycle APPLY query. The final SQLite test executes both real projections, including missing plan, deleted, superseded and foreign rows. The full detail endpoint ran against SQL Server LocalDB. The earlier cycle counts overlap this selection.
+- Chrome Headless 159 ran [12 selected spec files](evidence/Z2-20261216-04/angular.csv), 47/47 passed. Used the temporary tsconfig procedure from cycle 01. ESLint passed on the changed voucher templates, bill access and guide. Development build passed with source maps off and one worker. Node reported util._extend deprecation and Angular warned about disabled binding on a reactive form. No failing assertion. The manifest records local file bytes on top of earlier uncommitted work.
+
+### B22–B25 · Reads and simultaneous writes
+
+| Check | Observed on the isolated runtime | Reconciliation |
+| --- | --- | --- |
+| B22 · bill detail and create | Before correction GetById/102 returned 500. Isolating query translation located the nested installment projection under the conditional plan. Separate scoped projection restored 200 for 102, 103, 105 and 106. Bill 105 returned only two current installments of 21 in January then February 2027 despite reversed input and a deleted row. | Editor loaded AssetType/GetSelect with 200 after the lookup correction. The other identity reached /access on direct create. The initial request-list denial was a singular permission name in setup. With PurchaseRequests.View the list loaded. |
+| B23 · same target, two paths | Bills 103 and 104 each carried a posted 42 and pending debit note 30. Both stale attempts for 42 returned 409. With 12 available, the general bill source won for 103 and the direct attempt returned 409. Two direct attempts on 104 yielded one 200 and one 409. | SQL showed one link for 12 on each target. Posted due 30 and reserved 30, so available zero. Both detail responses returned CanAllocate false. Bill 105 retained the action. Pending amounts did not close the bills. |
+| B24 · last source balance | The same debit source on bill 106 had 18 left. Bill 102 had 40 due after an earlier 60 allocation. Competing direct and source-side posts for 18 produced 409 and 200. Retrying the source returned 409. | One new 18 link, due 22. Source 402143 distributed 12 + 12 + 18 = 42. Exhausted source disappeared. No extra journal from any matching operation. |
+| B25 · same rental period | Both previews agreed on 100, zero tax, due 31 December. Simultaneous generation gave one 200 and one 409. Replay returned 409. | Exactly one period for 15–16 December on invoice 147. Fifteen days from 16 December gives 31 December. Journal 200958 remained unposted with debit and credit of 100 each. Journal count moved from 29 to 30. Zero mail rows. |
+
+[Write timings and statuses](evidence/Z2-20261216-04/writes.csv) record four pairs dispatched in the same client millisecond from independent authenticated contexts, plus two stale submissions and four retries. A 409 is the expected conflict. Timings include local contention. This sample does not establish transaction overlap at a specific SQL statement, throughput or real network recovery. No void, approval or customer delivery was performed in this runtime cycle.
+
+### B26–B28 · Browser and print
+
+**B26.** [156 layout observations](evidence/Z2-20261216-04/viewports.csv) cover 13 route states in Arabic RTL and English LTR. Chrome 159 used touch emulation at 320×640, 390×844, 667×375 and 768×1024, then pointer contexts at 1024×768 and 1440×900. The light-theme run found no page overflow or visible error component. The over and v columns measure document overflow in CSS pixels. Tables may scroll internally. Hit measures a first-row action when present, not every control. Rows and totals are synthetic.
+
+- Before correction the short-screen filters hid the first result. After collapse, [Bills](evidence/Z2-20261216-04/v9-bills-ar-667.png) and Invoices showed reachable actions. Expanding and searching by touch returned four bills and one invoice in both languages. [32 dark-theme searches](evidence/Z2-20261216-04/search.csv) returned HTTP 200 across the two registers, rental and lease candidate readers, purchase requests, orders, receipts and returns at 667×375 and 1440×900. Empty purchasing lists verify search and empty state only. No populated purchase journey was inferred. Tax advance creation showed an unconfigured deferred revenue account. No advance was submitted.
+- **B27.** [Create](evidence/Z2-20261216-04/v9-create-ar-667.png) places type selection in Basic Information. At 667×375 the earlier 4–5 pixel field area gave way to a 197 pixel scrollable form. All six touch footer checks passed after scrolling. [Saved lines](evidence/Z2-20261216-04/lines9-bill-ar-667.png) now show the first row in a 123 pixel table area. All [12 line checks](evidence/Z2-20261216-04/editor.csv) reached the first cell across create, ordinary and installment bills, two languages and two sizes. Additional 667-wide checks at heights 559, 560 and 561 retained access to the footer. No editing or deletion of saved rows in this run.
+- **B28.** [12 A4 outputs](evidence/Z2-20261216-04/print.csv) from the actual Print button at 390 and 1440 in both languages. The harness intercepted the native dialog, emulated print media, generated Chrome PDFs and dispatched afterprint. Each showed the expected amount with zero visible marked actions and restored the shell. All eight corresponding page pairs had identical SHA256 hashes after rendering with pdftoppm at 900 pixels. The [ordinary bill](evidence/Z2-20261216-04/p-v9-regular-ar-390-1.png) showed 42 on one page. The loan showed two installments of 21 on [page one](evidence/Z2-20261216-04/p-v9-bill-en-390-1.png) and total 42 on [page two](evidence/Z2-20261216-04/p-v9-bill-en-390-2.png). Paid is the seeded installment status. [Rental output](evidence/Z2-20261216-04/p-v9-invoice-ar-1440-1.png) showed dates, amount 100, tax zero and total 100 on one landscape page. Print grouping under D03 is unchanged. Physical printers and native mobile dialogs were not exercised.
+
+**Localization dependency.** The older database catalog overrode the corrected Arabic source for invoice.amount and invoice.amtAndTax. Neither key had a tenant override. Exported 53,353 values with [the backend localization workflow](../BILLS_ACTIONS_CONTRACT_FREEZE.md#localization-release) and imported the verified catalog only on the isolated ERP copy. Version 352b4914cba50c8c9cfde2c58fd390d52fa67f153dd73605201e80e0877b975c. SQL and both Arabic PDF contexts returned المبلغ and المبلغ + الضريبة. Environments on the old catalog still need the matching release import. No hosted database was changed.
+
+**Attempt history.** A suspended network interrupted an earlier dark run and setup timed out once. After recovery, simultaneous sign-ins with the same test identity produced a 409 concurrency conflict in two pairs. Staggered sign-ins succeeded. This is separate from the two-user billing races. The first light search listener shadowed its route variable. The corrected listener matched all four responses. A desktop footer probe while lookups were pending missed the button. After waiting for enabled state it passed. A follow-up assumed Basic was selected across routes and timed out twice. Explicit selection passed in Arabic on both sizes. The browser canceled some duplicate lookup requests. Replacement reads returned 200. Counts use only the completed sample per variant.
+
+**Disposition.** Local retests passed for the listed fixes. No root accepted. Keep phase two open for operator roles, real devices and printers, populated purchasing and advance workflows, long records, historical data, costing, grouping D03 and finance reconciliation. The four temporary listeners were stopped. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately.

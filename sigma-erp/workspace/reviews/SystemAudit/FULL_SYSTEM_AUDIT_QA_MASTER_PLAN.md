@@ -40,7 +40,7 @@
 
 ## ابدأ من هنا
 
-بدأت [المرحلة الثانية](PHASE_TWO_BILLING_AUDIT_RESULTS.md) يوم 16 ديسمبر 2026. سجّلت [الجولة الثالثة](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) قرار إعادة الفوترة وإصلاح حجز إشعار الخصم المعلّق. راجع [محاولات التنفيذ](QA_EXECUTION_TRACKER.md#wave-two-03) و[حالة الملاحظات](DEFECT_REGISTER.md#wave-two-03). تظل المرحلة الأولى مفتوحة إلى حين [الاعتماد المالي المستقل](PHASE_ONE_FINANCE_REVIEW_AR.md).
+بدأت [المرحلة الثانية](PHASE_TWO_BILLING_AUDIT_RESULTS.md) يوم 16 ديسمبر 2026. سجّلت [الجولة الثالثة](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) قرار إعادة الفوترة وإصلاح حجز إشعار الخصم المعلّق. اختبرت [الجولة الرابعة](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) التزامن على SQL Server محلي والطباعة وشاشات الموبايل والكمبيوتر. راجع [محاولات التنفيذ](QA_EXECUTION_TRACKER.md#wave-two-04) و[حالة الملاحظات](DEFECT_REGISTER.md#wave-two-04). لم يتغير قرار تجميع البنود عند الطباعة وما زال D03 مفتوحًا. تظل المرحلة الأولى مفتوحة إلى حين [الاعتماد المالي المستقل](PHASE_ONE_FINANCE_REVIEW_AR.md).
 
 [Start checklist](EXECUTION_READINESS.md#start) · [Progress dashboard](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Document lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Customer portal](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md)
 

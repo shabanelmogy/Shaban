@@ -248,3 +248,17 @@ Retest with the original data shape, permissions, language and environment. Reta
 | --- | --- | --- |
 | B-06 · Rental void | Owner confirmed release of periods and charges on eligible void. A new invoice consumed the released period once. The original flagged journal and item history remained. Unapproval kept charge consumption. | Decision resolved. Updated contracts and guide. No invoice runtime change or retrospective rewrite. |
 | B-08 · S2 · Payables · Pending debit note | A pending 30 on a bill of 42 was ignored in both Allocation and Allocate Supplier Debit. Each accepted a stale request for 42 in isolation. This could consume the reserved balance and obstruct note approval. The shared pending-note query now limits both workflows to 12. Stale saves returned 409, with no link. After applying 12, releasing the hold allowed the final 30. | Local correction verified in both directions. Check concurrent edits on SQL Server and the amount shown to each operator before acceptance. No live financial loss established. |
+
+<a id="wave-two-04"></a>
+## Phase two · Z2-20261216-04
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-04) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) · 16 December 2026
+
+| Finding | Reproduction | Local retest |
+| --- | --- | --- |
+| B-09 · S2 · Supplier bill detail | EF failed to translate the optional schedule, even for an ordinary bill. | Scoped plan projection. Four detail reads returned 200 and two effective installments were ordered correctly. |
+| B-10 · S2 · Bill editor | The route requested Asset.Lookup but the editor calls AssetType/GetSelect. | Corrected create and edit dependencies. Create loaded with the actual lookup permission. Direct create without it was denied. Edit was checked in source only. |
+| B-11 · S3 · Allocation availability | Posted due was fully reserved yet the bill still offered Allocation. | Batched pending amounts now inform CanAllocate. Both reserved bills hid the action while an eligible bill retained it. |
+| B-12 · S2 · Landscape | Filters displaced results. Fields shrank to 4–5 pixels and the saved table showed only paging. | Short-screen filter option, scrollable editor and minimum table height restored search, fields, first row and footer. |
+| B-13 · S3 · Print | Bill controls appeared on paper and rental dates wrapped within narrow cells. | Suppressed marked controls and applied a landscape page to rental lines. Matching render hashes on both widths. |
+| B-14 · S3 · Arabic invoice | Amount and amount plus tax were labelled as quantities. Old database text persisted after compilation. | Corrected the two Arabic keys and verified the release catalog import on the local copy. Existing installations require their matching catalog. |

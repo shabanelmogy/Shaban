@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two cycle 03, phase one awaiting independent acceptance |
+| Baseline | 2026-12-16 · phase two cycle 04, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -43,7 +43,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 
 | Case | Scope | Related checks | Proposed lead | Status | Run IDs |
 | --- | --- | --- | --- | --- | --- |
-| <a id="qt01"></a>[T01](END_TO_END_TEST_SCENARIOS.md#t01) | Periodic due date | [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
+| <a id="qt01"></a>[T01](END_TO_END_TEST_SCENARIOS.md#t01) | Periodic due date | [X01](CROSS_SCREEN_IMPACT_REGISTER.md#x01) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
 | <a id="qt02"></a>[T02](END_TO_END_TEST_SCENARIOS.md#t02) | Credit exposure boundary | [X02](CROSS_SCREEN_IMPACT_REGISTER.md#x02) · [D01](BUSINESS_RULES_DECISION_REGISTER.md#d01) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Receivables | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
 | <a id="qt03"></a>[T03](END_TO_END_TEST_SCENARIOS.md#t03) | Beneficiary tax split | [X03](CROSS_SCREEN_IMPACT_REGISTER.md#x03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Finance | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
 | <a id="qt04"></a>[T04](END_TO_END_TEST_SCENARIOS.md#t04) | February and lease schedule | [X04](CROSS_SCREEN_IMPACT_REGISTER.md#x04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
@@ -52,7 +52,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt07"></a>[T07](END_TO_END_TEST_SCENARIOS.md#t07) | Fine and toll event replay | [X07](CROSS_SCREEN_IMPACT_REGISTER.md#x07) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Fleet | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
 | <a id="qt08"></a>[T08](END_TO_END_TEST_SCENARIOS.md#t08) | Simulated email delivery | [X08](CROSS_SCREEN_IMPACT_REGISTER.md#x08) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
 | <a id="qt09"></a>[T09](END_TO_END_TEST_SCENARIOS.md#t09) | Branch and project grouping | [X09](CROSS_SCREEN_IMPACT_REGISTER.md#x09) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
-| <a id="qt10"></a>[T10](END_TO_END_TEST_SCENARIOS.md#t10) | Charge grouping and print | [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10) · [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
+| <a id="qt10"></a>[T10](END_TO_END_TEST_SCENARIOS.md#t10) | Charge grouping and print | [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10) · [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Billing | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
 | <a id="qt11"></a>[T11](END_TO_END_TEST_SCENARIOS.md#t11) | Tariff and block timing | [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11) · [D04](BUSINESS_RULES_DECISION_REGISTER.md#d04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Rental | Not Run | — |
 | <a id="qt12"></a>[T12](END_TO_END_TEST_SCENARIOS.md#t12) | Agreement attachments | [X12](CROSS_SCREEN_IMPACT_REGISTER.md#x12) · [D05](BUSINESS_RULES_DECISION_REGISTER.md#d05) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Not Run | — |
 | <a id="qt13"></a>[T13](END_TO_END_TEST_SCENARIOS.md#t13) | Approval and posting failure | [X13](CROSS_SCREEN_IMPACT_REGISTER.md#x13) · [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) · [R03](REGRESSION_TEST_MATRIX.md#r03) | Finance | Open | [V19](#wave-one-follow-up) · [V41](#wave-one-banking) |
@@ -63,7 +63,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt18"></a>[T18](END_TO_END_TEST_SCENARIOS.md#t18) | Payroll accrual and payment | [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Not Run | — |
 | <a id="qt19"></a>[T19](END_TO_END_TEST_SCENARIOS.md#t19) | Cost center precedence | [X19](CROSS_SCREEN_IMPACT_REGISTER.md#x19) · [D06](BUSINESS_RULES_DECISION_REGISTER.md#d06) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Finance | Open | [V51](#wave-one-fixes) |
 | <a id="qt20"></a>[T20](END_TO_END_TEST_SCENARIOS.md#t20) | Settings isolation and draft | [D08](BUSINESS_RULES_DECISION_REGISTER.md#d08) · [D10](BUSINESS_RULES_DECISION_REGISTER.md#d10) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Administration | Pass (local) | [H07](#hosted-runs) |
-| <a id="qt21"></a>[T21](END_TO_END_TEST_SCENARIOS.md#t21) | Purchasing through settlement | [R06](REGRESSION_TEST_MATRIX.md#r06) | Procurement | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) |
+| <a id="qt21"></a>[T21](END_TO_END_TEST_SCENARIOS.md#t21) | Purchasing through settlement | [R06](REGRESSION_TEST_MATRIX.md#r06) | Procurement | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
 | <a id="qt22"></a>[T22](END_TO_END_TEST_SCENARIOS.md#t22) | Rental through collection | [R05](REGRESSION_TEST_MATRIX.md#r05) | Rental | Not Run | — |
 | <a id="qt23"></a>[T23](END_TO_END_TEST_SCENARIOS.md#t23) | Unclassified store detection | [D09](BUSINESS_RULES_DECISION_REGISTER.md#d09) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Data owner | Not Run | — |
 | <a id="qt24"></a>[T24](END_TO_END_TEST_SCENARIOS.md#t24) | Tenant and protected record preview | [D09](BUSINESS_RULES_DECISION_REGISTER.md#d09) · [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Data owner | Not Run | — |
@@ -116,12 +116,12 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qi10"></a>[I10](INTEGRATION_TEST_MATRIX.md#i10) | Upgrade and cache | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Not Run | — |
 | <a id="qi11"></a>[I11](INTEGRATION_TEST_MATRIX.md#i11) | Recovery and retries | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Not Run | — |
 | <a id="qi12"></a>[I12](INTEGRATION_TEST_MATRIX.md#i12) | Profile isolation | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Deferred | [H06, C05](#close-runs) |
-| <a id="qu01"></a>[U01](RESPONSIVE_UI_QA_MATRIX.md#u01) | Register and paging | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V17](#wave-one-follow-up) · [V23–V25, V27](#wave-one-output) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) |
-| <a id="qu02"></a>[U02](RESPONSIVE_UI_QA_MATRIX.md#u02) | Filter panel | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) |
-| <a id="qu03"></a>[U03](RESPONSIVE_UI_QA_MATRIX.md#u03) | Financial editor | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V13](#wave-one-follow-up) · [V27](#wave-one-output) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) |
-| <a id="qu04"></a>[U04](RESPONSIVE_UI_QA_MATRIX.md#u04) | Line editor | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Not Run | — |
+| <a id="qu01"></a>[U01](RESPONSIVE_UI_QA_MATRIX.md#u01) | Register and paging | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V17](#wave-one-follow-up) · [V23–V25, V27](#wave-one-output) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
+| <a id="qu02"></a>[U02](RESPONSIVE_UI_QA_MATRIX.md#u02) | Filter panel | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
+| <a id="qu03"></a>[U03](RESPONSIVE_UI_QA_MATRIX.md#u03) | Financial editor | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V13](#wave-one-follow-up) · [V27](#wave-one-output) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
+| <a id="qu04"></a>[U04](RESPONSIVE_UI_QA_MATRIX.md#u04) | Line editor | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
 | <a id="qu05"></a>[U05](RESPONSIVE_UI_QA_MATRIX.md#u05) | Dialog and overlay | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) |
-| <a id="qu06"></a>[U06](RESPONSIVE_UI_QA_MATRIX.md#u06) | Reports and output | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V28](#wave-one-output) · [Cycle 05](#wave-one-fixes) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) |
+| <a id="qu06"></a>[U06](RESPONSIVE_UI_QA_MATRIX.md#u06) | Reports and output | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V28](#wave-one-output) · [Cycle 05](#wave-one-fixes) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
 | <a id="qu07"></a>[U07](RESPONSIVE_UI_QA_MATRIX.md#u07) | Portal and ERP entry | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Not Run | — |
 | <a id="qu08"></a>[U08](RESPONSIVE_UI_QA_MATRIX.md#u08) | Accessible interaction | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Not Run | — |
 
@@ -656,6 +656,21 @@ Codex · 16 December 2026 · [Case reconciliation and limits](PHASE_TWO_BILLING_
 | B19 | T21 · pending debit note | Before correction 1/3 with both stale saves accepted. After correction 3/3 including the B18 journey. | B-08 reproduced and retested. |
 | B20 | Combined backend regression | 93/93 passed, no skips | [Per-test outcomes](evidence/Z2-20261216-03/backend.csv) |
 | B21 | Bill and guide consumers | 20/20 Chrome Headless. Development build and ESLint passed. | [Five specs](evidence/Z2-20261216-03/angular.csv) · [Changed files](evidence/Z2-20261216-03/files.csv) |
+
+<a id="wave-two-04"></a>
+### Z2-20261216-04 · Runtime, simultaneous writes and output
+
+Codex · 16 December 2026 · [Fixture, attempts and limits](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) · [Findings](DEFECT_REGISTER.md#wave-two-04)
+
+| Run | Selection | Outcome | Evidence |
+| --- | --- | --- | --- |
+| B22 | Detail and access | 8/8 backend after fixture correction, four saved reads, allowed and denied create | [Backend](evidence/Z2-20261216-04/backend.csv) |
+| B23 | T21 · reserved targets | Two stale posts rejected. One link per target, 12 each | [Writes](evidence/Z2-20261216-04/writes.csv) |
+| B24 | T21 · shared source | Last 18 allocated once. Due 22 | [Writes](evidence/Z2-20261216-04/writes.csv) |
+| B25 | T01 · rental | Two previews, one invoice, one balanced draft. Conflict and replay rejected | [Writes](evidence/Z2-20261216-04/writes.csv) |
+| B26 | U01, U02 · lists and search | 156 route observations and 32 dark searches. Empty state limits apply | [Layout](evidence/Z2-20261216-04/viewports.csv) · [Search](evidence/Z2-20261216-04/search.csv) |
+| B27 | U03, U04 · editor | Footer and line samples passed. U04 moved from Not Run to Open. 47/47 component checks | [Angular](evidence/Z2-20261216-04/angular.csv) · [Files](evidence/Z2-20261216-04/files.csv) |
+| B28 | T10, U06 · print | 12 PDFs, 16 pages, eight matching pairs. D03 still open | [Output](evidence/Z2-20261216-04/print.csv) |
 
 ### Template for subsequent runs
 

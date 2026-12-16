@@ -118,3 +118,12 @@ Ownership after freeze: backend worker existing BillService.cs, model/config/lin
 ## 16 December 2026 · Pending debit note reservations
 
 [Phase two, B-08](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) aligns Allocation and Allocate Supplier Debit with supplier payments. Both target selectors and saves subtract active pending debit note amounts from posted due. A pending reservation neither settles the bill nor closes it. The posted allocation total remains unchanged until actual settlement. Voided or deleted notes release the reservation. An approved note uses its effective ledger allocation only. Source eligibility, currency and historical matching rules remain unchanged.
+
+## 16 December 2026 · Detail availability
+
+[Cycle 04](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) confirms that CanAllocate compares posted due with pending debit note reservations. Full reservation hides the action even when the bill remains open. Every save still rechecks available capacity. The optional loan plan is read separately for the authorized bill and tenant. Deleted and superseded installments are excluded. Create and edit use AssetType.Lookup for the asset type list. No grants are assigned automatically.
+
+<a id="localization-release"></a>
+### Invoice labels on a database-backed installation
+
+The Arabic customer invoice amount labels in the [output retest](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) use the release catalog. Follow SigmaBackend/tools/localization/README.md. Export from the exact Angular and API revisions with Export-LocalizationCatalog.ps1, verify the target and use the built ServerAPI operator mode --import-localization-catalog. Check tenant overrides independently. An Angular rebuild alone did not replace an older database baseline.
