@@ -2,6 +2,7 @@
 
 ## 2026-12-16 — Phase two audit
 
+- Added [historical corrections](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md) to every phase. Recorded [cycle 05](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05), independent journal line branches, trial-only assignments, reconciliation and remaining exceptions.
 - Recorded [cycle 04](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) with SQL Server races, bill access and detail fixes, responsive checks and A4 output. Both phases remain open.
 
 - Recorded the rental rebilling decision, both bill allocation retests and partial evidence for 13 scenarios in [cycle 03](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03).

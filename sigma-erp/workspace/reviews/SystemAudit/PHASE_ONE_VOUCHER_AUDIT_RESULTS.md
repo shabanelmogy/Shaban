@@ -1090,3 +1090,7 @@ Local SHA-256 prefixes · catalog.trx 6007DB500FCC, metadata.trx CCA0379EE98A an
 **Phase one remains open.** The documented S2 checks passed locally. Native device and keyboard verification, role and historical examples on the acceptance build, data-owner decisions on the selected stores and the [independent financial decision](PHASE_ONE_FINANCE_REVIEW_AR.md) remain outstanding. PF04 is indicative and D06 priority remains deferred. No sign-off or deployment.
 
 Suggested commits · Backend `test(permissions): verify scoped prerequisites and reset catalogue invariants` · Book `docs(audit): reconcile permission retests and voucher data ownership`
+
+## Historical data follow-up · 16 December 2026
+
+[Hosted corrections](DATA_CORRECTION_REGISTER.md#batch-05) reconciled three cheque collections, their receipts and journals. [Mixed-branch entries](DATA_CORRECTION_REGISTER.md#mixed) were retained. [Outstanding cases](DATA_CORRECTION_REGISTER.md#pending) include the early bounced cheque and incomplete older vouchers. These data checks do not replace the [independent review](PHASE_ONE_FINANCE_REVIEW_AR.md).

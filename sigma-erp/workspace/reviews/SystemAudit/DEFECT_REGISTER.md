@@ -262,3 +262,15 @@ Retest with the original data shape, permissions, language and environment. Reta
 | B-12 · S2 · Landscape | Filters displaced results. Fields shrank to 4–5 pixels and the saved table showed only paging. | Short-screen filter option, scrollable editor and minimum table height restored search, fields, first row and footer. |
 | B-13 · S3 · Print | Bill controls appeared on paper and rental dates wrapped within narrow cells. | Suppressed marked controls and applied a landscape page to rental lines. Matching render hashes on both widths. |
 | B-14 · S3 · Arabic invoice | Amount and amount plus tax were labelled as quantities. Old database text persisted after compilation. | Corrected the two Arabic keys and verified the release catalog import on the local copy. Existing installations require their matching catalog. |
+
+<a id="wave-two-05"></a>
+## Phase two · Z2-20261216-05
+
+[Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-05)
+
+| Finding | Reproduction and effect | Local retest |
+| --- | --- | --- |
+| B-15 · S2 · Goods credit balance | After matching 12 of 30, the return read only the original financial selections. Both reads and filters implied 30 remained while billing correctly offered 18. | Batched live journal links and server filters. Partial, full, deleted and voided matches tested. List and credit view display server balances. No new posting or change to historical selections. |
+| B-16 · S2 · Goods return mobile | The container breakpoint did not activate. At 390 px the collection had only 4 px usable width. | Explicit size container and stacked scrollable rows. Final table width 346 px. Desktop and short landscape rechecked. |
+
+[Legacy exceptions](DATA_CORRECTION_REGISTER.md#pending) stay open. A valid independent line branch is not a defect. No application release has been made.

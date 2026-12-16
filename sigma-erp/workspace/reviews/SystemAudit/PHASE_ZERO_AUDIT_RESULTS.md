@@ -286,3 +286,7 @@ Started manual sign-in on that form. Observation was interrupted during input. O
 **Production deferred by the owner.** [H06](#profile-test) remains a failed artifact check. Keep the trial separate from customer data. Before the first production deployment or onboarding real customers, reopen I12 and [DEF-Z01 and ENV-02](DEFECT_REGISTER.md#z0-host). Verify the rebuilt production package, runtime destinations, encrypted site routing, independent database connections and recovery evidence. Deferral expires at that boundary.
 
 No module or individual root receives business sign-off. I06, I10 and I11 remain outside this cycle. The next planned exercise is the [Payment and Receipt pilot](QA_EXECUTION_TRACKER.md#pilot).
+
+## Trial data follow-up · 16 December 2026
+
+[Cross-phase check](DATA_CORRECTION_REGISTER.md#batch-05) found no broken branch references in the sampled seven access and two preference rows. Duplicate and missing branch codes remain under review. No access change or repeat of hosted sign-in. The earlier trial closure remains limited to its recorded checks.

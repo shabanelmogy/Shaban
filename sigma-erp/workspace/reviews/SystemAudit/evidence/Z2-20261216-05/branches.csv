@@ -1,0 +1,6 @@
+"test","outcome","duration"
+"BranchRelationalReadTests.Whole_journal_checks_unfiltered_children_and_direct_child_reads_cannot_reveal_a_partial_document","Passed","00:00:00.0122034"
+"BranchRelationalReadTests.Invoice_header_totals_stay_whole_document_scoped_even_in_a_report_read","Passed","00:00:00.0210698"
+"BranchRelationalReadTests.Only_supported_generated_journals_can_use_line_branches_without_a_header_branch","Passed","00:00:00.1207228"
+"BranchRelationalReadTests.Report_effects_preserve_permitted_lines_from_mixed_journals_without_including_other_tenants","Passed","00:00:00.0035619"
+"BranchRelationalReadTests.Journal_effects_require_a_live_same_tenant_parent_and_fall_back_to_its_branch","Passed","00:00:10.8215799"

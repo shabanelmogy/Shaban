@@ -4,7 +4,7 @@
 |---|---|
 | Status | Draft |
 | Owner verification pending | yes |
-| تاريخ لقطة المصدر | 15 ديسمبر 2026 |
+| تاريخ لقطة المصدر | 16 ديسمبر 2026 |
 
 [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [الشاشات](SYSTEM_SCREEN_REVIEW_TRACKER.md) · [المسارات](ROUTE_AND_MENU_INVENTORY.md) · [الإعدادات](SETTINGS_MASTER_MATRIX.md) · [الحقول](SETTINGS_FIELD_INVENTORY.md) · [الأثر بين الشاشات](CROSS_SCREEN_IMPACT_REGISTER.md) · [القرارات](BUSINESS_RULES_DECISION_REGISTER.md) · [الاختبارات](END_TO_END_TEST_SCENARIOS.md)
 
@@ -44,3 +44,5 @@ Read dated amendments to the end. The October 20 decision supersedes the reversi
 | <a id="d19"></a>D19 | Confirmed | تاريخ تحصيل الشيك الوارد وصرف الشيك الصادر | قرار المالك في 15 ديسمبر 2026. لا يسبق التحصيل أو الصرف تاريخ أي شيك في الطلب الفردي أو الجماعي. يُسمح بنفس اليوم أو بعده. | [نتائج التواريخ](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cheque-dates) · [V42–V45](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-05) | الخزينة والمالية | [T32](END_TO_END_TEST_SCENARIOS.md#t32) · [T33](END_TO_END_TEST_SCENARIOS.md#t33) |
 | <a id="d20"></a>D20 | Confirmed | صافي سند البطاقة وضريبة العمولة عند التسوية | يُحسب تقدير ضريبة العمولة بنسبة الشركة عند حفظ السند. تحتفظ التسوية بمعدلها المحفوظ وهي مرجع صافي البنك الفعلي. لا يعاد حساب التاريخ بأثر رجعي. | [فرق الصافي والمطابقة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#bank-match) · [V42–V45](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-05) | المالية | [T34](END_TO_END_TEST_SCENARIOS.md#t34) · [A09](ACCOUNTING_VALIDATION_MATRIX.md#a09) |
 | <a id="d21"></a>D21 | Confirmed | نطاق مستحقات المورد | أكد المالك في 15 ديسمبر 2026 عرض كل مستحقات المورد المفتوحة حتى نهاية اليوم المحدد، بما فيها الفواتير السابقة لبداية الفترة، مثل كشف العميل. يخصم المسدد حتى ذلك اليوم فقط. يظل كشف الحركات وإجمالي مدين ودائن الفترة كما هما دون تغيير الترحيل. | [V59](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-06) · [إعادة الاختبار](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-07) · [FIN-V17](DEFECT_REGISTER.md#retest-07) | المالية | [PILOT-09](QA_EXECUTION_TRACKER.md#pilot-09) |
+| <a id="d22"></a>D22 | Confirmed | استقلال فرع السطر | أكد المالك يوم 16 ديسمبر 2026 جواز اختلاف فرع سطر القيد عن رأس الفاتورة. احتفظ بالفرع المسجل وتحقق من صلاحية الفرع والمصدر ونطاق التقرير. لا تفرض تطابق السطور مع الرأس. | [مثال](DATA_CORRECTION_REGISTER.md#mixed) | المالية | [توزيع الفروع](ACCOUNTING_VALIDATION_MATRIX.md#mixed-branches) |
+| <a id="d23"></a>D23 | Confirmed | تعيين تجريبي | الفرع ٢ للحركات غير المحددة فقط في قاعدة التجربة عند غياب التعارض. لا تغيّر أي فرع قائم. أبقِ الحالات المتعارضة للمراجعة. لا يتحول القرار إلى افتراضي للبرنامج. | [الدفعة](DATA_CORRECTION_REGISTER.md#batch-05) | مالك التجربة | [B36](QA_EXECUTION_TRACKER.md#wave-two-05) |

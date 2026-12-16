@@ -28,6 +28,8 @@
 
 [Cycle 10](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-10) · Both [S2 mobile findings](DEFECT_REGISTER.md#retest-10) passed local retests. PF04 remains under observation. [Independent Finance review](PHASE_ONE_FINANCE_REVIEW_AR.md) and acceptance-device checks remain open.
 
+[Phase two, cycle 05](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) · 43 backend checks and four scoped component cases passed. [Hosted corrections](DATA_CORRECTION_REGISTER.md#batch-05) affected 90 records. [Unresolved sources](DATA_CORRECTION_REGISTER.md#pending) remain open. No new acceptance.
+
 [Phase two, cycle 04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) · Four SQL Server races reconciled. Chrome covered 156 light layout states, 32 dark searches and 12 PDFs. U04 is now Open after line editor sampling. [B-09 through B-14](DEFECT_REGISTER.md#wave-two-04) passed local retests within the stated limits. Phase one finance approval remains pending.
 
 [Phase two, cycle 03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 93/93 backend and 20/20 Angular checks passed locally. The owner confirmed B-06. [B-08](DEFECT_REGISTER.md#wave-two-03) passed local retests on both bill allocation paths. All 13 scenarios remain open for operational acceptance.
@@ -120,6 +122,7 @@ The 10 temporary CustomerMVC views are held in the [retirement inventory](PLATFO
 | Z1-20261215-10 | UI and ledger · Codex | V79–V83 | Two S2 local retests passed | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V79–V83](QA_EXECUTION_TRACKER.md#wave-one-layout) | Open pending acceptance and Finance |
 | Z1-20261215-11 | Regression · Codex | V84–V87 | 17 additional catalogue test failures | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V84–V87](QA_EXECUTION_TRACKER.md#wave-one-regression) | Open · acceptance and independent Finance pending |
 | Z1-20261215-12 | Permission retests · Codex | V88–V90 | 56/56 and 13/13 focused retests | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V88–V90](QA_EXECUTION_TRACKER.md#wave-one-catalogue) | Open · owner decisions pending |
+| Z2-20261216-05 | Procurement and history · Codex | Earlier phases revisited | 38 + 5 backend, 4 component checks, 90 repairs | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B29–B36](QA_EXECUTION_TRACKER.md#wave-two-05) | Open · trial exceptions and approvals pending |
 | Z2-20261216-04 | Runtime and output · Codex | U04 started | 8/8 backend, 47/47 components, four races | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B22–B28](QA_EXECUTION_TRACKER.md#wave-two-04) | Open · D03 and operator acceptance pending |
 | Z2-20261216-03 | Billing and procurement · Codex | 13 partial cases | 93/93 backend, 20/20 components | Core 10 / 0 / 0 / 19 plus 51 open | 1 deferred | No module rate | [B15–B21](QA_EXECUTION_TRACKER.md#wave-two-03) | Open · D03 and operational checks pending |
 | {cycle} | owner | pending | 0 | pending | pending | not measured | references | open |

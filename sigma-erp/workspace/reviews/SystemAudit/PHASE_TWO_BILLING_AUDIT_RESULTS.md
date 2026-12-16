@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-04](#cycle-04) · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-05](#cycle-05) · 16 December 2026 · Codex |
 | Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-04) · [Findings](DEFECT_REGISTER.md#wave-two-04) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-05) · [Findings](DEFECT_REGISTER.md#wave-two-05) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -224,3 +224,42 @@ Codex · 16 December 2026 · [Run ledger](QA_EXECUTION_TRACKER.md#wave-two-04) �
 **Attempt history.** A suspended network interrupted an earlier dark run and setup timed out once. After recovery, simultaneous sign-ins with the same test identity produced a 409 concurrency conflict in two pairs. Staggered sign-ins succeeded. This is separate from the two-user billing races. The first light search listener shadowed its route variable. The corrected listener matched all four responses. A desktop footer probe while lookups were pending missed the button. After waiting for enabled state it passed. A follow-up assumed Basic was selected across routes and timed out twice. Explicit selection passed in Arabic on both sizes. The browser canceled some duplicate lookup requests. Replacement reads returned 200. Counts use only the completed sample per variant.
 
 **Disposition.** Local retests passed for the listed fixes. No root accepted. Keep phase two open for operator roles, real devices and printers, populated purchasing and advance workflows, long records, historical data, costing, grouping D03 and finance reconciliation. The four temporary listeners were stopped. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately.
+
+<a id="cycle-05"></a>
+## Cycle 05 · Operational procurement and prior records
+
+16 December 2026 · Z2-20261216-05 · T21 / R06. The owner requested runtime, purchasing and historical checks, corrections and documentation. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains separate.
+
+| Concern | Authoritative reference and shared owner | Expected comparison |
+| --- | --- | --- |
+| Request, order and receipt | BE14, PurchaseRequestService.PriceDetailsAsync, PurchaseOrderService and GoodsReceivedNoteService | Verify native creation and approval, blocked writes, conversion and receipt capacity. Preserve the distinct request estimate and supplier rate rules. |
+| Goods return after payment | BE15, [goods contract](../PURCHASE_RETURN_GOODS_CONTRACT_FREEZE.md), BillService.AllocateAsync and PaymentService | Return reduces stock once. A separate credit debits the supplier. Only explicit matches consume the credit. |
+| Credit balances | BE7/9/15, Service.GridFilterProjection, PurchaseReturnService and WhereLedgerEffective | Approved live credits use effective matches, including subsequent allocations. Keep one value for the list, both detail paths and filters before count. Preserve financial-only selections, branch scope and stored amounts. |
+| History | [Partial receipt contract](../PURCHASING_PARTIAL_GRN_BILLING_DOMAIN_API_CONTRACT_FREEZE.md), ProvenBillLine and SupplierStatementCutoffTests | Missing proof must not fabricate an amount. Inspect saved history and cutoffs without rewriting old bills. |
+
+### B29–B32 · Operational run
+
+[Execution](QA_EXECUTION_TRACKER.md#wave-two-05) · [Findings](DEFECT_REGISTER.md#wave-two-05) · [Application file hashes](evidence/Z2-20261216-05/files.csv) · [HTTP attempts](evidence/Z2-20261216-05/http.csv)
+
+- Restored three separate checksum-verified LocalDB copies from cycle 04. Verified the six files and isolated tenant, branch and local service settings. Used two synthetic roles, a stock item, unit and accounts in branch 1. Chrome signed in locally. The test harness submitted the business commands to the local HTTPS APIs. These were not manual form submissions. Hosted repairs are a separate operation below.
+- **B29.** Requested ten at 10. Editor approval returned 403. Conversion before approval returned 409. The approver released the request. Conversion succeeded once and an excess conversion returned 400. The receipt draft became available after order approval. Two drafts for six each competed for ten. One posted, the other exceeded four remaining. The request estimated 105 with standard tax. An unregistered supplier had zero bill tax. Checked the different rate sources without changing the estimate.
+- **B30.** Bill 107 reserved four at 10 from receipt 3, leaving two. Repeating returned 409. Approval posted 40 to stock against supplier. Payment 30232 posted 40 to supplier against cash and matched the whole amount. Repeating returned 409 and the settled bill no longer accepted allocations. Returning three billed units released order capacity to seven. Approving the physical return made no financial entry. Credit 2 posted supplier debit 30 and stock credit 30. Duplicate return and credit attempts returned 409.
+- **B31.** Matched 12 of credit 2 to older bill 102. Bill due changed from 22 to 10. Before correction both return reads still said 0 allocated and 30 free. The 12 and 18 filters missed the credit and 30 found it. After correction both reads showed 12 and 18. The two filters found the credit and 30 did not. Allocating the last 18 to bill 108 succeeded once, left 13.49 due and removed the exhausted source. Repeating returned 409. The list and both detail routes returned 30 and 0. The credit could not be voided. The list uses one settlement batch for the page. Grid expressions evaluate before count and paging. No per-row settlement query, schema or index change. No load or plan benchmark.
+- **B32.** Replacement receipt 5 posted seven. The earlier excess draft still failed. With a synthetic supplier tax registration, three units at 10 less 0.01 posted 29.99 to stock and 1.50 input tax against 31.49 payable. Returned all three and issued separate credits for one and two after removing the registration and changing the current tax link. Credits 4 and 5 preserved the original tax account, net 10 + 19.99 and tax 0.50 + 1.00. The last extra credit returned 409. Restored the tax link and verified the original supplier field. Six new journals balanced. Approved receipts 13 less physical returns 6 left 7, matching the picker split of 2 unbilled, 1 billed and 4 unbilled. Credits did not reduce quantity twice. This checks quantity and posting, not an independent valuation.
+
+### B33 · Historical reads
+
+| Probe | Observed |
+| --- | --- |
+| Five earlier and two new bills | Seven successful detail reads. The earlier set included a null type, five missing posted net snapshots and no received-line proof. The two new bills returned 40 and 31.49. |
+| Supplier statement from 1 December | November invoice of 100 remained outstanding at 100 through 14 December. Payment dated 7 December had allocation date 15 December. Due fell to 40 that day and 10 on 16 December after 18 and 12. The end date controls effective matches. |
+| Synthetic missing net on bill 107 | Saved bill remained readable. Only the two unbilled units were offered. Attempting a billed return returned 409. Restored 40. |
+| Synthetic missing receipt-line reference on bill 107 | Billing picker omitted receipt 3, returns returned 409 and bill preview returned 400. Restored line identity 3, verified both original fields and repeated the reads. |
+
+### B34–B36 · Checks, corrections and remaining scope
+
+- [Backend](evidence/Z2-20261216-05/backend.csv) recorded the pre-fix failure and 38 passing retests. Includes partial and complete matching, deleted allocation, voided counterpart, payment, receipt capacity, approvals, stock and supplier cutoff. [Five additional SQLite tests](evidence/Z2-20261216-05/branches.csv) covered restricted whole-document reads, mixed effects, supported headerless journals, fallback and invoice totals. ServerAPI debug build passed with 13 warnings. Used dotnet test on the branch access project with the listed methods and classes. Counts overlap earlier cycles.
+- [Ten populated list checks](evidence/Z2-20261216-05/lists.csv) used the cycle 04 client and corrected API. [Final development client](evidence/Z2-20261216-05/returns.csv) covered 12 Chrome views at 390×844, 1440×900 and 667×375. The grid showed the two credit balances. The shared allocation header displayed the stored amounts and was absent on physical return 1. A 390-wide page hid a 4-pixel collection inside an apparently fitting document. The editor now owns its size container. The table viewport measured 346, 726 and 623 pixels respectively. The wide table retains internal scrolling. No page overflow. These are emulated sizes, not native device passes.
+- Angular development build, six-file ESLint and four targeted PurchaseReturn Karma cases passed. The default spec project compiled unrelated failing fixtures including BalanceSheet. A temporary config outside the workspace was not found. Extending tsconfig.spec.json with only the return specs and declarations in the workspace succeeded, then the temporary config was removed. Chrome emitted shutdown warnings after success. The combined application suite remains unverified.
+- Attempt history includes a numeric discount instead of decimal text, a wrong supplier path, incorrect fixture link keys, missing statement permission on the editor role and a GET instead of POST for preview. Corrected the fixture or request and repeated. A cold local subscription check returned 503 once and succeeded on retry. The request log contains probes and expected denials, not a pass rate. An intercepted client reload lost local access and showed the access page. Serving the new build directly with a fresh sign-in passed. Navigation cancelled pending prior-route lookups. Temporary listeners stopped.
+- **B36.** The owner extended scope to correct earlier trial data and authorized branch 2 for missing branches without conflicting evidence. [Hosted before and after, exclusions and recovery](DATA_CORRECTION_REGISTER.md#batch-05) cover the operations database only. No new application deployment. Historical SQL checks do not establish hosted UI behavior. [Phase zero trial](PHASE_ZERO_AUDIT_RESULTS.md) remains separate. Phase one awaits [independent approval](PHASE_ONE_FINANCE_REVIEW_AR.md). Phase two stays open for unresolved history, actual operator journeys, advance workflows, valuation, devices and printers, D03 and finance acceptance.

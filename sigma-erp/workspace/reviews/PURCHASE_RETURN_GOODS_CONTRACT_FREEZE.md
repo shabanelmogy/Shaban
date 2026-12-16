@@ -98,3 +98,7 @@ Goods View shows credited/reserved quantities; derived credit shows original net
 tax and a read-only source-return link. Same-route ID changes reload the record.
 Bill's received-source response adds ReturnedQuantity independently of Reserved;
 remaining capacity excludes both. Angular displays and validates that new field.
+
+## Goods credit balance · 16 December 2026
+
+A live approved goods credit derives allocated value from effective tenant ledger matches in either direction, once per match. A later bill match reduces remaining value without editing the original credit. Exclude deleted links and voided counterparts. Preserve financial return selections. The grid, pre-page filters and both detail reads share this meaning. Show the three server amounts on the posted credit, never as a financial settlement on a physical return. See [partial, full, historical and display checks](SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05).

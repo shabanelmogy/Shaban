@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two cycle 04, phase one awaiting independent acceptance |
+| Baseline | 2026-12-16 · phase two cycle 05, phase one awaiting independent acceptance |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
@@ -672,7 +672,25 @@ Codex · 16 December 2026 · [Fixture, attempts and limits](PHASE_TWO_BILLING_AU
 | B27 | U03, U04 · editor | Footer and line samples passed. U04 moved from Not Run to Open. 47/47 component checks | [Angular](evidence/Z2-20261216-04/angular.csv) · [Files](evidence/Z2-20261216-04/files.csv) |
 | B28 | T10, U06 · print | 12 PDFs, 16 pages, eight matching pairs. D03 still open | [Output](evidence/Z2-20261216-04/print.csv) |
 
+<a id="wave-two-05"></a>
+### Z2-20261216-05 · Procurement and historical corrections
+
+Codex · 16 December 2026 · [Reproduction](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) · [B-15 and B-16](DEFECT_REGISTER.md#wave-two-05)
+
+| Run | Selection | Outcome | Evidence |
+| --- | --- | --- | --- |
+| B29 | T21 · Request to receipt | Approver split and excess rejection | [Attempts](evidence/Z2-20261216-05/http.csv) |
+| B30 | T21 · Payment before return | 40 fully settled, 30 separate credit | [Posting](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) |
+| B31 | T21 · Credit matching | Corrected 12/18 and 30/0 | [Retests](evidence/Z2-20261216-05/backend.csv) |
+| B32 | T21 · Original tax and discount | Two credits exactly cover 31.49 | [Reconciliation](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) |
+| B33 | R06 · Prior data | 7 saved reads, cutoff and two restored broken references | [History](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-05) |
+| B34 | U01 · Five populated lists | 10 local views | [Lists](evidence/Z2-20261216-05/lists.csv) |
+| B35 | Goods credit display | 12 views, 4 targeted specs | [Dimensions](evidence/Z2-20261216-05/returns.csv) · [Files](evidence/Z2-20261216-05/files.csv) |
+| B36 | Earlier phases and history | 90 trial records corrected, 108 effective journals balanced. 5/5 independent branch tests. | [Register](DATA_CORRECTION_REGISTER.md#batch-05) · [Tests](evidence/Z2-20261216-05/branches.csv) |
+
 ### Template for subsequent runs
+
+Attach the [historical data check](DATA_CORRECTION_REGISTER.md#gate) to every run, including earlier phases affected by changed data.
 
 Copy the following schema rows for each run. Join all records by run ID. Do not edit the original failed attempt during retest.
 
