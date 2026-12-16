@@ -28,6 +28,8 @@
 
 [Cycle 10](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#cycle-10) · Both [S2 mobile findings](DEFECT_REGISTER.md#retest-10) passed local retests. PF04 remains under observation. [Independent Finance review](PHASE_ONE_FINANCE_REVIEW_AR.md) and acceptance-device checks remain open.
 
+[Phase two, cycle 02](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) · 265/265 local .NET and 232/232 Angular checks passed with no file exclusions. [Local retests](DEFECT_REGISTER.md#wave-two-02) cover B-01 to B-05 and B-07. B-06 requires a financial rule decision. Both phases remain open.
+
 [Phase two, cycle 01](PHASE_TWO_BILLING_AUDIT_RESULTS.md) · T01–T04, T06–T10 and T21 moved from Not Run to Open. T05, T17 and T38 retain their earlier evidence and remain open. Six .NET failures, two repeated Angular failures and five blocked spec files are recorded in the [findings](DEFECT_REGISTER.md#wave-two-01). No phase one sign-off.
 
 | Scope | Definitions or rows | Current status | Authoritative ledger |

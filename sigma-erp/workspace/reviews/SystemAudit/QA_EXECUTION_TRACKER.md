@@ -626,6 +626,22 @@ Codex · 16 December 2026 · [Builds, expected values and limits](PHASE_TWO_BILL
 | B05 | Embedded order file alone | Fail · same two failures in 13 checks, already counted in B04 | [Reproduction](DEFECT_REGISTER.md#wave-two-01) |
 | B06 | Billing and lease service comparisons | Pass · 25 distinct comparisons | [Expected and observed](evidence/Z2-20261216-01/billing.csv) · void and print decisions separate |
 
+<a id="wave-two-02"></a>
+### Z2-20261216-02 · Local corrections
+
+Codex · 16 December 2026 · [Method and scope](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) · [Disposition](DEFECT_REGISTER.md#wave-two-02). Focused repeats do not add to the combined totals.
+
+| Run | Selection | Outcome | Evidence |
+| --- | --- | --- | --- |
+| B07 | Original invoice report cases on SQLite | Fail · three nullable projection failures after correcting schema defaults | B-01 |
+| B08 | Sales report, signed rental price and supplier targets | Pass · 11/11 | B-01 to B-03 |
+| B09 | Rental void and unapproval | Pass · 2/2 after supplying scoped test authorization | B-06 behavior only |
+| B10 | All original .NET selectors plus four new variants | Pass · 265/265 | [Comparison](evidence/Z2-20261216-02/backend.csv) |
+| B11 | Five blocked specs and the embedded order | Pass · 47/47 after fixture and component fixes | B-04, B-05 and B-07 |
+| B12 | All original 65 Angular specs | Pass · 232/232 | [Selection](evidence/Z2-20261216-02/angular.csv) |
+| B13 | Angular development build and ESLint | Pass · build succeeded, eight changed files clean | [Commands and warnings](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) |
+| B14 | Extended rental reissue, replay and credit exposure | Pass · 2/2 action checks then 3/3 including the related preview | B-06 rule pending |
+
 ### Template for subsequent runs
 
 Copy the following schema rows for each run. Join all records by run ID. Do not edit the original failed attempt during retest.

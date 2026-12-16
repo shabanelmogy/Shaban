@@ -4,12 +4,12 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Cycle | Z2-20261216-01 · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-02](#cycle-02) · 16 December 2026 · Codex |
 | Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
 [Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-01) · [Findings](DEFECT_REGISTER.md#wave-two-01) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## First cycle
+## First cycle · Z2-20261216-01
 
 Six backend failures and two reproducible Angular failures need investigation. Five more Angular specifications could not compile. The 25 billing comparisons below matched their expected values. No complete business journey or root has been accepted.
 
@@ -62,4 +62,56 @@ Use the isolated RentalSettlementPhasesTests fixture, its accounting rows and so
 
 The [32 roots](SYSTEM_SCREEN_REVIEW_TRACKER.md) remain open. This cycle covers selected document, settings, approval and report operations. It does not cover all routes, modes, role changes, keyboard behavior, RTL, layouts, cache invalidation, translation, print, history, accessibility, performance or release readiness. No new Speed or Odoo equivalence review was performed. [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11) remains a rental dependency with [D04](BUSINESS_RULES_DECISION_REGISTER.md#d04) pending. The [data ownership gate](DATA_RESET_COVERAGE.md#dr-gate) remains open for live stores. No K variant, approval row or regression pack inherits a pass from these runs.
 
-Reproduce the report projection on a disposable relational fixture first. Then align purchase test inputs to the current decimal contract, review both repeated UI failures and rerun all 65 files. Reconcile supplier payment history and the signed price fixture separately. Keep the original failed attempts for comparison.
+Original follow-up, addressed in [cycle 02](#cycle-02). Reproduce the report projection on a disposable relational fixture first. Then align purchase test inputs to the current decimal contract, review both repeated UI failures and rerun all 65 files. Reconcile supplier payment history and the signed price fixture separately. Keep the original failed attempts for comparison.
+
+<a id="fix-plan"></a>
+## Correction scope · 16 December 2026
+
+The owner requested correction of the phase two failures. Preserve the original attempts above. Do not change signed pricing, posting, access grants, stored documents, SQL schema or the independent finance gate.
+
+| Concern | Rule and reference | Target |
+| --- | --- | --- |
+| B-01 · UI07 and BE17 | [Invoice report contract](../SALE_REPORT_BASE_ON_INVOICE_CONTRACT_FREEZE.md), BE9 and SalesReportsService.InvoiceSaleRentalLines | Check the optional agreement on a relational fixture before changing the shared report. Preserve credit minus debit, source validation and branch scope. |
+| B-02, B-03 · BE8 and BE15 | RentalSettlementPhasesTests.Master_contract_enforces_the_exact_approved_line_price, Payment.RecordDecision and Master5 fixture isolation | Verify rejection without a quotation and acceptance of the approved price. Supply tenant and actor on generated approval logs in the test only. |
+| B-04 · UI14 and UI19 | BillPurchaseOrderDraft and the purchase document money controls | Preserve string money values in data, form and expectations. Keep counts and identifiers numeric. |
+| B-05 · UI13 and UI26 | PurchaseOrder details, sourceReadCancelled and baseEditable | End a captured session once. Assert media access both while loading and after the source is ready. Preserve independent cleanup. |
+| B-06 · BE15 | [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) and InvoiceActionService.ReleaseRentalSourcesAsync | Verify current void and unapprove semantics against newer decisions. No financial policy change by inference. |
+
+<a id="cycle-02"></a>
+## Cycle 02 · Fixes and local retests
+
+16 December 2026 · Z2-20261216-02 · [Run ledger](QA_EXECUTION_TRACKER.md#wave-two-02) · [Retest decisions](DEFECT_REGISTER.md#wave-two-02)
+
+The six original .NET failures passed on retest. All 65 Angular specifications compiled and ran together. The [application file manifest](evidence/Z2-20261216-02/files.csv) identifies the local edits and base revisions. The documentation PR contains evidence only. No deployment, hosted database, schema migration or live posting was involved.
+
+| Finding | Change and observation |
+| --- | --- |
+| B-01 | The report compared an optional projection to null. EF tried to materialize a missing agreement. The same three failures occurred on SQLite once the fixture honored the configured Boolean defaults. The query now checks the nullable agreement key and reads optional scalar fields. A standalone credit of 20 and a linked debit of 5 give −15 revenue. The independent row has blank agreement fields. The linked row keeps the agreement, status, vehicle and type on both providers. Missing original currency evidence is refused. |
+| B-02 | A master without a quotation is rejected. With an approved quotation, line 72 supplies 3900 even when the request supplies 4200. The test verifies the stored line, price and availability for invoicing. Pricing rules were preserved. |
+| B-03 | The generated supplier approval log now receives the payment subscription and creator in the test fixture. Both receipt types reach the reader and return the remaining 60 on 100 after allocating 40. |
+| B-04 | Updated five purchase specs for exact decimal text, preview responses, branch, actor and currency context. Numeric input tests separate local draft setup from cold lookup tests. The HTTP test controller answers settings and currency reads. Both enabled and disabled paths, exact amounts, numeric quantities, accessibility and focus remain asserted. |
+| B-05 | The merged session and access streams could notify twice. The first cancellation now completes the subscription. Media grants alone do not enable attachments during loading. Both states are checked. No production permission changed. |
+| B-07 · found during B-04 | Staging requests marked only the form dirty. Locking source fields recomputed that state. A capacity rejection could leave an unsaved draft without its warning. Marking selected quantities dirty preserves the edit state before save and after rejection. The selected quantity remains 10. |
+
+### B-06 · Rental invoice lifecycle
+
+The [row action decision](../INVOICE_ROW_ACTIONS_CONTRACT_FREEZE.md) specifies flag-only void without a reversing journal. The [earlier period guidance](../RENTAL_INVOICE_GENERATION_FINAL_RECONCILIATION.md) and [charge guidance](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retain consumption after void. Current code releases the source. The financial rule remains open. No runtime change was made to invoicing or posting.
+
+| Operation on rental invoice 611 | Observed state |
+| --- | --- |
+| Unapprove | The journal is unposted. Charge 601 stays assigned to 611. No new candidate is returned. |
+| Void | The original journal remains posted and flagged void. A second void fails. The original source row is soft-deleted. Charge 601 becomes the single available candidate. |
+| Preview, generate and repeat | One replacement invoice receives the charge. Replaying the same request fails. Two source rows remain, one historical row for 611 and one live row for the replacement. |
+
+The fixture uses EF InMemory, a test unit of work, an open test period, fixed account mappings and an authorizer limited to ManageApproval for invoice 611. No email was requested. This is sequential evidence for a supplementary charge. SQL Server locking, concurrent generators, recurring periods, traffic-fine linkage, driver invoices and post-settlement behavior require separate evidence.
+
+### Reproduction and evidence
+
+- B07 reproduced three nullable failures in six SQLite report checks before the query change. The initial SQLite seed had failed on Boolean defaults. B08 passed all 11 focused cases. B09 passed both rental actions after supplying the missing test request authorizer.
+- B10 used the cycle 01 dotnet test command with all 25 B01 class selectors and the B02 method prefix in one filter. [Backend reconciliation](evidence/Z2-20261216-02/backend.csv) matches 261 originals and four new variants. Only the master test suffix changed from supports_Fallback to requires_approved_price. All 265 passed with zero skips. SQL Server translation was checked without executing on SQL Server.
+- B11 initially stopped at a missing preview snapshot and suggested discount. The next run disconnected after 27 of 47 checks. Subsequent focused runs had 9, 8, 8 and 2 failures as setup and draft retention were corrected. The final six-file run passed 47/47. B12 used the cycle 01 ng test command with all 65 files and passed 232/232. The 47 are included in 232. The [Angular manifest](evidence/Z2-20261216-02/angular.csv) records membership and file hashes. Karma produced aggregate results and reactive-form disabled-attribute warnings. Node reported a deprecation warning.
+- B13 ran node node_modules/eslint/bin/eslint.js with all eight changed TypeScript paths. Zero diagnostics. The ng build --configuration development --source-map=false --output-path command succeeded with a temporary output directory.
+- B14 extended the B09 test after B10. Both action variants passed with actual replacement generation in the void variant. A final dotnet test used the B10 flags and the RentalSettlementPhasesTests method prefixes Rental_charge_is_released and Wave1_rental_invoice_preview_credit_exposure. All three passed. These repeats are excluded from the total. Recompiling the test project produced existing analyzer warnings.
+- Local SHA-256 prefixes for B07–B12 are D63048BB89CF, 2594610236D5, 26A46A5CF8E3, 13C8F681DB4A, C9CE587505CD and 06BC9F48B152. B13 build is 33B3652D1AEB. B14 results are 93BF7BD7B775 and 9E51E77CFD38. Raw logs stay outside version control.
+
+Phase two remains open. The 25 prior service comparisons were not rerun or added to these totals. D03, operational roles, device checks, historical records and live-store ownership remain separate gates. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) still awaits independent financial review.

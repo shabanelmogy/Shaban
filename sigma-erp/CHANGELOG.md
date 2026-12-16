@@ -2,6 +2,8 @@
 
 ## 2026-12-16 — Phase two audit
 
+- Recorded [cycle 02](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) with local fixes for sales reporting and order drafts, fixture corrections and rental lifecycle evidence. Both phases remain open.
+
 - Started [billing, collections and purchasing](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md) with isolated results and six open findings. Preserved the pending phase one finance decision.
 
 ## 2026-12-15 — Voucher fixes and retest

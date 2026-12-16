@@ -213,7 +213,7 @@ Retest with the original data shape, permissions, language and environment. Reta
 <a id="wave-two-01"></a>
 ## Phase two · Z2-20261216-01
 
-[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All findings open. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
+[Run history](QA_EXECUTION_TRACKER.md#wave-two-01) · [Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · All six were open at the end of cycle 01. See [cycle 02](#wave-two-02) for current dispositions. Priorities below apply to the test or acceptance impact. No production failure or posted misstatement has been established.
 
 | Finding and priority | Evidence and diagnosis | Required retest and owner |
 | --- | --- | --- |
@@ -223,3 +223,18 @@ Retest with the original data shape, permissions, language and environment. Reta
 | B-04 · S2 · Blocked purchase test build | B03 generated 26 TS2322 and 12 TS2345 diagnostics in [five files](evidence/Z2-20261216-01/compile.csv). Numeric inputs and expected values conflict with string-valued money contracts, including unitPrice and discount. No tests ran in B03. | Procurement UI QA to verify the contracts, update fixture types and expected values where justified and run all 65 files. Retain exact decimal assertions. |
 | B-05 · S2 · Embedded order | B04 and B05 both failed lease-quotation-source-access.spec.ts lines 269 and 336. Actor replacement gave two cancellation notifications instead of one. canAddDocument remained false after media grants. The component merges cancellation signals and also requires editability. The exact trigger needs isolation. | Purchase UI owner to distinguish notification count from stale publication, and source readiness from media permission. Repeat both cases before and after source load. No unauthorized write demonstrated. |
 | B-06 · S2 · Conflicting void rules | The [earlier policy](../RENTAL_CUSTOMER_BILLING_POLICY_CONTRACT_FREEZE.md) retains charge consumption after void. InvoiceActionService.cs lines 643–644 and 698–710 release the charge and fine on rental void. This is a source discrepancy. B06 only tested unconsumed events. | Billing and Finance to reconcile the effective rule, then test void versus unapprove, reversal history and single reissue. No change to source or historical data. |
+
+<a id="wave-two-02"></a>
+## Phase two · Z2-20261216-02
+
+[Run ledger](QA_EXECUTION_TRACKER.md#wave-two-02) · [Fixes and evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-02) · 16 December 2026. Local results only. The original failed attempts above remain the baseline.
+
+| Finding | Retest | Disposition |
+| --- | --- | --- |
+| B-01 | B07 reproduced the error on SQLite. B08 and B10 checked original amounts, missing evidence and both optional agreement paths. | Local fix verified. Real SQL Server execution remains pending. |
+| B-02 | B08 and B10 checked rejection without a quotation and 3900 on the approved line. | Fixture corrected. Pricing unchanged. |
+| B-03 | B08 and B10 returned 60 for both supplier receipt variants. | Fixture corrected. No change to approval or balances. |
+| B-04 | B11 and B12 compiled the five purchase specs and ran them with the original selection. | Local fix verified. |
+| B-05 | B11 and B12 observed one cancellation, a closed subscription and media readiness only after source completion. | Local fix verified. |
+| B-06 | B09 and B10 distinguished the retained unapproved charge from the released voided charge. B14 reissued once and rejected a replay. | Open for Billing and Finance to confirm whether void should release the source. Current behavior preserved. |
+| B-07 · S2 · Unsaved order | B11 exposed a lost dirty flag before save and after capacity rejection. B11 final and B12 retained both the quantity and dirty state. | Local fix verified. Check the browser exit prompt during device testing. |
