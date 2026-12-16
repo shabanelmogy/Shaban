@@ -274,3 +274,16 @@ Retest with the original data shape, permissions, language and environment. Reta
 | B-16 · S2 · Goods return mobile | The container breakpoint did not activate. At 390 px the collection had only 4 px usable width. | Explicit size container and stacked scrollable rows. Final table width 346 px. Desktop and short landscape rechecked. |
 
 [Legacy exceptions](DATA_CORRECTION_REGISTER.md#pending) stay open. A valid independent line branch is not a defect. No application release has been made.
+
+<a id="wave-two-06"></a>
+## Phase two · Z2-20261216-06
+
+[Case evidence](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-06)
+
+| Finding | Reproduction and impact | Local verification |
+| --- | --- | --- |
+| B-17 · S2 · Wrong advance on navigation | Move from 152 to cancelled 150 and then 148. The reused component showed 152 and could print the wrong values. | Observe route identity, clear details and tab, cancel prior work and guard print. Targeted red/green check and 12 final views. |
+| B-18 · S3 · Incorrect lookup guidance | Missing ID or absent journal reference prompted opposite-sign allocation. | Localized lookup and reconciliation messages separated. Both branches tested. Invalid lookup then valid read verified in Chrome. |
+| B-19 · S2 · Truncated print description | Receipt number cut short inside a fixed-height field even on A4. | Print-only wrapping. Full descriptions, one page each and matching rasters per invoice on two widths. |
+
+Local fixes await deployment verification. [Historical exceptions](DATA_CORRECTION_REGISTER.md#review-06) remain open.

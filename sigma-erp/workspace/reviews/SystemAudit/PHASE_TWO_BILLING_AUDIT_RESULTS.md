@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-05](#cycle-05) · 16 December 2026 · Codex |
+| Latest cycle | [Z2-20261216-06](#cycle-06) · 16 December 2026 · Codex |
 | Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-05) · [Findings](DEFECT_REGISTER.md#wave-two-05) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-06) · [Findings](DEFECT_REGISTER.md#wave-two-06) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -263,3 +263,48 @@ Codex · 16 December 2026 · [Run ledger](QA_EXECUTION_TRACKER.md#wave-two-04) �
 - Angular development build, six-file ESLint and four targeted PurchaseReturn Karma cases passed. The default spec project compiled unrelated failing fixtures including BalanceSheet. A temporary config outside the workspace was not found. Extending tsconfig.spec.json with only the return specs and declarations in the workspace succeeded, then the temporary config was removed. Chrome emitted shutdown warnings after success. The combined application suite remains unverified.
 - Attempt history includes a numeric discount instead of decimal text, a wrong supplier path, incorrect fixture link keys, missing statement permission on the editor role and a GET instead of POST for preview. Corrected the fixture or request and repeated. A cold local subscription check returned 503 once and succeeded on retry. The request log contains probes and expected denials, not a pass rate. An intercepted client reload lost local access and showed the access page. Serving the new build directly with a fresh sign-in passed. Navigation cancelled pending prior-route lookups. Temporary listeners stopped.
 - **B36.** The owner extended scope to correct earlier trial data and authorized branch 2 for missing branches without conflicting evidence. [Hosted before and after, exclusions and recovery](DATA_CORRECTION_REGISTER.md#batch-05) cover the operations database only. No new application deployment. Historical SQL checks do not establish hosted UI behavior. [Phase zero trial](PHASE_ZERO_AUDIT_RESULTS.md) remains separate. Phase one awaits [independent approval](PHASE_ONE_FINANCE_REVIEW_AR.md). Phase two stays open for unresolved history, actual operator journeys, advance workflows, valuation, devices and printers, D03 and finance acceptance.
+
+<a id="cycle-06"></a>
+## Cycle 06 · Advance collection, posting and historical evidence
+
+16 December 2026 · Z2-20261216-06 · T01, T17, T38 and U01. Continue the authorized trial checks. Keep phase one open. The owner permits independent journal line branches and only unambiguous demo assignments.
+
+| Concern | Reference and owner | Expected check |
+| --- | --- | --- |
+| Prepared and posted amounts | [Advance refinement](../ADVANCE_TAX_INVOICE_REFINEMENT_CONTRACT_FREEZE.md), TaxAdvanceService, InvoiceApprovalPosting and Customer Statement | Prove full collection before settlement. Keep receipt reservations and effective journal totals distinct. |
+| Route change and stale reads | UI13, UI22, UI26, UI28, GoodsReturnEditorComponent, InvoiceAccessScope and TaxAdvanceService.details | Changing a detail ID must discard the previous response and cancel in-flight work. Guard display and retry by route and permission. Keep create mode separate. |
+| Print | UI21, ReportPrintSession and TaxAdvanceDetailsComponent | Cancel queued output and verify document identity before printing. |
+| Historical evidence | [Correction record](DATA_CORRECTION_REGISTER.md#gate) and JobService.RaiseWorkshopInvoiceAsync | Check source detail, period, posting and branch without inventing a settlement or overwriting an existing branch. |
+
+[Run index](QA_EXECUTION_TRACKER.md#wave-two-06) · [Defects](DEFECT_REGISTER.md#wave-two-06) · [Files](evidence/Z2-20261216-06/files.csv) · [HTTP sequence](evidence/Z2-20261216-06/http.csv)
+
+### B37–B39 · Receipt, standalone and competing requests
+
+Used the isolated SQL Server LocalDB fixture from cycle 05 with separate operations, security and subscription stores. In the synthetic tenant we added three linked liability accounts, supplied test role permissions and used distinct editor and approver sessions. Branch 1, customer 280, EGP, 16 December 2026. Use a fresh fixture for replay. The numbers below are local. They must never be used to repair hosted rows.
+
+| Attempts | Input and required behavior | Observation |
+| --- | --- | --- |
+| 1–37 | Create an exempt standalone advance for 100. Retry, change amount, reserve from a posted receipt for 105, compete for the same funds and cancel. | Retry returned 148. A changed amount failed. Draft 150 reserved 100. Stale generation and attachment failed. Empty reason failed. Identical cancellation succeeded twice, changed reason failed. Availability returned to 105. Attaching to 149 twice left just one reservation and 5 free. Approval prevented cancellation. |
+| 38–73 | Approve rental 147. Apply only fully collected advance 148. Try 70 twice at once against 100, then change to 69 with the same reference. Try 31 with a new reference against another target with 40 open. | Unpaid and 40 collected both failed. Posted receipts 30276 and 30277 collected 40 + 60. Concurrent replies both succeeded with just one 70 bridge, 200971. Remaining 30. Changed reference payload returned 409. Excess 31 returned 400. Cancellation failed with the setting off, then released both sides with it on. Replaying the voided request did not reapply it. |
+| 74–103 | Use standard tax on the local customer, reject a date before the receipt and compete to generate from receipt 30278. Submit two sources for 70 each against rental 147. Split the remaining application across two invoices. | One new invoice 152 for 100 + 5. One stale rejection. Only 149 won the target race with bridge 200975. The second request failed for insufficient target balance. A fresh split from 152 used 40 for 146 and 30 for 147. Bridge 200976 debited 66.67 deferred revenue and 3.33 tax, credited 40 and 30. Source retained 35. Draft 151 was voided. |
+| 104–117 | Restore exempt customer setting and read saved values. Cancel a multi-target bridge twice, then the competing bridge. | Saved tax remained 5. The setting disabled cancellation until re-enabled. Two cancellations of 200976 released 40 and 30 once. Cancelling 200975 restored 147 to 100. The statement showed 40 due on 146 at the prior cutoff. At full application only the unmatched receipt credit of 5 remained among these journals. |
+| 118–134 | Discard the first result, replay 50 with the same request ID and issue 50 with a second ID for the same target. Cancel each. | After replay, 50 remained. The distinct request consumed it. Exactly two 50 bridges, 200977 and 200978. Cancelling one released 50, cancelling both restored 100. Replaying the cancelled reference left 100. This exercised application retry after success, without disconnecting the transport. |
+
+Final SQL read found all five test bridges balanced and voided, with 2, 2, 4, 2 and 2 links preserved across both directions. DeleteAtiReversal restored to 0 and customer tax rule restored to 2. Synthetic fixtures retained only in the isolated store.
+
+### B40 · Posted tax output
+
+For 16 December the four SalesReports endpoints for TaxReturn, print, export and detailed export returned identical entities. Three exempt bases of 100 plus one taxable base of 100, less 70 and 66.67, gave box 8 of 263.33. Tax was 5 less 3.33, or 1.67. Box 9 was zero. Box 14 was 1.67. Voided 150 and 151 were absent. Cancelling both active bridges restored 400 and 5. Branch state is null in this fixture, so the taxable amount remained unassigned and counted once. This does not approve geographical mapping or downloaded tax files. The paired customer and driver case in T03 remains open.
+
+### B41–B43 · Display, print and regression
+
+- [Browser observations](evidence/Z2-20261216-06/views.csv) cover Chrome at 390×844, 1440×900 and 667×375. UI6 loaded 152 then changed the ID to 150 and 148 without loading either. Status 0 means no matching response in 5.5 seconds. The screen kept 105 gross, 70 applied and 35 available, hiding cancellation. The new route test failed before the fix with object 41 still present. The view now clears stale details and the active tab, cancels pending reads and print preparation and checks returned identity. FIX6 loaded the correct amounts and cancellation reason at all three sizes. RETRY6 verified clearing on a failed lookup. FINAL6 repeated this after the service message fix. DONE6 repeated all 12 views after reversing the applications and rebuilding the print styling. No outer page overflow. ID 0 denotes create mode.
+- Reading an absent advance originally showed a journal-matching instruction. It now returns the existing localized invoice lookup error. An accessible advance with a missing journal reference has a separate reconciliation error. The HTTP status remains 400. The synthetic missing ID cleared the figures and the following valid read succeeded. No new posting or change to branch permissions.
+- Auto-print preparation invoked a test print callback once for each of 150 and 152 from each of two widths. Rapid navigation from 148 to 150 cancelled a queued print. [PDF checks](evidence/Z2-20261216-06/print.csv) used Chrome A4 with the content-only class in a separate run. The original single-line field clipped the 51-character description in print. The component now wraps saved text in print media. After rebuilding, all four pages had zero measured overflow on read fields. One page per file. Rendered PNG hashes at 73 dpi matched across widths for each invoice. Inspected the cancellation banner, complete receipt number, amounts and remaining balance. No physical printer or native phone test.
+- [Backend selections](evidence/Z2-20261216-06/backend.csv) used dotnet test on the branch access project before the service message change, 97/97. A build using an alternate output and no dependencies omitted SiGma.Business. All 23 attempts failed to load the fixture. The regular project output with updated dependencies passed 23/23 on rerun, including 7 tax return cases and the new two-error check. The selections overlap by 15. ServerAPI build succeeded with one BillService member-hiding warning. The test build had analyzer warnings.
+- [Angular selection](evidence/Z2-20261216-06/angular.csv) used the cycle 01 temporary config and Chrome Headless. The targeted run went from 3 passed and 1 failed to 4 passed. All 234 passed across 65 selected specifications including the targeted group. ESLint passed on the three TypeScript files. The final print-only change was verified by the second development build, screen and PDF reruns. No full repository suite claimed.
+- The HTTP file counts 134 explicit harness calls, including probes and expected denials, excluding background browser activity. The editor could not manage workspace settings. An initial receivables read used the wrong parameter and succeeded with partnerId. Early fixture route restrictions were corrected before retry. Services stopped after the run.
+
+### B44 · Historical gate and limits
+
+[Hosted review](DATA_CORRECTION_REGISTER.md#review-06) accounts for every unassigned invoice and the prior branch-2 advance. No hosted changes or deployment. The 12 invoices and 18 journals overlap. Do not add these as separate defects. Keep T17 and T38 open for acceptance. Remaining checks include hosted operator and branch visibility, closed periods, historical sources, posted driver output, purchase valuation, physical devices, [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) and independent financial review.

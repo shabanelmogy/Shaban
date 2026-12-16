@@ -175,7 +175,7 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 قبل اكتمال التحصيل لا حفظ، والمتبقي بعد التخصيص 30. لا تخصيص زائد أو مزدوج. اختبر العكس ومصدر السند كحالتين مستقلتين.
 
-المرجع — [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17). النتيجة — تنفيذ جزئي بواسطة Codex يوم 14 ديسمبر 2026. [إعادة طلب تخصيص دفعة مقدمة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#extended-tests). [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
+المرجع — [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17). النتيجة — تنفيذ جزئي بواسطة Codex يوم 14 ديسمبر 2026. [إعادة طلب تخصيص دفعة مقدمة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#extended-tests). [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex. · [Z2-06](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06)
 
 <a id="t18"></a>
 
@@ -359,7 +359,7 @@ Separate the accrual and disbursement. Check remaining payable by employee and p
 
 Simulate a lost reply after one committed allocation. Distinguish replay from a new allocation of the same amount by business reference.
 
-[X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [Attempt status](QA_EXECUTION_TRACKER.md#qt38) · [Allocation and replay](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03)
+[X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [Attempt status](QA_EXECUTION_TRACKER.md#qt38) · [Allocation and replay](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06)
 
 <a id="t39"></a>
 
