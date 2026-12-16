@@ -4,11 +4,13 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two started, phase one awaiting independent acceptance |
+| Baseline | 2026-12-16 · phase two local run complete, external and phase one acceptance open |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## Current position · 2026-12-16
+
+[Phase two, cycle 07](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · Local selection complete. D03 confirmed. [External sign-off](PHASE_TWO_EXTERNAL_REVIEW_AR.md) pending. Hosted bill detail remains excluded from the demo. Historical rows below reflect the status on each run date.
 
 [Phase zero results](PHASE_ZERO_AUDIT_RESULTS.md) · Reviewed 21 roots and 68 registrations. Phase zero results across runs include 334 BranchAccess, 56 platform and 29 portal checks passing. The final targeted rerun passed 44/44, including all five earlier failures. [Attempt history](QA_EXECUTION_TRACKER.md#zero-runs) separates test repairs from product outcomes. [Cycle 02](PHASE_ZERO_AUDIT_RESULTS.md#runtime) ran all five local components and public site checks. [Cycle 03](PHASE_ZERO_AUDIT_RESULTS.md#hosted) verified hosted trial login and data. The separate 16-case report selection passed. [Cycle 04](PHASE_ZERO_AUDIT_RESULTS.md#closure) closed the trial baseline with two verified exports and hosted Edge checks. I12 remains a failed Production check with work deferred by the owner. No module acceptance or business pass rate yet. Counts below track operation definitions only.
 
@@ -122,6 +124,7 @@ The 10 temporary CustomerMVC views are held in the [retirement inventory](PLATFO
 | Z1-20261215-10 | UI and ledger · Codex | V79–V83 | Two S2 local retests passed | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V79–V83](QA_EXECUTION_TRACKER.md#wave-one-layout) | Open pending acceptance and Finance |
 | Z1-20261215-11 | Regression · Codex | V84–V87 | 17 additional catalogue test failures | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V84–V87](QA_EXECUTION_TRACKER.md#wave-one-regression) | Open · acceptance and independent Finance pending |
 | Z1-20261215-12 | Permission retests · Codex | V88–V90 | 56/56 and 13/13 focused retests | Core 10 / 0 / 0 / 29 plus 41 open | 1 deferred | No module rate | [V88–V90](QA_EXECUTION_TRACKER.md#wave-one-catalogue) | Open · owner decisions pending |
+| Z2-20261216-07 | Receipts and billing · Codex | D03 confirmed | 89/89 backend, 5/5 Angular, two PDF and two workbook checks | Three local fixes | Hosted B-09 open | No module rate | [B45–B53](QA_EXECUTION_TRACKER.md#wave-two-07) | [External review open](PHASE_TWO_EXTERNAL_REVIEW_AR.md) |
 | Z2-20261216-06 | Advances and tax · Codex | Three local fixes | 97 and 23 overlapping backend passes, 234 component checks, 4 final PDFs | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B37–B44](QA_EXECUTION_TRACKER.md#wave-two-06) | Open · hosted checks and approvals pending |
 | Z2-20261216-05 | Procurement and history · Codex | Earlier phases revisited | 38 + 5 backend, 4 component checks, 90 repairs | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B29–B36](QA_EXECUTION_TRACKER.md#wave-two-05) | Open · trial exceptions and approvals pending |
 | Z2-20261216-04 | Runtime and output · Codex | U04 started | 8/8 backend, 47/47 components, four races | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B22–B28](QA_EXECUTION_TRACKER.md#wave-two-04) | Open · D03 and operator acceptance pending |

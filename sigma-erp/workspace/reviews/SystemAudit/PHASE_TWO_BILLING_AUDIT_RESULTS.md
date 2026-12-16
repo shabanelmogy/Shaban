@@ -4,10 +4,10 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Latest cycle | [Z2-20261216-06](#cycle-06) · 16 December 2026 · Codex |
-| Decision | Open. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
+| Latest cycle | [Z2-20261216-07](#cycle-07) · 16 December 2026 · Codex |
+| Decision | Local run recorded separately. [External acceptance](PHASE_TWO_EXTERNAL_REVIEW_AR.md) remains open. D03 confirmed. [Phase one](PHASE_ONE_FINANCE_REVIEW_AR.md) remains open separately for independent review. |
 
-[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-06) · [Findings](DEFECT_REGISTER.md#wave-two-06) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
+[Scope](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-07) · [Findings](DEFECT_REGISTER.md#wave-two-07) · [Data corrections](DATA_CORRECTION_REGISTER.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
 ## First cycle · Z2-20261216-01
 
@@ -308,3 +308,71 @@ For 16 December the four SalesReports endpoints for TaxReturn, print, export and
 ### B44 · Historical gate and limits
 
 [Hosted review](DATA_CORRECTION_REGISTER.md#review-06) accounts for every unassigned invoice and the prior branch-2 advance. No hosted changes or deployment. The 12 invoices and 18 journals overlap. Do not add these as separate defects. Keep T17 and T38 open for acceptance. Remaining checks include hosted operator and branch visibility, closed periods, historical sources, posted driver output, purchase valuation, physical devices, [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) and independent financial review.
+
+<a id="cycle-07"></a>
+## Cycle 07 · Purchasing quantities and document switching
+
+16 December 2026 · Z2-20261216-07 · T21, R06, U01 · Local application, separate hosted trial review. The owner requested further tests, fixes and updates on the existing reviews.
+
+| Concern | Owner and reference | Verification target |
+| --- | --- | --- |
+| Receipt progress and valuation | BE17, [approved physical return readers](../PURCHASE_RETURN_GOODS_READERS_RECONCILIATION.md), [stock contract](../STOCK_REPORTS_DOMAIN_API_CONTRACT_FREEZE.md), StockReportsService and StockBranchBalanceReader | Subtract approved physical returns exactly once, preserve opening cost, filter positive pending balances and keep page totals consistent. Test date boundaries and report scope. |
+| Route identity and feedback | UI22/01, UI22/04, UI26, TaxAdvanceDetailsComponent, GoodsReturnEditorComponent and PurchaseReturnAccessSession | Match the actual goods/view and goods/edit route. Cancel obsolete reads, prevent old fields from surviving a failure, keep discard and write guards, restore retry through the existing screen owner. |
+| Pending report output | UI21, ReportPrintService, StockReportPage and the shared wide invoice table print rules | Preserve the shared output session and use the wide A4 layout for the 11-column report. Check the final status and exported totals at both widths. |
+| Data readiness | [Correction gate](DATA_CORRECTION_REGISTER.md#gate), BranchService.SelectAsync and purchase source linkage | Check what the trial picker displays and whether old receipts can support a verified order link. Keep ambiguous rows intact. |
+
+### Additional accounting checks planned for this cycle
+
+T03/T07 and T17/T38 · Extend the existing isolated billing cases through InvoiceActionService and SalesReportsService. Compare drafts and postings by recipient, tax box and total. Exercise TaxAdvanceService with the actual AccountingPeriodService, a read-only branch, a closed month and a reopened month. Verify failed attempts preserve the allocation and balance. No change to posting policy or hosted records.
+
+T06 extension · Use the existing 100 daily rental and the two saved discount amounts, 10 and 7. Change the customer's default before approval, then compare invoice, period line and posted debit and credit. Attempt a second approval with the same decision. Keep the approval gate intact.
+
+### B45 · T21 net receipts
+
+Isolated SQL Server LocalDB, three databases and six local files from cycle 05. Five report permissions granted only to the synthetic role. Order 1, item 8, branch 1. Receipts 3 and 5 contributed 6 and 7. Physical returns 1 and 3 removed 3 each. Pending receipt 4 and financial credits 2, 4 and 5 had no physical effect. The API previously reported zero outstanding rows for all three queries. A missing pair of parentheses made the subtraction part of the null fallback. The regression caught 6 instead of 3 after the first approved return. The draft still had 6 and the credit left 3.
+
+After correction the combined result was ordered 10, received 7, outstanding 3, one partially received row in complete, filtered and paged responses. The total also showed 3. A day before the order and a different supplier returned no rows. Order detail remained 100. Purchases detail retained gross receipts 60 and 70. [HTTP observations](evidence/Z2-20261216-07/http.csv) cover before (1–12), after (13–24) and the final build (25–29). The four 400 responses are intentional invalid dates and nonexistent branch checks.
+
+### B46 · T21 stock balance
+
+Before opening, the quantity was 7 with no cost basis. In the isolated fixture only, added opening quantity 4 valued at 50 on 1 January 2026 and balanced journal 200979 (debit 1708, credit 1704). The 15 December opening and close were 4. The next day 4 + 13 − 6 = 11 at 12.50, total 137.50. The 17 December carry and summary matched. This checks the opening-rate calculation only. The first detailed request after restart took 12.504 s. Three warm reads took 394, 390 and 342 ms. Advisory samples only.
+
+### B47 · U01 return navigation
+
+[24 views](evidence/Z2-20261216-07/views.csv) at 390×844, 667×375 and 1440×900. Credit 2 → physical 1 → missing 999991 → credit 5. On HTTP 400 the old 11-character note remained in all three initial views. After clearing state and cancelling prior reads on identity change, all three showed the error with empty notes. Recovery loaded the new credit. No page overflow. The focused test first needed a fixture actor. It then reproduced the stale tab and note and passed with the change, including pending read cancellation. Five purchase return tests passed in Chrome Headless. The launcher warned during shutdown. Final Angular build and ESLint on four changed TypeScript files passed.
+
+### B48 · U04 pending report print and export
+
+The portrait print cut the last status. The shared print rules now use A4 landscape for this report. Clicked Print in the final build at 390 and 1440. Each PDF contained one 841.92 × 594.96 pt page. Identical 75 dpi renders showed all columns and the full status. Both workbooks read back 10, 7 and 3, total 3, one partially received order. [Output hashes](evidence/Z2-20261216-07/output.csv). Browser emulation only.
+
+### B49 · Hosted demo review
+
+[Read-only checks and sample](DATA_CORRECTION_REGISTER.md#review-07). The history contains unresolved stock sources and branch conflicts. Do not repair them by assuming a branch or quantity. No deployment, hosted writes or new financial policy.
+
+### B50 · T03, T06 and T07 posting
+
+The InMemory tests supply an invoice-only approval authorizer and a decision matching each exact source revision. The application approval service posted both drafts. Before approval, neither appeared in the tax return. After approval the correct invoice numbers appeared in box 5 (exempt customer, 168) and box 4 (zero-rated driver, 68). Box 8 showed 236 with zero tax. This verifies the configured classification, not independent fiscal approval.
+
+The existing agreement tests saved discounts 10 and 7 from default and manual inputs. A separate pair consumed those stored amounts on a 100 rental. Changing the customer default from 10% to 25% after generation did not reprice the saved periods. Invoice, line, debit and credit agreed at 90 or 93. Duplicate approval failed. No rescission of the persisted decision was simulated.
+
+### B51 · T17 and T38 cancellation controls
+
+Both funding origins rejected cancellation with branch 10 read-only. Restored the initial fixture scope and used AccountingPeriodService against a closed month. Reversal was blocked, 30 remained and the bridge stayed live. After reopening, the same operation restored 100. Replay left 100 and a new 70 request left 30. The nonrelational provider lacks SQL ownership projections. This test verifies refusal and state preservation, with no claim of a complete restricted-user SQL workflow.
+
+### B52 · Regression and D03
+
+[Backend attempts](evidence/Z2-20261216-07/backend.csv) · [Source checksums](evidence/Z2-20261216-07/files.csv) · Backend 31e1c683 · Frontend 0bba079e.
+
+The initial procurement failure was followed by 65 passes. The first additional tests needed an approval service provider and restoration of the initial branch scope. All three passed after fixture correction. The broader run returned 87/89 because the new discount setup selected a single billing profile from multiple rows. Scoped by customer billing ID 26 and agreement 230. All four discount checks and the full selected rerun passed, 89/89, zero skipped. Runs overlap. Selection covered Billing_ in RentalSettlementPhasesTests and RentalWave2AuditTests, StockMovement service boundaries and permissions, BillSavedDetailTests and PurchasingApprovalRevisionTests. Existing analyzer warnings remain.
+
+On 16 December 2026 the owner [confirmed D03](BUSINESS_RULES_DECISION_REGISTER.md#d03). Retain the current output, grouping and posting. Earlier snapshots showing D03 as pending are historical. T10 retains the conflict check and [print evidence](#cycle-04). The owner also requested a separate local record with [external approval open](PHASE_TWO_EXTERNAL_REVIEW_AR.md).
+
+### B53 · Hosted companion checks
+
+[Sanitized GET results](evidence/Z2-20261216-07/hosted.csv). Trial login at 81 initially returned 503, then succeeded. Current access at 74 took 33.362 s initially and about one second warm. Trial reads used the previously authorized HTTP route. No credential or session is included. An early classification used the wrong invoice family for 199. Matching all six subtype tables identified a limousine invoice. Its actual detail returned 200, tax 50 and total 1050. Miscellaneous 237 has the same total and is a draft. Advances 200 and 201 were posted, awaiting payment and allocated zero.
+
+Hosted bill 11 detail returned 500 on both routes. Allocation returned 200 with 500 outstanding. A read-only SQL check confirmed a dated branch 2 bill with currency 1 and no installment plan. Ran the compiled PR BillService locally with a synthetic read-only branch 2 scope and the encrypted trial SQL connection. Both DetailAsync and DetailWithNavigationsAsync returned 11, one line, total 1000, tax zero and no tracked changes. This matches the local B-09 fix. The deployed build and exact server exception are unverified. Recheck after deployment before showing this screen.
+
+[Statement comparison](evidence/Z2-20261216-07/statement.csv) · Both 3 December debits of 1050 are represented in order as limousine then advance. The initial text date filter missed parsed DateTime values. The corrected comparison returned HTTP 200 for each view and cutoff. At 10 December both were outstanding in full. On 11 December the limousine allocation reached 100 and outstanding became 950. The advance stayed at 1050. Ledger mode retained the original debit with a separate allocation and a fourth transaction. Do not treat the ledger debit as the outstanding amount.
+
+**Local conclusion.** The selected phase two run is complete. The three fixes passed their local retests. [External checks](PHASE_TWO_EXTERNAL_REVIEW_AR.md) and financial acceptance remain open. No deployment, merge or approval of a complete module.

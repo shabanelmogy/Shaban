@@ -287,3 +287,18 @@ Retest with the original data shape, permissions, language and environment. Reta
 | B-19 · S2 · Truncated print description | Receipt number cut short inside a fixed-height field even on A4. | Print-only wrapping. Full descriptions, one page each and matching rasters per invoice on two widths. |
 
 Local fixes await deployment verification. [Historical exceptions](DATA_CORRECTION_REGISTER.md#review-06) remain open.
+
+<a id="wave-two-07"></a>
+## Phase two · Z2-20261216-07
+
+[Cases](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [Attempts](QA_EXECUTION_TRACKER.md#wave-two-07)
+
+| Finding | Reproduction and impact | Local verification |
+| --- | --- | --- |
+| B-20 · S2 · Outstanding quantity omitted | Non-null receipt sum skipped subtraction of physical returns. Order 1 vanished from the outstanding list. | Grouped the sum before subtraction. Draft, approval and credit regression. SQL Server returned 7 received, 3 pending in all modes. |
+| B-21 · S2 · Previous return note visible | Opening an invalid return kept the prior note. A pending response could also prevent the new read. | Cancel reads and reset details, tab and form on ID change. Three sizes and a delayed-response test. |
+| B-22 · S2 · Cropped receipt status | The eleventh column exceeded portrait width. | Both landscape print captures show the full label. XLSX data matched. |
+
+Hosted retest pending. No deployment in this cycle.
+
+**B-09 hosted follow-up.** The deployed trial still returned HTTP 500 on bill 11 for both detail routes. [The PR service read both successfully](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) against the same trial data. The allocation endpoint showed 500 due. Exclude the detail screen from the demo until a matched deployed build is verified. The initial sign-in 503 cleared on retry. Root cause unconfirmed.

@@ -53,6 +53,8 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 <a id="t03"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T03 · جهتان في عقد واحد وسائق مستقل ضريبيًا. جرّب رقم فوترة ثم فراغه
 
 طابق التصنيف ونسبة كل مستفيد والرقم البديل للشركة وتوازن القيد. يبقى الفرق بين الصفري والمعفى في البيانات والمخرجات.
@@ -77,6 +79,8 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 <a id="t06"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T06 · خصم عميل 10% مع سعر 100 وبدون خصم يدوي ثم بخصم يدوي موجب
 
 تحقق من تطبيق افتراضي العميل مرة واحدة عند توافر شروطه. افصل قيمة الخصم اليدوي عن نسبة العميل وتحقق من بنود الفاتورة.
@@ -84,6 +88,8 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 المرجع — [X06](CROSS_SCREEN_IMPACT_REGISTER.md#x06). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
 <a id="t07"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T07 · مخالفة وعبور سالك ودرب لكل مستفيد، مرجع مكرر ورسم ثابت أو نسبي
 
@@ -109,9 +115,11 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 <a id="t10"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T10 · غيّر تجميع الرسوم مع الحفاظ على البنود نفسها
 
-تحقق من حفظ الخيار ومنع دمج قيم متعارضة. نتيجة شكل الطباعة تنتظر قرار D03.
+تحقق من حفظ الخيار ومنع دمج قيم متعارضة. اعتمد المالك [D03](BUSINESS_RULES_DECISION_REGISTER.md#d03) بالإبقاء على العرض والتجميع والقيود الحالية. [توثيق القرار](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07).
 
 المرجع — [X10](CROSS_SCREEN_IMPACT_REGISTER.md#x10). النتيجة — تنفيذ جزئي. [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
 
@@ -171,6 +179,8 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 <a id="t17"></a>
 
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
+
 ### T17 · فاتورة مقدم مستقلة بمبلغ 100. حصّل 40 ثم 60 ورحّل، خصص 70 ثم حاول 31
 
 قبل اكتمال التحصيل لا حفظ، والمتبقي بعد التخصيص 30. لا تخصيص زائد أو مزدوج. اختبر العكس ومصدر السند كحالتين مستقلتين.
@@ -202,6 +212,8 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 المرجع — [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves). النتيجة — نجح اختبار المسودة في نافذتين وعزل إعداد الترقيم بين شركتين محليًا. [دليل التشغيل](PHASE_ZERO_AUDIT_RESULTS.md#local-followup) · Codex · 14 ديسمبر 2026.
 
 <a id="t21"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T21 · طلب شراء ثم استلام جزئي وفاتورة مورد ومرتجع وسداد
 
@@ -354,6 +366,8 @@ Separate the accrual and disbursement. Check remaining payable by employee and p
 [X28](CROSS_SCREEN_IMPACT_REGISTER.md#x28) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [Attempt status](QA_EXECUTION_TRACKER.md#qt37)
 
 <a id="t38"></a>
+
+[نتائج الاختبار المحلي](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · [الاعتماد الخارجي](PHASE_TWO_EXTERNAL_REVIEW_AR.md)
 
 ### T38 · Advance allocation → bridge → remaining credit
 
