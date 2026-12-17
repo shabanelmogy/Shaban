@@ -4,11 +4,29 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two local run complete, external and phase one acceptance open |
+| Baseline | 2026-12-17 · phase three in progress, previous approvals open |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## Current position · 2026-12-16
+## Current position · 2026-12-17
+
+[O45–O49](QA_EXECUTION_TRACKER.md#wave-three-08) cover sign-in recovery, split lease VAT and the 24 trial agreements. [Phase three is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08) for hosted verification and external acceptance.
+
+[O40–O44](QA_EXECUTION_TRACKER.md#wave-three-07) reconciled [24 synthetic leases](DATA_CORRECTION_REGISTER.md#trial-three-07) and verified hosted reads after a retry. [Phase three stays open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-07).
+
+[O35–O39](QA_EXECUTION_TRACKER.md#wave-three-06) restored the default Angular test configuration, exercised attachment replacement during disconnect and reviewed [24 overdue contracts](DATA_CORRECTION_REGISTER.md#trial-three-06). [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-06).
+
+[O27–O34](QA_EXECUTION_TRACKER.md#wave-three-05) completed the local UI quotation journey through early return and verified the register, quota and pricing fixes. [External acceptance remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-05).
+
+[O21–O26](QA_EXECUTION_TRACKER.md#wave-three-04) verified lease file access and interrupted writes, a block warning, closed-month prevention and posted lease prices after a source edit. [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-04).
+
+[O15–O20](QA_EXECUTION_TRACKER.md#wave-three-03) verified the corrected local date-to-date and tax case, positive rental extension, checklist order and matching print samples. [Fifteen historical pairs](DATA_CORRECTION_REGISTER.md#trial-three-03) remain under review. [Acceptance is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03).
+
+[O06–O14](QA_EXECUTION_TRACKER.md#wave-three-02) added local lifecycle, concurrency, print and [posting evidence](evidence/Z3-20261217-02/README.md). The four parent scenarios remain open. [Financial review and remaining checks](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) · [Hosted exceptions](DATA_CORRECTION_REGISTER.md#trial-three-02).
+
+[Phase three](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md) · [O01–O05](QA_EXECUTION_TRACKER.md#wave-three-01) opened T11, T12, T22 and T41. Decisions D04 and D05 recorded. [Screen settings](PHASE_THREE_SCREEN_SETTINGS.md) cover the 51 entry points as a checklist. K variants remain unaccepted. [Demo exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain open.
+
+## Earlier cycles through 2026-12-16
 
 [Phase two, cycle 07](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · Local selection complete. D03 confirmed. [External sign-off](PHASE_TWO_EXTERNAL_REVIEW_AR.md) pending. [Cycle 08](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) verified bill 11 on the published trial and lifted its demo exclusion. Historical rows below reflect the status on each run date.
 
@@ -43,7 +61,7 @@
 | Scope | Definitions or rows | Current status | Authoritative ledger |
 | --- | ---: | --- | --- |
 | ERP inventory | 260 roots, 28 groups | Open | [Screens](SYSTEM_SCREEN_REVIEW_TRACKER.md) |
-| Core | 45 business, 16 accounting, 12 integration, 8 UI | 18 Not Run · 52 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
+| Core | 45 business, 16 accounting, 12 integration, 8 UI | 14 Not Run · 56 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
 | ERP extensions | 200 K variants | 200 Not Run | [Root variants](QA_EXECUTION_TRACKER.md#variants) |
 | Voucher pilot | 9 PILOT and 28 VQ rows | 9 PILOT rows awaiting acceptance · 28 local VQ samples passed | [Pilot](QA_EXECUTION_TRACKER.md#pilot) and [voucher variants](VOUCHER_QA_VARIANTS.md) |
 | Approval | 76 LC rows | 12 Open · 64 Not Run | [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) |

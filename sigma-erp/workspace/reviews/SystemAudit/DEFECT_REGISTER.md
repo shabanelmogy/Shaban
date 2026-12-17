@@ -307,3 +307,80 @@ Hosted retest pending. No deployment in this cycle.
 ## Phase two · Z2-20261216-08
 
 **B-09 · Hosted retest passed for bill 11.** After deployment both detail endpoints returned 200. The [desktop and mobile views](evidence/Z2-20261216-08/views.csv) displayed the saved amount. The [409 on the allocation chooser](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) is consistent with the pending reservation. The demo exclusion for these bill details is lifted. External and financial reviews remain open.
+
+<a id="wave-three-01"></a>
+## Phase three · Z3-20261216-01
+
+| Finding | Impact and change | Retest boundary |
+|---|---|---|
+| O-01 · Block decision | Billing and blacklist decisions diverged in two hosted records. Resolve latest visible blacklist decision first. Warn in quotation and check booking, delivery and extension paths server-side. | Test decision sequence, tenant isolation and refusal to create. Check stale dropdown refresh and return through the hosted UI separately. |
+| O-02 · Price change | A new daily tariff could replace the confirmed rent. Use the selected booking rent and validate the unit and vehicle type. | Synthetic booking at 85 per day with current rate 100. Master price and legacy exceptions documented in [policy](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#policy). |
+| O-03 · Required files | A contract could start before required documents were attached. Provide an in-memory draft, checklist and typed multipart creation with private uploads and failure cleanup. | Check the service and form gates separately. Real file persistence, concurrent activation and interrupted upload recovery pending. |
+| O-04 · Editor state | Vehicle booking link used the wrong filter. Lease cheque reset and driver row changes could lose dirty state. Supplier view and customer option refresh needed access-state handling. | Scoped Angular regression. Screen-size acceptance pending. |
+| O-05 · Test harness | Stale permission and lookup fixtures, nullable results and relational report ownership setup affected the baseline. | [Aggregate evidence](evidence/Z3-20261216-01/README.md). Initial failures do not represent distinct product defects. |
+| O-06 · Delivery by another employee | The upload ownership check could reject an otherwise valid document when the dispatcher was different from the uploader. Delivery checks the file linked to the authorized agreement within the same tenant. A new claim still requires the uploader. | Temporary private file and missing file, different employee, tenant mismatch and existing delivery scope checks. See the delivery rerun in [evidence](evidence/Z3-20261216-01/README.md). |
+
+[Trial exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain separate from defect closure.
+
+## Phase three · 17 December · Second cycle
+
+[Reproduction and retests](evidence/Z3-20261217-02/README.md) · [Outstanding cases](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02)
+
+| ID | Observation | Disposition |
+| --- | --- | --- |
+| O-07 | Authorized rental editor received 403 on initial pricing snapshot creation. | Fixed locally with reference matching before the parent receives its ID. Denied branch still rejected. |
+| O-08 | Duplicate conversion returned a resource key. | Added Arabic and English messages for unavailable booking and customer mismatch. Build passed. Confirm runtime language after deployment. |
+| O-09 | Empty charge rows and editor sections inflated printed contracts. The rental rate column could show days. | Filtered empty rows, kept charge terms and printed the rate. Sample retested at two widths. Long notes, physical output and RTL remain open. |
+| O-10 | Two displayed lease months span three tariff calendar months. Contractual and billed tax differ for an exempt customer. | Financial presentation review open. No changes to accounting or pricing. |
+
+## Phase three · Third cycle · 17 December
+
+| ID | Finding | Retest |
+| --- | --- | --- |
+| O-10 | Date-to-date tariff counted a third month and agreement tax ignored customer treatment. | Corrected preview, save and extension inputs. New lease, print and invoices agreed. Existing documents preserved. Financial acceptance remains open. |
+| O-11 | A zero-length lease could pass entry but had no billable window. | Reject equality in editor, preview and writer. Used the existing strict bilingual message. |
+| O-12 | A January 31 anchor could drift to March 28 or 29 when extending or computing weights. | Both February lengths covered by the [service tests](evidence/Z3-20261217-03/README.md). |
+
+<a id="wave-three-04"></a>
+### Phase three · 17 December 2026 · Document access
+
+| ID | Finding | Resolution |
+| --- | --- | --- |
+| O-13 | Lease documents showed an uploaded flag without a way to inspect the saved file. | Added a private read for a visible agreement and active document type. The dialog uses the existing view and documents grants. [O21](evidence/Z3-20261217-04/README.md) |
+| O-14 | Canceling the request after a replacement committed could also cancel cleanup of the superseded file. | Cleanup now runs independently of the request after commit and retains the check for a saved claim. See [O22](evidence/Z3-20261217-04/README.md) for testing limits. |
+
+<a id="wave-three-05"></a>
+### Phase three · 17 December 2026 · Quotation and pricing
+
+| ID | Reproduction | Fix and verification |
+| --- | --- | --- |
+| O-15 | A consumed one-unit source allowed entering a second lease until server validation. | The existing remaining-unit count blocks entry and Save, with localized feedback and Retry. Verified exhausted and recovered states. |
+| O-16 | Invoices 155 and 156 showed rate 0 and blank period and plate in the unified list. | Project saved core invoice fields in InvoiceProfiler. Retained source access and paging. Rechecked both rows after posting. |
+| O-17 | A five-day rental converted from a three-day reservation retained three daily GPS units. The editor also reused the previous quantity. | Recalculate time-based extras from agreement dates while preserving the booked rent. [Evidence for all three corrections](evidence/Z3-20261217-05/README.md) |
+
+<a id="wave-three-06"></a>
+### Z3-20261217-06 · Test reliability and historical review
+
+| ID | Observed | Disposition |
+| --- | --- | --- |
+| O-18 | Default Angular spec compilation failed in five fixtures. After restoring the branch model import, two stale branch literals surfaced. Two balance sheet scenarios lacked the report grant and the staff timesheet selected actions by position. | Fixed test setup only. Default spec type check and the [529 selected tests](evidence/Z3-20261217-06/README.md) passed without exclusions or a temporary config. |
+| O-19 | Of 24 overdue leases, 15 have no selected rent, two have seven and seven have 66 selected rent lines each. None satisfies the one-rent rule. | Open data exception. Retain the stored lines until approved terms identify which ones apply. |
+| O-20 | Lease 45 has default dates but a live receipt and balanced posted journal. | Open data exception. Preserve the financial chain. [Record-level review](DATA_CORRECTION_REGISTER.md#trial-three-06) identifies the missing evidence. |
+
+<a id="wave-three-07"></a>
+### Z3-20261217-07 · Trial dispositions
+
+| ID | Disposition | Evidence |
+| --- | --- | --- |
+| O-19 | Resolved for the authorized demonstration set only. One active rent line on each of the 24 contracts. The previous rows remain archived. | [Scope and recovery](DATA_CORRECTION_REGISTER.md#trial-three-07) |
+| O-20 | Resolved as synthetic data. Contract 45 spans the deposit receipt date. Both vouchers, both journals and the deposit usage retained their original values. | [Financial comparison](evidence/Z3-20261217-07/README.md) |
+| O-21 | Open rounding observation. With a discount of 25, lease 31 showed 918.75 while its two calendar periods summed to 918.76. The demonstration now uses a discount of 20. | Period rounding and header rounding remain separate. No general policy change or retrospective invoice adjustment. Include this example in financial review. |
+| O-22 | Open intermittent login observation. Two hosted sign-ins returned 503 during subscription verification, followed by 200. | Record service timing and correlated logs on a cold start before assigning a cause. [Sequence](evidence/Z3-20261217-07/README.md) |
+
+<a id="wave-three-08"></a>
+### Z3-20261217-08 · Sign-in and billing follow-up
+
+| ID | Disposition | Remaining verification |
+| --- | --- | --- |
+| O-21 | Fixed in local tests. The 25 discount now gives 918.75 across the two periods. The saved first-period amount remains intact in the legacy case. [Amounts and journal](evidence/Z3-20261217-08/README.md#billing) | Confirm the lease-level allocation and invoice presentation in independent accounting review. No retroactive rewrite. |
+| O-22 | Mitigated in Security and Angular. One bounded retry of the internal read recovered from simulated temporary failures. [Session tests](evidence/Z3-20261217-08/README.md#login) | Open on hosting. Recheck a cold sign-in with the paired build and correlate the duration and outcome of the lookup with site 10. The original upstream cause remains unconfirmed. |

@@ -1,5 +1,23 @@
 # Sigma documentation changes
 
+## 2026-12-17 — Phase three audit
+
+- Recorded the [subscription retry and lease VAT checks](workspace/reviews/SystemAudit/evidence/Z3-20261217-08/README.md), [defect dispositions](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#wave-three-08) and [phase three follow-up](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08).
+
+- Documented the [24 demo leases and recovery controls](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-07), [hosted checks and regression results](workspace/reviews/SystemAudit/evidence/Z3-20261217-07/README.md).
+
+- Recorded the [phase three regression and disconnect checks](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-06) and the [read-only review of historical leases](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-06).
+
+- Recorded the [quotation UI cycle and pricing fixes](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-05), [retests](workspace/reviews/SystemAudit/evidence/Z3-20261217-05/README.md) and [local fixture cleanup](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-05).
+
+- Recorded [private lease attachments and operations](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-04), [closed-month and posted-price results](workspace/reviews/SystemAudit/evidence/Z3-20261217-04/README.md) and [local fixture restoration](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-04).
+
+- Recorded [lease period and customer tax corrections](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03), [retests](workspace/reviews/SystemAudit/evidence/Z3-20261217-03/README.md) and [overlap reconciliation](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-03).
+
+- Added the [second operations run](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) with [concurrency, print and accounting evidence](workspace/reviews/SystemAudit/evidence/Z3-20261217-02/README.md) and the [historical data review](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-02).
+
+- Started the [operations cycle](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md), recorded decisions D04 and D05, scoped regression results, trial exceptions and [settings checks](workspace/reviews/SystemAudit/PHASE_THREE_SCREEN_SETTINGS.md) for 51 entries.
+
 ## 2026-12-16 — Phase two audit
 
 - Recorded [trial deployment and bill 11 verification](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08). Removed the bill detail demo exclusion. External and financial review remain open.
