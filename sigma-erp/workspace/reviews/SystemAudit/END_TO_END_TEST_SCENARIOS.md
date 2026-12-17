@@ -127,17 +127,17 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 ### T11 · عدّل التعرفة والحظر بين العرض والحجز والتسليم
 
-راقب ظهور السعر والتصريح بالإجراء. السلوك التجاري ينتظر قرار D04، فلا تسجّل نجاحًا قبل حسمه.
+طبّق [D04](BUSINESS_RULES_DECISION_REGISTER.md#d04). راقب التحذير في العرض ومنع الحجز الجديد والتسليم والتمديد والسماح بالعودة والتسوية. قارن سعر الحجز المؤكد بحجز جديد بعد تعديل التعرفة.
 
-المرجع — [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11). بدأ [الاختبار الجزئي](QA_EXECUTION_TRACKER.md#wave-three-01) يوم ١٦ ديسمبر ٢٠٢٦. الحالة مفتوحة.
 
 <a id="t12"></a>
 
 ### T12 · عقد ينقصه مرفق مطلوب ثم أضف المرفق وغيّر ترتيب المستندات
 
-طابق العرض والترتيب. توقيت المنع والطباعة ينتظر D05، وافحص الإيجار وLease منفصلين.
+طبّق [D05](BUSINESS_RULES_DECISION_REGISTER.md#d05). احفظ مسودة بلا ملفات، واختبر منع التسليم ثم نجاحه بعد استكمال المستندات مع إعادة فحص التوافر. قارِن ترتيب القائمة في الإيجار وLease. تغيير الطباعة مؤجل.
 
-المرجع — [X12](CROSS_SCREEN_IMPACT_REGISTER.md#x12). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X12](CROSS_SCREEN_IMPACT_REGISTER.md#x12). بدأ [الاختبار الجزئي](QA_EXECUTION_TRACKER.md#wave-three-01) يوم ١٦ ديسمبر ٢٠٢٦. الحالة مفتوحة.
 
 <a id="t13"></a>
 
@@ -227,7 +227,7 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 طابق جاهزية المركبة وسجل العقد وذمة المستفيد وانعكاس التسوية دون تكرار الفوترة الدورية. راجع إشعارًا بعد إقفال الفترة.
 
-المرجع — [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves). بدأ [الاختبار الجزئي](QA_EXECUTION_TRACKER.md#wave-three-01) يوم ١٦ ديسمبر ٢٠٢٦. الحالة مفتوحة.
 
 <a id="t23"></a>
 
@@ -397,7 +397,7 @@ Move three of ten units between two stores. At completion expect seven and three
 
 Compare a quote changed after acceptance to the saved lease. Confirm the authorized schedule wins, February boundaries join once and closing stops future billing.
 
-[X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) · [Attempt status](QA_EXECUTION_TRACKER.md#qt41)
+[X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) · [Attempt status](QA_EXECUTION_TRACKER.md#qt41) · [Partial run](QA_EXECUTION_TRACKER.md#wave-three-01)
 
 <a id="t42"></a>
 

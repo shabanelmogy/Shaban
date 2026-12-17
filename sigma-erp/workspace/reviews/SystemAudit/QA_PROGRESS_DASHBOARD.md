@@ -4,11 +4,15 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-16 · phase two local run complete, external and phase one acceptance open |
+| Baseline | 2026-12-17 · phase three in progress, previous approvals open |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## Current position · 2026-12-16
+## Current position · 2026-12-17
+
+[Phase three](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md) · [O01–O05](QA_EXECUTION_TRACKER.md#wave-three-01) opened T11, T12, T22 and T41. Decisions D04 and D05 recorded. [Screen settings](PHASE_THREE_SCREEN_SETTINGS.md) cover the 51 entry points as a checklist. K variants remain unaccepted. [Demo exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain open.
+
+## Earlier cycles through 2026-12-16
 
 [Phase two, cycle 07](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-07) · Local selection complete. D03 confirmed. [External sign-off](PHASE_TWO_EXTERNAL_REVIEW_AR.md) pending. [Cycle 08](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) verified bill 11 on the published trial and lifted its demo exclusion. Historical rows below reflect the status on each run date.
 
@@ -43,7 +47,7 @@
 | Scope | Definitions or rows | Current status | Authoritative ledger |
 | --- | ---: | --- | --- |
 | ERP inventory | 260 roots, 28 groups | Open | [Screens](SYSTEM_SCREEN_REVIEW_TRACKER.md) |
-| Core | 45 business, 16 accounting, 12 integration, 8 UI | 18 Not Run · 52 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
+| Core | 45 business, 16 accounting, 12 integration, 8 UI | 14 Not Run · 56 Open · 1 Deferred · 5 local and 5 trial passes | [Cases](QA_EXECUTION_TRACKER.md#case-index) |
 | ERP extensions | 200 K variants | 200 Not Run | [Root variants](QA_EXECUTION_TRACKER.md#variants) |
 | Voucher pilot | 9 PILOT and 28 VQ rows | 9 PILOT rows awaiting acceptance · 28 local VQ samples passed | [Pilot](QA_EXECUTION_TRACKER.md#pilot) and [voucher variants](VOUCHER_QA_VARIANTS.md) |
 | Approval | 76 LC rows | 12 Open · 64 Not Run | [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) |

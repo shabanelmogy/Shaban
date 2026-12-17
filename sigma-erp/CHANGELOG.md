@@ -1,5 +1,9 @@
 # Sigma documentation changes
 
+## 2026-12-17 — Phase three audit
+
+- Started the [operations cycle](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md), recorded decisions D04 and D05, scoped regression results, trial exceptions and [settings checks](workspace/reviews/SystemAudit/PHASE_THREE_SCREEN_SETTINGS.md) for 51 entries.
+
 ## 2026-12-16 — Phase two audit
 
 - Recorded [trial deployment and bill 11 verification](workspace/reviews/SystemAudit/PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08). Removed the bill detail demo exclusion. External and financial review remain open.

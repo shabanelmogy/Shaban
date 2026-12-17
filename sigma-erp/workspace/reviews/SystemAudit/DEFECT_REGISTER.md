@@ -307,3 +307,17 @@ Hosted retest pending. No deployment in this cycle.
 ## Phase two · Z2-20261216-08
 
 **B-09 · Hosted retest passed for bill 11.** After deployment both detail endpoints returned 200. The [desktop and mobile views](evidence/Z2-20261216-08/views.csv) displayed the saved amount. The [409 on the allocation chooser](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-08) is consistent with the pending reservation. The demo exclusion for these bill details is lifted. External and financial reviews remain open.
+
+<a id="wave-three-01"></a>
+## Phase three · Z3-20261216-01
+
+| Finding | Impact and change | Retest boundary |
+|---|---|---|
+| O-01 · Block decision | Billing and blacklist decisions diverged in two hosted records. Resolve latest visible blacklist decision first. Warn in quotation and check booking, delivery and extension paths server-side. | Test decision sequence, tenant isolation and refusal to create. Check stale dropdown refresh and return through the hosted UI separately. |
+| O-02 · Price change | A new daily tariff could replace the confirmed rent. Use the selected booking rent and validate the unit and vehicle type. | Synthetic booking at 85 per day with current rate 100. Master price and legacy exceptions documented in [policy](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#policy). |
+| O-03 · Required files | A contract could start before required documents were attached. Provide an in-memory draft, checklist and typed multipart creation with private uploads and failure cleanup. | Check the service and form gates separately. Real file persistence, concurrent activation and interrupted upload recovery pending. |
+| O-04 · Editor state | Vehicle booking link used the wrong filter. Lease cheque reset and driver row changes could lose dirty state. Supplier view and customer option refresh needed access-state handling. | Scoped Angular regression. Screen-size acceptance pending. |
+| O-05 · Test harness | Stale permission and lookup fixtures, nullable results and relational report ownership setup affected the baseline. | [Aggregate evidence](evidence/Z3-20261216-01/README.md). Initial failures do not represent distinct product defects. |
+| O-06 · Delivery by another employee | The upload ownership check could reject an otherwise valid document when the dispatcher was different from the uploader. Delivery checks the file linked to the authorized agreement within the same tenant. A new claim still requires the uploader. | Temporary private file and missing file, different employee, tenant mismatch and existing delivery scope checks. See the delivery rerun in [evidence](evidence/Z3-20261216-01/README.md). |
+
+[Trial exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain separate from defect closure.
