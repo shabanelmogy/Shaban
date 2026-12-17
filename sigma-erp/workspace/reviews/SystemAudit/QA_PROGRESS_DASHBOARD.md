@@ -10,6 +10,8 @@
 
 ## Current position · 2026-12-17
 
+[O21–O26](QA_EXECUTION_TRACKER.md#wave-three-04) verified lease file access and interrupted writes, a block warning, closed-month prevention and posted lease prices after a source edit. [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-04).
+
 [O15–O20](QA_EXECUTION_TRACKER.md#wave-three-03) verified the corrected local date-to-date and tax case, positive rental extension, checklist order and matching print samples. [Fifteen historical pairs](DATA_CORRECTION_REGISTER.md#trial-three-03) remain under review. [Acceptance is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03).
 
 [O06–O14](QA_EXECUTION_TRACKER.md#wave-three-02) added local lifecycle, concurrency, print and [posting evidence](evidence/Z3-20261217-02/README.md). The four parent scenarios remain open. [Financial review and remaining checks](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) · [Hosted exceptions](DATA_CORRECTION_REGISTER.md#trial-three-02).

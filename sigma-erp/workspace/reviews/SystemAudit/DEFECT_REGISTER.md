@@ -340,3 +340,11 @@ Hosted retest pending. No deployment in this cycle.
 | O-10 | Date-to-date tariff counted a third month and agreement tax ignored customer treatment. | Corrected preview, save and extension inputs. New lease, print and invoices agreed. Existing documents preserved. Financial acceptance remains open. |
 | O-11 | A zero-length lease could pass entry but had no billable window. | Reject equality in editor, preview and writer. Used the existing strict bilingual message. |
 | O-12 | A January 31 anchor could drift to March 28 or 29 when extending or computing weights. | Both February lengths covered by the [service tests](evidence/Z3-20261217-03/README.md). |
+
+<a id="wave-three-04"></a>
+### Phase three · 17 December 2026 · Document access
+
+| ID | Finding | Resolution |
+| --- | --- | --- |
+| O-13 | Lease documents showed an uploaded flag without a way to inspect the saved file. | Added a private read for a visible agreement and active document type. The dialog uses the existing view and documents grants. [O21](evidence/Z3-20261217-04/README.md) |
+| O-14 | Canceling the request after a replacement committed could also cancel cleanup of the superseded file. | Cleanup now runs independently of the request after commit and retains the check for a saved claim. See [O22](evidence/Z3-20261217-04/README.md) for testing limits. |

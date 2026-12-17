@@ -78,3 +78,24 @@ The earlier phases retain their separate external approvals. Hosted paired execu
 The new exempt lease agreed at 5000 in preview, stored contract, print and two invoices. The old contract stayed unchanged. Date-to-date proration now uses the end of the nominal period anchored to the original start. Both extension writers restore the original day after a short February when the current end is the expected monthly anniversary. An individually adjusted end retains its existing offset. The two extension contexts expose the customer zero-tax flag. The ordinary rental extension succeeded after removal of the synthetic block.
 
 Still open are the browser warning and blocked new booking variants, interrupted upload recovery, closed-period credit and ledger UI checks, a single quote-to-posting UI journey, physical and Arabic print verification, external finance acceptance and hosted paired retesting. Review other tariff policies separately. No retrospective adjustment was applied to saved documents.
+
+<a id="cycle-04"></a>
+## Fourth cycle · Lease documents and operations · 17 December 2026
+
+| Scope | Governing contract and reference | Expected check |
+| --- | --- | --- |
+| T12 private documents | Lease agreement access freeze, Master4, BE3/6/8, MediaController.ReadRentalAgreementDocument and the rental documents dialog | Existing LeaseAgreement.View and GetDocuments authorize a linked private file. Only an accessible live agreement, tenant, active document type and saved link qualify. No URL for a public or unclaimed file. Preserve upload and attachment printing rules. |
+| T12 interrupted write | FileStore.UploadCoreAsync and AgreementHandover | Cancel after partial bytes, retain unrelated and claimed files, and remove unclaimed uploads. No cleanup through a canceled client token. |
+| Dialog lifetime | UI14/26, shared FileLinkComponent and LeaseAgreementDialogSession | End a private read on grant loss or document change. Avoid showing a previous file after replacement. |
+| Operations | T11, T22 and T41 | Reconcile the remaining available local scenarios and document any external dependencies. |
+
+### Results and acceptance
+
+[O21–O26](QA_EXECUTION_TRACKER.md#wave-three-04) · [Checks and retests](evidence/Z3-20261217-04/README.md) · [Document fixes](DEFECT_REGISTER.md#wave-three-04) · [Fixture restoration](DATA_CORRECTION_REGISTER.md#trial-three-04)
+
+- T12 passed private content comparison and mobile preview. Rental and lease both rejected a bad second file without additional saved files. The store removed a partially written file on cancellation. Verify a real disconnect after a successful replacement separately.
+- T11 showed a block warning in the quote form and rejected a validly taxed new booking. Retain the outstanding discount, extra selection and customer rate variants.
+- T22 matched the customer ledger and rejected a settlement credit in a closed month. The latter used SQLite. The separate browser and service runs are recorded independently.
+- T41 kept 2300 monthly on lease 6 after the accepted source was edited to 3200. Approval posted 4600 in two balanced journals. The browser ledger matched. Closing prevented further periods. The source began as an approved local fixture.
+
+**Open.** Complete the UI path from initial quotation and approvals, repeat against a paired hosted build, review historical exceptions, verify physical devices and Arabic printing, and obtain independent financial acceptance. Attachment printing remains deferred. No merge or deployment.
