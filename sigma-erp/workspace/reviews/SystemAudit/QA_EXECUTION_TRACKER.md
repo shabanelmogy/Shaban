@@ -833,6 +833,19 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 
 [Evidence](evidence/Z3-20261217-08/README.md) · [Phase status](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08) · [Open checks](DEFECT_REGISTER.md#wave-three-08)
 
+<a id="wave-three-09"></a>
+### Z3-20261218-09 · Hosted trial publication · 18 December 2026
+
+| Attempt | Scope | Result |
+| --- | --- | --- |
+| O50 | Integration | Merged Backend 21, Angular 44 and book 3. Compared merge trees with reviewed heads. |
+| O51 | Five trial sites | Published 81, 10, 74, 75 and 14. Both main bundles matched the local builds by SHA-256. |
+| O52 | Login and list | First direct login and list succeeded in 13.402 s and 27.204 s. Subsequent requests took 0.979 s and 0.654 s. |
+| O53 | T41 | 24 agreements, two detail reads and both billing cutoffs matched the trial baseline. |
+| O54 | Browser | Chromium rendered 3 current-month rows and all 24 demo rows at both 1440 and 390 pixels. See [coverage and limitations](evidence/Z3-20261218-09/README.md#browser). |
+
+[Release evidence](evidence/Z3-20261218-09/README.md) · [Defect follow-up](DEFECT_REGISTER.md#wave-three-09) · [Remaining approvals](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09)
+
 ### Template for subsequent runs
 
 Attach the [historical data check](DATA_CORRECTION_REGISTER.md#gate) to every run, including earlier phases affected by changed data.

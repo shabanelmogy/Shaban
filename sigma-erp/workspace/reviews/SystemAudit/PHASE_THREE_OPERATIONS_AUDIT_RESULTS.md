@@ -173,3 +173,12 @@ Security retries only a transient subscription read. Local login recovered on a 
 The two-period lease now totals 918.75 with the original discount of 25. The legacy case kept the first invoice tax of 39.38 and assigned 4.37 to the last period. The new schedule allocated 39.37 and 4.38. All 24 hosted trial contracts matched their own complete schedules through the local service. No trial data was changed.
 
 Phase three remains open for the paired deployment check, independent accounting review including the VAT allocation, physical phone and printer and Arabic print review. Earlier approval records remain open. No merge or deployment.
+
+<a id="cycle-09"></a>
+## Ninth cycle · 18 December 2026 · Hosted trial
+
+[O50–O54](QA_EXECUTION_TRACKER.md#wave-three-09) · [Deployment and timings](evidence/Z3-20261218-09/README.md) · [Defect follow-up](DEFECT_REGISTER.md#wave-three-09)
+
+Merged all three pull requests and deployed the paired build to all five trial sites. Verified the two published main bundles. The first post-deployment login and lease list returned 200, with slow first responses. The later login and list each completed within one second. The two details and candidate totals matched the preceding local run. Chromium showed three current-month rows and all 24 demo rows with the full date range at both viewport sizes.
+
+The hosted release check is complete for these cases. Keep phase three open for independent accounting review, a physical phone and printer, and Arabic print review. Keep earlier approvals open. Monitor sign-in and initial list latency across additional idle cycles. No invoice posting, change to trial contract data or migration was included.

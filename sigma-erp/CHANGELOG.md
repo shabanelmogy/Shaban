@@ -1,5 +1,9 @@
 # Sigma documentation changes
 
+## 2026-12-18 — Trial deployment
+
+- Recorded the [five-site release, first and subsequent logins, lease and billing reads](workspace/reviews/SystemAudit/evidence/Z3-20261218-09/README.md) and [remaining acceptance gates](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09).
+
 ## 2026-12-17 — Phase three audit
 
 - Recorded the [subscription retry and lease VAT checks](workspace/reviews/SystemAudit/evidence/Z3-20261217-08/README.md), [defect dispositions](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#wave-three-08) and [phase three follow-up](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08).

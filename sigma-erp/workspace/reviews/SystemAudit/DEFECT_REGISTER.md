@@ -384,3 +384,11 @@ Hosted retest pending. No deployment in this cycle.
 | --- | --- | --- |
 | O-21 | Fixed in local tests. The 25 discount now gives 918.75 across the two periods. The saved first-period amount remains intact in the legacy case. [Amounts and journal](evidence/Z3-20261217-08/README.md#billing) | Confirm the lease-level allocation and invoice presentation in independent accounting review. No retroactive rewrite. |
 | O-22 | Mitigated in Security and Angular. One bounded retry of the internal read recovered from simulated temporary failures. [Session tests](evidence/Z3-20261217-08/README.md#login) | Open on hosting. Recheck a cold sign-in with the paired build and correlate the duration and outcome of the lookup with site 10. The original upstream cause remains unconfirmed. |
+
+<a id="wave-three-09"></a>
+### Z3-20261218-09 · Hosted release verification
+
+| ID | Result | Follow-up |
+| --- | --- | --- |
+| O-21 | Hosted 24-lease cohort matched both local billing cutoffs. No invoice or journal created. | Keep independent financial acceptance open for the [discount 25 allocation](evidence/Z3-20261217-08/README.md#billing). The hosted discount remains 20. |
+| O-22 | The first and subsequent direct sign-ins were successful after deployment. Both browser sizes also opened the list. No 503 in these samples. | Monitor across later idle cycles. First login took 13.402 s and the first filtered list took 27.204 s. No correlated upstream logs to isolate the previous cause. [Timing evidence](evidence/Z3-20261218-09/README.md) |

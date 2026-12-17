@@ -4,11 +4,13 @@
 | --- | --- |
 | Status | Draft |
 | Owner verification pending | yes |
-| Baseline | 2026-12-17 · phase three in progress, previous approvals open |
+| Baseline | 2026-12-18 · phase three in progress, previous approvals open |
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## Current position · 2026-12-17
+## Current position · 2026-12-18
+
+[O50–O54](QA_EXECUTION_TRACKER.md#wave-three-09) cover the merged release on five trial sites. First and repeat sign-ins and lease reads returned 200. First reads were slow. [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09) for financial and external acceptance.
 
 [O45–O49](QA_EXECUTION_TRACKER.md#wave-three-08) cover sign-in recovery, split lease VAT and the 24 trial agreements. [Phase three is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08) for hosted verification and external acceptance.
 
