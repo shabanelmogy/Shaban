@@ -2,6 +2,8 @@
 
 ## 2026-12-17 — Phase three audit
 
+- Recorded [lease period and customer tax corrections](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03), [retests](workspace/reviews/SystemAudit/evidence/Z3-20261217-03/README.md) and [overlap reconciliation](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-03).
+
 - Added the [second operations run](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) with [concurrency, print and accounting evidence](workspace/reviews/SystemAudit/evidence/Z3-20261217-02/README.md) and the [historical data review](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-02).
 
 - Started the [operations cycle](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md), recorded decisions D04 and D05, scoped regression results, trial exceptions and [settings checks](workspace/reviews/SystemAudit/PHASE_THREE_SCREEN_SETTINGS.md) for 51 entries.

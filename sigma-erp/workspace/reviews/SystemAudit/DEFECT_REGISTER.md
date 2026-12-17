@@ -332,3 +332,11 @@ Hosted retest pending. No deployment in this cycle.
 | O-08 | Duplicate conversion returned a resource key. | Added Arabic and English messages for unavailable booking and customer mismatch. Build passed. Confirm runtime language after deployment. |
 | O-09 | Empty charge rows and editor sections inflated printed contracts. The rental rate column could show days. | Filtered empty rows, kept charge terms and printed the rate. Sample retested at two widths. Long notes, physical output and RTL remain open. |
 | O-10 | Two displayed lease months span three tariff calendar months. Contractual and billed tax differ for an exempt customer. | Financial presentation review open. No changes to accounting or pricing. |
+
+## Phase three · Third cycle · 17 December
+
+| ID | Finding | Retest |
+| --- | --- | --- |
+| O-10 | Date-to-date tariff counted a third month and agreement tax ignored customer treatment. | Corrected preview, save and extension inputs. New lease, print and invoices agreed. Existing documents preserved. Financial acceptance remains open. |
+| O-11 | A zero-length lease could pass entry but had no billable window. | Reject equality in editor, preview and writer. Used the existing strict bilingual message. |
+| O-12 | A January 31 anchor could drift to March 28 or 29 when extending or computing weights. | Both February lengths covered by the [service tests](evidence/Z3-20261217-03/README.md). |

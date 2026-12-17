@@ -60,3 +60,21 @@ The local rental journey covered linked handover, delivery, invoice approval, re
 **Financial review.** A direct lease from 15 December to 15 February showed two months. The tariff counted three calendar months touched at 2500 each, then billing allocated 3750 to each of two periods. The print showed 5% contractual tax while the exempt customer invoices carried none. No tariff, tax rule or historical balance was changed. Confirm both bases before acceptance.
 
 The earlier phases retain their separate external approvals. Hosted paired execution, physical phone and printer, Arabic print review and independent accounting sign-off remain open. No merge or deployment occurred.
+
+<a id="cycle-03"></a>
+## Third cycle · 17 December 2026 · Scope and decisions
+
+| Concern | Reference and owner | Contract for the correction |
+| --- | --- | --- |
+| Monthly rent | Master4, BE5/8, LeaseInvoiceSourceService.BuildPeriods, LeaseAgreementService and existing entry-to-close freeze | For date-to-date billing use the original start day to anchor each contracted monthly unit. Use the tariff effective at its start. Keep day mileage separate. Retain the existing calendar tariff fallback for other settings. Keep partial last units at entry and actual early return proration at billing. Preserve original scheduled amounts on close. |
+| Tax | BE3/8, LeaseInvoiceSourceService, TaxPolicyService, LeaseAgreement details | Use the same tenant customer classification for preview and writes. Exempt and zero-rated customers pay zero. Standard customers retain settings validation. No historical repricing or tax migration. |
+| Preview | UI13/14, BE6, TariffController.GetBookingChargesAsync and the typed lease editor | Use existing lookup and branch scope. Pass selected customer and driver as optional query parameters. Derive branch from the vehicle. A saved read-only form retains its values. |
+| Dates and data | LeaseAgreementService.ValidateHeader, BuildPeriods, T41 and historical gate | Require a strictly positive agreement interval on write. Review overdue pairs read-only. Never infer a return from a missing movement. |
+
+### Outcome
+
+[O15–O20](QA_EXECUTION_TRACKER.md#wave-three-03) · [Sample, evidence and limits](evidence/Z3-20261217-03/README.md) · [Historical pairs](DATA_CORRECTION_REGISTER.md#trial-three-03)
+
+The new exempt lease agreed at 5000 in preview, stored contract, print and two invoices. The old contract stayed unchanged. Date-to-date proration now uses the end of the nominal period anchored to the original start. Both extension writers restore the original day after a short February when the current end is the expected monthly anniversary. An individually adjusted end retains its existing offset. The two extension contexts expose the customer zero-tax flag. The ordinary rental extension succeeded after removal of the synthetic block.
+
+Still open are the browser warning and blocked new booking variants, interrupted upload recovery, closed-period credit and ledger UI checks, a single quote-to-posting UI journey, physical and Arabic print verification, external finance acceptance and hosted paired retesting. Review other tariff policies separately. No retrospective adjustment was applied to saved documents.
