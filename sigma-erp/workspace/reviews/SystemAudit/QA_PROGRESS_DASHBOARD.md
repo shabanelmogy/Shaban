@@ -10,6 +10,8 @@
 
 ## Current position · 2026-12-17
 
+[O27–O34](QA_EXECUTION_TRACKER.md#wave-three-05) completed the local UI quotation journey through early return and verified the register, quota and pricing fixes. [External acceptance remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-05).
+
 [O21–O26](QA_EXECUTION_TRACKER.md#wave-three-04) verified lease file access and interrupted writes, a block warning, closed-month prevention and posted lease prices after a source edit. [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-04).
 
 [O15–O20](QA_EXECUTION_TRACKER.md#wave-three-03) verified the corrected local date-to-date and tax case, positive rental extension, checklist order and matching print samples. [Fifteen historical pairs](DATA_CORRECTION_REGISTER.md#trial-three-03) remain under review. [Acceptance is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03).

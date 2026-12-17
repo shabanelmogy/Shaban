@@ -348,3 +348,12 @@ Hosted retest pending. No deployment in this cycle.
 | --- | --- | --- |
 | O-13 | Lease documents showed an uploaded flag without a way to inspect the saved file. | Added a private read for a visible agreement and active document type. The dialog uses the existing view and documents grants. [O21](evidence/Z3-20261217-04/README.md) |
 | O-14 | Canceling the request after a replacement committed could also cancel cleanup of the superseded file. | Cleanup now runs independently of the request after commit and retains the check for a saved claim. See [O22](evidence/Z3-20261217-04/README.md) for testing limits. |
+
+<a id="wave-three-05"></a>
+### Phase three · 17 December 2026 · Quotation and pricing
+
+| ID | Reproduction | Fix and verification |
+| --- | --- | --- |
+| O-15 | A consumed one-unit source allowed entering a second lease until server validation. | The existing remaining-unit count blocks entry and Save, with localized feedback and Retry. Verified exhausted and recovered states. |
+| O-16 | Invoices 155 and 156 showed rate 0 and blank period and plate in the unified list. | Project saved core invoice fields in InvoiceProfiler. Retained source access and paging. Rechecked both rows after posting. |
+| O-17 | A five-day rental converted from a three-day reservation retained three daily GPS units. The editor also reused the previous quantity. | Recalculate time-based extras from agreement dates while preserving the booked rent. [Evidence for all three corrections](evidence/Z3-20261217-05/README.md) |

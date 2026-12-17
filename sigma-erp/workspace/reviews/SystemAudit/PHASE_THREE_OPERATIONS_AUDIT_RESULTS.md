@@ -99,3 +99,23 @@ Still open are the browser warning and blocked new booking variants, interrupted
 - T41 kept 2300 monthly on lease 6 after the accepted source was edited to 3200. Approval posted 4600 in two balanced journals. The browser ledger matched. Closing prevented further periods. The source began as an approved local fixture.
 
 **Open.** Complete the UI path from initial quotation and approvals, repeat against a paired hosted build, review historical exceptions, verify physical devices and Arabic printing, and obtain independent financial acceptance. Attachment printing remains deferred. No merge or deployment.
+
+<a id="cycle-05"></a>
+## Fifth cycle · Quotation and pricing · 17 December 2026
+
+| Concern | Contract, reference and shared owner | Verification target |
+| --- | --- | --- |
+| T41 source and approvals | LeaseQuotation access freeze, entry-to-close contract, Master4, existing inquiry, quotation, master and DocumentApprovalCycle | Use the actual editor, lookup, transition and approval controls. Keep separate financial actors. |
+| Exhausted quotation | LeaseMasterAgreementOpeningSource.RemainingUnits, LeaseAgreementService.AddAsync, UI13/22/26 and LeaseAgreementDetailsComponent.loadOpeningSource | Reuse the source error and retry state before collecting files or enabling Save. Preserve the authoritative transactional check. |
+| Invoice register | BE7/9, InvoiceProfiler, InvoiceService.GetVisibleListAsync and invoice list DataTable | Project stored rate, plate and period for the core invoices, without extra calls or changes to source permissions, paging or accounting. |
+| T11 cost cases | D04, BE3/8, UI14/19, BookingService prefill, RentalAgreementService, RentalWave2AuditTests | Compare confirmed and new terms, manual and customer discounts, selected extras and tariff cards. Retain existing money precision and tax policy. |
+
+### Results and scope of acceptance
+
+[O27–O34](QA_EXECUTION_TRACKER.md#wave-three-05) · [Evidence and retests](evidence/Z3-20261217-05/README.md) · [Corrections](DEFECT_REGISTER.md#wave-three-05)
+
+- T41 completed the local inquiry-to-quotation UI route, both quotation approvals, master creation and approval, required attachments, handover, generation, separate invoice approval, ledger comparison and early return. A March search found no further eligible periods. Annual estimated charges remained 26106.00, with 4351.00 posted and open. The customer approval was a trial workflow action.
+- T11 passed scoped customer card, fallback, discount and timed extra cases. The changed quantity no longer inherits the old booking duration. The combined extra tests use automated fixtures.
+- The three corrections followed the table above. No permission contract, approval rule, schema, posted journal or historical document was changed. The [isolated fixture record](DATA_CORRECTION_REGISTER.md#trial-three-05) covers test setup and cleanup.
+
+Keep phase three open for the paired hosted run, physical device and printer checks, Arabic print review, independent financial acceptance and [historical exceptions](DATA_CORRECTION_REGISTER.md#trial-three-03). The prior post-commit interruption check still needs a live forced disconnect. No merge or deployment.

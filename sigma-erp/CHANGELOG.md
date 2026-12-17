@@ -2,6 +2,8 @@
 
 ## 2026-12-17 — Phase three audit
 
+- Recorded the [quotation UI cycle and pricing fixes](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-05), [retests](workspace/reviews/SystemAudit/evidence/Z3-20261217-05/README.md) and [local fixture cleanup](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-05).
+
 - Recorded [private lease attachments and operations](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-04), [closed-month and posted-price results](workspace/reviews/SystemAudit/evidence/Z3-20261217-04/README.md) and [local fixture restoration](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-04).
 
 - Recorded [lease period and customer tax corrections](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-03), [retests](workspace/reviews/SystemAudit/evidence/Z3-20261217-03/README.md) and [overlap reconciliation](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-03).
