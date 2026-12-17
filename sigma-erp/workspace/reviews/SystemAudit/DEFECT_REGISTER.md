@@ -357,3 +357,12 @@ Hosted retest pending. No deployment in this cycle.
 | O-15 | A consumed one-unit source allowed entering a second lease until server validation. | The existing remaining-unit count blocks entry and Save, with localized feedback and Retry. Verified exhausted and recovered states. |
 | O-16 | Invoices 155 and 156 showed rate 0 and blank period and plate in the unified list. | Project saved core invoice fields in InvoiceProfiler. Retained source access and paging. Rechecked both rows after posting. |
 | O-17 | A five-day rental converted from a three-day reservation retained three daily GPS units. The editor also reused the previous quantity. | Recalculate time-based extras from agreement dates while preserving the booked rent. [Evidence for all three corrections](evidence/Z3-20261217-05/README.md) |
+
+<a id="wave-three-06"></a>
+### Z3-20261217-06 · Test reliability and historical review
+
+| ID | Observed | Disposition |
+| --- | --- | --- |
+| O-18 | Default Angular spec compilation failed in five fixtures. After restoring the branch model import, two stale branch literals surfaced. Two balance sheet scenarios lacked the report grant and the staff timesheet selected actions by position. | Fixed test setup only. Default spec type check and the [529 selected tests](evidence/Z3-20261217-06/README.md) passed without exclusions or a temporary config. |
+| O-19 | Of 24 overdue leases, 15 have no selected rent, two have seven and seven have 66 selected rent lines each. None satisfies the one-rent rule. | Open data exception. Retain the stored lines until approved terms identify which ones apply. |
+| O-20 | Lease 45 has default dates but a live receipt and balanced posted journal. | Open data exception. Preserve the financial chain. [Record-level review](DATA_CORRECTION_REGISTER.md#trial-three-06) identifies the missing evidence. |

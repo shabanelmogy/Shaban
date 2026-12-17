@@ -119,3 +119,17 @@ Still open are the browser warning and blocked new booking variants, interrupted
 - The three corrections followed the table above. No permission contract, approval rule, schema, posted journal or historical document was changed. The [isolated fixture record](DATA_CORRECTION_REGISTER.md#trial-three-05) covers test setup and cleanup.
 
 Keep phase three open for the paired hosted run, physical device and printer checks, Arabic print review, independent financial acceptance and [historical exceptions](DATA_CORRECTION_REGISTER.md#trial-three-03). The prior post-commit interruption check still needs a live forced disconnect. No merge or deployment.
+
+<a id="cycle-06"></a>
+## Sixth cycle · 17 December 2026
+
+[O35–O39](QA_EXECUTION_TRACKER.md#wave-three-06) · [Evidence](evidence/Z3-20261217-06/README.md) · [O-18 to O-20](DEFECT_REGISTER.md#wave-three-06)
+
+| Scope | Verified result |
+| --- | --- |
+| Angular test configuration | All five spec files now compile under the existing project settings. The standard test type check, lint of those files and the 529 selected ChromeHeadless cases passed. The temporary configuration used in cycle 05 is no longer needed. |
+| T12 · D05 | A loopback disconnect during document replacement left only the linked bytes. A separate SQL Server LocalDB run observed client cancellation after commit and the subsequent cleanup commit. The source contract remained closed and both original links were preserved. |
+| T41 · invoice sources | None of the 24 historical cases has exactly one selected rent line. Local fixtures with zero, seven and 66 selected rents each triggered a warning on search and rejection on direct selection. Both valid contracts remained available. The two .NET runs passed 468 distinct cases after removing overlap. |
+| T11, T41 · trial history | Reviewed 24 overdue leases, two conflicting block flags and a demo candidate. See the [record-level hold list](DATA_CORRECTION_REGISTER.md#trial-three-06). Do not infer missing dates from receipts or remove selected charges without source documents. |
+
+No production code, permissions, schema, financial posting or hosted row changed. Keep phase three open for the paired hosted build, physical phone and printer, Arabic print review, outstanding historical evidence and independent financial acceptance. Previous approval gates remain open. Attachment printing changes remain deferred. No merge or deployment.
