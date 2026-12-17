@@ -376,3 +376,11 @@ Hosted retest pending. No deployment in this cycle.
 | O-20 | Resolved as synthetic data. Contract 45 spans the deposit receipt date. Both vouchers, both journals and the deposit usage retained their original values. | [Financial comparison](evidence/Z3-20261217-07/README.md) |
 | O-21 | Open rounding observation. With a discount of 25, lease 31 showed 918.75 while its two calendar periods summed to 918.76. The demonstration now uses a discount of 20. | Period rounding and header rounding remain separate. No general policy change or retrospective invoice adjustment. Include this example in financial review. |
 | O-22 | Open intermittent login observation. Two hosted sign-ins returned 503 during subscription verification, followed by 200. | Record service timing and correlated logs on a cold start before assigning a cause. [Sequence](evidence/Z3-20261217-07/README.md) |
+
+<a id="wave-three-08"></a>
+### Z3-20261217-08 · Sign-in and billing follow-up
+
+| ID | Disposition | Remaining verification |
+| --- | --- | --- |
+| O-21 | Fixed in local tests. The 25 discount now gives 918.75 across the two periods. The saved first-period amount remains intact in the legacy case. [Amounts and journal](evidence/Z3-20261217-08/README.md#billing) | Confirm the lease-level allocation and invoice presentation in independent accounting review. No retroactive rewrite. |
+| O-22 | Mitigated in Security and Angular. One bounded retry of the internal read recovered from simulated temporary failures. [Session tests](evidence/Z3-20261217-08/README.md#login) | Open on hosting. Recheck a cold sign-in with the paired build and correlate the duration and outcome of the lookup with site 10. The original upstream cause remains unconfirmed. |

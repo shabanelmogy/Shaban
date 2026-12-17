@@ -152,3 +152,24 @@ The owner authorized synthetic terms for all 24 leases and preservation of finan
 The 24 synthetic trial leases reconciled to 45990.00 including 2190.00 VAT. The hosted account returned all 24 rows with branch and date filters and 35 due periods worth 41055.00. Local source checks against the hosted data matched all 38 periods through 3 February 2027. No invoice generation or financial changes. The 58 backend and 136 Angular tests passed.
 
 Phase three remains open. Track the [period rounding example and subscription verification retries](DEFECT_REGISTER.md#wave-three-07), paired deployment, physical and Arabic print checks, and independent accounting review. No earlier approval was closed.
+
+<a id="cycle-08"></a>
+## Eighth cycle · 17 December 2026 · Subscription availability and lease VAT
+
+| Scope | Owner and reference | Intended check |
+| --- | --- | --- |
+| O-22 · sign-in | IdentityAuthenticationService, SubscriptionAccessClient, Angular login and refresh | Bound retries to the internal read. Keep denial, cancellation and tenant checks. Distinguish temporary unavailability from rejected credentials. |
+| O-21 · T41 | BE8, BE18, LeaseInvoiceSourceService, LeaseInvoiceGenerationService, InvoiceBase | Reconcile split base periods to the agreement at currency precision through preview, generation and subsequent reads. Preserve posted amounts and separate supplemental charges. |
+| Regression | Master7, UI5, UI22, UI26, prior trial evidence | Recheck branches, lease operations, billing, sign-in and the unchanged demonstration set. No deployment or data correction. |
+
+### Cycle 08 results
+
+[O45–O49](QA_EXECUTION_TRACKER.md#wave-three-08) · [Execution evidence](evidence/Z3-20261217-08/README.md) · [Defect follow-up](DEFECT_REGISTER.md#wave-three-08) · [Settings](PHASE_THREE_SCREEN_SETTINGS.md)
+
+The final scoped runs passed 378/378 checks across 37 platform cases, 151 operations cases and 190 Angular tests. The development build, scoped lint and documentation checks passed.
+
+Security retries only a transient subscription read. Local login recovered on a matching reply, while a different tenant and a second failure left the session unissued. Angular distinguishes temporary unavailability and leaves retry under the user's control. Hosted root cause and effectiveness remain open until a paired cold-start check.
+
+The two-period lease now totals 918.75 with the original discount of 25. The legacy case kept the first invoice tax of 39.38 and assigned 4.37 to the last period. The new schedule allocated 39.37 and 4.38. All 24 hosted trial contracts matched their own complete schedules through the local service. No trial data was changed.
+
+Phase three remains open for the paired deployment check, independent accounting review including the VAT allocation, physical phone and printer and Arabic print review. Earlier approval records remain open. No merge or deployment.

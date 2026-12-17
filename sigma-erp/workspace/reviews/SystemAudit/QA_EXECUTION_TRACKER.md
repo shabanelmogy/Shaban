@@ -820,6 +820,19 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 
 [Evidence](evidence/Z3-20261217-07/README.md) · [Demo scope and recovery](DATA_CORRECTION_REGISTER.md#trial-three-07)
 
+<a id="wave-three-08"></a>
+### Z3-20261217-08 · Subscription resilience and lease VAT · 17 December 2026
+
+| Attempt | Scope | Result |
+| --- | --- | --- |
+| O45 | Security and subscriptions | 37/37 passed, including real Identity validation with a simulated transient response, wrong tenant and sustained failure. Cold hosted check pending. |
+| O46 | Login and workspace | 190/190 Angular tests and scoped lint passed. Temporary error feedback, manual retry and session retention verified. |
+| O47 | T41 | Discount 25 reconciled at 918.75 with either a new or a previously saved first period. Journal construction balanced without posting. |
+| O48 | T41 | All 24 trial details, five pages, 38 periods and zero out-of-scope rows matched using local services against trial SQL. |
+| O49 | Lease and rental | 151/151 passed. Angular development build passed. [Regression coverage and build notes](evidence/Z3-20261217-08/README.md#regression) |
+
+[Evidence](evidence/Z3-20261217-08/README.md) · [Phase status](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08) · [Open checks](DEFECT_REGISTER.md#wave-three-08)
+
 ### Template for subsequent runs
 
 Attach the [historical data check](DATA_CORRECTION_REGISTER.md#gate) to every run, including earlier phases affected by changed data.

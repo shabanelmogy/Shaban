@@ -2,6 +2,8 @@
 
 ## 2026-12-17 — Phase three audit
 
+- Recorded the [subscription retry and lease VAT checks](workspace/reviews/SystemAudit/evidence/Z3-20261217-08/README.md), [defect dispositions](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#wave-three-08) and [phase three follow-up](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08).
+
 - Documented the [24 demo leases and recovery controls](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-07), [hosted checks and regression results](workspace/reviews/SystemAudit/evidence/Z3-20261217-07/README.md).
 
 - Recorded the [phase three regression and disconnect checks](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-06) and the [read-only review of historical leases](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#trial-three-06).
