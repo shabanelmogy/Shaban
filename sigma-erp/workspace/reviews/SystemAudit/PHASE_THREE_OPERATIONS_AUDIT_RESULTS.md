@@ -133,3 +133,22 @@ Keep phase three open for the paired hosted run, physical device and printer che
 | T11, T41 · trial history | Reviewed 24 overdue leases, two conflicting block flags and a demo candidate. See the [record-level hold list](DATA_CORRECTION_REGISTER.md#trial-three-06). Do not infer missing dates from receipts or remove selected charges without source documents. |
 
 No production code, permissions, schema, financial posting or hosted row changed. Keep phase three open for the paired hosted build, physical phone and printer, Arabic print review, outstanding historical evidence and independent financial acceptance. Previous approval gates remain open. Attachment printing changes remain deferred. No merge or deployment.
+
+<a id="cycle-07"></a>
+## Seventh cycle · 17 December 2026 · Demonstration data and regression scope
+
+The owner authorized synthetic terms for all 24 leases and preservation of financial records. The work is limited to the trial data, regression fixtures and documentation.
+
+| Scope | Contract and reference | Intended check |
+| --- | --- | --- |
+| T41 · monthly billing | Master1, Master4, BE8, BE18, LeaseInvoiceSourceService.ReadAsync and LeaseInvoiceGenerationTests | Closed lease, calendar boundary, archived charges, discount and VAT. Use existing rounding per period and compare with the header. |
+| T41 · selection | UI5, UI22, UI26, LeaseGenerationComponent.bindQueries and selectionChanged, existing HTTP test harness | Retry after skipped agreements, retain a valid period once, enforce branch restrictions, clear stale selection and notice. |
+| T22, T41 · data | Master7, data register, LeaseAgreementService.DetailAsync, list and billing history | Keep identities and receipt chain. Verify trial rows and read isolation with the same list projection used for basic export. No contract, authorization or screen changes. |
+
+### Cycle 07 results
+
+[O40–O44](QA_EXECUTION_TRACKER.md#wave-three-07) · [Verification](evidence/Z3-20261217-07/README.md) · [Demo steps](DATA_CORRECTION_REGISTER.md#trial-three-07)
+
+The 24 synthetic trial leases reconciled to 45990.00 including 2190.00 VAT. The hosted account returned all 24 rows with branch and date filters and 35 due periods worth 41055.00. Local source checks against the hosted data matched all 38 periods through 3 February 2027. No invoice generation or financial changes. The 58 backend and 136 Angular tests passed.
+
+Phase three remains open. Track the [period rounding example and subscription verification retries](DEFECT_REGISTER.md#wave-three-07), paired deployment, physical and Arabic print checks, and independent accounting review. No earlier approval was closed.

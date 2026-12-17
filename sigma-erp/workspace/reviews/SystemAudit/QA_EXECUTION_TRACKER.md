@@ -83,7 +83,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt38"></a>[T38](END_TO_END_TEST_SCENARIOS.md#t38) | Advance allocation → bridge → remaining credit | [X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D15](BUSINESS_RULES_DECISION_REGISTER.md#d15) | Receivables | Open | [V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](#wave-two-06) · [Z2-07](#wave-two-07) |
 | <a id="qt39"></a>[T39](END_TO_END_TEST_SCENARIOS.md#t39) | Workshop job → work order → stock usage | [X30](CROSS_SCREEN_IMPACT_REGISTER.md#x30) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Workshop | Open | [V21](#wave-one-follow-up) · [V40](#wave-one-banking) · [Cycle 05](#wave-one-fixes) |
 | <a id="qt40"></a>[T40](END_TO_END_TEST_SCENARIOS.md#t40) | Store transfer → destination balance | [X31](CROSS_SCREEN_IMPACT_REGISTER.md#x31) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Inventory | Not Run | — |
-| <a id="qt41"></a>[T41](END_TO_END_TEST_SCENARIOS.md#t41) | Lease quote → accepted terms → billing | [X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Open | [Z3-01](#wave-three-01) · [Z3-02](#wave-three-02) · [Z3-03](#wave-three-03) · [Z3-04](#wave-three-04) · [Z3-05](#wave-three-05) · [Z3-06](#wave-three-06) |
+| <a id="qt41"></a>[T41](END_TO_END_TEST_SCENARIOS.md#t41) | Lease quote → accepted terms → billing | [X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Open | [Z3-01](#wave-three-01) · [Z3-02](#wave-three-02) · [Z3-03](#wave-three-03) · [Z3-04](#wave-three-04) · [Z3-05](#wave-three-05) · [Z3-06](#wave-three-06) · [Z3-07](#wave-three-07) |
 | <a id="qt42"></a>[T42](END_TO_END_TEST_SCENARIOS.md#t42) | Booked trip → completed service → billing | [X33](CROSS_SCREEN_IMPACT_REGISTER.md#x33) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Limousine | Not Run | — |
 | <a id="qt43"></a>[T43](END_TO_END_TEST_SCENARIOS.md#t43) | Transport agreement → trip sheet → invoice | [X34](CROSS_SCREEN_IMPACT_REGISTER.md#x34) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Transport | Not Run | — |
 | <a id="qt44"></a>[T44](END_TO_END_TEST_SCENARIOS.md#t44) | Equipment order → approved time → invoice | [X35](CROSS_SCREEN_IMPACT_REGISTER.md#x35) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Equipment | Not Run | — |
@@ -806,6 +806,19 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 | O39 | T41 | Zero, seven and 66 selected rents each blocked direct source selection. Search warned and returned both unaffected contracts. No invoice items appeared. |
 
 [Scope and counts](evidence/Z3-20261217-06/README.md) · [Outstanding evidence](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-06)
+
+<a id="wave-three-07"></a>
+### Z3-20261217-07 · Demonstration leases · 17 December 2026
+
+| Attempt | Scope | Result |
+| --- | --- | --- |
+| O40 | T41 | Encrypted row snapshots, staged rehearsal, exact restore and independent verification passed. |
+| O41 | T41 | 24 leases, 23 returns, one active agreement. Deposit usage and two posted journals unchanged. |
+| O42 | T41 | All 24 details and 38 invoice periods reconciled. Branch isolation passed on the read probe. |
+| O43 | T41 | Hosted trial login succeeded after two 503 responses. List, two details and due periods returned 200. |
+| O44 | T41 | 58 backend and 136 Angular tests passed, including archived charges, year-end allocation and retry. |
+
+[Evidence](evidence/Z3-20261217-07/README.md) · [Demo scope and recovery](DATA_CORRECTION_REGISTER.md#trial-three-07)
 
 ### Template for subsequent runs
 

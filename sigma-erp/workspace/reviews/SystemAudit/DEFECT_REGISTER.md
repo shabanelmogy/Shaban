@@ -366,3 +366,13 @@ Hosted retest pending. No deployment in this cycle.
 | O-18 | Default Angular spec compilation failed in five fixtures. After restoring the branch model import, two stale branch literals surfaced. Two balance sheet scenarios lacked the report grant and the staff timesheet selected actions by position. | Fixed test setup only. Default spec type check and the [529 selected tests](evidence/Z3-20261217-06/README.md) passed without exclusions or a temporary config. |
 | O-19 | Of 24 overdue leases, 15 have no selected rent, two have seven and seven have 66 selected rent lines each. None satisfies the one-rent rule. | Open data exception. Retain the stored lines until approved terms identify which ones apply. |
 | O-20 | Lease 45 has default dates but a live receipt and balanced posted journal. | Open data exception. Preserve the financial chain. [Record-level review](DATA_CORRECTION_REGISTER.md#trial-three-06) identifies the missing evidence. |
+
+<a id="wave-three-07"></a>
+### Z3-20261217-07 · Trial dispositions
+
+| ID | Disposition | Evidence |
+| --- | --- | --- |
+| O-19 | Resolved for the authorized demonstration set only. One active rent line on each of the 24 contracts. The previous rows remain archived. | [Scope and recovery](DATA_CORRECTION_REGISTER.md#trial-three-07) |
+| O-20 | Resolved as synthetic data. Contract 45 spans the deposit receipt date. Both vouchers, both journals and the deposit usage retained their original values. | [Financial comparison](evidence/Z3-20261217-07/README.md) |
+| O-21 | Open rounding observation. With a discount of 25, lease 31 showed 918.75 while its two calendar periods summed to 918.76. The demonstration now uses a discount of 20. | Period rounding and header rounding remain separate. No general policy change or retrospective invoice adjustment. Include this example in financial review. |
+| O-22 | Open intermittent login observation. Two hosted sign-ins returned 503 during subscription verification, followed by 200. | Record service timing and correlated logs on a cold start before assigning a cause. [Sequence](evidence/Z3-20261217-07/README.md) |

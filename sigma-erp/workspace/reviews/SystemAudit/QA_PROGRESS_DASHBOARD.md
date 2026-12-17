@@ -10,6 +10,8 @@
 
 ## Current position · 2026-12-17
 
+[O40–O44](QA_EXECUTION_TRACKER.md#wave-three-07) reconciled [24 synthetic leases](DATA_CORRECTION_REGISTER.md#trial-three-07) and verified hosted reads after a retry. [Phase three stays open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-07).
+
 [O35–O39](QA_EXECUTION_TRACKER.md#wave-three-06) restored the default Angular test configuration, exercised attachment replacement during disconnect and reviewed [24 overdue contracts](DATA_CORRECTION_REGISTER.md#trial-three-06). [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-06).
 
 [O27–O34](QA_EXECUTION_TRACKER.md#wave-three-05) completed the local UI quotation journey through early return and verified the register, quota and pricing fixes. [External acceptance remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-05).
