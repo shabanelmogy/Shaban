@@ -33,3 +33,5 @@ Angular emitted disabled-control guidance during the run. Component tests do not
 | delivery2 | 46 | 0 | Backend d66816d3. Select the delivery entity and action within the catalog, retain the permission assertions, use the same signed fixture and EF options |
 
 The delivery rerun covers 27 delivery access checks, two agreement settings cases, three payload cases, six rental endpoint cases, three lease variants and five rental checks. Employee 24 could complete delivery after the file associated with employee 25 was present. The missing file blocked the same operation. Tenant mismatch and trying to treat that file as a new upload failed. A temporary file was used to test existence only. The test does not exercise browser file selection, PDF validation or hosting paths.
+
+Compared the failed baseline names against the all4 TRX. All 78 were present and passed. Recipe consistency and documentation reference checks passed. The reference check excluded application paths and styles.
