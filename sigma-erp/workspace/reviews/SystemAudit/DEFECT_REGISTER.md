@@ -321,3 +321,14 @@ Hosted retest pending. No deployment in this cycle.
 | O-06 · Delivery by another employee | The upload ownership check could reject an otherwise valid document when the dispatcher was different from the uploader. Delivery checks the file linked to the authorized agreement within the same tenant. A new claim still requires the uploader. | Temporary private file and missing file, different employee, tenant mismatch and existing delivery scope checks. See the delivery rerun in [evidence](evidence/Z3-20261216-01/README.md). |
 
 [Trial exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain separate from defect closure.
+
+## Phase three · 17 December · Second cycle
+
+[Reproduction and retests](evidence/Z3-20261217-02/README.md) · [Outstanding cases](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02)
+
+| ID | Observation | Disposition |
+| --- | --- | --- |
+| O-07 | Authorized rental editor received 403 on initial pricing snapshot creation. | Fixed locally with reference matching before the parent receives its ID. Denied branch still rejected. |
+| O-08 | Duplicate conversion returned a resource key. | Added Arabic and English messages for unavailable booking and customer mismatch. Build passed. Confirm runtime language after deployment. |
+| O-09 | Empty charge rows and editor sections inflated printed contracts. The rental rate column could show days. | Filtered empty rows, kept charge terms and printed the rate. Sample retested at two widths. Long notes, physical output and RTL remain open. |
+| O-10 | Two displayed lease months span three tariff calendar months. Contractual and billed tax differ for an exempt customer. | Financial presentation review open. No changes to accounting or pricing. |

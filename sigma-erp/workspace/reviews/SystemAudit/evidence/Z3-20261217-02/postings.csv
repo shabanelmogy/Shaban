@@ -1,0 +1,6 @@
+attempt,document,local_id,journal,debit_account,credit_account,debit,credit,customer_debit_minus_credit
+O09,Rental invoice,148,200959,1700,1702,170.00,170.00,170.00
+O09,Receipt,30275,200960,1701,1700,170.00,170.00,-170.00
+O10,Credit note,6,200961,1702,1700,85.00,85.00,-85.00
+O11,Lease invoice,149,200962,1700,1702,3750.00,3750.00,3750.00
+O11,Lease invoice,150,200963,1700,1702,3750.00,3750.00,3750.00

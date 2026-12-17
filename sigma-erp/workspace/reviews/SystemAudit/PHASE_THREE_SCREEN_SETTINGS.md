@@ -57,3 +57,12 @@
 | [/SupplierStatement](ROUTE_AND_MENU_INVENTORY.md#area-supplierstatement) · كشف حساب المورد | [formsAndFields](SETTINGS_MASTER_MATRIX.md#set-formsandfields) | مطلوب | تاريخ النهاية. تحقق من شمول المستحقات السابقة لبداية الفترة. | مفتوح |
 | [/SupplierBalancesSummary](ROUTE_AND_MENU_INVENTORY.md#area-supplierbalancessummary) · ملخص أرصدة الموردين | [formsAndFields](SETTINGS_MASTER_MATRIX.md#set-formsandfields) | مطلوب | الفرع والعملة وتاريخ القطع. طابق الرصيد مع كشف المورد. | مفتوح · [K139](QA_EXECUTION_TRACKER.md#k139) |
 | [/PayableAgeAnalysis](ROUTE_AND_MENU_INVENTORY.md#area-payableageanalysis) · أعمار ذمم الموردين | [formsAndFields](SETTINGS_MASTER_MATRIX.md#set-formsandfields) | مطلوب | فترات تقادم الدائنين. افحص فاتورة سددت جزئيًا عند حد الشريحة. | مفتوح · [K140](QA_EXECUTION_TRACKER.md#k140) |
+
+## متابعة إعدادات الشاشتين في ١٧ ديسمبر
+
+| الشاشة | ما اختُبر محليًا | ما يحتاج متابعة |
+| --- | --- | --- |
+| RentalAgreement | صلاحية حركة الفرع وسعر الحجز المؤكد مقابل السعر الجديد والمستندان المطلوبان والحظر عند التسليم والتمديد والسماح بالإرجاع والتسوية | تحذير العرض والتمديد الناجح وتغيير ترتيب المستندات أثناء العمل |
+| LeaseAgreement | التوافر المتزامن والمستندان وإعداد السنة وحساب الإيراد وآثار تغيير مصدر السعر بعد التعاقد | تفسير الأشهر التقويمية وضريبة العقد للعميل المعفى ومقارنة المستندات الفعلية |
+
+[تفاصيل الجولة](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02). لا تمثل هذه العينة اعتمادًا لباقي الشاشات.

@@ -10,6 +10,8 @@
 
 ## Current position · 2026-12-17
 
+[O06–O14](QA_EXECUTION_TRACKER.md#wave-three-02) added local lifecycle, concurrency, print and [posting evidence](evidence/Z3-20261217-02/README.md). The four parent scenarios remain open. [Financial review and remaining checks](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) · [Hosted exceptions](DATA_CORRECTION_REGISTER.md#trial-three-02).
+
 [Phase three](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md) · [O01–O05](QA_EXECUTION_TRACKER.md#wave-three-01) opened T11, T12, T22 and T41. Decisions D04 and D05 recorded. [Screen settings](PHASE_THREE_SCREEN_SETTINGS.md) cover the 51 entry points as a checklist. K variants remain unaccepted. [Demo exceptions](DATA_CORRECTION_REGISTER.md#trial-three) remain open.
 
 ## Earlier cycles through 2026-12-16

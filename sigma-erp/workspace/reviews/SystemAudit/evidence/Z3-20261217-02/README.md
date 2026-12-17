@@ -1,0 +1,26 @@
+# Z3-20261217-02 · 17 December 2026
+
+[Attempts](../../QA_EXECUTION_TRACKER.md#wave-three-02) · [Operational results](../../PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-02) · [Accounting sample](postings.csv) · [Hosted data](../../DATA_CORRECTION_REGISTER.md#trial-three-02)
+
+## Scope and reproducibility
+
+Backend 897576b0 and Angular 41554deb. The lifecycle ran on localhost with three separate LocalDB copies restored from the prior QA environment. The non-admin editor had transaction rights in synthetic tenant 47001, branch 1. A separate test approver made the financial decisions. The live browser and API exercises used the branch fix before the final resource messages and quotation test were added. No hosted transaction or customer file was used. Files, credentials, requests and SQL dumps are excluded.
+
+| Attempt | Setup and expected behavior | Observed result |
+| --- | --- | --- |
+| O06 | Submit a rental with the required files as an editor in the authorized branch | Initially returned 403. After resolving the new pricing snapshot through its tracked agreement, the same editor succeeded. Regression cases allow the owned branch and deny the other branch. Duplicate handover initially exposed a localization key. Added both language resources and built them. Runtime language retest pending. |
+| O07 | Request both document checklists and compare saved drafts with actual handover | Both lists returned IDs 2 then 1. Missing documents and incomplete uploads were rejected. A complete pair was accepted for each successful creation. Four rental links and two lease links matched six synthetic PNG files in aggregate after failed requests. Document list endpoints returned 200. No forced process interruption or authenticated binary download was tested. |
+| O08 | Race two complete handovers per product | Rental 3 and lease 2 each won once. Competing requests returned 400 for linked booking or occupied vehicle. Rental replay also returned 400. One conversion history row. Confirmed rent 85 × 3 compared with 100 × 3 for new rental 4. |
+| O09 | Deliver rental 3, preview valid periods and race duplicate generation | Initial missing lookup grant and missing approval setup were isolated to this copy. After local provisioning one delivery and two 85 periods produced invoice 148 once. Stale or duplicate generation returned 409. The separate approver accepted invoice and receipt. Allocation 170 fully covered the invoice. |
+| O10 | Block the customer, request a new handover and extension, then return twice concurrently | Handover and extension each returned 400. Both close requests returned 200 with one collection movement and one settlement case. Version 1 approval resolved earned 85 against 170 invoiced with credit note 6. Net customer movement on these three documents was 85 credit. |
+| O11 | Race generation for two consecutive lease periods from 15 Dec 2026 to 15 Feb 2027, then approve and close | Missing fiscal year and revenue link each caused 400. Seeded an open 2027 and a synthetic lease rent link in the copy. Retry returned 200 for invoices 149 and 150 plus 409 for the competitor. After approval the agreement closed, produced one collection movement and rejected a preview through 15 Mar with 409. |
+| O12 | Change approved source quote after saving a negotiated lease | In the in-memory service test, a direct fixture edit from 2500 to 3200 left both consecutive candidate amounts at 2500. The same unbilled periods remained after closing with no third period. This is separate from O11 and does not exercise editing the quotation through the UI. |
+| O13 | Chrome 1366×800 and touch emulation 390×844, rental and lease | Saved and discarded drafts, two file controls per form. Create and view document widths matched each viewport. Invoked print from the detail buttons and rendered A4 PDFs with Chrome print media. Rental went from two pages to one and lease from three to one on this sample. Final 500 px raster comparisons matched between widths for each agreement. No attachment printing change. |
+| O14 | Hosted trial, aggregate reads only | See the historical register. The hosting database already had one lease rent account mapping and an open year covering 15 Feb 2027. No correction was inferred from missing local setup. |
+
+## Repeatable checks
+
+- .NET 10 scoped run passed 39/39. Filter by fully qualified name containing RentalWave2AuditTests, LeaseWave2AuditTests, LeaseInvoiceGenerationTests or AgreementHandoverBindingTests. The earlier 30/30 overlaps. Existing test analyzer warnings remain.
+- Angular development build succeeded. Chrome Headless passed 158/158 across Rental/Agreement, Lease/LeaseAgreement, shared/components/agreement-handover and shared/utils/agreement-print.spec.ts. ESLint passed all seven changed HTML and TypeScript files. These are scoped runs.
+- The sample customer was exempt at invoicing. The lease print showed contractual tax 375 and gross 7875. The generated invoices were net 7500 combined and tax zero. Confirm the displayed basis and calendar-month rule before financial acceptance.
+- A cold localization lookup recorded a SQL timeout during a concurrent build. Login subsequently succeeded. A browser session that crossed a rebuild lost an old JS chunk. A fresh run against the completed build succeeded. Neither attempt establishes a performance threshold.

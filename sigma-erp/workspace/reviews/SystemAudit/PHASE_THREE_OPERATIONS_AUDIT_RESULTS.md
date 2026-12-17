@@ -42,3 +42,21 @@ The main .NET selection passed 551/551 after the initial 78 failures in 547 case
 [Execution tracker](QA_EXECUTION_TRACKER.md#wave-three-01) · [Regression evidence](evidence/Z3-20261216-01/README.md) · [Backend PR](https://github.com/hhelwany/SiGma/pull/21) · [Frontend PR](https://github.com/hhelwany/SiGmaAngularFrontEnd/pull/44)
 
 Release both applications together after review. Deploying just the API would leave the old create form unable to provide required files. Deploying just Angular would leave the checklist unavailable. Roll back the pair together if verification fails. Retain the existing private documents and database history. No release, merge, financial approval or real-device acceptance is recorded in this cycle.
+
+<a id="cycle-02"></a>
+## Second cycle · 17 December 2026 · Open
+
+[O06–O14](QA_EXECUTION_TRACKER.md#wave-three-02) · [Steps and observed results](evidence/Z3-20261217-02/README.md) · [Five balanced entries](evidence/Z3-20261217-02/postings.csv) · [Historical review](DATA_CORRECTION_REGISTER.md#trial-three-02)
+
+The local rental journey covered linked handover, delivery, invoice approval, receipt allocation, blocked extension, early return and a resolved 85 credit. Duplicate submissions produced no second rental, invoice, return movement or settlement. Lease handover, two-period billing and close succeeded. The source-change check was a separate service test. Chrome rendered both sample contracts on one A4 page at both tested widths.
+
+| Case | Next verification |
+| --- | --- |
+| T11 | Check quote warning and blocked new booking in the browser, then a successful authorized extension and its effect on price. |
+| T12 | Change document order between requests, interrupt storage and verify cleanup and authenticated file content. Keep attachment printing deferred. |
+| T22 | Repeat with successful extension and a closed-period adjustment. Compare posted balances in the rendered ledger. |
+| T41 | Exercise accepted quotation through the UI and follow that same agreement through billing and posting. Resolve the billing presentation question below. |
+
+**Financial review.** A direct lease from 15 December to 15 February showed two months. The tariff counted three calendar months touched at 2500 each, then billing allocated 3750 to each of two periods. The print showed 5% contractual tax while the exempt customer invoices carried none. No tariff, tax rule or historical balance was changed. Confirm both bases before acceptance.
+
+The earlier phases retain their separate external approvals. Hosted paired execution, physical phone and printer, Arabic print review and independent accounting sign-off remain open. No merge or deployment occurred.
