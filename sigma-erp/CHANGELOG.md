@@ -2,7 +2,7 @@
 
 ## 2026-12-18 — Filter range visibility
 
-Added [phase 3.6 observations](workspace/reviews/SystemAudit/evidence/Z36-20261218-01/README.md) and updated the U02 check to verify text fit independently from page overflow. Recorded local results and external limitations.
+Added [phase 3.6 observations](workspace/reviews/SystemAudit/evidence/Z36-20261218-01/README.md) and updated the U02 check to verify text fit independently from page overflow. Recorded local results, the five-site rollout and 174 hosted checks in both directions. Physical display verification remains open.
 
 ## 2026-12-18 — Branch and language startup reads
 

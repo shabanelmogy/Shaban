@@ -913,7 +913,8 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 | --- | --- | --- |
 | DR01 | U02 reproduction | Confirmed clipped dates despite no page overflow. |
 | DR02 | List and report fixtures | First run measured hidden report controls. Both tests passed after opening the test disclosure. Angular build and scoped ESLint passed. |
-| DR03 | Desktop, mobile widths and sidebar states | [680 measurements on 17 routes](evidence/Z36-20261218-01/README.md) passed locally, 340 per direction. Physical display and hosted verification pending. |
+| DR03 | Desktop, mobile widths and sidebar states | [680 measurements on 17 routes](evidence/Z36-20261218-01/README.md) passed locally, 340 per direction. Hosted follow-up below. |
+| DR04 | Five-site trial rollout and hosted date filters | [174 checks](evidence/Z36-20261218-01/hosted.csv) passed across Job, SalesAgreement and VehicleExpenseType. Physical display verification remains open. |
 
 ### Template for subsequent runs
 

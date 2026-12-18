@@ -10,7 +10,7 @@
 
 ## Current position · 2026-12-18
 
-[Phase 3.6](QA_EXECUTION_TRACKER.md#date-range-layout) · Date range clipping was reproduced with expanded navigation. Local layout checks passed on 17 routes in both directions. Hosted and physical verification remain open. No screen counts changed.
+[Phase 3.6](QA_EXECUTION_TRACKER.md#date-range-layout) · Date range clipping was reproduced with expanded navigation. Local checks passed on 17 routes and the hosted retest passed on three routes in both directions. Physical display verification remains open. No screen counts changed.
 
 [Phase 3.5](PHASE_THREE_HALF_STARTUP_RESULTS.md) · Deployed to all five trial sites. [Hosted runs](QA_EXECUTION_TRACKER.md#startup-hosted) confirmed complete sessions at both widths. [ST13–ST17](QA_EXECUTION_TRACKER.md#startup-retest) passed after the follow-up deployment. [ST18–ST22](QA_EXECUTION_TRACKER.md#startup-branch-language) passed with 76 backend tests and four hosted sessions. The dashboard appeared in 6.125 s on mobile and 5.858 s on desktop after independent idle periods. Continue monitoring first login, 503 and variable language latency. D12 and independent acceptance remain open. No screen counts changed.
 
