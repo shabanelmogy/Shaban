@@ -49,3 +49,14 @@ All times are milliseconds. Form starts at navigation. Dashboard starts at submi
 - All 304 script checks per session matched. After the idle tests both roots and both main bundles returned 200. The ERP and portal main bundles matched their local SHA-256 values. This verifies the portal package only. The sign-in path exercised was ERP.
 - Anonymous preparation calls carried no authorization, cookies or referrer. Sites 74 and 81 returned 204 and site 10 returned 200 each time. Opaque probe bodies showed ERR_ABORTED after response headers. Recorded preflights returned 204 in 1–11 ms. The browser also logged failed requests during the deliberate realtime and external resource exclusions. The two injected resets are counted separately.
 - Keep O-22 and the previous dashboard timeout under observation. The rollout login still took 4.352 s, and language options varied from 657 to 2438 ms. No worker start events, server breakdown or internal subscription timings were available. If delays return, correlate these reads with request and dependency timings before assigning a root cause. D12 remains indicative. Financial approval and external device and print checks remain open.
+
+## ST23 · Verification of the committed release
+
+On 18 December 2026, Backend [8bd00aaf](https://github.com/hhelwany/SiGma/commit/8bd00aafcda73ebf200c35f89d76249f2aefbe17) on Test and Angular [6392a804](https://github.com/hhelwany/SiGmaAngularFrontEnd/commit/6392a8043f28da6492e4f1150ce958eaf5623871) on master matched their remote heads. The phase evidence through ST22 was pushed as cb91b94. The standard trial deployment ran from 17:10:26 to 17:18:35 Cairo time with clean application trees. All five targets completed with zero Web Deploy warnings. Compiler, dependency and bundle size warnings remain. No database migration.
+
+| Immediate check | Login POST | Access | Submit to dashboard | First table | Repeat |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Desktop 1440 × 900, first after deployment | 4989 ms | 292 ms | 10133 ms | 2868 ms | 588 ms |
+| Mobile 390 × 844, following desktop | 775 ms | 236 ms | 4083 ms | 2436 ms | 747 ms |
+
+These are consecutive smoke tests using the ST19 browser protocol. The mobile run used a fresh browser context with services already warm. Both sessions completed with one login each, all 304 script checks matched per run, and no 503 or horizontal overflow was observed. A pending desktop snapshot was canceled and the replacement returned data. Both sessions had 17 unique branch choices including the selection and eight active languages including the default. All four tables showed the expected 24 distinct leases. Both UI roots and main bundles returned 200 and the bundle hashes matched local builds. The portal check covered its package only. Keep the separate idle measurements and acceptance status above.

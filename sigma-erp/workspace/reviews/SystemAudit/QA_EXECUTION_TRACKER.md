@@ -901,6 +901,7 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 | ST20 | Mobile after 25 min 16 s | Pass. Both branch reads 236 ms, language 657 ms, dashboard 6.125 s. |
 | ST21 | Desktop after another 25 min 16 s | Pass. Branch reads 248 and 261 ms, language 1648 ms, dashboard 5.858 s. |
 | ST22 | Separate desktop recovery | Pass. Two simulated resets recovered with one sign-in. Eight valid tables across ST19–ST22. |
+| ST23 | Committed trial release | Pass. All five deployments, desktop and warm mobile sign-in, two dashboards and four 24-row tables. |
 
 [Hosted measurements](evidence/Z35-20261218-04/README.md) · [Phase report](PHASE_THREE_HALF_STARTUP_RESULTS.md). Observation continues for 503 and first-use latency. No change to independent approval.
 
