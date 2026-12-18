@@ -905,6 +905,16 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 
 [Hosted measurements](evidence/Z35-20261218-04/README.md) · [Phase report](PHASE_THREE_HALF_STARTUP_RESULTS.md). Observation continues for 503 and first-use latency. No change to independent approval.
 
+<a id="date-range-layout"></a>
+
+### Phase 3.6 · Range visibility
+
+| Attempt | Scope | Outcome |
+| --- | --- | --- |
+| DR01 | U02 reproduction | Confirmed clipped dates despite no page overflow. |
+| DR02 | List and report fixtures | First run measured hidden report controls. Both tests passed after opening the test disclosure. Angular build and scoped ESLint passed. |
+| DR03 | Desktop, mobile widths and sidebar states | [680 measurements on 17 routes](evidence/Z36-20261218-01/README.md) passed locally, 340 per direction. Physical display and hosted verification pending. |
+
 ### Template for subsequent runs
 
 Attach the [historical data check](DATA_CORRECTION_REGISTER.md#gate) to every run, including earlier phases affected by changed data.

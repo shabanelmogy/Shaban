@@ -1,5 +1,9 @@
 # Sigma documentation changes
 
+## 2026-12-18 — Filter range visibility
+
+Added [phase 3.6 observations](workspace/reviews/SystemAudit/evidence/Z36-20261218-01/README.md) and updated the U02 check to verify text fit independently from page overflow. Recorded local results and external limitations.
+
 ## 2026-12-18 — Branch and language startup reads
 
 Recorded [ST18–ST22](workspace/reviews/SystemAudit/evidence/Z35-20261218-04/README.md), 76 passing scoped backend tests, five trial deployments and four complete sessions. Dashboard after idle measured 6.125 s on mobile and 5.858 s on desktop. Keep 503, first login and language variability under observation.

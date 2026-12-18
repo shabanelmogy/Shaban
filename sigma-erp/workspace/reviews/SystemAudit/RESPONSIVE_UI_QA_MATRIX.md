@@ -41,3 +41,13 @@ For U07 and U08 include [plan creation](PLATFORM_QA_MATRIX.md#port-19), [plan ed
 Samples do not define support limits. Include the smallest supported size and any owner-specified widths. Record unsupported samples with the governing reason. Cross each applicable layout with Arabic RTL and English LTR, light and dark themes, each relevant loading, error, validation, empty and populated state. Repeat with long text and keyboard-only navigation.
 
 Use a separate [attempt](QA_EXECUTION_TRACKER.md#attempts) per variant with viewport, container, zoom, language, theme, browser, expected arrangement, actual result and a redacted image reference. A source review cannot supply visual acceptance. Layout loss that prevents completion blocks acceptance for that screen.
+
+<a id="range-visibility"></a>
+
+## U02 · Phase 3.6 · Range visibility with the sidebar open
+
+A full numeric start date, separator and end date must remain readable together without focusing or scrolling the input. Keep the clear action separate. Preserve the two-month picker, typing, search, reset, endpoint serialization, current typography and one date control. Respect existing wide fields. Test actual available grid width with navigation open and collapsed, including intermediate desktop widths, mobile and RTL.
+
+Before the fix at 1366 × 768 in Chromium with the 280 px sidebar open, Workshop Job had 101 px for 131 px of text. Sales Agreement had 111 px for 131 px. Neither page had horizontal overflow. A page-only overflow check misses the clipped year.
+
+[DR01–DR03](evidence/Z36-20261218-01/README.md) · Local retest passed 680 range-layout observations in Arabic and English on 17 routes. Include 1280 × 1024 and 1366 × 768 with the sidebar open and collapsed in future checks. Compare actual text measurements after padding and the clear action with the input width. Check neighbouring fields and panel overflow separately. Repeat on a physical display with browser zoom before external acceptance.
