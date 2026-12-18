@@ -392,3 +392,14 @@ Hosted retest pending. No deployment in this cycle.
 | --- | --- | --- |
 | O-21 | Hosted 24-lease cohort matched both local billing cutoffs. No invoice or journal created. | Keep independent financial acceptance open for the [discount 25 allocation](evidence/Z3-20261217-08/README.md#billing). The hosted discount remains 20. |
 | O-22 | The first and subsequent direct sign-ins were successful after deployment. Both browser sizes also opened the list. No 503 in these samples. | Monitor across later idle cycles. First login took 13.402 s and the first filtered list took 27.204 s. No correlated upstream logs to isolate the previous cause. [Timing evidence](evidence/Z3-20261218-09/README.md) |
+| O-22 follow-up | A separate first preflight to the ERP API took 26.279 s before the 2.855 s authenticated GET. Both reads returned 24 rows. [Startup review](PHASE_THREE_HALF_STARTUP_RESULTS.md) | [Hosted follow-up](#startup-hosted) reproduced a login failure after rollout. |
+
+<a id="startup-hosted"></a>
+
+## Hosted startup · 18 December 2026
+
+| Finding | Evidence | Status and next check |
+| --- | --- | --- |
+| O-22 · Sign-in | [ST07](evidence/Z35-20261218-02/README.md) returned 503 after 29.002 s immediately after deployment. Later sign-ins succeeded. | Monitoring after [ST14–ST17](evidence/Z35-20261218-03/README.md). Four successful sign-ins, then four more in [ST19–ST22](evidence/Z35-20261218-04/README.md) without 503. The latest rollout login took 4.352 s. Correlate any recurrence with process and subscription lookup logs. |
+| ST08 · Dashboard | Login returned 200 but the dashboard timed out after an ERP read failed. [ST09–ST11](evidence/Z35-20261218-02/README.md) succeeded. Authorization/me took 25.811 s in ST09. | [Retest passed](evidence/Z35-20261218-03/README.md), including simulated connection resets. [ST19–ST22](evidence/Z35-20261218-04/README.md) also completed four dashboards and recovered two injected resets. The original failed request path remains unconfirmed. |
+| ST15 · First dashboard latency | The first rollout access took 11.069 s. Both later idle access reads took under 310 ms. Mobile branch and language requests took 23–24 s concurrently and the dashboard took 27.292 s. | Improved in [ST20–ST21](evidence/Z35-20261218-04/README.md) after removing redundant message lookups. Both idle branch reads finished within 261 ms at each width. Monitor language options and the first rollout login. No server trace or approved D12 threshold. |

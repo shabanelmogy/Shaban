@@ -1,5 +1,17 @@
 # Sigma documentation changes
 
+## 2026-12-18 — Branch and language startup reads
+
+Recorded [ST18–ST22](workspace/reviews/SystemAudit/evidence/Z35-20261218-04/README.md), 76 passing scoped backend tests, five trial deployments and four complete sessions. Dashboard after idle measured 6.125 s on mobile and 5.858 s on desktop. Keep 503, first login and language variability under observation.
+
+## 2026-12-18 — Hosted startup fixes
+
+Recorded [ST13–ST17](workspace/reviews/SystemAudit/evidence/Z35-20261218-03/README.md), the 324 scoped tests, deployment to the five trial sites, two independent idle periods and controlled recovery from two interrupted GETs. Keep first-use latency and independent acceptance under review.
+
+## 2026-12-18 — Startup review
+
+Added [phase 3.5](workspace/reviews/SystemAudit/PHASE_THREE_HALF_STARTUP_RESULTS.md) for sign-in, application preparation and first authenticated reads. Recorded the deployed baseline, local changes and regression tests. The [five-site trial release and idle tests](workspace/reviews/SystemAudit/evidence/Z35-20261218-02/README.md) reproduced a login 503 and a separate dashboard timeout. Both viewport sizes later completed the workflow. Independent acceptance remains open.
+
 ## 2026-12-18 — Trial deployment
 
 - Recorded the [five-site release, first and subsequent logins, lease and billing reads](workspace/reviews/SystemAudit/evidence/Z3-20261218-09/README.md) and [remaining acceptance gates](workspace/reviews/SystemAudit/PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09).

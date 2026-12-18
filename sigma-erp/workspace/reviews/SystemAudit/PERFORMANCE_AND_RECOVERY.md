@@ -8,6 +8,18 @@
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
+<a id="startup"></a>
+
+## Phase 3.5 · First visit and first use after idle
+
+| Case | Procedure | Correctness and measurement |
+| --- | --- | --- |
+| PF07 | With fresh browser contexts, compare root, direct sign-in and a protected URL. Delay or block all preparation GETs. Repeat with a valid session. | Measure navigation to visible submit, JS requests and uncompressed bytes. Verify destination, query and fragment, session cleanup and no protected download for signed-out users. |
+| PF08 | Compare fresh process warm-up with the same local QA connection. Separate service start, mapper, model and SQL. Probe the trial route and the non-trial boundary. | Anonymous requests must carry no credentials or tenant data. A response indicates process liveness only. Check the first authenticated read separately. |
+| PF09 | Record idle interval if known. Separate Security and ERP OPTIONS, login POST, dashboard snapshot, first rendered data and a repeat filtered read. | Record timeouts, HTTP status, row counts and duplicates. Compare desktop and mobile viewport. Distinguish local code from deployed code. |
+
+[Initial evidence](evidence/Z35-20261218-01/README.md) · [Trial deployment and idle samples](evidence/Z35-20261218-02/README.md) · [Follow-up release and recovery](evidence/Z35-20261218-03/README.md) · [Branch and language retest](evidence/Z35-20261218-04/README.md) · [Phase report](PHASE_THREE_HALF_STARTUP_RESULTS.md). A first observation after a quiet interval does not prove an IIS recycle. Keep small diagnostic samples separate from D12 distributions.
+
 <a id="targets"></a>
 
 ## Performance decision D12

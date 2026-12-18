@@ -846,6 +846,64 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 
 [Release evidence](evidence/Z3-20261218-09/README.md) · [Defect follow-up](DEFECT_REGISTER.md#wave-three-09) · [Remaining approvals](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09)
 
+<a id="startup-01"></a>
+
+### Phase 3.5 · 18 December 2026
+
+| Attempt | Surface | Observation |
+| --- | --- | --- |
+| ST01 | Hosted release, PF08–09 | First ERP OPTIONS took 26.279 s before the 2.855 s list. Both trial logins and reads succeeded. No confirmed recycle. |
+| ST02 | Isolated processes, PF08 | Three runs per version. Trial service start returned in 2.44–2.89 ms while preparation continued. In-process HTTP checks covered trial and production profiles. |
+| ST03 | Local Angular, PF07 | Sign-in opened without a workspace download. Verified root, login, protected link and return destination. |
+| ST04 | Local UI with deployed services, PF09 | Dashboard and 24 filtered contracts rendered at both widths with startup requests blocked. |
+| ST05 | Regression | 6 branch and warm-up tests, 41 platform tests and 181 client tests passed. |
+
+<a id="startup-hosted"></a>
+
+### Phase 3.5 · Hosted trial on 18 December 2026
+
+| Attempt | Surface | Outcome |
+| --- | --- | --- |
+| ST06 | Release | Pass. All five trial sites published, served main bundles matched. |
+| ST07 | Immediately after release | Fail. One 503 on login. Separate desktop retry succeeded with both lists. |
+| ST08 | Desktop after 5 h 59 min | Fail. Login succeeded, ERP read failed, no dashboard snapshot. |
+| ST09 | Mobile after 25 min | Functional pass. Slow access lookup. Both reads rendered all 24 rows. |
+| ST10 | Immediate desktop retry | Functional pass. Both lists rendered all 24 rows. |
+| ST11 | Desktop after 36 min | Functional pass. Both lists rendered all 24 rows. |
+| ST12 | Active services | Pass. Two direct login and read pairs returned 200. |
+
+[Deployment and browser observations](evidence/Z35-20261218-02/README.md) · [Open issues](DEFECT_REGISTER.md#startup-hosted)
+
+[Report](PHASE_THREE_HALF_STARTUP_RESULTS.md) · [Evidence and constraints](evidence/Z35-20261218-01/README.md)
+
+<a id="startup-retest"></a>
+
+### Phase 3.5 · Startup fixes and follow-up deployment
+
+| Attempt | Scope | Outcome |
+| --- | --- | --- |
+| ST13 | Scoped regression | Pass. 222 client, 41 platform and 61 ERP cases. ESLint clean on seven changed files. |
+| ST14 | Five sites and first visit | Pass. Login returned 200 with one POST and both searches showed 24 rows. Access took 11.069 s. |
+| ST15 | Mobile after 44 minutes | Functional pass. Self-access 265 ms. Dashboard 27.292 s, including concurrent slow branch and language reads. |
+| ST16 | Desktop after 25 minutes | Functional pass. Self-access 308 ms. Dashboard 11.909 s, 24 rows twice. |
+| ST17 | Browser transport loss | Pass. First access and first snapshot reads deliberately reset. Each recovered with a single login for the session. |
+
+[Hosted measurements](evidence/Z35-20261218-03/README.md) · [Phase report](PHASE_THREE_HALF_STARTUP_RESULTS.md)
+
+<a id="startup-branch-language"></a>
+
+### Phase 3.5 · Branch and language loading
+
+| Attempt | Scope | Outcome |
+| --- | --- | --- |
+| ST18 | Middleware and permissions | Pass. 76/76 scoped backend cases including action, verb, fallback language and write behavior. |
+| ST19 | Five hosted packages and first desktop | Pass. First login 4.352 s, access 2.703 s, visible dashboard 10.752 s. |
+| ST20 | Mobile after 25 min 16 s | Pass. Both branch reads 236 ms, language 657 ms, dashboard 6.125 s. |
+| ST21 | Desktop after another 25 min 16 s | Pass. Branch reads 248 and 261 ms, language 1648 ms, dashboard 5.858 s. |
+| ST22 | Separate desktop recovery | Pass. Two simulated resets recovered with one sign-in. Eight valid tables across ST19–ST22. |
+
+[Hosted measurements](evidence/Z35-20261218-04/README.md) · [Phase report](PHASE_THREE_HALF_STARTUP_RESULTS.md). Observation continues for 503 and first-use latency. No change to independent approval.
+
 ### Template for subsequent runs
 
 Attach the [historical data check](DATA_CORRECTION_REGISTER.md#gate) to every run, including earlier phases affected by changed data.

@@ -10,6 +10,8 @@
 
 ## Current position · 2026-12-18
 
+[Phase 3.5](PHASE_THREE_HALF_STARTUP_RESULTS.md) · Deployed to all five trial sites. [Hosted runs](QA_EXECUTION_TRACKER.md#startup-hosted) confirmed complete sessions at both widths. [ST13–ST17](QA_EXECUTION_TRACKER.md#startup-retest) passed after the follow-up deployment. [ST18–ST22](QA_EXECUTION_TRACKER.md#startup-branch-language) passed with 76 backend tests and four hosted sessions. The dashboard appeared in 6.125 s on mobile and 5.858 s on desktop after independent idle periods. Continue monitoring first login, 503 and variable language latency. D12 and independent acceptance remain open. No screen counts changed.
+
 [O50–O54](QA_EXECUTION_TRACKER.md#wave-three-09) cover the merged release on five trial sites. First and repeat sign-ins and lease reads returned 200. First reads were slow. [Phase three remains open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-09) for financial and external acceptance.
 
 [O45–O49](QA_EXECUTION_TRACKER.md#wave-three-08) cover sign-in recovery, split lease VAT and the 24 trial agreements. [Phase three is open](PHASE_THREE_OPERATIONS_AUDIT_RESULTS.md#cycle-08) for hosted verification and external acceptance.
