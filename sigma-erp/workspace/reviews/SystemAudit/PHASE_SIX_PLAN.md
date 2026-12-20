@@ -37,5 +37,6 @@ The follow-up completed the workstation build and public cold-start checks. Back
 
 ## Technical closeout
 
-The executable phase-six checks available from this workstation are complete. The phase remains blocked from Production approval by provider SSL, provider-assisted backup/restore evidence, unresolved automated test findings, physical output verification, and independent financial/external acceptance. See [PHASE_SIX_CLOSEOUT.md](PHASE_SIX_CLOSEOUT.md).
+The executable phase-six checks available from this workstation are complete. The phase remains blocked from Production approval by provider SSL, provider-assisted backup/restore evidence, unresolved automated test findings, physical output verification, and independent financial/external acceptance. See [PHASE_SIX_CLOSEOUT.md](PHASE_SIX_CLOSEOUT.md) and [PHASE_SIX_ACCEPTANCE_REGISTER.md](PHASE_SIX_ACCEPTANCE_REGISTER.md).
+
 
