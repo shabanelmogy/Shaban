@@ -1,0 +1,11 @@
+  SiGma.Helpers -> G:\My Work\Sigma\SigmaBackend\SiGma.Helpers\bin\Release\net10.0\SiGma.Helpers.dll
+  SiGma.Repos -> G:\My Work\Sigma\SigmaBackend\SiGma.Repos\bin\Release\net10.0\SiGma.Repos.dll
+  SiGma.DataAccess -> G:\My Work\Sigma\SigmaBackend\SiGma.DataAccess\bin\Release\net10.0\SiGma.DataAccess.dll
+  SiGma.ViewModels -> G:\My Work\Sigma\SigmaBackend\SiGma.ViewModels\bin\Release\net10.0\SiGma.ViewModels.dll
+  SiGma.Business -> G:\My Work\Sigma\SigmaBackend\SiGma.Business\bin\Release\net10.0\SiGma.Business.dll
+  SiGma.ServerAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\bin\Release\net10.0\SiGma.ServerAPI.dll
+  SiGma.BranchAccess.Tests -> G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll
+Test run for G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    71, Skipped:     0, Total:    71, Duration: 1 m 46 s - SiGma.BranchAccess.Tests.dll (net10.0)

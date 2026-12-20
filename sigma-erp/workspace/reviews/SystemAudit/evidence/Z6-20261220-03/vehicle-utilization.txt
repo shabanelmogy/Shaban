@@ -1,0 +1,21 @@
+  SiGma.Helpers -> G:\My Work\Sigma\SigmaBackend\SiGma.Helpers\bin\Release\net10.0\SiGma.Helpers.dll
+  SiGma.Repos -> G:\My Work\Sigma\SigmaBackend\SiGma.Repos\bin\Release\net10.0\SiGma.Repos.dll
+  SiGma.DataAccess -> G:\My Work\Sigma\SigmaBackend\SiGma.DataAccess\bin\Release\net10.0\SiGma.DataAccess.dll
+  SiGma.ViewModels -> G:\My Work\Sigma\SigmaBackend\SiGma.ViewModels\bin\Release\net10.0\SiGma.ViewModels.dll
+  SiGma.Business -> G:\My Work\Sigma\SigmaBackend\SiGma.Business\bin\Release\net10.0\SiGma.Business.dll
+  SiGma.ServerAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\bin\Release\net10.0\SiGma.ServerAPI.dll
+  SiGma.BranchAccess.Tests -> G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll
+Test run for G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:33.98]     SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls [FAIL]
+  Failed SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls [2 s]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 10
+Actual:   0
+  Stack Trace:
+     at SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\DetailedVehicleUtilizationReportTests.cs:line 177
+   at SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\DetailedVehicleUtilizationReportTests.cs:line 227
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:    13, Skipped:     0, Total:    14, Duration: 39 s - SiGma.BranchAccess.Tests.dll (net10.0)

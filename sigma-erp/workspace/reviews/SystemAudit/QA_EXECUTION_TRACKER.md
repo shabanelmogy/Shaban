@@ -1200,3 +1200,10 @@ For each operation record source findings independently from observed behavior. 
 
 [الأدلة](evidence/Z6-20261220-02/README.md) · [محضر الإغلاق](PHASE_SIX_CLOSEOUT.md)
 
+
+<a id="z6-20261220-03"></a>
+### Z6-20261220-03 · 21 December 2026 · focused regression closure
+
+أُصلحت تجهيزات Currency ونطاق الفرع في الاختبارات، وجُعل فحص ملكية مرفقات التصحيح متوافقًا مع مزود InMemory مع إبقاء مسار SQL العلاقي كما هو. نجحت شريحة الاختبارات المركزة 71/71، منها 14/14 لتقرير استغلال المركبات، ونجح بناء Backend Release دون أخطاء. تُغلق هذه الشريحة فقط، بينما يظل تشغيل Branch Access الشامل ومسارات SQL الخاصة به بوابة مستقلة.
+
+[الأدلة](evidence/Z6-20261220-03/README.md)
