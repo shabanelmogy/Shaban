@@ -1,0 +1,6 @@
+Publish-Trial.ps1 -Deploy
+Result: All five trial sites published.
+Login: HTTP 200 / 11,701 ms
+Stock summary: HTTP 200 / 30,977 ms, 780 ms, 705 ms
+503 observed: no
+Writes: none

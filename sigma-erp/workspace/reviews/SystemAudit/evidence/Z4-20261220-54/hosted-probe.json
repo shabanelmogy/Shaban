@@ -1,0 +1,13 @@
+{
+  "id": "Z4-20261220-54",
+  "deployment": "all five trial sites published",
+  "login": { "status": 200, "ms": 11701 },
+  "summary": [
+    { "status": 200, "ms": 30977 },
+    { "status": 200, "ms": 780 },
+    { "status": 200, "ms": 705 }
+  ],
+  "503Observed": false,
+  "writes": false,
+  "tokensRecorded": false
+}
