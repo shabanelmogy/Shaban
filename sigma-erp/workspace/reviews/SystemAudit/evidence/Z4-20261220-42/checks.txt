@@ -1,0 +1,12 @@
+Z4-20261220-42 | 20 December 2026 | Final local phase-four regression rerun
+
+Angular command:
+npm run test -- --watch=false --browsers=ChromeHeadless --include="src/app/modules/Workshop/**/*.spec.ts" --include="src/app/modules/Stock/**/*.spec.ts"
+
+Result: TOTAL 193 SUCCESS (8.143 seconds test execution after build). The run covered the selected Workshop and Stock component suites, including Job, WorkOrder, Workshop Vehicles, Item, Item Issue, Item Return, Item Requisition, Stock Transfer, reports and settings-related consumers. Angular emitted an existing NG0912 component-ID collision warning for Shell and IssueList, but no test failed.
+
+Development build rerun:
+npm run build -- --configuration=development --output-path C:\Users\SHABAN~1\AppData\Local\Temp\Sigma-Z4-20261220-41/angular
+Result: exit 0, application bundle generation complete in 116.701 seconds.
+
+Hosted output retest remains separate: Print invocation did not expose a preview artifact, and Export to Excel raised a browser download failure in the automation session. Physical printer/device proof is still required for final acceptance.

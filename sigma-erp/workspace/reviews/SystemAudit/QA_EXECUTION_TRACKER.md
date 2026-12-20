@@ -1028,3 +1028,5 @@ For each operation record source findings independently from observed behavior. 
 | Print, physical devices and financial/external acceptance | Open | Independent evidence required |
 
 **Phase status:** operational sub-gates passed where evidenced. Final Phase 4 closure remains open until all rows marked Open have dated evidence and the financial reviewer signs off.
+
+- [Z4-42](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-42) أعاد تشغيل مجموعات الورشة والمخزون في الواجهة بنتيجة 193/193، ونجح بناء التطوير. تحذير NG0912 موجود لكنه لم يسبب فشلًا. تبقى مخرجات الموقع المستضاف والطابعة/الجهاز والقبول المالي والخارجي خارج هذا التشغيل.
