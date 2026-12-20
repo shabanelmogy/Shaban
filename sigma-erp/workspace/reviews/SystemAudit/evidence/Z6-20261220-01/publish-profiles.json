@@ -1,0 +1,51 @@
+[
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGma.Security\\Properties\\PublishProfiles\\hassannla-002-site81 - Web Deploy.pubxml",
+    "method": "MSDeploy",
+    "site": "hassannla-002-site81",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site81",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGma.ServerAPI\\Properties\\PublishProfiles\\hassannla-002-site74 - FTP.pubxml",
+    "method": "FTP",
+    "site": "",
+    "server": "",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGma.ServerAPI\\Properties\\PublishProfiles\\hassannla-002-site74 - Web Deploy.pubxml",
+    "method": "MSDeploy",
+    "site": "hassannla-002-site74",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site74",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGma.SubscriptionAPI\\Properties\\PublishProfiles\\hassannla-002-site10 - FTP.pubxml",
+    "method": "FTP",
+    "site": "",
+    "server": "",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGma.SubscriptionAPI\\Properties\\PublishProfiles\\hassannla-002-site10 - Web Deploy.pubxml",
+    "method": "MSDeploy",
+    "site": "hassannla-002-site10",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site10",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGmaAngularFrontEnd\\Properties\\PublishProfiles\\hassannla-002-site75 - Web Deploy.pubxml",
+    "method": "MSDeploy",
+    "site": "hassannla-002-site75",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site75",
+    "userPresent": true
+  },
+  {
+    "file": "G:\\My Work\\Sigma\\SigmaBackend\\SiGmaCustomerPortal\\Properties\\PublishProfiles\\hassannla-002-site14 - Web Deploy.pubxml",
+    "method": "MSDeploy",
+    "site": "hassannla-002-site14",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site14",
+    "userPresent": true
+  }
+]

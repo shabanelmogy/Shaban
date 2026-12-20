@@ -1,0 +1,42 @@
+[
+  {
+    "site": "hassannla-002-site10",
+    "method": "MSDeploy",
+    "app": "hassannla-002-site10",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site10",
+    "user": true,
+    "valid": true
+  },
+  {
+    "site": "hassannla-002-site75",
+    "method": "MSDeploy",
+    "app": "hassannla-002-site75",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site75",
+    "user": true,
+    "valid": true
+  },
+  {
+    "site": "hassannla-002-site14",
+    "method": "MSDeploy",
+    "app": "hassannla-002-site14",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site14",
+    "user": true,
+    "valid": true
+  },
+  {
+    "site": "hassannla-002-site81",
+    "method": "MSDeploy",
+    "app": "hassannla-002-site81",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site81",
+    "user": true,
+    "valid": true
+  },
+  {
+    "site": "hassannla-002-site74",
+    "method": "MSDeploy",
+    "app": "hassannla-002-site74",
+    "server": "https://win8058.site4now.net:8172/msdeploy.axd?site=hassannla-002-site74",
+    "user": true,
+    "valid": true
+  }
+]

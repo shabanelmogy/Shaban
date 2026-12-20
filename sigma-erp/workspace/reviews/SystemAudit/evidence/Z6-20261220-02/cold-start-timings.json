@@ -1,0 +1,107 @@
+[
+  {
+    "round": 1,
+    "url": "http://hassannla-002-site74.ktempurl.com",
+    "status": 200,
+    "ms": 4479,
+    "error": ""
+  },
+  {
+    "round": 1,
+    "url": "http://hassannla-002-site75.ktempurl.com",
+    "status": 200,
+    "ms": 720,
+    "error": ""
+  },
+  {
+    "round": 1,
+    "url": "https://hassannla-002-site81.etempurl.com",
+    "status": 200,
+    "ms": 2414,
+    "error": ""
+  },
+  {
+    "round": 1,
+    "url": "https://hassannla-002-site10.etempurl.com",
+    "status": 200,
+    "ms": 2283,
+    "error": ""
+  },
+  {
+    "round": 1,
+    "url": "https://hassannla-002-site14.etempurl.com",
+    "status": 200,
+    "ms": 851,
+    "error": ""
+  },
+  {
+    "round": 2,
+    "url": "http://hassannla-002-site74.ktempurl.com",
+    "status": 200,
+    "ms": 654,
+    "error": ""
+  },
+  {
+    "round": 2,
+    "url": "http://hassannla-002-site75.ktempurl.com",
+    "status": 200,
+    "ms": 414,
+    "error": ""
+  },
+  {
+    "round": 2,
+    "url": "https://hassannla-002-site81.etempurl.com",
+    "status": 200,
+    "ms": 862,
+    "error": ""
+  },
+  {
+    "round": 2,
+    "url": "https://hassannla-002-site10.etempurl.com",
+    "status": 200,
+    "ms": 885,
+    "error": ""
+  },
+  {
+    "round": 2,
+    "url": "https://hassannla-002-site14.etempurl.com",
+    "status": 200,
+    "ms": 679,
+    "error": ""
+  },
+  {
+    "round": 3,
+    "url": "http://hassannla-002-site74.ktempurl.com",
+    "status": 200,
+    "ms": 626,
+    "error": ""
+  },
+  {
+    "round": 3,
+    "url": "http://hassannla-002-site75.ktempurl.com",
+    "status": 200,
+    "ms": 428,
+    "error": ""
+  },
+  {
+    "round": 3,
+    "url": "https://hassannla-002-site81.etempurl.com",
+    "status": 200,
+    "ms": 946,
+    "error": ""
+  },
+  {
+    "round": 3,
+    "url": "https://hassannla-002-site10.etempurl.com",
+    "status": 200,
+    "ms": 886,
+    "error": ""
+  },
+  {
+    "round": 3,
+    "url": "https://hassannla-002-site14.etempurl.com",
+    "status": 200,
+    "ms": 630,
+    "error": ""
+  }
+]

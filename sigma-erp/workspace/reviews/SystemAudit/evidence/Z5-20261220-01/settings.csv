@@ -1,0 +1,5 @@
+"test","outcome","duration","reason"
+"SiGma.BranchAccess.Tests.PhaseFiveSettingsProbe.CheckSettings(units: False, commission: False)","Failed","00:00:05.4784404","{""PayrollCutoffDay"":25,""EnableAttendanceDeductions"":true,""MonthDaysCalculationRule"":1,""GratuityDaysFirstFiveYears"":21,""LeaveItems"":1,""PayStructure"":18} -> {""PayrollCutoffDay"":null,""EnableAttendanceDeductions"":false,""MonthDaysCalculationRule"":0,""GratuityDaysFirstFiveYears"":0,""LeaveItems"":0,""PayStructure"":0}"
+"SiGma.BranchAccess.Tests.PhaseFiveSettingsProbe.CheckSettings(units: False, commission: True)","Passed","00:00:18.8930932",""
+"SiGma.BranchAccess.Tests.PhaseFiveSettingsProbe.CheckSettings(units: True, commission: False)","Passed","00:00:04.2349404",""
+"SiGma.BranchAccess.Tests.PhaseFiveSettingsProbe.CheckSettings(units: True, commission: True)","Passed","00:00:06.1816620",""

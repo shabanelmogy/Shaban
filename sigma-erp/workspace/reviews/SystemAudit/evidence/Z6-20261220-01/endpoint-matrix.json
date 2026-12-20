@@ -1,0 +1,62 @@
+[
+    {
+        "name":  "75-http",
+        "status":  200,
+        "ms":  2388,
+        "error":  ""
+    },
+    {
+        "name":  "75-https",
+        "status":  "TLS/ERROR",
+        "ms":  898,
+        "error":  "The underlying connection was closed: An unexpected error occurred on a send."
+    },
+    {
+        "name":  "74-http",
+        "status":  200,
+        "ms":  803,
+        "error":  ""
+    },
+    {
+        "name":  "74-https",
+        "status":  "TLS/ERROR",
+        "ms":  855,
+        "error":  "The underlying connection was closed: An unexpected error occurred on a send."
+    },
+    {
+        "name":  "81-https",
+        "status":  200,
+        "ms":  1112,
+        "error":  ""
+    },
+    {
+        "name":  "10-https",
+        "status":  200,
+        "ms":  1024,
+        "error":  ""
+    },
+    {
+        "name":  "14-https",
+        "status":  200,
+        "ms":  907,
+        "error":  ""
+    },
+    {
+        "name":  "81-http",
+        "status":  200,
+        "ms":  873,
+        "error":  ""
+    },
+    {
+        "name":  "10-http",
+        "status":  200,
+        "ms":  855,
+        "error":  ""
+    },
+    {
+        "name":  "14-http",
+        "status":  200,
+        "ms":  674,
+        "error":  ""
+    }
+]

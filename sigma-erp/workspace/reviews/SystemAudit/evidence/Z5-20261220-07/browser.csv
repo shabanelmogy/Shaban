@@ -1,0 +1,7 @@
+step,status,observed
+ProcessPayroll month 11/2026,Passed,displayed 11/2026 and calculation returned net 2930
+Save monthly run,Passed,run 10000 created in isolated SQL fixture
+Approve monthly run,Passed,approval returned success
+Payment dialog layout,Passed,dialog inputs visible after shared height fix
+Post payment,Passed,remaining 0 and isPaid true
+Journals,Passed,accrual and payment journals posted balanced

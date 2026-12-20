@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'SiGma.BranchAccess.Tests'">
+    <Compile Include="$(MSBuildThisFileDirectory)PhaseFiveSettingsProbe.cs" />
+  </ItemGroup>
+</Project>

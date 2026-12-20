@@ -56,11 +56,11 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt11"></a>[T11](END_TO_END_TEST_SCENARIOS.md#t11) | Tariff and block timing | [X11](CROSS_SCREEN_IMPACT_REGISTER.md#x11) · [D04](BUSINESS_RULES_DECISION_REGISTER.md#d04) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Rental | Open | [Z3-01](#wave-three-01) · [Z3-02](#wave-three-02) · [Z3-03](#wave-three-03) · [Z3-04](#wave-three-04) · [Z3-05](#wave-three-05) · [Z3-06](#wave-three-06) |
 | <a id="qt12"></a>[T12](END_TO_END_TEST_SCENARIOS.md#t12) | Agreement attachments | [X12](CROSS_SCREEN_IMPACT_REGISTER.md#x12) · [D05](BUSINESS_RULES_DECISION_REGISTER.md#d05) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Operations | Open | [Z3-01](#wave-three-01) · [Z3-02](#wave-three-02) · [Z3-03](#wave-three-03) · [Z3-04](#wave-three-04) · [Z3-05](#wave-three-05) · [Z3-06](#wave-three-06) |
 | <a id="qt13"></a>[T13](END_TO_END_TEST_SCENARIOS.md#t13) | Approval and posting failure | [X13](CROSS_SCREEN_IMPACT_REGISTER.md#x13) · [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) · [R03](REGRESSION_TEST_MATRIX.md#r03) | Finance | Open | [V19](#wave-one-follow-up) · [V41](#wave-one-banking) |
-| <a id="qt14"></a>[T14](END_TO_END_TEST_SCENARIOS.md#t14) | Two HR settings editors | [X14](CROSS_SCREEN_IMPACT_REGISTER.md#x14) · [D07](BUSINESS_RULES_DECISION_REGISTER.md#d07) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Not Run | — |
+| <a id="qt14"></a>[T14](END_TO_END_TEST_SCENARIOS.md#t14) | Two HR settings editors | [X14](CROSS_SCREEN_IMPACT_REGISTER.md#x14) · [D07](BUSINESS_RULES_DECISION_REGISTER.md#d07) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Partial | [Z5-02 · حفظ محلي ناجح وفحص HTTP متبقٍ](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-02) |
 | <a id="qt15"></a>[T15](END_TO_END_TEST_SCENARIOS.md#t15) | Receipt funding and branch | [X15](CROSS_SCREEN_IMPACT_REGISTER.md#x15) · [A02](ACCOUNTING_VALIDATION_MATRIX.md#a02) · [R02](REGRESSION_TEST_MATRIX.md#r02) · [D16](BUSINESS_RULES_DECISION_REGISTER.md#d16) | Treasury | Open | [V02–V05, V07](#voucher-runs) · [V16–V18](#wave-one-follow-up) · [V23–V26, V29](#wave-one-output) · [V33, V36, V38, V41](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Cycle 06](#wave-one-live) · [Cycle 08](#wave-one-recovery) |
 | <a id="qt16"></a>[T16](END_TO_END_TEST_SCENARIOS.md#t16) | Deposit and receipt link | [X16](CROSS_SCREEN_IMPACT_REGISTER.md#x16) · [A04](ACCOUNTING_VALIDATION_MATRIX.md#a04) · [R04](REGRESSION_TEST_MATRIX.md#r04) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Treasury | Open | [V01](#voucher-runs) · [V16](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Cycle 06](#wave-one-live) |
 | <a id="qt17"></a>[T17](END_TO_END_TEST_SCENARIOS.md#t17) | Advance collection and allocation | [X17](CROSS_SCREEN_IMPACT_REGISTER.md#x17) · [A03](ACCOUNTING_VALIDATION_MATRIX.md#a03) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Finance | Open | [V11](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](#wave-two-06) · [Z2-07](#wave-two-07) |
-| <a id="qt18"></a>[T18](END_TO_END_TEST_SCENARIOS.md#t18) | Payroll accrual and payment | [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Not Run | — |
+| <a id="qt18"></a>[T18](END_TO_END_TEST_SCENARIOS.md#t18) | Payroll accrual and payment | [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Payroll | Partial | [Z5-03 · صرف وتزامن وإلغاء محلي](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-03) |
 | <a id="qt19"></a>[T19](END_TO_END_TEST_SCENARIOS.md#t19) | Cost center precedence | [X19](CROSS_SCREEN_IMPACT_REGISTER.md#x19) · [D06](BUSINESS_RULES_DECISION_REGISTER.md#d06) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Finance | Open | [V51](#wave-one-fixes) |
 | <a id="qt20"></a>[T20](END_TO_END_TEST_SCENARIOS.md#t20) | Settings isolation and draft | [D08](BUSINESS_RULES_DECISION_REGISTER.md#d08) · [D10](BUSINESS_RULES_DECISION_REGISTER.md#d10) · [R09](REGRESSION_TEST_MATRIX.md#r09) | Administration | Pass (local) | [H07](#hosted-runs) |
 | <a id="qt21"></a>[T21](END_TO_END_TEST_SCENARIOS.md#t21) | Purchasing through settlement | [R06](REGRESSION_TEST_MATRIX.md#r06) | Procurement | Open | [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) · [Z2-07](#wave-two-07) |
@@ -79,7 +79,7 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt34"></a>[T34](END_TO_END_TEST_SCENARIOS.md#t34) | Eligible card receipts → settlement batch → bank | [X25](CROSS_SCREEN_IMPACT_REGISTER.md#x25) · [A09](ACCOUNTING_VALIDATION_MATRIX.md#a09) | Treasury | Open | [V17](#wave-one-follow-up) · [V34–V36](#wave-one-banking) · [Cycle 05](#wave-one-fixes) |
 | <a id="qt35"></a>[T35](END_TO_END_TEST_SCENARIOS.md#t35) | Cash receipts → deposit → reconciliation | [X26](CROSS_SCREEN_IMPACT_REGISTER.md#x26) · [A10](ACCOUNTING_VALIDATION_MATRIX.md#a10) | Treasury | Open | [V17](#wave-one-follow-up) · [V35](#wave-one-banking) |
 | <a id="qt36"></a>[T36](END_TO_END_TEST_SCENARIOS.md#t36) | Journal lines → approval → effective ledger | [X27](CROSS_SCREEN_IMPACT_REGISTER.md#x27) · [A11](ACCOUNTING_VALIDATION_MATRIX.md#a11) · [D13](BUSINESS_RULES_DECISION_REGISTER.md#d13) | General ledger | Open | [V11](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Cycle 08](#wave-one-recovery) |
-| <a id="qt37"></a>[T37](END_TO_END_TEST_SCENARIOS.md#t37) | Approved payroll → salary voucher → staff ledger | [X28](CROSS_SCREEN_IMPACT_REGISTER.md#x28) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) | Payroll | Open | [V11–V12, V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) |
+| <a id="qt37"></a>[T37](END_TO_END_TEST_SCENARIOS.md#t37) | Approved payroll → salary voucher → staff ledger | [X28](CROSS_SCREEN_IMPACT_REGISTER.md#x28) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) | Payroll | Partial | [V11–V12, V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z5-04 · القسائم وقيود نوفمبر](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-04) |
 | <a id="qt38"></a>[T38](END_TO_END_TEST_SCENARIOS.md#t38) | Advance allocation → bridge → remaining credit | [X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [D15](BUSINESS_RULES_DECISION_REGISTER.md#d15) | Receivables | Open | [V19](#wave-one-follow-up) · [Cycle 05](#wave-one-fixes) · [Z2-01](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [Z2-03](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](#wave-two-06) · [Z2-07](#wave-two-07) |
 | <a id="qt39"></a>[T39](END_TO_END_TEST_SCENARIOS.md#t39) | Workshop job → work order → stock usage | [X30](CROSS_SCREEN_IMPACT_REGISTER.md#x30) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Workshop | Pass · hosted quantity, reversal, job price and report valuation passed; stock ledger valuation remains separate | [V21](#wave-one-follow-up) · [V40](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Z4 order, job and net usage](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-cycle) · [Z4-37 local continuation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) · [Z4-40 hosted retest](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-40) |
 | <a id="qt40"></a>[T40](END_TO_END_TEST_SCENARIOS.md#t40) | Store transfer → destination balance | [X31](CROSS_SCREEN_IMPACT_REGISTER.md#x31) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Inventory | Pass · hosted save, approval and reversal | [Z4 transfer](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#quantity) · [Z4-37 local continuation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) · [Z4-40 hosted retest](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-40) |
@@ -1119,3 +1119,84 @@ For each operation record source findings independently from observed behavior. 
 أُعيد نشر الـcommit النهائي على المواقع الخمسة. نجح الدخول و3 قراءات تقرير متتالية دون 503. القراءة الباردة الأولى 30.977 ثانية، ثم 0.780 و0.705 ثانية. الحالة Pass للعينة، مع إبقاء متابعة الإقلاع البارد وp95 والاعتماد المالي والخارجي مفتوحة.
 
 الدليل [Z4-54](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-54).
+
+<a id="z5-01"></a>
+### المرحلة الخامسة · Z5-20261220-01 · 20 ديسمبر 2026
+
+نفّذ Codex [الفحص المحلي](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-01) ضمن R08. نجح 220 من 230 اختبار خلفية و120 من 162 اختبار واجهة. نجحت ثلاث حالات رفض ضمن D07 وفشلت حالة الحفاظ على الإعدادات في T14. لم تُحسب محاولة تشغيل الفحص الإضافي الناقصة الاعتماديات ضمن النتائج. [الأدلة](evidence/Z5-20261220-01/README.md) · [العيوب](DEFECT_REGISTER.md#z5-01).
+
+تبقى T18 وT37 وA12 مفتوحة للصرف والقيد والإلغاء والمطابقة. لم تُعتمد أي شاشة من المداخل الـ24، ولم تتغير حالة [المرحلة الرابعة](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#handoff-5).
+
+### Z5-02 - متابعة إعدادات الرواتب
+
+أُعيد فحص T14 محليًا ونجحت 6 حالات محرر و4 فحوص إضافية تشمل ثلاث حالات D07. ما زال T18/T37 مفتوحًا للصرف الفعلي والقيود على SQL Server والاعتماد المالي والخارجي.
+
+### Z5-03 · A12 صرف الرواتب
+
+نجح اختبار SQL Server المعزول للصرف الجزئي والتكرار والإلغاء ومطابقة القيد: 1/1. الاعتماد المالي والخارجي وتجربة الاستضافة ما زالت مفتوحة.
+
+<a id="z5-04"></a>
+### المرحلة الخامسة · Z5-04 · 20 ديسمبر 2026
+
+راجع [تقرير الفحص](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-04) و[الأدلة](evidence/Z5-20261220-04/README.md). اختُبرت القسائم والمسيرات والإجازات في 12 مشاهدة محلية مع خدمات التجربة. تطابقت 12 ورقة Excel عبر المقاسين وظهر كل رقم قسيمة في تقارير A4 الأربعة. طُبعت القسيمة الفردية أربع مرات. بقيت [بيانات تاريخية](DATA_CORRECTION_REGISTER.md#z5-04) تحتاج تصحيحًا. لم تُرفع النسخة ولم تُغلق المرحلة.
+
+<a id="z5-05"></a>
+### Z5-05 · 20 ديسمبر 2026 · مسار الإجازات والخصومات وT37
+
+نجحت [23 حالة](evidence/Z5-20261220-05/tests.csv) منها التنافس على الإجازة وأثر الغياب والأقساط على صافي الراتب. [أُعيد تجهيز الديمو](DATA_CORRECTION_REGISTER.md#z5-05) وتحقّقنا من نتيجة الرجوع دون تثبيته. طابقنا 12 كشفًا مع الأستاذ و[17 زوجًا من Excel](evidence/Z5-20261220-05/exports.csv) على المقاسين. ظهر رقم المراجعة الجديدة ضمن [تقارير القسائم](evidence/Z5-20261220-05/print.csv). تظل [بقية المرحلة](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-05) مفتوحة.
+
+<a id="z5-06"></a>
+### Z5-06 · 20 ديسمبر 2026 · تسوية نهاية الخدمة وT37
+
+نجحت [26 حالة خلفية](evidence/Z5-20261220-06/tests.csv) و10 اختبارات Angular. شملت حالات SQL المحاسبة والصرف والإلغاء بعد إقفال الفترة والتعارض مع راتب لاحق. في [المتصفح](evidence/Z5-20261220-06/browser.csv) اختبرنا الحساب على الاستضافة وقفل النسخة والتصدير بمحاكاة منفصلة بالعربية والإنجليزية على مقاسين. [التفاصيل](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-06) و[حدود التحقق](evidence/Z5-20261220-06/README.md). لم تُسجّل تسوية مستضافة. بقي التحقق بعد النشر والاعتماد مفتوحين.
+
+<a id="z5-07"></a>
+### Z5-07 · دورة الراتب المتصلة
+
+نجح اختبار SQL المعزول للاحتساب والاعتماد والصرف، ونجحت الواجهة المحلية في دورة الشهر من الاحتساب للحفظ والاعتماد والدفع. أصلحنا صيغة شهر المسير وارتفاع نافذة الدفع. لا تُعد هذه نتيجة نشر أو اعتماد.
+
+<a id="z5-08"></a>
+### Z5-08 · تصحيح بيانات الديمو
+
+نجح التحقق بعد التصحيح لـ10 حركات إضافي و3 خصومات، مع صفر مسيرات في نافذة التصحيح. الأدلة [هنا](evidence/Z5-20261220-08/checks.csv).
+
+اختبار حدود الصلاحيات المحلي لمسير الرواتب في Z5-08: 9/9 ناجح. التحقق من مستخدم محدود على الاستضافة لم يُنفذ بعد.
+
+<a id="z5-09"></a>
+### Z5-09 · فحص توافر الاستضافة
+
+نجحت فحوص القراءة للمواقع الخمسة. أثبت الموقع 74 Swagger وstartup وتحدي المصادقة. لا تزال إعادة التحقق بعد النشر والصلاحيات المحدودة والأجهزة والاعتماد مفتوحة.
+
+حزمة جاهزية النشر Z5-09 محفوظة ببصمة البناء والفروع الحالية. الرفع واختبار الحساب المحدود يحتاجان تنفيذًا خارجيًا منفصلًا.
+
+## Z5-20261220-10 — hosted post-deployment verification
+
+- Deployment: passed for sites 81, 10, 74, 75, and 14.
+- Authenticated demo smoke test: passed for login, access restoration, workspace, companies, and branches.
+- Responsive smoke test: passed at 1366×768 and 390×844 with no browser console errors.
+- Pending: restricted-role hosted account verification and independent financial/external approval.
+
+- Hosted HRM route smoke test passed for `/ProcessPayroll`, `/PaySlips`, and `/FinalSettlementProcess` using the demo admin session. No save or payment mutation was performed.
+
+- Permission boundary evidence recorded for hosted `test` / `Test` role. Effective permissions are limited to two IndividualPartner keys. Login under that role and denial of Payroll Process access were verified successfully.
+
+- Restricted-user hosted test completed successfully. Available navigation was limited to Customers and Administration, and direct Payroll Process access was denied as expected.
+
+
+- Z5-20261220-11 automated hosted financial reconciliation passed for payroll run 4. Twelve payroll lines and twelve payment journals matched AED 33,600.00, with balanced debit/credit totals and zero outstanding. Human financial and physical printer approval remain open.
+
+## Z5 closeout / Z6 start
+
+أُغلقت المرحلة الخامسة تقنيًا بعد اكتمال اختبارات الاستضافة والحساب المحدود والمطابقة المالية الآلية. الاعتماد المالي والخارجي والطباعة الفعلية ما زالت ملاحظات مفتوحة ولا تُعد فشلًا في الاختبارات التقنية.
+
+بدأت المرحلة السادسة بخطة جاهزية الإصدار والإعدادات والأمان والنسخ الاحتياطي والأداء. راجع `PHASE_FIVE_CLOSEOUT.md` و`PHASE_SIX_PLAN.md`.
+
+- Z6-20261220-01 passed Web Deploy profile validation and 5/5 repeated Security login checks without 503. Sites 74 and 75 remain HTTP-only because their hosted TLS negotiation fails. SSL activation is an external hosting action.
+
+<a id="z6-20261220-02"></a>
+### Z6-20261220-02 · 21 December 2026 · phase six execution follow-up
+
+نجح بناء Backend Release دون أخطاء وبناء Angular المستضاف. أعادت 15 عينة عامة عبر ثلاث جولات HTTP 200، منها جولة أولى بطيئة نسبيًا ثم جولتان أسرع بعد فاصل خمول 35 ثانية، ولم يظهر 503. نجحت إعادة تشغيل Platform Tests بنتيجة 226 من 226 بعد تسجيل `SubscriptionAccessClient` في حاوية الاختبار. فحص Angular lint استنفد ذاكرة Node، وتوقفت مجموعة Branch Access الطويلة بعد إخفاقات متكررة في تجهيز Currency وترجمة استعلام مرفقات InMemory، لذلك لم تُحسب ناجحة. أُنشئت نسختا Security وSubscription، بينما تعذر Backup لقاعدة Operations والتحقق من Restore بصلاحية الاستضافة الحالية. المرحلة السادسة مغلقة تقنيًا مع بقاء بوابات SSL والاستعادة والاختبارات المفتوحة والطابعة والاعتماد المالي والخارجي.
+
+[الأدلة](evidence/Z6-20261220-02/README.md) · [محضر الإغلاق](PHASE_SIX_CLOSEOUT.md)
+

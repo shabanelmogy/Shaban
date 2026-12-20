@@ -1,0 +1,534 @@
+  SiGma.Helpers -> G:\My Work\Sigma\SigmaBackend\SiGma.Helpers\bin\Release\net10.0\SiGma.Helpers.dll
+  SiGma.Repos -> G:\My Work\Sigma\SigmaBackend\SiGma.Repos\bin\Release\net10.0\SiGma.Repos.dll
+  SiGma.DataAccess -> G:\My Work\Sigma\SigmaBackend\SiGma.DataAccess\bin\Release\net10.0\SiGma.DataAccess.dll
+  SiGma.ViewModels -> G:\My Work\Sigma\SigmaBackend\SiGma.ViewModels\bin\Release\net10.0\SiGma.ViewModels.dll
+  SiGma.Business -> G:\My Work\Sigma\SigmaBackend\SiGma.Business\bin\Release\net10.0\SiGma.Business.dll
+  SiGma.ServerAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\bin\Release\net10.0\SiGma.ServerAPI.dll
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\VehicleAccessTests.cs(58,9): warning CS8602: Dereference of a possibly null reference. [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\MovementLogQueryTests.cs(116,9): warning CS8631: The type 'string?' cannot be used as type parameter 'T' in the generic type or method 'Assert.Equal<T>(ReadOnlySpan<T>, T[])'. Nullability of type argument 'string?' doesn't match constraint type 'System.IEquatable<string?>'. [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CustomerDepositAvailabilityTests.cs(45,24): warning CS8714: The type 'int?' cannot be used as type parameter 'TKey' in the generic type or method 'Enumerable.ToDictionary<TSource, TKey>(IEnumerable<TSource>, Func<TSource, TKey>)'. Nullability of type argument 'int?' doesn't match 'notnull' constraint. [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\WorkshopMovementAccessContractTests.cs(139,26): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\WorkshopMovementAccessContractTests.cs(153,23): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffTimesheetAccessContractTests.cs(74,19): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffTimesheetAccessContractTests.cs(79,27): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(152,20): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(155,33): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(167,21): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(168,27): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(213,21): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\StaffDutyScheduleAccessContractTests.cs(214,38): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\PermissionPrerequisiteTests.cs(257,26): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\PermissionPrerequisiteTests.cs(258,28): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\RentalSettlementPhasesTests.cs(233,20): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\PermissionPrerequisiteTests.cs(271,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\PermissionPrerequisiteTests.cs(275,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\OpeningBalanceControllerInheritanceTests.cs(37,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\NrmAccessContractTests.cs(88,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\NrmAccessContractTests.cs(95,23): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\OpeningBalanceBatchAdministratorAuthorizationTests.cs(134,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\MonthCloseEndpointAuthorizationTests.cs(46,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\MonthCloseEndpointAuthorizationTests.cs(118,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\FiscalYearAdministratorAuthorizationTests.cs(84,22): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CollectionReportTests.cs(44,19): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CollectionReportTests.cs(49,27): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CollectionReportTests.cs(50,26): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CollectionReportTests.cs(51,30): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CollectionMovementAccessContractTests.cs(89,21): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SiGma.BranchAccess.Tests.csproj]
+  SiGma.BranchAccess.Tests -> G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll
+Test run for G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\bin\Release\net10.0\SiGma.BranchAccess.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueAndTransferShareTheSameStockLock [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopStockThroughMonthAndFiscalYearClosing [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesCompetingDraftsCannotBorrowFromAnotherIssueAndVoidRestoresCapacity [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Issue_from_a_read_only_source_to_a_writable_destination_persists [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueCancellationAfterSqlSaveBeforeCommitRollsBackBothDecisionAndLog [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferLostHttpResponseAfterCommitCannotMoveTwice [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationAtHigherDestinationRatePreservesBranchSum [SKIP]
+[xUnit.net 00:00:14.70]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptLinesForOneItemShareTheRemainingBalance [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.EditingReceiptNotesPreservesTheCreateOnlyIssueInstructionUntilApproval [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueAndTransferShareTheSameStockLock [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopStockThroughMonthAndFiscalYearClosing [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesCompetingDraftsCannotBorrowFromAnotherIssueAndVoidRestoresCapacity [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Issue_from_a_read_only_source_to_a_writable_destination_persists [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueCancellationAfterSqlSaveBeforeCommitRollsBackBothDecisionAndLog [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferLostHttpResponseAfterCommitCannotMoveTwice [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationAtHigherDestinationRatePreservesBranchSum [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptLinesForOneItemShareTheRemainingBalance [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.EditingReceiptNotesPreservesTheCreateOnlyIssueInstructionUntilApproval [1 ms]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIdenticalTimestampsNetOnceAndKeepOpeningCoverageOnRevocation [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferBetweenDifferentOpeningCostsPreservesQuantityAndValue [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Create_purchase_request_requires_writable_active_branch_enforces_single_pr_and_validates_documents [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyDeficitCannotBeCoveredByALaterIssue [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.PurchaseOrderThroughWorkshopInvoicePostingAndGatePass [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesTwoLinesOfOneIssueKeepOneReferenceAndSeparateQuantities [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockDemoReceiptsBillsWorkshopTransferAndReturnReconcileWithoutLegacyStock [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Purchase_request_currency_lock_requires_a_sql_transaction [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptOnlySummaryRecalculatesAverageOnEachReceipt [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIdenticalTimestampsNetOnceAndKeepOpeningCoverageOnRevocation [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferBetweenDifferentOpeningCostsPreservesQuantityAndValue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Create_purchase_request_requires_writable_active_branch_enforces_single_pr_and_validates_documents [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyDeficitCannotBeCoveredByALaterIssue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.PurchaseOrderThroughWorkshopInvoicePostingAndGatePass [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesTwoLinesOfOneIssueKeepOneReferenceAndSeparateQuantities [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockDemoReceiptsBillsWorkshopTransferAndReturnReconcileWithoutLegacyStock [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Purchase_request_currency_lock_requires_a_sql_transaction [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptOnlySummaryRecalculatesAverageOnEachReceipt [1 ms]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopPricingPreferencesDoNotReplaceJobPriceAndOptionalQualityAllowsClosing [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryTransferAndWorkshopReturnUseTheirOwnDays [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.RegisteredSupplierBillPostsDiscountAndInputTaxWithoutReceivingTwice [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ExemptSupplierBillPostsNetStockWithoutAnInputTaxLine [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.DestinationReaderSeesOnlyIncomingEffectAndCannotOpenTransfer [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryUsesApprovalDayAndIgnoresPendingIssues [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRefusesDuplicateMovedUnknownInactiveAndReadOnlyBranches [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnAfterHigherPricedBillCreditsOriginalNetCostAndPreservesNewReceipt [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.SourceReaderSeesOnlyOutgoingEffectAndCannotOpenTransfer [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopPricingPreferencesDoNotReplaceJobPriceAndOptionalQualityAllowsClosing [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryTransferAndWorkshopReturnUseTheirOwnDays [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.RegisteredSupplierBillPostsDiscountAndInputTaxWithoutReceivingTwice [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ExemptSupplierBillPostsNetStockWithoutAnInputTaxLine [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.DestinationReaderSeesOnlyIncomingEffectAndCannotOpenTransfer [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryUsesApprovalDayAndIgnoresPendingIssues [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRefusesDuplicateMovedUnknownInactiveAndReadOnlyBranches [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnAfterHigherPricedBillCreditsOriginalNetCostAndPreservesNewReceipt [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.SourceReaderSeesOnlyOutgoingEffectAndCannotOpenTransfer [1 ms]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferReversalWaitsForDestinationConsumptionToBeUndone [SKIP]
+[xUnit.net 00:00:14.71]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ZeroBalanceThenNewReceiptRetainsQuantityAndCurrentCostBasis [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.CommonAutoIssueFlagAndReceiptChoiceAreIndependentAtApproval [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesPreserveSplitAcrossEditWhenIssueAndReturnShareAnId [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayRevokingReceiptCannotEraseMorningCoverageButDatedVoidCanReverseIt [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.BackdatedReceiptsRestateOnlyAffectedPeriodsAndVoidAtNextMidnight [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationWithoutDestinationOpeningCarriesSourceValue [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ClosedMonthBlocksBillPostingAndSplitCreditsRecoverTheExactDiscountedAmount [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferReversalWaitsForDestinationConsumptionToBeUndone [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ZeroBalanceThenNewReceiptRetainsQuantityAndCurrentCostBasis [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.CommonAutoIssueFlagAndReceiptChoiceAreIndependentAtApproval [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesPreserveSplitAcrossEditWhenIssueAndReturnShareAnId [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayRevokingReceiptCannotEraseMorningCoverageButDatedVoidCanReverseIt [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.BackdatedReceiptsRestateOnlyAffectedPeriodsAndVoidAtNextMidnight [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationWithoutDestinationOpeningCarriesSourceValue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ClosedMonthBlocksBillPostingAndSplitCreditsRecoverTheExactDiscountedAmount [1 ms]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferCancellationAfterSqlSaveBeforeCommitRollsBackBothBranchesAndLog [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistorySupplierReturnConsumesTheEarlierReceipt [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptWithoutAutoIssueRejectsWrongUnitAndCannotBeVoidedAfterUnlinkedConsumption [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryReceiptVoidAtMidnightStartsANewShortage [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceUsesEligibleDocumentDayAndEffectiveTimeInPagesAndCompleteOutput [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueLostHttpResponseAfterCommitCannotConsumeTwice [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayLaterReceiptCannotFundMorningIssue [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAverageUsesSavedRateAndRejectsUnpricedForeignReceiptsOnlyInScope [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferCancellationAfterSqlSaveBeforeCommitRollsBackBothBranchesAndLog [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistorySupplierReturnConsumesTheEarlierReceipt [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptWithoutAutoIssueRejectsWrongUnitAndCannotBeVoidedAfterUnlinkedConsumption [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryReceiptVoidAtMidnightStartsANewShortage [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceUsesEligibleDocumentDayAndEffectiveTimeInPagesAndCompleteOutput [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueLostHttpResponseAfterCommitCannotConsumeTwice [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayLaterReceiptCannotFundMorningIssue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAverageUsesSavedRateAndRejectsUnpricedForeignReceiptsOnlyInScope [1 ms]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesRejectDuplicateOrOverallocatedSourceLines [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopVehicleGridUsesLatestVisibleReadingBeforeFilteringCountingAndPaging [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopPreferencesSaveOneRowRejectInvalidMarginsAndSurviveNewRequests [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.FractionalOpeningCostPersistsThroughAPriceChangeAndPartialWorkshopReturn [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.RevokingAndReapprovingReceiptReplacesItsDraftAndVoidCancelsOnlyTheLiveDraft [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesRejectDuplicateOrOverallocatedSourceLines [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopVehicleGridUsesLatestVisibleReadingBeforeFilteringCountingAndPaging [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopPreferencesSaveOneRowRejectInvalidMarginsAndSurviveNewRequests [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.FractionalOpeningCostPersistsThroughAPriceChangeAndPartialWorkshopReturn [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.RevokingAndReapprovingReceiptReplacesItsDraftAndVoidCancelsOnlyTheLiveDraft [1 ms]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueListDetailsAndApprovalKeepBranchScopeWhenCheckingOpenJobs [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRecreationRequiresAnExplicitBranchAndReconcilesTheLedger [SKIP]
+[xUnit.net 00:00:14.72]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptApprovalCreatesOneLinkedDraftAndApprovedIssueBlocksReceiptVoid [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAveragePageTotalsCoverOtherItemsWithoutMixingTheirCost [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageLimitsEachLineAndChecksSharedCapacityTogether [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostFirstOpeningCannotPriceAnEarlierReceipt [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyChecksEveryAffectedDayWhenApprovingAnEarlierDraft [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueListDetailsAndApprovalKeepBranchScopeWhenCheckingOpenJobs [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRecreationRequiresAnExplicitBranchAndReconcilesTheLedger [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptApprovalCreatesOneLinkedDraftAndApprovedIssueBlocksReceiptVoid [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAveragePageTotalsCoverOtherItemsWithoutMixingTheirCost [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageLimitsEachLineAndChecksSharedCapacityTogether [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostFirstOpeningCannotPriceAnEarlierReceipt [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyChecksEveryAffectedDayWhenApprovingAnEarlierDraft [1 ms]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostLaterOpeningCannotRepriceAnEarlierDay [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkOrderRequisitionReturnQualityGateAndClosePersistTogether [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.MandatoryReturnReasonIsReadAgainForExistingDraftAndDoesNotOverwriteJobSettings [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyRequiresAnIssueByTheDocumentDayOnSaveEditAndApproval [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines [SKIP]
+[xUnit.net 00:00:14.73]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceStaysBlankWithoutAnEligiblePositiveIssue [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAverageDemoNineUnitsReconcileBothReportsAfterDatedReversals [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostLaterOpeningCannotRepriceAnEarlierDay [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkOrderRequisitionReturnQualityGateAndClosePersistTogether [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.MandatoryReturnReasonIsReadAgainForExistingDraftAndDoesNotOverwriteJobSettings [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyRequiresAnIssueByTheDocumentDayOnSaveEditAndApproval [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceStaysBlankWithoutAnEligiblePositiveIssue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.MovingAverageDemoNineUnitsReconcileBothReportsAfterDatedReversals [1 ms]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Writable_issue_draft_persists_with_its_new_parent [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopReturnCannotExceedNetIssuesOrUseAnotherBranch [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostEndDayIncludesBothBranchesButExcludesNextMidnight [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceIsNotAnAllocationAcrossDifferentReceiptPrices [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.BothReportsBlendPostedOpeningAndHigherPricedReceipt [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageExcludesAnExhaustedIssueWithoutRewritingHistory [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIssueVoidAtNoonDoesNotFundMorningIssue [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Edit_retains_saved_inactive_job_and_item_on_same_line_when_persisting [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Writable_issue_draft_persists_with_its_new_parent [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.WorkshopReturnCannotExceedNetIssuesOrUseAnotherBranch [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostEndDayIncludesBothBranchesButExcludesNextMidnight [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceIsNotAnAllocationAcrossDifferentReceiptPrices [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.BothReportsBlendPostedOpeningAndHigherPricedReceipt [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageExcludesAnExhaustedIssueWithoutRewritingHistory [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIssueVoidAtNoonDoesNotFundMorningIssue [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Edit_retains_saved_inactive_job_and_item_on_same_line_when_persisting [1 ms]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockReportsSqlReplayTenThousandReceiptEvents [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.CompetingIssuesCannotBothConsumeFourOfFive [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.Moving_a_writable_requisition_to_another_writable_branch_persists [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningPreservesLegacyUnassignedBranchWithoutGuessing [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningSameItemInTwoBranchesIsReadBackAndCannotBorrowStock [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.DraftShortageExactDepletionAndReplayStayInTheSourceBranch [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.OtherCompanyReceiptCannotFundIssueOrChangeEitherCompanyReport [SKIP]
+[xUnit.net 00:00:15.60]     SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationAtEqualOpeningRatesPreservesBranchSum [SKIP]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockReportsSqlReplayTenThousandReceiptEvents [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.CompetingIssuesCannotBothConsumeFourOfFive [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.Moving_a_writable_requisition_to_another_writable_branch_persists [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningPreservesLegacyUnassignedBranchWithoutGuessing [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningSameItemInTwoBranchesIsReadBackAndCannotBorrowStock [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.DraftShortageExactDepletionAndReplayStayInTheSourceBranch [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.OtherCompanyReceiptCannotFundIssueOrChangeEitherCompanyReport [1 ms]
+  Skipped SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferValuationAtEqualOpeningRatesPreservesBranchSum [1 ms]
+[xUnit.net 00:00:33.22]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Advance_tax_and_rental_rows_keep_saved_amounts_and_invoice_numbers_with_zero_type_filter [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Advance_tax_and_rental_rows_keep_saved_amounts_and_invoice_numbers_with_zero_type_filter [18 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Advance_tax_and_rental_rows_keep_saved_amounts_and_invoice_numbers_with_zero_type_filter() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 26
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:42.76]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Missing_currency_and_unsupported_type_are_rejected_instead_of_using_base_currency_or_fake_type [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Missing_currency_and_unsupported_type_are_rejected_instead_of_using_base_currency_or_fake_type [9 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Missing_currency_and_unsupported_type_are_rejected_instead_of_using_base_currency_or_fake_type() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 71
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:52.22]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(received: 84, expectedStatus: "Closed") [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(received: 84, expectedStatus: "Closed") [9 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(Int32 received, String expectedStatus) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 84
+--- End of stack trace from previous location ---
+[xUnit.net 00:01:01.93]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(received: 40, expectedStatus: "Open") [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(received: 40, expectedStatus: "Open") [9 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Current_settlement_counts_allocated_gross_credit_separately_from_receipt(Int32 received, String expectedStatus) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 84
+--- End of stack trace from previous location ---
+[xUnit.net 00:01:12.01]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Merged_invoice_is_not_multiplied_by_saved_items_and_date_filter_uses_document_day [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Merged_invoice_is_not_multiplied_by_saved_items_and_date_filter_uses_document_day [10 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Merged_invoice_is_not_multiplied_by_saved_items_and_date_filter_uses_document_day() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 51
+--- End of stack trace from previous location ---
+[xUnit.net 00:01:22.16]     SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Sql_server_translates_invoice_subtypes_staff_lookup_and_header_projection_without_execution [FAIL]
+  Failed SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Sql_server_translates_invoice_subtypes_staff_lookup_and_header_projection_without_execution [10 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Ready() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 134
+   at SiGma.BranchAccess.Tests.SalespersonInvoicesReportTests.Sql_server_translates_invoice_subtypes_staff_lookup_and_header_projection_without_execution() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\SalespersonInvoicesReportTests.cs:line 119
+--- End of stack trace from previous location ---
+[xUnit.net 00:02:10.10]     SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls [FAIL]
+  Failed SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls [10 s]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: 10
+Actual:   0
+  Stack Trace:
+     at SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\DetailedVehicleUtilizationReportTests.cs:line 177
+   at SiGma.BranchAccess.Tests.DetailedVehicleUtilizationReportTests.Computes_all_six_sections_daily_transitions_averages_and_future_nulls() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\DetailedVehicleUtilizationReportTests.cs:line 227
+--- End of stack trace from previous location ---
+[xUnit.net 00:06:29.46]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.An_attachment_retired_by_a_request_cannot_be_claimed_by_a_model [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.An_attachment_retired_by_a_request_cannot_be_claimed_by_a_model [994 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Models.DataEntryCorrectionModelService.PrepareAddAsync(DataEntryCorrectionModelAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Models\DataEntryCorrectionModelService.cs:line 108
+   at SiGma.Business.Services.DataEntryCorrections.Models.DataEntryCorrectionModelService.AddCorrectionAsync(DataEntryCorrectionModelAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Models\DataEntryCorrectionModelService.cs:line 30
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.An_attachment_retired_by_a_request_cannot_be_claimed_by_a_model() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 81
+--- End of stack trace from previous location ---
+[xUnit.net 00:07:25.59]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_tracked_uncommitted_owner_also_reserves_the_upload [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_tracked_uncommitted_owner_also_reserves_the_upload [537 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.PrepareAddAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 120
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.AddCorrectionAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 40
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_tracked_uncommitted_owner_also_reserves_the_upload() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 100
+--- End of stack trace from previous location ---
+[xUnit.net 00:07:34.53]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_deleted_owner_still_reserves_its_historical_path [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_deleted_owner_still_reserves_its_historical_path [923 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.PrepareAddAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 120
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.AddCorrectionAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 40
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_deleted_owner_still_reserves_its_historical_path() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 93
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:07.69]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_live_model_file_cannot_be_claimed_by_a_request [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_live_model_file_cannot_be_claimed_by_a_request [748 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.PrepareAddAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 120
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.AddCorrectionAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 40
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_live_model_file_cannot_be_claimed_by_a_request() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 87
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:24.58]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_record_cannot_reattach_its_own_retired_file_as_a_new_upload [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_record_cannot_reattach_its_own_retired_file_as_a_new_upload [854 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.PrepareUpdateAsync(DataEntryCorrectionUpdateVM vm) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 139
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.UpdateCorrectionAsync(DataEntryCorrectionUpdateVM vm) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 82
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_record_cannot_reattach_its_own_retired_file_as_a_new_upload() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 173
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:27.37]     SiGma.BranchAccess.Tests.AgreementsReportTests.Mixed_sources_keep_unique_identities_saved_totals_and_start_date_filter [FAIL]
+  Failed SiGma.BranchAccess.Tests.AgreementsReportTests.Mixed_sources_keep_unique_identities_saved_totals_and_start_date_filter [10 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Ready(Boolean administrator) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 79
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Mixed_sources_keep_unique_identities_saved_totals_and_start_date_filter() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 22
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:38.15]     SiGma.BranchAccess.Tests.AgreementsReportTests.Branch_restriction_applies_to_results_options_and_filter_identities [FAIL]
+  Failed SiGma.BranchAccess.Tests.AgreementsReportTests.Branch_restriction_applies_to_results_options_and_filter_identities [10 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Ready(Boolean administrator) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 79
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Branch_restriction_applies_to_results_options_and_filter_identities() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 61
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:47.78]     SiGma.BranchAccess.Tests.AgreementsReportTests.Conflicting_rent_rates_are_unavailable_and_never_multiply_contracts [FAIL]
+  Failed SiGma.BranchAccess.Tests.AgreementsReportTests.Conflicting_rent_rates_are_unavailable_and_never_multiply_contracts [9 s]
+  Error Message:
+   Microsoft.EntityFrameworkCore.DbUpdateException : Required properties '{'DecimalName'}' are missing for the instance of entity type 'Currency'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see the entity key value.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.ThrowNullabilityErrorException(IUpdateEntry entry, IList`1 nullabilityErrors)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryTable`1.Create(IUpdateEntry entry, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.InMemory.Storage.Internal.InMemoryStore.ExecuteTransaction(IList`1 entries, IDiagnosticsLogger`1 updateLogger)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.ErpApprovalProviderTestScope.SeedAsync(Object[] rows) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\ErpApprovalProviderTestScope.cs:line 178
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Ready(Boolean administrator) in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 79
+   at SiGma.BranchAccess.Tests.AgreementsReportTests.Conflicting_rent_rates_are_unavailable_and_never_multiply_contracts() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\AgreementsReportTests.cs:line 46
+--- End of stack trace from previous location ---
+[xUnit.net 00:08:48.46]     SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_successful_upload_is_claimed_without_exposing_internal_history [FAIL]
+  Failed SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_successful_upload_is_claimed_without_exposing_internal_history [448 ms]
+  Error Message:
+   System.InvalidOperationException : The LINQ expression 'p => @added
+    .Contains(p)' could not be translated. Either rewrite the query in a form that can be translated, or switch to client evaluation explicitly by inserting a call to 'AsEnumerable', 'AsAsyncEnumerable', 'ToList', or 'ToListAsync'. See https://go.microsoft.com/fwlink/?linkid=2101038 for more information.
+  Stack Trace:
+     at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitLambda[T](Expression`1 lambdaExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitUnary(UnaryExpression unaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryExpressionTranslatingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateWhere(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.InMemory.Query.Internal.InMemoryQueryableMethodTranslatingExpressionVisitor.TranslateAny(ShapedQueryExpression source, LambdaExpression predicate)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.QueryableMethodTranslatingExpressionVisitor.Translate(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutorExpression[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.QueryCompilationContext.CreateQueryExecutor[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.CompiledQueryCache.GetOrAddQuery[TResult](Object cacheKey, Func`1 compiler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.AnyAsync[TSource](IQueryable`1 source, Expression`1 predicate, CancellationToken cancellationToken)
+   at SiGma.Business.Services.DataEntryCorrections.Shared.CorrectionAttachmentPolicy.ValidateNewAsync(IEnumerable`1 paths, IEnumerable`1 saved, IUnitOfWork`1 unit, IPrivateCorrectionAttachmentStorage storage, Int32 uploader, CancellationToken ct) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Shared\CorrectionAttachmentPolicy.cs:line 31
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.PrepareAddAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 120
+   at SiGma.Business.Services.DataEntryCorrections.Corrections.DataEntryCorrectionService.AddCorrectionAsync(DataEntryCorrectionAddVM vm, CancellationToken cancellationToken) in G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\DataEntryCorrections\Corrections\DataEntryCorrectionService.cs:line 40
+   at SiGma.BranchAccess.Tests.CorrectionAttachmentAccessTests.A_successful_upload_is_claimed_without_exposing_internal_history() in G:\My Work\Sigma\SigmaBackend\tests\SiGma.BranchAccess.Tests\CorrectionAttachmentAccessTests.cs:line 72
+--- End of stack trace from previous location ---

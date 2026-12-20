@@ -1,0 +1,10 @@
+Backend branch: Test
+Backend commit: 7af519001820f541c2976ba8d393337defe9b65b
+Frontend branch: master
+Frontend commit: 3e69aceeea4abb7f9ddd0266067ca373a294091b
+Frontend hosted build: succeeded in Publish-Trial.ps1 -Deploy
+Deployment performed: yes (all five sites)
+Restricted hosted account verified: no
+Post-deployment public checks: Frontend75=200, ServerAPI74 root Swagger=200, ServerAPI74 Authorization/me without session=401, Security81=200, SubscriptionAPI10=200, CustomerPortal14=200
+ServerAPI74 HTTPS check: unavailable because the trial endpoint currently rejects TLS; HTTP remains the active endpoint.
+Warnings: build emitted existing NuGet/compiler/bundle-budget warnings, and Web Deploy completed with zero warnings.

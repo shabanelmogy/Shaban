@@ -1,0 +1,17 @@
+[
+  {
+    "database": "db_a82a9c_sigmasecurity",
+    "exitCode": 0,
+    "output": "H:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Backup 16.0.4335.5 (1 rows affected)"
+  },
+  {
+    "database": "db_a82a9c_sigmasubscripton",
+    "exitCode": 0,
+    "output": "H:\\Program Files\\Microsoft SQL Server\\MSSQL15.MSSQLSERVER\\MSSQL\\Backup 15.0.4520.7 (1 rows affected)"
+  },
+  {
+    "database": "db_a82a9c_sigmaoperations1",
+    "exitCode": 0,
+    "output": "H:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Backup 16.0.4335.5 (1 rows affected)"
+  }
+]

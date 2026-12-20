@@ -1,0 +1,53 @@
+G:\My Work\Sigma\SigmaBackend\SiGma.Security\SiGma.Security.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+  SiGma.PublishAll -> G:\My Work\Sigma\SigmaBackend\SiGma.PublishAll\bin\Release\net10.0\SiGma.PublishAll.dll
+  SiGmaCustomerPortal -> G:\My Work\Sigma\SigmaBackend\SiGmaCustomerPortal\bin\Release\net10.0\SiGmaCustomerPortal.dll
+  SiGmaAngularFrontEnd -> G:\My Work\Sigma\SigmaBackend\SiGmaAngularFrontEnd\bin\Release\net10.0\SiGmaAngularFrontEnd.dll
+  SiGma.Helpers -> G:\My Work\Sigma\SigmaBackend\SiGma.Helpers\bin\Release\net10.0\SiGma.Helpers.dll
+  SiGma.Repos -> G:\My Work\Sigma\SigmaBackend\SiGma.Repos\bin\Release\net10.0\SiGma.Repos.dll
+  SiGma.DataAccess -> G:\My Work\Sigma\SigmaBackend\SiGma.DataAccess\bin\Release\net10.0\SiGma.DataAccess.dll
+  SiGma.ViewModels -> G:\My Work\Sigma\SigmaBackend\SiGma.ViewModels\bin\Release\net10.0\SiGma.ViewModels.dll
+  SiGma.Security -> G:\My Work\Sigma\SigmaBackend\SiGma.Security\bin\Release\net10.0\SiGma.Security.dll
+  SiGma.CustomerMVC -> G:\My Work\Sigma\SigmaBackend\SiGma.CustomerMVC\bin\Release\net10.0\SiGma.CustomerMVC.dll
+  SiGma.SubscriptionAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\bin\Release\net10.0\SiGma.SubscriptionAPI.dll
+G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\Vouchers\PurchasingAndSuppliers\Bills\BillService.cs(950,32): warning CS0114: 'BillService.UpdateCoreAsync(BillUpdateVM)' hides inherited member 'Service<BillAddVM, BillUpdateVM, BillDetailVM, BillListVM, SiGmaDbContext, Bill>.UpdateCoreAsync(BillUpdateVM)'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword. [G:\My Work\Sigma\SigmaBackend\SiGma.Business\SiGma.Business.csproj]
+  SiGma.Business -> G:\My Work\Sigma\SigmaBackend\SiGma.Business\bin\Release\net10.0\SiGma.Business.dll
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PayrollDisbursementController.cs(28,27): warning CS0108: 'PayrollDisbursementController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PayrollRunsController.cs(58,27): warning CS0108: 'PayrollRunsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PaySlipsController.cs(27,27): warning CS0108: 'PaySlipsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\AccrualsController.cs(65,27): warning CS0108: 'AccrualsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\AmortizationController.cs(111,27): warning CS0108: 'AmortizationController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\MockDataController.cs(27,27): warning CS0108: 'MockDataController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\MonthlyPostingController.cs(30,27): warning CS0108: 'MonthlyPostingController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(89,24): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(90,27): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(91,26): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(96,26): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(97,32): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+  SiGma.ServerAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\bin\Release\net10.0\SiGma.ServerAPI.dll
+
+Build succeeded.
+
+G:\My Work\Sigma\SigmaBackend\SiGma.Security\SiGma.Security.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+G:\My Work\Sigma\SigmaBackend\SiGma.Business\Services\Vouchers\PurchasingAndSuppliers\Bills\BillService.cs(950,32): warning CS0114: 'BillService.UpdateCoreAsync(BillUpdateVM)' hides inherited member 'Service<BillAddVM, BillUpdateVM, BillDetailVM, BillListVM, SiGmaDbContext, Bill>.UpdateCoreAsync(BillUpdateVM)'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword. [G:\My Work\Sigma\SigmaBackend\SiGma.Business\SiGma.Business.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PayrollDisbursementController.cs(28,27): warning CS0108: 'PayrollDisbursementController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PayrollRunsController.cs(58,27): warning CS0108: 'PayrollRunsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\PaySlipsController.cs(27,27): warning CS0108: 'PaySlipsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\AccrualsController.cs(65,27): warning CS0108: 'AccrualsController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\AmortizationController.cs(111,27): warning CS0108: 'AmortizationController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\MockDataController.cs(27,27): warning CS0108: 'MockDataController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Controller\MonthlyPostingController.cs(30,27): warning CS0108: 'MonthlyPostingController.Response(Result)' hides inherited member 'ControllerBase.Response'. Use the new keyword if hiding was intended. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(89,24): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(90,27): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(91,26): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(96,26): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\Middleware\ErrorLogsMiddleware.cs(97,32): warning CS8601: Possible null reference assignment. [G:\My Work\Sigma\SigmaBackend\SiGma.ServerAPI\SiGma.ServerAPI.csproj]
+    17 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:01:38.17

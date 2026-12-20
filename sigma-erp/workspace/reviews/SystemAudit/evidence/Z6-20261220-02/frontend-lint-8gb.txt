@@ -1,0 +1,28 @@
+
+> sigma@8.2.4 lint
+> ng lint
+
+
+Linting "sigma"...
+
+<--- Last few GCs --->
+
+[31564:000001761B7AB000]   123250 ms: Mark-Compact 8118.3 (8227.5) -> 8118.3 (8227.2) MB, pooled: 0.8 MB, 4245.53 / 0.00 ms (average mu = 0.088, current mu = 0.000) allocation failure; scavenge might not succeed
+[31564:000001761B7AB000]   125164 ms: Mark-Compact 8118.3 (8227.2) -> 8118.3 (8227.2) MB, pooled: 0.8 MB, 1913.79 / 0.00 ms (average mu = 0.060, current mu = 0.000) allocation failure; GC in old space requested
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF6E43437B6 node::SetAbortHandler+54
+ 2: 00007FF6E4343BD2 node::OnFatalError+978
+ 3: 00007FF6E4A040B7 v8::Object::GetCreationContext+567
+ 4: 00007FF6E4A0404A v8::Object::GetCreationContext+458
+ 5: 00007FF6E40B9547 v8::TryCatch::Reset+327
+ 6: 00007FF6E306A3AA v8::base::OS::SNPrintF+48282
+ 7: 00007FF6E3067E0E v8::base::OS::SNPrintF+38654
+ 8: 00007FF6E3067C9D v8::base::OS::SNPrintF+38285
+ 9: 00007FF6E3066E67 v8::base::OS::SNPrintF+34647
+10: 00007FF6E3A36598 v8::internal::compiler::CompilationDependencies::PrepareInstall+19736
+11: 00007FF6E3A359E0 v8::internal::compiler::CompilationDependencies::PrepareInstall+16736
+12: 00007FF6E30B9686 SHA1_Final+374
+13: 0000017643E41F3A 

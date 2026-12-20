@@ -1,0 +1,10 @@
+scope,passed,failed,status,evidence
+HrmSettingEditorTests,6,0,pass,tests.csv
+PhaseFiveSettingsProbe,4,0,pass,tests.csv
+Angular HRM selected suite,162,0,pass,checks.txt
+ESLint changed frontend files,,,pass,checks.txt
+TypeScript app project,,,pass,checks.txt
+Backend selected contract run,230,0,pass,tests.csv
+Payroll SQL A12 disbursement,1,0,pass,tests.csv
+Payroll SQL A12 concurrency rerun,1,0,pass,tests.csv
+Broad HR keyword selection with overlap,52,0,pass,tests.csv

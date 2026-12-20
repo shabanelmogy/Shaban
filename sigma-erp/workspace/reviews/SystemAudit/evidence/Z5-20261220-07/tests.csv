@@ -1,0 +1,5 @@
+testName,outcome,duration
+Monthly_salary_reconciles_attendance_both_overtime_rates_and_loan_through_payment,Passed,22s
+UI_PrimeNG_control_compatibility,Passed,25/25
+browser_month_calculation_save_approval_payment,Passed,local SQL bridge
+Payroll_Angular_specs,Passed,10/10

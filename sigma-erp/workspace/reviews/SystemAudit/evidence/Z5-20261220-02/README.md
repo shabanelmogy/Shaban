@@ -1,0 +1,9 @@
+# Z5-20261220-02 and Z5-03 · Local HR follow-up
+
+20 December 2026. [Summary](results.csv), [test outcomes](tests.csv) and [frontend checks](checks.txt). Test names and durations were extracted from six local TRX files. Raw logs and machine-specific paths stay outside the review archive. These sets overlap. Do not aggregate them into one acceptance rate.
+
+Use the [original selection and commands](../Z5-20261220-01/README.md) after rebuilding the test project. For the editor regression select FullyQualifiedName~HrmSettingEditorTests. The six checks use JSON binding and EF InMemory. The original four-case probe covers three D07 rejections plus one preservation check. Staff document and timesheet fixtures use relational in-memory SQLite. The 230 selected cases passed in 5m54s.
+
+Set SIGMA_PAYROLL_SQL_TEST=1 for the test process and select FullyQualifiedName~PayrollDisbursementSqlTests. The first test fixture omitted the method branch in the payment mapping. The service refused payment until the fixture was corrected. The initial successful cycle and the subsequent two-context rerun used local SQL Express tempdb with a pre-approved synthetic 100 EGP run. First payment posted accrual 100 and cash payment 60, retry did not duplicate and excess was refused. In the rerun one of two requests for the final 40 succeeded and one returned 409. Voiding the 40 left expense 100, cash −60 and payable −40, with debit and credit both 160. The two runs are versions of the same test.
+
+The filter FullyQualifiedName~Leave|FullyQualifiedName~Deduction|FullyQualifiedName~PayrollOperationBoundaryTests|FullyQualifiedName~PaySlip returned 52 passes in 3m32s. It includes unrelated keyword matches and overlaps the 230 cases. It does not establish a complete leave or final settlement cycle. See [browser and hosted read checks](../Z5-20261220-04/README.md) for later evidence.

@@ -1,0 +1,17 @@
+# Z5-20261220-04 · Payroll output and hosted demo read
+
+20 December 2026, Chrome Headless 159.0.8154.107 on Windows. The app checkout was Angular 57108fec with the working changes. No publication. Only trial subscription 1007 was in scope. No payroll, HR, settings or accounting records were modified. Sign-in and language selection used the application. No credentials, employee-level files or browser storage are included.
+
+## Reproduction
+
+1. Use the trial account, desktop 1366×768 and mobile viewport 390×844. Apply the date range 2026-01-01 through 2026-12-31. Visit PaySlips, ProcessedPayrolls and Leave. Use the visible Excel button on each. Compare parsed worksheet rows across widths for each language. The spreadsheet totals are sums of the amount column. Counts exclude headers.
+2. From PaySlips open Report, print and close. From the first row open Actions then View / Print and print the individual slip. Repeat in Arabic. The application must own print preparation. For headless capture, intercept window.print only at the browser boundary, verify sigma-dialog-print on the body, use page.pdf with A4, then check afterprint unlock and dialog close. No hand-added print CSS. Inspect the rendered file and compare the text of each report with the 37 distinct slip numbers in its own workbook. The individual slip must contain its number, net amount and seven displayed figures.
+3. The hosted baseline used the live site 75 with third-party font requests blocked for that attempt. Two earlier attempts stalled before sign-in. The local baseline and fixed runs served the built Angular files via a browser route override for site 75 with the trial services unchanged. Build with the project's production,hosted-development configuration. Using hosted-development alone caused duplicate media filenames. The final build passed with seven size warnings. Scoped ESLint passed on the template and bilingual guide.
+4. Run [read-only SQL](demo-read.sql) only on the verified hosted trial operations database. Reconcile the current revisions, active allocations and journal totals with [aggregate observations](demo.csv). The 2,600 leave salary is separate from the three monthly payroll runs. The journal sample is limited to the November monthly run. Amounts are saved values in base currency.
+
+## Evidence
+
+- [Output checks](outputs.csv) distinguish hosted, local before correction, and fixed. SHA-256 covers the file. A report with zero matched numbers is the reproduced failure. Status counts are sorted group sizes. A blank field means inapplicable.
+- [Browser checks](browser.csv) include SHA-256 of parsed sheet content and the number of visible page rows. A 15-row grid page exported all 37 matches. Document overflow is measured at screen width. The narrow print-media DOM had horizontal pressure in 37 cells before A4 pagination. All six final A4 page pairs were pixel-identical across widths within each language at the tested raster size, including the status column. See [page hashes](render.csv), generated with pdftoppm -scale-to 950 -png.
+- [Selected calls](requests.csv) cover PaySlips and PayrollRuns reads from the final run. They do not represent all browser traffic or an availability measurement. Navigation away from the dashboard cancelled its pending snapshot. One earlier run logged a realtime connection error.
+- Real printers, physical phones, served release verification after publication, historical corrections, full payroll authorization and financial acceptance remain open.

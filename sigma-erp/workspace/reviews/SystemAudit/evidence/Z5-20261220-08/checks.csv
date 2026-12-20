@@ -1,0 +1,4 @@
+scope,entity,rows_before,rows_changed,rows_after,validation
+trial_1007,Overtime,10,9,10,"active rows have total=normal+holiday and amount/rate are coherent; one zero row inactive"
+trial_1007,Deduction,3,3,3,"all exhausted demo deductions marked Completed; no payroll in correction window"
+trial_1007,PayrollRuns,0,0,0,"no payroll rows in 2025-12 through 2026-07"

@@ -1,0 +1,9 @@
+site,probe,status,interpretation
+Frontend,/,200,"HTML served"
+ServerAPI,/swagger/v1/swagger.json,200,"Swagger JSON served"
+ServerAPI,/PayrollRuns,401,"Unauthenticated endpoint correctly challenges"
+ServerAPI,/startup,204,"Startup probe responds"
+Security,/swagger/index.html,200,"HTML served"
+SubscriptionAPI,/swagger/index.html,200,"HTML served"
+CustomerPortal,/,200,"HTML served"
+ServerAPI,/,404,"API root has no route, expected for API host"

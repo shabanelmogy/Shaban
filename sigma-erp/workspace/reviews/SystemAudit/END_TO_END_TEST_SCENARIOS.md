@@ -159,7 +159,7 @@ For T13 apply the [lifecycle matrix](DOCUMENT_LIFECYCLE_MATRIX.md) and compare t
 
 لا تُفقد الحقول الأخرى. يرفض المحرك الخيارين غير المدعومين وفق المصدر الحالي ولا يكوّن مسيرًا جزئيًا.
 
-المرجع — [X14](CROSS_SCREEN_IMPACT_REGISTER.md#x14). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X14](CROSS_SCREEN_IMPACT_REGISTER.md#x14). فشل [الحفظ الأول](PHASE_FIVE_HRM_AUDIT_RESULTS.md#settings) ثم نجحت [إعادة الفحص المحلية](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-02). ما زال الحفظ عبر HTTP مطلوبًا. 20 ديسمبر 2026 · Codex.
 
 <a id="t15"></a>
 
@@ -195,7 +195,7 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 طابق مكونات الراتب حسب العقد وقيد الاستحقاق والصرف والأستاذ. يمنع الصرف المكرر أو اختلاط الفروع.
 
-المرجع — [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [X18](CROSS_SCREEN_IMPACT_REGISTER.md#x18). نجحت [عينة الاحتساب والحفظ](PHASE_FIVE_HRM_AUDIT_RESULTS.md#payroll) محليًا. نجحت [عينة الصرف المعزولة](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-03) من مسير مجهّز مسبقًا. تبقى الدورة المتصلة من الواجهة. 20 ديسمبر 2026 · Codex.
 
 <a id="t19"></a>
 
@@ -363,6 +363,8 @@ Check account scope, original period, currency precision, opening lines and sett
 
 ### T37 · Approved payroll → salary voucher → staff ledger
 
+نجحت [قراءة قسائم مجهزة مسبقًا](PHASE_FIVE_HRM_AUDIT_RESULTS.md#payroll) في 20 ديسمبر 2026. نجح [الصرف والإلغاء محليًا](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-03) و[فحص قيود نوفمبر](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-04). [طابقت كشوف الموظفين الـ12 الأستاذ](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-05) في الواجهة والتصدير عن فترة الترحيل في ديسمبر. في [اختبار التسوية النهائية المحلي](PHASE_FIVE_HRM_AUDIT_RESULTS.md#z5-06)، أعاد الإلغاء كامل المبلغ المستحق وظل قيد الاستحقاق مانعًا للتعديل. بقيت إعادة تجربة الإلغاء من النسخة المنشورة.
+
 Separate the accrual and disbursement. Check remaining payable by employee and payroll-owned cancellation status on list and detail.
 
 [X28](CROSS_SCREEN_IMPACT_REGISTER.md#x28) · [A12](ACCOUNTING_VALIDATION_MATRIX.md#a12) · [Attempt status](QA_EXECUTION_TRACKER.md#qt37)
@@ -438,3 +440,8 @@ Enter six approved hours and two unapproved hours under an hourly contract. Veri
 Use an approved straight-line fixture. Compare opening carrying value less one period charge to closing value, then repeat the period and check no duplicate.
 
 [X36](CROSS_SCREEN_IMPACT_REGISTER.md#x36) · [R08](REGRESSION_TEST_MATRIX.md#r08) · [Attempt status](QA_EXECUTION_TRACKER.md#qt45)
+
+<a id="z5-07"></a>
+### T18/T37 · دورة الراتب المتصلة
+
+غطت جولة Z5-07 الغياب والإضافي العادي والعطلة والقسط حتى الاعتماد والدفع والقيد والقسيمة محليًا. تظل نسخة الاستضافة والمستخدم المحدود مفتوحة.

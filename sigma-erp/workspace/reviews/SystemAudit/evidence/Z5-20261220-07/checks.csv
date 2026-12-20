@@ -1,0 +1,14 @@
+scope,check,value,unit
+local_sql,net_pay,2930,EGP
+local_sql,gross_salary,3000,EGP
+local_sql,normal_overtime,40,EGP
+local_sql,holiday_overtime,50,EGP
+local_sql,absence_deduction,100,EGP
+local_sql,loan_installment,60,EGP
+local_sql,accrual_journal_debit,2930,EGP
+local_sql,accrual_journal_credit,2930,EGP
+local_sql,payment_journal_debit,2930,EGP
+local_sql,payment_journal_credit,2930,EGP
+local_sql,payment_outstanding,0,EGP
+frontend,payroll_specs,10,passed
+frontend,prime_control_specs,25,passed

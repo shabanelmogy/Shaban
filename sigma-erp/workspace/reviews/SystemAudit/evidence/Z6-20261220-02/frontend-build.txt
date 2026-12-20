@@ -1,0 +1,89 @@
+
+> sigma@8.2.4 build:hosted
+> npm run ng -- build --configuration=production,hosted-development
+
+
+> sigma@8.2.4 ng
+> node --max-old-space-size=6144 ./node_modules/@angular/cli/bin/ng.js build --configuration=production,hosted-development
+
+> Building...
+√ Building...
+Initial chunk files   | Names                  |  Raw size | Estimated transfer size
+main-Q5L4UA6U.js      | main                   |   3.91 MB |               421.81 kB
+styles-ARV2MNAM.css   | styles                 | 368.33 kB |                57.08 kB
+chunk-7CHHAGIQ.js     | -                      | 191.97 kB |                55.42 kB
+chunk-VBO4REIR.js     | -                      |  97.79 kB |                24.58 kB
+chunk-R27JR5CR.js     | -                      |  81.74 kB |                15.69 kB
+chunk-S4YH77QL.js     | -                      |  71.70 kB |                16.64 kB
+chunk-M7MHDJF4.js     | -                      |  61.00 kB |                16.60 kB
+chunk-YGOH3SGI.js     | -                      |  50.01 kB |                14.06 kB
+chunk-QN337XG2.js     | -                      |  36.72 kB |                 9.01 kB
+polyfills-IO43PGZO.js | polyfills              |  35.75 kB |                11.77 kB
+chunk-ZMLBD54I.js     | -                      |  20.72 kB |                 5.63 kB
+chunk-T5QI5QBW.js     | -                      |  16.50 kB |                 4.18 kB
+chunk-45DEFAWD.js     | -                      |  11.29 kB |                 2.86 kB
+chunk-N4LJIEAT.js     | -                      |  10.19 kB |                 3.00 kB
+chunk-VH3DM2NM.js     | -                      |   9.78 kB |                 2.97 kB
+chunk-426POEAY.js     | -                      |   5.71 kB |                 1.23 kB
+chunk-226PNYDT.js     | -                      |   5.09 kB |                 1.60 kB
+chunk-ILW7E2P7.js     | -                      |   3.96 kB |                 1.24 kB
+chunk-MU55UHWL.js     | -                      |   3.42 kB |               953 bytes
+chunk-4VVKHDV3.js     | -                      |   3.30 kB |                 1.34 kB
+chunk-G4COBVAT.js     | -                      |   2.81 kB |                 1.23 kB
+chunk-X6W4W3DE.js     | -                      |   2.48 kB |                 1.08 kB
+chunk-EGCLI5JY.js     | -                      |   2.24 kB |               793 bytes
+chunk-JSSFPNKJ.js     | -                      |   1.57 kB |               678 bytes
+chunk-NALBQ7S3.js     | -                      |   1.34 kB |               668 bytes
+chunk-KO4SVE3C.js     | -                      |   1.19 kB |               611 bytes
+chunk-2SLMDWCY.js     | -                      | 490 bytes |               490 bytes
+scripts-AYGHM6X5.js   | scripts                | 415 bytes |               415 bytes
+chunk-OR34RJA2.js     | -                      | 316 bytes |               316 bytes
+chunk-NEW7CXDO.js     | -                      | 314 bytes |               314 bytes
+chunk-4CYVIEEN.js     | -                      | 304 bytes |               304 bytes
+chunk-IWPTEF7E.js     | -                      | 292 bytes |               292 bytes
+
+                      | Initial total          |   5.01 MB |               674.84 kB
+
+Lazy chunk files      | Names                  |  Raw size | Estimated transfer size
+chunk-URYKDIO6.js     | user-guide-routes      |   4.16 MB |               437.25 kB
+chunk-Z6MI5W3D.js     | reports-routes         | 463.02 kB |                58.57 kB
+chunk-MZDTGVKO.js     | -                      | 432.04 kB |               119.43 kB
+chunk-O5MDY56P.js     | -                      | 313.85 kB |                42.71 kB
+chunk-RYSHGRHB.js     | emailTemplates-routes  | 307.29 kB |                80.07 kB
+chunk-BU5VCKBP.js     | layout-module          | 293.06 kB |                51.41 kB
+chunk-PNZODS4S.js     | bill-routes            | 283.85 kB |                46.68 kB
+chunk-GWGGTHTB.js     | leave-routes           | 279.69 kB |                76.42 kB
+chunk-VNLCE74G.js     | invoice-routes         | 245.99 kB |                41.25 kB
+chunk-BHR2IB2P.js     | common-component       | 237.39 kB |                28.79 kB
+chunk-UVV3SFHM.js     | -                      | 205.68 kB |                37.13 kB
+chunk-VCVJ7EKG.js     | agreement-routes       | 194.59 kB |                33.31 kB
+chunk-DF5YLMS5.js     | job-routes             | 192.09 kB |                34.87 kB
+chunk-32AU67MS.js     | journal-voucher-routes | 178.91 kB |                35.24 kB
+chunk-BBVSYCKA.js     | payment-routes         | 174.56 kB |                34.60 kB
+...and 668 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [114.348 seconds] - 2026-12-20T22:23:16.135Z
+
+▲ [WARNING] bundle initial exceeded maximum budget. Budget 2.00 MB was not met by 3.01 MB with a total of 5.01 MB.
+
+
+▲ [WARNING] src/app/layout/components/sidebar/sidebar-menu/sidebar-menu.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 6.79 kB with a total of 16.79 kB.
+
+
+▲ [WARNING] src/app/modules/auth/auth.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 5.89 kB with a total of 15.89 kB.
+
+
+▲ [WARNING] src/app/modules/shared/components/editable-collection-table/editable-collection-table.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 9.66 kB with a total of 19.66 kB.
+
+
+▲ [WARNING] src/app/layout/shell-header.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 2.76 kB with a total of 12.76 kB.
+
+
+▲ [WARNING] src/app/modules/shared/components/filter-panel/filter-panel.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 1.95 kB with a total of 11.95 kB.
+
+
+▲ [WARNING] src/app/modules/shared/components/data-table/data-table.component.scss exceeded maximum budget. Budget 10.00 kB was not met by 9.33 kB with a total of 19.33 kB.
+
+
+Output location: G:\My Work\Sigma\SiGmaAngularFrontEnd\dist\hosted-development
+

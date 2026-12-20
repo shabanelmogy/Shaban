@@ -1,0 +1,25 @@
+
+> sigma@8.2.4 lint
+> ng lint
+
+
+Linting "sigma"...
+
+<--- Last few GCs --->
+
+[26160:0000026684B1E000]    47371 ms: Incremental Mark-Compact (reduce) 4094.7 (4105.8) -> 4092.6 (4101.3) MB, pooled: 0.0 MB, 28.07 / 0.00 ms (+ 641.5 ms in 128 steps since start of marking, biggest step 5.3 ms, walltime since start of marking 730 ms) (a[26160:0000026684B1E000]    48286 ms: Mark-Compact 4092.6 (4101.3) -> 4090.9 (4101.3) MB, pooled: 0.0 MB, 914.65 / 0.00 ms (average mu = 0.142, current mu = 0.000) allocation failure; scavenge might not succeed
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF6E43437B6 node::SetAbortHandler+54
+ 2: 00007FF6E4343BD2 node::OnFatalError+978
+ 3: 00007FF6E4A040B7 v8::Object::GetCreationContext+567
+ 4: 00007FF6E4A0404A v8::Object::GetCreationContext+458
+ 5: 00007FF6E40B9547 v8::TryCatch::Reset+327
+ 6: 00007FF6E306A3AA v8::base::OS::SNPrintF+48282
+ 7: 00007FF6E3067E0E v8::base::OS::SNPrintF+38654
+ 8: 00007FF6E3067D14 v8::base::OS::SNPrintF+38404
+ 9: 00007FF6E3066DF2 v8::base::OS::SNPrintF+34530
+10: 00007FF6E3DEBE7C v8_inspector::String16::String16+48316
+11: 00000266AD181F3A 

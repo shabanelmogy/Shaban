@@ -1,0 +1,17 @@
+[
+  {
+    "database": "db_a82a9c_sigmasecurity",
+    "exitCode": 1,
+    "output": "5 percent processed. 10 percent processed. 15 percent processed. 20 percent processed. 25 percent processed. 30 percent processed. 35 percent processed. 40 percent processed. 45 percent processed. 50 percent processed. 55 percent processed. 60 percent processed. 65 percent processed. 70 percent processed. 75 percent processed. 80 percent processed. 85 percent processed. 90 percent processed. 95 percent processed. 100 percent processed. Processed 792 pages for database 'db_a82a9c_sigmasecurity', file 'db_a82a9c_sigmasecurity_Data' on file 1. Processed 2 pages for database 'db_a82a9c_sigmasecurity', file 'db_a82a9c_sigmasecurity_Log' on file 1. BACKUP DATABASE successfully processed 794 pages in 0.653 seconds (9.493 MB/sec). Msg 262, Level 14, State 1, Server SQL5112, Line 1 CREATE DATABASE permission denied in database 'master'. Msg 3013, Level 16, State 1, Server SQL5112, Line 1 RESTORE HEADERONLY is terminating abnormally. H:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Backup\\SiGmaAudit_Z6_20261220_01_db_a82a9c_sigmasecurity.bak"
+  },
+  {
+    "database": "db_a82a9c_sigmasubscripton",
+    "exitCode": 1,
+    "output": "5 percent processed. 10 percent processed. 15 percent processed. 20 percent processed. 25 percent processed. 30 percent processed. 35 percent processed. 40 percent processed. 46 percent processed. 50 percent processed. 55 percent processed. 60 percent processed. 65 percent processed. 70 percent processed. 75 percent processed. 80 percent processed. 85 percent processed. 90 percent processed. 95 percent processed. 100 percent processed. Processed 744 pages for database 'db_a82a9c_sigmasubscripton', file 'db_a82a9c_sigmasubscripton_Data' on file 1. Processed 2 pages for database 'db_a82a9c_sigmasubscripton', file 'db_a82a9c_sigmasubscripton_Log' on file 1. BACKUP DATABASE successfully processed 746 pages in 0.386 seconds (15.088 MB/sec). Msg 262, Level 14, State 1, Server sql8002, Line 1 CREATE DATABASE permission denied in database 'master'. Msg 3013, Level 16, State 1, Server sql8002, Line 1 RESTORE HEADERONLY is terminating abnormally. H:\\Program Files\\Microsoft SQL Server\\MSSQL15.MSSQLSERVER\\MSSQL\\Backup\\SiGmaAudit_Z6_20261220_01_db_a82a9c_sigmasubscripton.bak"
+  },
+  {
+    "database": "db_a82a9c_sigmaoperations1",
+    "exitCode": 1,
+    "output": "Msg 3201, Level 16, State 1, Server sql5106, Line 1 Cannot open backup device 'H:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Backup\\SiGmaAudit_Z6_20261220_01_db_a82a9c_sigmaoperations1.bak'. Operating system error 3(The system cannot find the path specified.). Msg 3013, Level 16, State 1, Server sql5106, Line 1 BACKUP DATABASE is terminating abnormally. Msg 262, Level 14, State 1, Server sql5106, Line 1 CREATE DATABASE permission denied in database 'master'. Msg 3013, Level 16, State 1, Server sql5106, Line 1 RESTORE HEADERONLY is terminating abnormally. H:\\Program Files\\Microsoft SQL Server\\MSSQL16.MSSQLSERVER\\MSSQL\\Backup\\SiGmaAudit_Z6_20261220_01_db_a82a9c_sigmaoperations1.bak"
+  }
+]

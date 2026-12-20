@@ -1,0 +1,15 @@
+G:\My Work\Sigma\SigmaBackend\SiGma.Security\SiGma.Security.csproj : warning NU1902: Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.9 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-6vhm-j9h7-f9gh
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-gpwp-5797-mjff
+G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\SiGma.SubscriptionAPI.csproj : warning NU1903: Package 'AutoMapper' 14.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x
+  SiGma.Helpers -> G:\My Work\Sigma\SigmaBackend\SiGma.Helpers\bin\Release\net10.0\SiGma.Helpers.dll
+  SiGma.Repos -> G:\My Work\Sigma\SigmaBackend\SiGma.Repos\bin\Release\net10.0\SiGma.Repos.dll
+  SiGma.ViewModels -> G:\My Work\Sigma\SigmaBackend\SiGma.ViewModels\bin\Release\net10.0\SiGma.ViewModels.dll
+  SiGma.Security -> G:\My Work\Sigma\SigmaBackend\SiGma.Security\bin\Release\net10.0\SiGma.Security.dll
+  SiGma.SubscriptionAPI -> G:\My Work\Sigma\SigmaBackend\SiGma.SubscriptionAPI\bin\Release\net10.0\SiGma.SubscriptionAPI.dll
+  SiGma.CustomerMVC -> G:\My Work\Sigma\SigmaBackend\SiGma.CustomerMVC\bin\Release\net10.0\SiGma.CustomerMVC.dll
+  SiGma.Platform.Tests -> G:\My Work\Sigma\SigmaBackend\tests\SiGma.Platform.Tests\bin\Release\net10.0\SiGma.Platform.Tests.dll
+Test run for G:\My Work\Sigma\SigmaBackend\tests\SiGma.Platform.Tests\bin\Release\net10.0\SiGma.Platform.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:   226, Skipped:     0, Total:   226, Duration: 11 s - SiGma.Platform.Tests.dll (net10.0)

@@ -1,0 +1,23 @@
+[
+  {
+    "file": "appsettings.json",
+    "server": "sql5112.site4now.net",
+    "database": "db_a82a9c_sigmasecurity",
+    "exitCode": 0,
+    "output": "db_a82a9c_sigmasecurity 9 1"
+  },
+  {
+    "file": "appsettings.json",
+    "server": "sql8002.site4now.net",
+    "database": "db_a82a9c_sigmasubscripton",
+    "exitCode": 0,
+    "output": "db_a82a9c_sigmasubscripton 27 1"
+  },
+  {
+    "file": "appsettings.json",
+    "server": "SQL5106.site4now.net",
+    "database": "db_a82a9c_sigmaoperations1",
+    "exitCode": 0,
+    "output": "db_a82a9c_sigmaoperations1 450 1"
+  }
+]
