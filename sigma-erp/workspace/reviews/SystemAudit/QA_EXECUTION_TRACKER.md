@@ -84,10 +84,10 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qt39"></a>[T39](END_TO_END_TEST_SCENARIOS.md#t39) | Workshop job → work order → stock usage | [X30](CROSS_SCREEN_IMPACT_REGISTER.md#x30) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Workshop | Pass · hosted quantity, reversal, job price and report valuation passed; stock ledger valuation remains separate | [V21](#wave-one-follow-up) · [V40](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Z4 order, job and net usage](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-cycle) · [Z4-37 local continuation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) · [Z4-40 hosted retest](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-40) |
 | <a id="qt40"></a>[T40](END_TO_END_TEST_SCENARIOS.md#t40) | Store transfer → destination balance | [X31](CROSS_SCREEN_IMPACT_REGISTER.md#x31) · [R06](REGRESSION_TEST_MATRIX.md#r06) | Inventory | Pass · hosted save, approval and reversal | [Z4 transfer](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#quantity) · [Z4-37 local continuation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) · [Z4-40 hosted retest](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-40) |
 | <a id="qt41"></a>[T41](END_TO_END_TEST_SCENARIOS.md#t41) | Lease quote → accepted terms → billing | [X32](CROSS_SCREEN_IMPACT_REGISTER.md#x32) · [R05](REGRESSION_TEST_MATRIX.md#r05) | Leasing | Open | [Z3-01](#wave-three-01) · [Z3-02](#wave-three-02) · [Z3-03](#wave-three-03) · [Z3-04](#wave-three-04) · [Z3-05](#wave-three-05) · [Z3-06](#wave-three-06) · [Z3-07](#wave-three-07) |
-| <a id="qt42"></a>[T42](END_TO_END_TEST_SCENARIOS.md#t42) | Booked trip → completed service → billing | [X33](CROSS_SCREEN_IMPACT_REGISTER.md#x33) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Limousine | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) · [Z4-36](#route-run-36) |
-| <a id="qt43"></a>[T43](END_TO_END_TEST_SCENARIOS.md#t43) | Transport agreement → trip sheet → invoice | [X34](CROSS_SCREEN_IMPACT_REGISTER.md#x34) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Transport | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) |
-| <a id="qt44"></a>[T44](END_TO_END_TEST_SCENARIOS.md#t44) | Equipment order → approved time → invoice | [X35](CROSS_SCREEN_IMPACT_REGISTER.md#x35) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Equipment | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) |
-| <a id="qt45"></a>[T45](END_TO_END_TEST_SCENARIOS.md#t45) | Asset → depreciation → ledger | [X36](CROSS_SCREEN_IMPACT_REGISTER.md#x36) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Fixed assets | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) |
+| <a id="qt42"></a>[T42](END_TO_END_TEST_SCENARIOS.md#t42) | Booked trip → completed service → billing | [X33](CROSS_SCREEN_IMPACT_REGISTER.md#x33) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Limousine | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) · [Z4-36](#route-run-36) · [Z4-46](#posting-46) |
+| <a id="qt43"></a>[T43](END_TO_END_TEST_SCENARIOS.md#t43) | Transport agreement → trip sheet → invoice | [X34](CROSS_SCREEN_IMPACT_REGISTER.md#x34) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Transport | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) · [Z4-46](#posting-46) |
+| <a id="qt44"></a>[T44](END_TO_END_TEST_SCENARIOS.md#t44) | Equipment order → approved time → invoice | [X35](CROSS_SCREEN_IMPACT_REGISTER.md#x35) · [R07](REGRESSION_TEST_MATRIX.md#r07) | Equipment | Open | [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) · [Z4-46](#posting-46) |
+| <a id="qt45"></a>[T45](END_TO_END_TEST_SCENARIOS.md#t45) | Asset → depreciation → ledger | [X36](CROSS_SCREEN_IMPACT_REGISTER.md#x36) · [R08](REGRESSION_TEST_MATRIX.md#r08) | Fixed assets | Hosted sample passed · acceptance open | [Z4-48](#hosted-48) · [Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) · [Z4-46](#posting-46) |
 | <a id="qa01"></a>[A01](ACCOUNTING_VALIDATION_MATRIX.md#a01) | Payment | [Matrix](ACCOUNTING_VALIDATION_MATRIX.md) | Finance | Open | [V03–V07](#voucher-runs) · [V14, V16](#wave-one-follow-up) · [V37–V41](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Cycle 08](#wave-one-recovery) |
 | <a id="qa02"></a>[A02](ACCOUNTING_VALIDATION_MATRIX.md#a02) | Receipt | [Matrix](ACCOUNTING_VALIDATION_MATRIX.md) · [D16](BUSINESS_RULES_DECISION_REGISTER.md#d16) | Finance | Open | [V03–V05](#voucher-runs) · [V16](#wave-one-follow-up) · [V33, V36](#wave-one-banking) · [Cycle 05](#wave-one-fixes) · [Cycle 08](#wave-one-recovery) |
 | <a id="qa03"></a>[A03](ACCOUNTING_VALIDATION_MATRIX.md#a03) | Advance and general receipts | [Matrix](ACCOUNTING_VALIDATION_MATRIX.md) · [D14](BUSINESS_RULES_DECISION_REGISTER.md#d14) | Finance | Open | [V07](#voucher-runs) · [V38](#wave-one-banking) · [Cycle 05](#wave-one-fixes) |
@@ -1035,3 +1035,80 @@ For each operation record source findings independently from observed behavior. 
 **Phase status:** operational sub-gates passed where evidenced. Final Phase 4 closure remains open until all rows marked Open have dated evidence and the financial reviewer signs off.
 
 - [Z4-42](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-42) أعاد تشغيل مجموعات الورشة والمخزون في الواجهة بنتيجة 193/193، ونجح بناء التطوير. تحذير NG0912 موجود لكنه لم يسبب فشلًا. تبقى مخرجات الموقع المستضاف والطابعة/الجهاز والقبول المالي والخارجي خارج هذا التشغيل.
+
+<a id="z4-output-45"></a>
+### Z4-44 وZ4-45 · إعادة اختبار مخرجات المخزون
+
+| الحالة | النتيجة المثبتة | المتبقي |
+|---|---|---|
+| بيانات المركبات | نجح فحص 78 مركبة وعلاقة الموديل بالماركة. | إعادة اختبار Z4-UI05 على النسخة المنشورة. |
+| التصدير | نجح تنزيل وقراءة 16 ملف Excel من أربعة تقارير بلغتين ومقاسين في Chrome بعد التصحيح. | باقي مسارات المرحلة خارج هذه العينة. |
+| الطباعة | تم تكرار قص آخر عمود ومعالجته محليًا. نجح فحص 16 ملف PDF بقاعدة التنسيق المحلية. | النشر والحوار الأصلي والطابعة والجهاز الفعليان. |
+| بطاقات الأصناف | نجحت المحاكاة والحفظ واسترجاع تجريبي وقراءتان مستقلتان. لم تتغير الأرصدة. | ثلاث وحدات متعارضة والعجز السابق والفروع. |
+| حساب المخزون | تطابق الصفر لحساب 111 في الأستاذ وميزان المراجعة دون فرع. | لا توجد حركة مالية فعالة تثبت D26. |
+
+راجع [التنفيذ](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-45) و[ورقة المراجعة](PHASE_FOUR_FINANCE_REVIEW_AR.md). تستمر حالات SC01–SC12 الجزئية دون تغيير الحكم التاريخي أو إضافة مداخل مقبولة.
+
+<a id="posting-46"></a>
+### Z4-46 · الاعتماد والأستاذ وتسوية المعدات
+
+نجحت [المجموعة النهائية](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-46) في 25 من 25 حالة تشمل ست حالات SQL محلية. اكتمل اختبار الحجز والإنهاء وعدم الحضور في T42، وتكرار توليد فترة النقل بعد الاعتماد في T43، وإدخال ساعات المعدات واعتمادها وفوترتها وإرجاع المعدة وتخصيص سند موجود والإقفال وإعادة الفتح في T44، ومطابقة الإهلاك وعزل الفروع في T45. وثّقنا [المحاولات وأسباب إعادة التشغيل](evidence/Z4-20261220-46/checks.txt). لم نعدّ العينات المتكررة حالات إضافية.
+
+تبقى الصفوف الأربعة مفتوحة للتحقق من واجهات النسخة المنشورة والصلاحيات والطباعة والاعتماد المستقل. [فحص SC12](DATA_CORRECTION_REGISTER.md#catalog-46) للقراءة فقط. لم تتغير الأرصدة التاريخية ولا نتيجة تقييم المخزون.
+
+<a id="screen-47"></a>
+### Z4-47 · شاشات التشغيل والإهلاك على الاستضافة
+
+فُحصت 11 شاشة على موقعي 1366×768 و390×844. نجحت طلبات الدخول والتحميل دون HTTP 4xx/5xx أو أخطاء صفحة، وكان overflow الأفقي صفرًا. ظهرت بيانات الرحلات والرحلات المجدولة واتفاقية المعدات، ونجح تنزيل 8 ملفات Excel بنفس الصفوف والأعمدة والمحتوى بين المقاسين. نجحت دورة الطباعة المعترَض عليها للرحلات والرحلات المجدولة وعاد الزر متاحًا. تقارير الإهلاك كانت خالية، فبقي الإخراج معطلاً حسب التصميم.
+
+عند إجراء Z4-47 لم يكن هناك أصل حي أو قيد إهلاك. عولج نقص العينة في [Z4-48](#hosted-48).
+
+<a id="hosted-48"></a>
+### Z4-48 · إعادة اختبار T45 وSC12 على الاستضافة
+
+نجحت [مطابقة الأصل 37](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-48) بتكلفة 36,000 وإهلاك 1,000 وصافي 35,000. نجحت 18 قراءة للأستاذ والميزان عبر ثلاثة نطاقات. بعد [تصحيح الديمو](DATA_CORRECTION_REGISTER.md#demo-48) تطابقت كميات 29 صنفًا مع التقريرين، و17 مرجع وحدة مع البطاقات، واختفت الأرصدة السالبة من تسلسل الحركات الفعالة.
+
+شمل [فحص المخرجات](evidence/Z4-20261220-48/checks.txt) ثماني شاشات على مقاسين و18 تصديرًا، منها اختيار سنة 2026 في تقرير الإهلاك. استُدعي أمر الطباعة دون إرسال ورق. تبقى [مراجعة التقييم](PHASE_FOUR_FINANCE_REVIEW_AR.md) واختبار الجهاز والطابعة والصلاحيات المقيدة على نسخة القبول والاعتماد الخارجي مفتوحة.
+
+<a id="valuation-49"></a>
+### Z4-49 · تكلفة الوارد وتحويل الفروع
+
+نجحت [12 حالة SQL محلية](evidence/Z4-20261220-49/tests.csv) دون تخطٍّ، منها ثلاث حالات جديدة. ظلّت كمية الشركة وقيمتها ثابتتين بينما تغيّر مجموع قيم الفروع بمقدار −375 أو −75 أو صفر أو +75 بحسب افتتاحية الوجهة. عادت القيم مع العكس. أعيدت قراءة [مصادر التجربة](DATA_CORRECTION_REGISTER.md#cost-49) دون كتابة. [التفاصيل وحدود الاختبارات](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-49) · [مراجعة D26](PHASE_FOUR_FINANCE_REVIEW_AR.md#valuation-49). تبقى ملاحظات التقييم مفتوحة.
+
+<a id="moving-50"></a>
+### Z4-50 · المتوسط المتحرك حسب الفرع والصنف
+
+اعتمد المالك [قاعدة تقييم التقارير](BUSINESS_RULES_DECISION_REGISTER.md#d26). نجحت [29 حالة محلية](evidence/Z4-20261220-50/tests.csv) تشمل 26 حالة SQL معزولة. استقرت قيمة التحويل عند 1,450 وجاءت قيمة التسع قطع 900 في إعادة إنشاء عينة الديمو. [نتائج التنفيذ](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-50) تحل محل خط أساس Z4-49 للتقريرين محليًا. تظل نسخة الاستضافة وإعادة فحص التصدير والصلاحيات والطباعة والأداء على سجل كبير ومطابقة الأستاذ والاعتماد المستقل مفتوحة.
+
+<a id="z4-51-performance"></a>
+### Z4-51 · قياس أداء خوارزمية تقييم المخزون
+
+| النطاق | النتيجة | الدليل | الحالة |
+|---|---|---|---|
+| MovingAverageReplay في الذاكرة | ثلاث تشغيلات على 10,000 حركة، 44.9 و48.1 و49.9 مللي ثانية، مع 10,000 وحدة وقيمة 1,000,000 في كل تشغيل | [checks.txt](evidence/Z4-20261220-50/checks.txt) | Pass للاستدلال المحلي فقط |
+| SQL وAPI والمتصفح والاستضافة | لم تُقَس في هذا التشغيل | [حدود Z4-50](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-50) | Open |
+| التصدير والطباعة والجهاز الفعلي | لم تُختبر على النسخة الجديدة | [حدود Z4-50](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-50) | Open |
+
+لا تُستخدم نتيجة الذاكرة وحدها لإغلاق معيار الأداء أو المرحلة. الاعتماد المالي والخارجي يظل مفتوحًا.
+
+<a id="z4-52-performance"></a>
+### Z4-52 · قياس SQL والاستضافة بعد النشر
+
+| الاختبار | النتيجة | الحالة | الدليل |
+|---|---|---|---|
+| 10,000 حركة على SQL Express معزول | الملخص 1.61 ثانية، التفصيلي 5.12 ثانية، والقيم مطابقة | Pass محلي | [tests.csv](evidence/Z4-20261220-52/tests.csv) |
+| قراءة الاستضافة الأولى بعد النشر | تكررت 503 في الملخص والتفصيلي، ثم سجل التفصيلي 37.25 ثانية قبل الاستقرار | Open | [checks.txt](evidence/Z4-20261220-52/checks.txt) |
+| قراءة الاستضافة بعد خمول 35 ثانية | الدخول 9.62 ثانية، الملخص 1.21 ثانية، التفصيلي 1.39 ثانية | Pass مع خطر أداء | [checks.txt](evidence/Z4-20261220-52/checks.txt) |
+| واجهة الكمبيوتر والهاتف | ظهرت لوحة التحكم والتقريران، ولم يظهر overflow أفقي في العينة | Pass للعينة | [browser.md](evidence/Z4-20261220-52/browser.md) |
+
+تظل مطابقة p95 وسجلات الخادم والصلاحيات والتصدير والطباعة الفعلية والاعتماد المالي والخارجي مفتوحة. لا نغلق المرحلة بنتيجة القراءة المحلية أو بعينة الاستضافة وحدها.
+
+<a id="z4-53-503"></a>
+### Z4-53 · 20 ديسمبر 2026 · إعادة اختبار 503 بعد المعالجة
+
+- **النطاق** · نشر المواقع الخمسة، دخول حساب الديمو، وقراءة `StockReports/GetStockSummary` على Site 74 عبر HTTP التجريبي.
+- **المعالجة** · إعادة محاولة واحدة للحالات المؤقتة في `ErpPlanAccess` ورفع مهلة العميل إلى 10 ثوانٍ مع تسجيل المحاولة.
+- **النتيجة** · 5/5 قراءات متتالية بعد النشر أعادت 200، ثم دورة بعد خمول 35 ثانية أعادت الدخول 200 والتقرير 200. أول قراءة استغرقت 32.578 ثانية، ثم استقرت القراءات بين 0.631 و0.853 ثانية. دورة الخمول استغرقت 0.881 ثانية للدخول و0.682 ثانية للتقرير.
+- **الحالة** · Pass للعينة بعد الإصلاح، مع إبقاء أداء الإقلاع البارد والتتبع التشغيلي وp95 مفتوحًا. لا تغيير في حالة الاعتماد المالي أو الخارجي.
+
+الدليل [Z4-53](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-53).

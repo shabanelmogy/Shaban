@@ -10,9 +10,13 @@
 
 ## Current position · 2026-12-20
 
+**المرحلة الرابعة مفتوحة** · اعتمد المالك المتوسط المرجّح المتحرك حسب الفرع والصنف. نجح [التعديل المحلي في 29 حالة](QA_EXECUTION_TRACKER.md#moving-50) مع ثبات مجموع قيم الفروع عند 1,450 وتقييم تسع قطع بمبلغ 900. لم يُنشر هذا التعديل بعد. اكتمل [تجهيز الأصل ومطابقة الكميات على الاستضافة](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-48). الأصل 37 بتكلفة 36,000 وإهلاك 1,000 وصافي 35,000. تطابقت كميات 29 صنفًا دون عجز، وتطابقت تسعة أزواج Excel على مقاسي الهاتف والكمبيوتر. نجح [التشغيل المحلي](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-46) في 25 من 25 حالة، يليه [فحص 11 شاشة](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-47-results) ثم [إعادة اختبار العينة](QA_EXECUTION_TRACKER.md#hosted-48).
+
+[فحص الديمو والمخرجات](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-45) أكد 78 مركبة بأرقام فريدة وموديلات صحيحة وصحح 15 بطاقة صنف. نجحت قراءة 16 تنزيلًا فعليًا من Excel و16 ملف PDF بتنسيق طباعة محلي. ما زال نشر إصلاح القص وفحص الجهاز والطابعة والصلاحيات مطلوبًا. عالج [تصحيح الديمو](DATA_CORRECTION_REGISTER.md#demo-48) العجز القديم −8400 وتعارض الوحدات. أظهرت نسخة الاستضافة قبل تعديل التقرير تسع قطع بتكلفة صفر. نجحت [حالات SQL الـ12](QA_EXECUTION_TRACKER.md#valuation-49) وأثبتت أن مجموع قيم الفروع يتغير باختلاف تكلفة الوجهة رغم ثبات إجمالي الشركة. تعرض [ورقة الاعتماد](PHASE_FOUR_FINANCE_REVIEW_AR.md#valuation-49) تقدير التسع قطع وحدود استخدامه.
+
 [Phase 3.7](PHASE_THREE_SEVEN_CURRENCY.md) · [FX01–FX11](QA_EXECUTION_TRACKER.md#currency-settlement) in progress. The earlier focused checks passed 144/144 on the backend and 24/24 in Chrome with intercepted HTTP. [Cash valuation 2](PHASE_THREE_SEVEN_CURRENCY.md#cash-retest) was posted once under concurrent retry and reversed on the trial server. Hosted statements and ageing matched after FX corrections. [Finance review](PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md) pending. Five sites published. See [hosted checks](PHASE_THREE_SEVEN_CURRENCY.md#hosted) for actual transactions and outstanding acceptance.
 
-[Phase 4 local results](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-11) include 152/152 access and workshop checks, 19/19 SQL stock cases and one additional SQL [branch isolation check](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#access-retest). [Open valuation differences](DEFECT_REGISTER.md#z4-val01) include zero value without opening stock and a 75 difference across branch totals after transfer. [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing), the 78-entry review and financial acceptance remain open.
+[Phase 4 local results](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-11) include 152/152 access and workshop checks, 19/19 SQL stock cases and one additional SQL [branch isolation check](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#access-retest). [Original valuation differences](DEFECT_REGISTER.md#z4-val01) were corrected in the local report and await hosted retest. [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing), the 78-entry review and financial acceptance remain open.
 
 [Z4-12 receipt editing and approval](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-edit) passed two focused backend groups of six cases and eight Angular checks. [Read-only trial history](DATA_CORRECTION_REGISTER.md#sc12-dec19) found 18 effective lines without a branch, including five unmatched returns. Stock corrections and financial acceptance remain open.
 
@@ -52,7 +56,7 @@
 
 [Z4-30 intraday stock](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-intraday) passed 27 distinct SQL cases after correcting two receipt fixtures. Later replenishment cannot cover earlier consumption on opening reduction or receipt unapproval. Final void retains its own date. Identical timestamps share a checkpoint. Hosted validation, D26 and independent acceptance remain open.
 
-[Z4-31 hosted stock](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-intraday) matched 20 movements and six live item totals in the trial. All three equal-time groups were within one document each. Item 28 remains at −8400, 18 lines lack branch assignments, and five workshop returns have no earlier issue for the same job and item. [Receipts 6 and 7](DATA_CORRECTION_REGISTER.md#sc12-dec20) remain separate pending source evidence. Read-only review. No hosted action or deployment test.
+[Z4-31 hosted stock](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-intraday) matched 20 movements and six live item totals in the trial. All three equal-time groups were within one document each. Before [Z4-48](DATA_CORRECTION_REGISTER.md#demo-48), item 28 stood at −8400, 18 lines lacked branch assignments, and five workshop returns had no earlier issue for the same job and item. [Receipts 6 and 7](DATA_CORRECTION_REGISTER.md#sc12-dec20) remain separate pending source evidence. Read-only review. No hosted action or deployment test.
 
 [Z4-32 local stock demo](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-demo-rehearsal) passed five SQL tests and a separate repeat of the full cycle. Branch totals 18 and 3 reconcile to 21. Three balanced bills debited inventory by 3325. The report still shows zero without an opening. [All seven branch choices](DATA_CORRECTION_REGISTER.md#sc12-demo-rehearsal) failed at least one check. Hosted data, D26 and external sign-off remain open.
 
@@ -234,3 +238,14 @@ The 10 temporary CustomerMVC views are held in the [retirement inventory](PLATFO
 في [Z4-41](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-41) أُصلح مصدر سعر وظيفة T39 التجريبية. بعد حفظ سعر 125 للصنف أصبح الصرف والمرتجع مقيمين بمصدر `Matched Job Price`، وإجمالي الصرف 250 وعدد السطور غير المقيمة صفرًا. هذا يغلق سيناريو تكلفة الوظيفة والتقرير، بينما تظل مطابقة تقييم المخزون العام بالأستاذ قرارًا مستقلًا تحت D26.
 
 نجح [Z4-42](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-42) في 193/193 من اختبارات Angular للورشة والمخزون، مع نجاح البناء. ما زالت نتيجة التصدير المستضاف والطباعة الفعلية وتقييم الأستاذ والاعتماد الخارجي مستقلة.
+
+20 December 2026 · أضيف [Z4-51](QA_EXECUTION_TRACKER.md#z4-51-performance) كقياس محلي استرشادي لإعادة تقييم المخزون. نجحت ثلاث تشغيلات على 10,000 حركة بزمن 44.9–49.9 مللي ثانية. ما زال قياس SQL وAPI والاستضافة والتصدير والطباعة والاعتماد المالي والخارجي مفتوحًا.
+
+20 December 2026 · [Z4-52](QA_EXECUTION_TRACKER.md#z4-52-performance) قاس SQL على 10,000 حركة وسجّل قراءة الاستضافة بعد النشر. نجح القياس المحلي، وظهرت 503 وقراءة بطيئة بعد النشر ثم استقرت القراءة بعد الخمول. فحص الكمبيوتر والهاتف مرّ للعينة. ما زالت سجلات الخادم، p95، التصدير والطباعة والاعتماد المالي والخارجي مفتوحة.
+
+<a id="z4-53-dashboard"></a>
+### 20 ديسمبر 2026 · Z4-53 · 503 بعد النشر
+
+اكتمل نشر المواقع التجريبية الخمسة. بعد إضافة إعادة محاولة محدودة لقراءة الاشتراك ورفع مهلة العميل، نجحت 5 قراءات تقرير متتالية وقراءة أخرى بعد خمول 35 ثانية، كلها HTTP 200 دون 503. بقيت أول قراءة باردة عند 32.578 ثانية، لذا تُعد المعالجة ناجحة للعينة مع إبقاء قياس p95 وسجلات الخادم والإقلاع البارد مفتوحة. الاعتماد المالي والخارجي والطباعة والجهاز الفعلي ما زالت مفتوحة.
+
+[تفاصيل Z4-53](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-53) · [حزمة الدليل](evidence/Z4-20261220-53/README.md)

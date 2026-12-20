@@ -1,0 +1,29 @@
+{
+  "id": "Z4-20261220-53",
+  "deployment": "all five trial sites published",
+  "sites": {
+    "security": "https://hassannla-002-site81.etempurl.com",
+    "subscription": "https://hassannla-002-site10.etempurl.com",
+    "erp": "http://hassannla-002-site74.ktempurl.com",
+    "frontend": "http://hassannla-002-site75.ktempurl.com",
+    "portal": "https://hassannla-002-site14.etempurl.com"
+  },
+  "probe1": {
+    "login": { "status": 200, "ms": 1259 },
+    "summary": [
+      { "status": 200, "ms": 32578 },
+      { "status": 200, "ms": 853 },
+      { "status": 200, "ms": 783 },
+      { "status": 200, "ms": 631 },
+      { "status": 200, "ms": 649 }
+    ]
+  },
+  "probe2AfterIdleSeconds": 35,
+  "probe2": {
+    "login": { "status": 200, "ms": 881 },
+    "summary": { "status": 200, "ms": 682 }
+  },
+  "writes": false,
+  "tokensRecorded": false,
+  "503ObservedAfterFix": false
+}

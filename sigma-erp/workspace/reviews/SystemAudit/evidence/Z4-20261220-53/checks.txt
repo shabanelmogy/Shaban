@@ -1,0 +1,7 @@
+Publish-Trial.ps1 -Deploy
+Result: All five trial sites published.
+
+Probe 1: login 200 / 1,259 ms; summary 200 / 32,578 ms; 4 warm summaries 200 / 853, 783, 631, 649 ms; response size 7,445 bytes.
+Probe 2: wait 35 seconds; login 200 / 881 ms; summary 200 / 682 ms; response size 7,445 bytes.
+
+No 503 observed after the retry/timeout change.
