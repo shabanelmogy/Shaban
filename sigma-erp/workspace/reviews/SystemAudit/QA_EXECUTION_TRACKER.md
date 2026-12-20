@@ -960,6 +960,11 @@ Codex · 16 December 2026 · [Results](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-
 
 [Trial data correction](DATA_CORRECTION_REGISTER.md#vehicle-number-normalization) replaced 47 random `VEHICLE-*` values and five null `Vehicle.No` values with deterministic `VEH-####` values for the 78 non-deleted vehicles of subscription 1007. The guarded SQL transaction changed 52 rows, preserved plates, fleet numbers, vehicle relationships, QR labels and financial documents, and verified 78 distinct normalized values on an independent read. The hosted dashboard login and FleetVehicle route loaded successfully. This closes the vehicle-number data sub-gate only. D25, D26, hosted write/approval, print/device and independent financial/external acceptance remain open.
 
+<a id="phase-four-final-gate"></a>
+### Z4-20261220-43 · Final phase-four gate
+
+The demo data and evidenced operating paths are complete. Vehicle numbering is normalized for all 78 live vehicles. Hosted T39 quantity/reversal and matched job-price valuation passed, hosted T40 save/approval/reversal passed, local regression passed 118/118 backend and 193/193 Angular cases, and the 390×844 report layout passed. D25 remains a demo-only assumption that negative issues stay blocked. D26 remains a demo-only weighted-moving-average proposal. Print/download artifact evidence, physical device proof, stock-to-ledger reconciliation and independent financial/external acceptance remain open, so the phase is technically complete for demo preparation but not formally accepted.
+
 <a id="stock-costing"></a>
 ### Phase 4.2.1 · Stock quantities and costing
 

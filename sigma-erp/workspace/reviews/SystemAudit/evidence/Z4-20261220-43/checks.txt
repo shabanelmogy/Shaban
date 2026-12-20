@@ -1,0 +1,25 @@
+Z4-20261220-43 | 20 December 2026 | Phase-four final gate
+
+Vehicle data
+- 78 live vehicles for subscription 1007.
+- 78 distinct internal values in the form VEH-####.
+- 0 random VEHICLE-* values and 0 blank values.
+- Plates, make/model, branch, QR, financial and document links preserved.
+
+Hosted demo paths
+- T39 issue/return cycle passed for quantity and reversal.
+- T39 report valuation passed after the demo job line was priced at 125.00. Two issues and one return are shown with source Matched Job Price.
+- T40 transfer of three units passed save, approval and reasoned reversal.
+- Item Issue Report was observed at 390x844 with no page-level horizontal layout failure.
+
+Local regression
+- Backend focused phase-four suite: 118/118 passed.
+- Angular workshop/stock suite: 193/193 passed.
+- Development Angular build: exit code 0.
+- Existing Angular NG0912 identifier-collision warning did not fail a test.
+
+Open acceptance gates
+- D25 negative-issue rule is a demo-only assumption. No override setting was found.
+- D26 weighted moving-average basis is a demo-only assumption and is not reconciled to the general ledger.
+- Print preview, native printer evidence and an independently observable Excel download were not captured.
+- Financial and external acceptance remain open.

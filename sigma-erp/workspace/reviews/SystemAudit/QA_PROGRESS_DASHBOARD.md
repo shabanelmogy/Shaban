@@ -66,6 +66,8 @@
 
 [Z4-38](QA_EXECUTION_TRACKER.md#hosted-38) normalized 52 random or empty vehicle internal numbers on the hosted trial. Independent readback returned 78 distinct `VEH-####` values and no changes to plates, relationships, QR labels or financial documents. The vehicle-data sub-gate passed. Phase 4 remains open for D25, D26, hosted write/approval, print/device checks and independent financial/external acceptance.
 
+[Z4-43](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-43) closes the demo-preparation gate. Vehicle numbering is clean for 78/78 live vehicles, hosted T39 and T40 passed in their documented scopes, and local regression passed 118/118 backend plus 193/193 Angular cases. D25 and D26 are recorded as demo-only assumptions. Formal phase acceptance remains open for print/download artifacts, physical device evidence, stock-to-ledger reconciliation and independent financial/external sign-off.
+
 [Z4-36](QA_EXECUTION_TRACKER.md#route-run-36) verified two hosted vehicle searches, four repaired trips and read-only detail navigation at desktop and mobile viewport widths. A lost trip date filter was fixed locally. The [31 fallback paths](evidence/Z4-20261220-36/unmapped-routes.csv) have a separate review list. No screen closure or finance acceptance was added.
 
 [Phase 3.6](QA_EXECUTION_TRACKER.md#date-range-layout) · Date range clipping was reproduced with expanded navigation. Local checks passed on 17 routes and the hosted retest passed on three routes in both directions. Physical display verification remains open. No screen counts changed.
