@@ -1,0 +1,10 @@
+field,before,after
+job,JOB-639008568548418323,JOB-639008568548418323
+item,0000000004,0000000004
+quantity,0 saved job item,1
+unitPrice,missing,125.00
+tax,0,6.25
+total,0,131.25
+issueReportAmount,0.00,250.00
+issueReportUnvaluedLines,1,0
+returnReportPriceSource,Price Unavailable,Matched Job Price

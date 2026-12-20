@@ -1,0 +1,14 @@
+Z4-20261220-41 | 20 December 2026 | Hosted workshop price-source retest
+Scope: subscription 1007, site 75, job JOB-639008568548418323 and item 0000000004.
+
+The hosted Item Issue and Item Return reports initially showed Price Unavailable because the job had no saved historical line price. In the demo Job editor, the existing open job was updated with one A/C service group and one item line for فلتر تكييف - 4, quantity 1, unit price 125.00. The job editor calculated tax 6.25 and total charges 131.25. The saved job list then showed total charges 131.25.
+
+After the save:
+- Items Issue Report showed issue 11 and issue 12, each quantity 1, unit price 125.00, amount 125.00, source Matched Job Price.
+- Report total Amount = 250.00.
+- Lines Without Valuation = 0.
+- Items Return Report showed issue 11, quantity 1, unit price 125.00, amount 125.00, source Matched Job Price.
+
+This is a demo-data repair. It changes the existing trial job's service/item detail and total charge but does not create an invoice or journal. The source is now explicit and repeatable for the T39 demonstration. General stock valuation and ledger reconciliation remain separate under D26 and are not inferred from this job-price match.
+
+Disposition: T39 quantity, reversal, job-cost source and report valuation PASS for the documented demo scenario. Phase-four financial acceptance remains open for stock valuation and ledger reconciliation.
