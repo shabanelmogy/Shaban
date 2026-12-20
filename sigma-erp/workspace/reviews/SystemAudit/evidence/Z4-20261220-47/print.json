@@ -1,0 +1,62 @@
+[
+  {
+    "route": "TripBooking",
+    "width": 1366,
+    "has": true,
+    "requested": true,
+    "events": [],
+    "enabled": true,
+    "overflow": 0,
+    "rows": 1
+  },
+  {
+    "route": "TripBooking",
+    "width": 390,
+    "has": true,
+    "requested": true,
+    "events": [],
+    "enabled": true,
+    "overflow": 0,
+    "rows": 1
+  },
+  {
+    "route": "TransportationTripSheets",
+    "width": 1366,
+    "has": true,
+    "requested": true,
+    "events": [],
+    "enabled": true,
+    "overflow": 0,
+    "rows": 15
+  },
+  {
+    "route": "TransportationTripSheets",
+    "width": 390,
+    "has": true,
+    "requested": true,
+    "events": [],
+    "enabled": true,
+    "overflow": 0,
+    "rows": 15
+  },
+  {
+    "route": "TransportationTrips",
+    "width": 1366,
+    "has": 0
+  },
+  {
+    "route": "TransportationTrips",
+    "width": 390,
+    "has": 0
+  },
+  {
+    "route": "EquipmentMasterAgreement",
+    "width": 1366,
+    "has": 0
+  },
+  {
+    "route": "EquipmentMasterAgreement",
+    "width": 390,
+    "has": 0
+  }
+]

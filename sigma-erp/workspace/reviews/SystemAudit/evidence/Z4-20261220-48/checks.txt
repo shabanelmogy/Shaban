@@ -1,0 +1,17 @@
+Z4-20261220-48 | hosted trial 1007 | saved evidence only
+en-asset identical cells at 1366x768 and 390x844 | 2 rows incl. headings and totals
+en-depreciationReportFy identical cells at 1366x768 and 390x844 | 3 rows incl. headings and totals
+en-depreciationSummary identical cells at 1366x768 and 390x844 | 3 rows incl. headings and totals
+en-depreciationDetail identical cells at 1366x768 and 390x844 | 4 rows incl. headings and totals
+en-ItemIssueReport identical cells at 1366x768 and 390x844 | 7 rows incl. headings and totals
+en-ItemsReturnReport identical cells at 1366x768 and 390x844 | 6 rows incl. headings and totals
+en-StockSummary identical cells at 1366x768 and 390x844 | 35 rows incl. headings and totals
+en-DetailedStockReport identical cells at 1366x768 and 390x844 | 35 rows incl. headings and totals
+fy2026 identical cells at 1366x768 and 390x844 | 3 rows incl. headings and totals
+29/29 stock rows match SQL by unique item name and both exports by code. 28 zero, 1 positive, 0 negative.
+11 signed branch events including reversals. No negative running balance. Item 4 ends at 9 in branch 2, 0 in branch 3. Maximum 12.
+Item 28 ends at zero. 30 archived rows. 17/17 unit references match. Return 5 linked to issue 11.
+Job price 125 is not inventory cost. Item 4 has zero unit cost and stock value. D26 and Z4-VAL01 remain open.
+Asset 37, cost JV 260 = 36000, depreciation JV 259 = 1000, net 35000. Repeat save unavailable.
+18 successful ledger/trial balance responses. Equal sides: branch 2 = 133110.67, branch 3 = 100, all = 140061.71.
+FY2026 explicit selection, default FY2027 carries depreciation forward. Print invocation intercepted on both viewports. No physical device or printer sign-off.

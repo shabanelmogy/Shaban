@@ -1,0 +1,1209 @@
+[
+  {
+    "route": "TripBooking",
+    "width": 1366,
+    "hash": "#/TripBooking",
+    "elapsed": 4306,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripBooking",
+        200,
+        "GET"
+      ],
+      [
+        "/Customer/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/VehicleType/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Supplier/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripType/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripBooking/GridLayout",
+        200,
+        "GET"
+      ],
+      [
+        "/LimousineSettings",
+        200,
+        "GET"
+      ],
+      [
+        "/Vehicle/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Customer/GetSelect",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Trips\n\nManage Limousine Trips\n\nADD NEW BOOKING",
+    "size": 714,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Add New Booking",
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Search",
+      "Refresh",
+      "Export to Excel",
+      "Print All (1)",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        167,
+        167
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 2,
+    "xCols": 16,
+    "xHash": "2efadf7fecabe7ee0c1885c7d6549b51a28040eaf152fb80ffa5dab6cc51523d"
+  },
+  {
+    "route": "TripBooking",
+    "width": 390,
+    "hash": "#/TripBooking",
+    "elapsed": 4306,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripBooking",
+        200,
+        "GET"
+      ],
+      [
+        "/Customer/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/VehicleType/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Supplier/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripType/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripBooking/GridLayout",
+        200,
+        "GET"
+      ],
+      [
+        "/LimousineSettings",
+        200,
+        "GET"
+      ],
+      [
+        "/Vehicle/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Customer/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TripBooking",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Trips\n\nManage Limousine Trips\n\nADD NEW BOOKING",
+    "size": 722,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Add New Booking",
+      "Collapse filters",
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Search",
+      "Refresh",
+      "Export to Excel",
+      "Print All (1)",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        167,
+        167
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 2,
+    "xCols": 16,
+    "xHash": "2efadf7fecabe7ee0c1885c7d6549b51a28040eaf152fb80ffa5dab6cc51523d"
+  },
+  {
+    "route": "TransportationAgreements",
+    "width": 1366,
+    "hash": "#/TransportationAgreements",
+    "elapsed": 2948,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Transportation Agreements\n\nManage Agreements\n\nRefr",
+    "size": 362,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Refresh",
+      "OPEN TRANSPORTATION AGREEMENT",
+      "Clear field",
+      "Reset",
+      "Report",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        167,
+        167
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "TransportationAgreements",
+    "width": 390,
+    "hash": "#/TransportationAgreements",
+    "elapsed": 2948,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Transportation Agreements\n\nManage Agreements\n\nRefr",
+    "size": 370,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Refresh",
+      "OPEN TRANSPORTATION AGREEMENT",
+      "Collapse filters",
+      "Clear field",
+      "Reset",
+      "Report",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "TransportationTripSheets",
+    "width": 1366,
+    "hash": "#/TransportationTripSheets",
+    "elapsed": 2659,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/TransportationAgreement/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/TripSheetScheduled",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Trip Sheet\n\nManage Scheduled & Extra Trips",
+    "size": 2031,
+    "overflow": 0,
+    "rows": 15,
+    "buttons": [
+      "Clear field",
+      "Reset",
+      "Previous",
+      "Next",
+      "Refresh",
+      "Export to Excel",
+      "Print Trips",
+      "Search",
+      "Scheduled",
+      "Extra",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "20/12/2026",
+        267,
+        267
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 78,
+    "xCols": 7,
+    "xHash": "6e227e409ff56057b93e24df3727f310d9198b669772be700a34b3f1ebde7656"
+  },
+  {
+    "route": "TransportationTripSheets",
+    "width": 390,
+    "hash": "#/TransportationTripSheets",
+    "elapsed": 2659,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/TransportationAgreement/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/TripSheetScheduled",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/TripSheetScheduled",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Trip Sheet\n\nManage Scheduled & Extra Trips",
+    "size": 2039,
+    "overflow": 0,
+    "rows": 15,
+    "buttons": [
+      "Collapse filters",
+      "Clear field",
+      "Reset",
+      "Previous",
+      "Next",
+      "Refresh",
+      "Export to Excel",
+      "Print Trips",
+      "Search",
+      "Scheduled",
+      "Extra",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "20/12/2026",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 78,
+    "xCols": 7,
+    "xHash": "6e227e409ff56057b93e24df3727f310d9198b669772be700a34b3f1ebde7656"
+  },
+  {
+    "route": "TransportationTrips",
+    "width": 1366,
+    "hash": "#/TransportationTrips",
+    "elapsed": 2788,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/Trips",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Transportation Trips",
+    "size": 2107,
+    "overflow": 0,
+    "rows": 15,
+    "buttons": [
+      "Clear field",
+      "Reset",
+      "REPORT",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Actions"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        167,
+        167
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 78,
+    "xCols": 10,
+    "xHash": "35fb50b1a74ab527a189b155229caba88ce5de8c959fc334526179a422370f87"
+  },
+  {
+    "route": "TransportationTrips",
+    "width": 390,
+    "hash": "#/TransportationTrips",
+    "elapsed": 2788,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Driver/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/Trips",
+        200,
+        "GET"
+      ],
+      [
+        "/TransportationAgreement/Trips",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Transportation Trips",
+    "size": 2115,
+    "overflow": 0,
+    "rows": 15,
+    "buttons": [
+      "Collapse filters",
+      "Clear field",
+      "Reset",
+      "REPORT",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 78,
+    "xCols": 10,
+    "xHash": "35fb50b1a74ab527a189b155229caba88ce5de8c959fc334526179a422370f87"
+  },
+  {
+    "route": "EquipmentMasterAgreement",
+    "width": 1366,
+    "hash": "#/EquipmentMasterAgreement",
+    "elapsed": 3165,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/EquipmentMasterAgreement",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Equipment Master Agreement\n\nManage equipment renta",
+    "size": 568,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Create Master Agreement",
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        220,
+        220
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false,
+    "xRows": 2,
+    "xCols": 10,
+    "xHash": "de5d4ae469b72046956b56ccf1e5cfb57177934ea8a439f48e72b230d6b30339"
+  },
+  {
+    "route": "EquipmentMasterAgreement",
+    "width": 390,
+    "hash": "#/EquipmentMasterAgreement",
+    "elapsed": 3165,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/EquipmentMasterAgreement",
+        200,
+        "GET"
+      ],
+      [
+        "/EquipmentMasterAgreement",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Equipment Master Agreement\n\nManage equipment renta",
+    "size": 576,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Create Master Agreement",
+      "Collapse filters",
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false,
+    "xRows": 2,
+    "xCols": 10,
+    "xHash": "de5d4ae469b72046956b56ccf1e5cfb57177934ea8a439f48e72b230d6b30339"
+  },
+  {
+    "route": "DeliveryNote",
+    "width": 1366,
+    "hash": "#/DeliveryNote",
+    "elapsed": 2856,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DeliveryNote",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Delivery Notes\n\nManage Delivery Notes",
+    "size": 409,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        220,
+        220
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "DeliveryNote",
+    "width": 390,
+    "hash": "#/DeliveryNote",
+    "elapsed": 2856,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DeliveryNote",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Delivery Notes\n\nManage Delivery Notes",
+    "size": 417,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Collapse filters",
+      "Clear field",
+      "More filters 0",
+      "Reset",
+      "Export to Excel",
+      "Refresh",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "TimeSheet",
+    "width": 1366,
+    "hash": "#/TimeSheet",
+    "elapsed": 3502,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Authorization/me",
+        200,
+        "GET"
+      ],
+      [
+        "/TimeSheet",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Time Sheet\n\nManage equipment rental timesheets\n\nCR",
+    "size": 547,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Create Time Sheet",
+      "Daily time entry",
+      "More filters 0",
+      "Reset",
+      "Refresh",
+      "Export to Excel",
+      "Report",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "",
+        101,
+        101
+      ],
+      [
+        "",
+        101,
+        101
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true
+  },
+  {
+    "route": "TimeSheet",
+    "width": 390,
+    "hash": "#/TimeSheet",
+    "elapsed": 3502,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Authorization/me",
+        200,
+        "GET"
+      ],
+      [
+        "/TimeSheet",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Time Sheet\n\nManage equipment rental timesheets\n\nCR",
+    "size": 555,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Create Time Sheet",
+      "Daily time entry",
+      "Collapse filters",
+      "More filters 0",
+      "Reset",
+      "Refresh",
+      "Export to Excel",
+      "Report",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "",
+        279,
+        279
+      ],
+      [
+        "",
+        279,
+        279
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true
+  },
+  {
+    "route": "asset",
+    "width": 1366,
+    "hash": "#/asset",
+    "elapsed": 2757,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset",
+        200,
+        "GET"
+      ],
+      [
+        "/AssetType/GetSelect",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Assets\n\nManage asset records, costs and depreciati",
+    "size": 315,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Create New Asset",
+      "Reset",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "First Page",
+      "Previous Page",
+      "Next Page"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "asset",
+    "width": 390,
+    "hash": "#/asset",
+    "elapsed": 2757,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset",
+        200,
+        "GET"
+      ],
+      [
+        "/AssetType/GetSelect",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Assets\n\nManage asset records, costs and depreciati",
+    "size": 323,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Create New Asset",
+      "Collapse filters",
+      "Reset",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "First Page",
+      "Previous Page"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": false
+  },
+  {
+    "route": "depreciationReportFy",
+    "width": 1366,
+    "hash": "#/depreciationReportFy",
+    "elapsed": 5164,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DepreciationReportFy/fiscal-years",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationReportFy",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Report FY\n\nCalendar-year report; mont",
+    "size": 539,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [],
+    "warning": "",
+    "export": false,
+    "print": false
+  },
+  {
+    "route": "depreciationReportFy",
+    "width": 390,
+    "hash": "#/depreciationReportFy",
+    "elapsed": 5164,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DepreciationReportFy/fiscal-years",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationReportFy",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Report FY\n\nCalendar-year report; mont",
+    "size": 547,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Collapse filters",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [],
+    "warning": "",
+    "export": false,
+    "print": false
+  },
+  {
+    "route": "depreciationSummary",
+    "width": 1366,
+    "hash": "#/depreciationSummary",
+    "elapsed": 3593,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Summary",
+    "size": 473,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Clear field",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        201,
+        201
+      ]
+    ],
+    "warning": "",
+    "export": false,
+    "print": false
+  },
+  {
+    "route": "depreciationSummary",
+    "width": 390,
+    "hash": "#/depreciationSummary",
+    "elapsed": 3593,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Summary",
+    "size": 481,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Collapse filters",
+      "Clear field",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        291,
+        291
+      ]
+    ],
+    "warning": "",
+    "export": false,
+    "print": false
+  },
+  {
+    "route": "depreciationDetail",
+    "width": 1366,
+    "hash": "#/depreciationDetail",
+    "elapsed": 2894,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Asset/detail-report",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Detail\n\nReview depreciation by asset ",
+    "size": 481,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Expand All",
+      "Collapse All"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        206,
+        206
+      ]
+    ],
+    "warning": "",
+    "export": false,
+    "print": false
+  },
+  {
+    "route": "depreciationDetail",
+    "width": 390,
+    "hash": "#/depreciationDetail",
+    "elapsed": 2894,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Asset/detail-report",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Detail\n\nReview depreciation by asset ",
+    "size": 489,
+    "overflow": 0,
+    "rows": 0,
+    "buttons": [
+      "Collapse filters",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Expand All",
+      "Collapse All"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        298,
+        298
+      ]
+    ],
+    "warning": "",
+    "export": false,
+    "print": false
+  }
+]

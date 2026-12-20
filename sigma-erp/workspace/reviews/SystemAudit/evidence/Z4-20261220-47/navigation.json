@@ -1,0 +1,18 @@
+[
+  {
+    "route": "TripBooking",
+    "before": "http://hassannla-002-site75.ktempurl.com/#/TripBooking?branchId=2&fromDate=2026-12-01&toDate=2026-12-31&pageNo=1&pageSize=15",
+    "rowCount": 1,
+    "record": true,
+    "back": true,
+    "after": "http://hassannla-002-site75.ktempurl.com/#/TripBooking?branchId=2&fromDate=2026-12-01&toDate=2026-12-31&pageNo=1&pageSize=15"
+  },
+  {
+    "route": "EquipmentMasterAgreement",
+    "before": "http://hassannla-002-site75.ktempurl.com/#/EquipmentMasterAgreement?fromDate=2026-12-01&toDate=2026-12-31&pageNo=1&pageSize=15&sortField=date&sortOrder=-1",
+    "rowCount": 1,
+    "record": true,
+    "back": true,
+    "after": "http://hassannla-002-site75.ktempurl.com/#/EquipmentMasterAgreement?fromDate=2026-12-01&toDate=2026-12-31&pageNo=1&pageSize=15&sortField=date&sortOrder=-1"
+  }
+]

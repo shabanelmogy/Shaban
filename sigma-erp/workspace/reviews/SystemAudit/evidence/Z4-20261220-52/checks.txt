@@ -1,0 +1,27 @@
+Z4-20261220-52 | 20 December 2026 | hosted performance and responsive retest after Phase 4 deployment
+Deployment: Publish-Trial.ps1 -Deploy completed for sites 81, 10, 74, 75 and 14. Web Deploy reported 0 warnings and changes 9, 12, 17, 1273 and 81 respectively.
+
+Local SQL-backed report benchmark
+- Test: StockMovementSqlTests.StockReportsSqlReplayTenThousandReceiptEvents
+- SQL Express tempdb isolated fixture, no application database writes.
+- Seed: 10,000 receipt events, 6,558.5 ms.
+- Stock summary service: 1,609.6 ms. Result 10,000 units and 1,000,000 value.
+- Detailed stock service: 5,122.2 ms. Result 10,000 in and 10,000 ending units, 1,000,000 value.
+- Test result: Passed 1/1.
+
+Hosted HTTP read-only retest
+- Login on site 81 returned 200 after deployment.
+- Site 74 is still HTTP for this trial. HTTPS returned a transport reset, so no HTTPS conclusion is made.
+- First cycle: summary 656.4 ms then two 503 responses. Detailed request first returned 503, then 37,247.6 ms, then 1,101 ms.
+- After 35 seconds idle: login 9,619 ms and returned 200. Summary 1,207.8 ms and detailed report 1,388 ms both returned 200 with 29 rows and totals 900 stock value, 12 in, 3 out and 9 ending.
+- No hosted write or data mutation was performed.
+
+Browser retest on site 75
+- Login reached the dashboard after deployment.
+- Desktop dashboard and Stock Summary loaded. The Stock Summary showed 29 rows, stock value 900.00, one positive item and no negative items.
+- Detailed Stock Report loaded with 29 rows and totals 10 beginning, 2 in, 3 out and 9 ending for the demo item.
+- Mobile viewport 390x844 rendered the dashboard without a visible horizontal overflow. Desktop DOM check reported scrollWidth equal to innerWidth.
+
+Open limits
+- The intermittent 503 and cold login latency are not explained by this run. Correlated IIS, process and SQL logs are still required.
+- Hosted measurements are read-only and use the existing demo dataset. They do not prove p95 acceptance or physical print acceptance.

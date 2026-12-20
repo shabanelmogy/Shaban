@@ -1,0 +1,41 @@
+Z4-44 and Z4-45 | 20 December 2026 | Trial 1007 | Desktop Chrome 159 headless
+Browser viewports 1366x768 and 390x844. Site 75 and site 74 served the application and report data.
+No deployment. Tests use the demo account. No restricted-user claim. No physical mobile device or printer.
+
+Original output
+Native print emitted beforeprint. A concurrent PDF request failed because Chrome was already printing.
+Active print disables controls by design. This does not establish an application deadlock after closing preview.
+Default downloads from a separate Chrome session worked. Printed status labels overflowed the last cell.
+Fix scoped to @media print in src/styles.scss under .stock-report-grid .sigma-status-badge.
+No change to report values, shared session, paging, guide instructions or access. Stock guide already describes all rows and indicators in both languages.
+Development build succeeded in 135.300s. Compiled stylesheet contains both new selectors.
+ng build --configuration=development --output-path <temporary folder>
+npm run test -- --watch=false --browsers=ChromeHeadless --include="src/app/modules/stockReports/**/*.spec.ts" --include="src/app/modules/shared/service/report-print.service.spec.ts"
+11/11 passed. No TypeScript or template edits. No separate SCSS lint executed.
+
+Hosted data plus local print rules
+After sign-in, use ItemIssueReport, ItemsReturnReport, StockSummary and DetailedStockReport with default filters.
+Capture the actual Excel download before printing. In test only, intercept window.print at the dialog boundary.
+Invoke the real Print button and wait for the application to prepare all rows. Use Chrome print media and A4 landscape PDF.
+Verify no horizontal badge overflow in print media, then beforeprint/afterprint, row count and re-enabled Print.
+16/16 pairs after catalogue correction. 244 status cells with zero overflows in print media. Controls released 16/16.
+Report data rows 2, 1, 29, 29. PDF page counts in outputs.csv. Poppler rendered samples for visual inspection.
+Parsed all 16 final workbooks with SheetJS. The two widths match cell by cell within each language.
+Pre/post quantities by item name agree for all 29 items. Issues 11/12 at 125, one return against 11 at 125.
+Item 4 opening 10, in 1, out 2, ending 9. Four positive items, 24 zero, one negative. Historical item 28 remains -8400.
+Local private artifacts under %LOCALAPPDATA%\SiGma\AuditEvidence\Z4-20261220-45. SHA-256 digests checked after copying.
+Unmodified hosted CSS, native preview after deployment, physical printing and other reports are outside corrected PDF acceptance.
+
+Trial catalogue
+Target validated against registered SQL host and operations database. Encrypted with certificate verification. Company 1007 only.
+Private rollback under %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-45 (before.json, expected.json, catalog.sql, guard.ps1).
+Rehearse 15 rows rolled back. Apply 15 committed. Verify matched. RestoreTest recovered the exact preimage inside a rolled-back transaction. Verify matched again.
+No quantity, document, journal, branch, item ID, name, existing barcode, existing price or existing base unit changed.
+IDs 1,2,4,5,26,28,37 received supplier codes and type corrections. Base units assigned for 5,26,28,37 only.
+IDs 68-75 received missing barcodes, supplier codes, prices and maximum quantities. Active unit and payment references verified.
+Prices in ID order 100,18,20,35,200,380,325,65. Maximum quantities 30,25,15,40,25,12,24,16.
+Readback 29 distinct barcodes, 29 supplier codes, 29 positive prices, 26 items with units. Missing units 1,2,4.
+Vehicles 78 live, 78 unique numbers matching ID, 78 plates, 78 fleet numbers, 78 valid make-model links.
+SQL verification see verify.sql. No opening rows. No posted non-void journal lines for stock account 111.
+Trial balance and ledger in browser December 1-31 2026, branch cleared, no zero suppression, both HTTP 200 with success envelopes.
+Stock Control 1-01-003-004 opening, debit, credit, net and closing all zero. Ledger no rows. This does not validate valuation of nonzero movements.

@@ -1,0 +1,588 @@
+[
+  {
+    "route": "asset",
+    "width": 1366,
+    "hash": "#/asset",
+    "elapsed": 3770,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset",
+        200,
+        "GET"
+      ],
+      [
+        "/AssetType/GetSelect",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Assets\n\nManage asset records, costs and depreciati",
+    "size": 426,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Create New Asset",
+      "Reset",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Actions",
+      "Asset Details: Demo Office Equipment",
+      "First Page"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": false,
+    "xRows": 2,
+    "xCols": 8,
+    "xHash": "133b918ba5a0f898297a4c0da6c7be0cba9e917d7ef32af48568f154e49a2357"
+  },
+  {
+    "route": "asset",
+    "width": 390,
+    "hash": "#/asset",
+    "elapsed": 3770,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset",
+        200,
+        "GET"
+      ],
+      [
+        "/AssetType/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Asset",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Assets\n\nManage asset records, costs and depreciati",
+    "size": 434,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Create New Asset",
+      "Collapse filters",
+      "Reset",
+      "Export to Excel",
+      "Search",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Actions",
+      "Asset Details: Demo Office Equipment"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": false,
+    "xRows": 2,
+    "xCols": 8,
+    "xHash": "133b918ba5a0f898297a4c0da6c7be0cba9e917d7ef32af48568f154e49a2357"
+  },
+  {
+    "route": "depreciationReportFy",
+    "width": 1366,
+    "hash": "#/depreciationReportFy",
+    "elapsed": 3438,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DepreciationReportFy/fiscal-years",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationReportFy",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Report FY\n\nCalendar-year report; mont",
+    "size": 646,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 3,
+    "xCols": 10,
+    "xHash": "73f19ded08ef5e132e4dfbd86344c3a724ecf28b9f279d545d30e737be5463a6"
+  },
+  {
+    "route": "depreciationReportFy",
+    "width": 390,
+    "hash": "#/depreciationReportFy",
+    "elapsed": 3438,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/DepreciationReportFy/fiscal-years",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationReportFy",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Report FY\n\nCalendar-year report; mont",
+    "size": 654,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Collapse filters",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 3,
+    "xCols": 10,
+    "xHash": "73f19ded08ef5e132e4dfbd86344c3a724ecf28b9f279d545d30e737be5463a6"
+  },
+  {
+    "route": "depreciationSummary",
+    "width": 1366,
+    "hash": "#/depreciationSummary",
+    "elapsed": 5109,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Summary",
+    "size": 627,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Clear field",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        201,
+        201
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 3,
+    "xCols": 10,
+    "xHash": "cec37416f07f30d30d5c7527a63fba0cd97ec9380ccaaeb0f4a12c333567cc8d"
+  },
+  {
+    "route": "depreciationSummary",
+    "width": 390,
+    "hash": "#/depreciationSummary",
+    "elapsed": 5109,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/DepreciationSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Summary",
+    "size": 635,
+    "overflow": 0,
+    "rows": 1,
+    "buttons": [
+      "Collapse filters",
+      "Clear field",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter",
+      "Open column filter"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        291,
+        291
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 3,
+    "xCols": 10,
+    "xHash": "cec37416f07f30d30d5c7527a63fba0cd97ec9380ccaaeb0f4a12c333567cc8d"
+  },
+  {
+    "route": "depreciationDetail",
+    "width": 1366,
+    "hash": "#/depreciationDetail",
+    "elapsed": 4593,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Asset/detail-report",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Detail\n\nReview depreciation by asset ",
+    "size": 603,
+    "overflow": 0,
+    "rows": 2,
+    "buttons": [
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Expand All",
+      "Collapse All",
+      "Demo Office Equipment"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        206,
+        206
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 4,
+    "xCols": 8,
+    "xHash": "32669508729d24d35c58ac5b71de8b5501a70416b75fd69c88107145eb46dd46"
+  },
+  {
+    "route": "depreciationDetail",
+    "width": 390,
+    "hash": "#/depreciationDetail",
+    "elapsed": 4593,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Asset/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Asset/detail-report",
+        200,
+        "GET"
+      ]
+    ],
+    "title": "Depreciation Detail\n\nReview depreciation by asset ",
+    "size": 611,
+    "overflow": 0,
+    "rows": 2,
+    "buttons": [
+      "Collapse filters",
+      "Search",
+      "Refresh",
+      "Reset",
+      "Print",
+      "Export to Excel",
+      "Expand All",
+      "Collapse All",
+      "Demo Office Equipment"
+    ],
+    "range": [
+      [
+        "01/12/2026 - 31/12/2026",
+        298,
+        298
+      ]
+    ],
+    "warning": "",
+    "export": true,
+    "print": true,
+    "xRows": 4,
+    "xCols": 8,
+    "xHash": "32669508729d24d35c58ac5b71de8b5501a70416b75fd69c88107145eb46dd46"
+  },
+  {
+    "route": "ItemIssueReport",
+    "width": 1366,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Authorization/me",
+        200,
+        "GET"
+      ],
+      [
+        "/Job/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/StockReports/GetItemsIssueReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 7,
+    "xCols": 13,
+    "xHash": "0ad653cd8a4cdcae7ba388590c004ba6b85cae363e1edaf1a3ba33401f030764"
+  },
+  {
+    "route": "ItemIssueReport",
+    "width": 390,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Authorization/me",
+        200,
+        "GET"
+      ],
+      [
+        "/Job/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/StockReports/GetItemsIssueReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 7,
+    "xCols": 13,
+    "xHash": "0ad653cd8a4cdcae7ba388590c004ba6b85cae363e1edaf1a3ba33401f030764"
+  },
+  {
+    "route": "ItemsReturnReport",
+    "width": 1366,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/StockReports/GetItemsReturnReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 6,
+    "xCols": 11,
+    "xHash": "3151b13d9570fe50c4df2f16895e8621ad199c75243d5fef91f218779305d6e8"
+  },
+  {
+    "route": "ItemsReturnReport",
+    "width": 390,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/StockReports/GetItemsReturnReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 6,
+    "xCols": 11,
+    "xHash": "3151b13d9570fe50c4df2f16895e8621ad199c75243d5fef91f218779305d6e8"
+  },
+  {
+    "route": "StockSummary",
+    "width": 1366,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Item/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/StockReports/GetStockSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 35,
+    "xCols": 12,
+    "xHash": "8b4bdcb161c90a0cf25316b3d4b9be83ba6ec9f97413435cecb0a2b0f0677a31"
+  },
+  {
+    "route": "StockSummary",
+    "width": 390,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Item/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/Branch/GetSelect",
+        200,
+        "GET"
+      ],
+      [
+        "/StockReports/GetStockSummary",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 35,
+    "xCols": 12,
+    "xHash": "8b4bdcb161c90a0cf25316b3d4b9be83ba6ec9f97413435cecb0a2b0f0677a31"
+  },
+  {
+    "route": "DetailedStockReport",
+    "width": 1366,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/StockReports/GetDetailedStockReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 35,
+    "xCols": 15,
+    "xHash": "7a3053f1973536cd1735af18770c415946de40999d8115f4694287d6a5861f03"
+  },
+  {
+    "route": "DetailedStockReport",
+    "width": 390,
+    "failures": [],
+    "errors": [],
+    "calls": [
+      [
+        "/StockReports/GetDetailedStockReport",
+        200,
+        "GET"
+      ]
+    ],
+    "overflow": 0,
+    "xRows": 35,
+    "xCols": 15,
+    "xHash": "7a3053f1973536cd1735af18770c415946de40999d8115f4694287d6a5861f03"
+  }
+]

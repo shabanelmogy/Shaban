@@ -1,0 +1,24 @@
+[
+  {
+    "width": 1366,
+    "overflow": 0,
+    "export": [
+      "0.00",
+      "1,000.00",
+      "35,000.00"
+    ],
+    "printCalled": true,
+    "enabled": true
+  },
+  {
+    "width": 390,
+    "overflow": 0,
+    "export": [
+      "0.00",
+      "1,000.00",
+      "35,000.00"
+    ],
+    "printCalled": true,
+    "enabled": true
+  }
+]

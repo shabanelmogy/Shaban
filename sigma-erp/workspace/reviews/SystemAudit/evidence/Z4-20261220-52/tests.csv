@@ -1,0 +1,12 @@
+case,scope,observed,status,evidence
+SQL-10K-seed,local SQL Express tempdb,10000 receipt events seeded in 6558.5 ms,Pass,checks.txt
+SQL-summary-10K,local SQL-backed service,1609.6 ms and 10000 units / 1000000 value,Pass,checks.txt
+SQL-detail-10K,local SQL-backed service,5122.2 ms and 10000 ending units / 1000000 value,Pass,checks.txt
+HOST-login-postdeploy,site81 HTTPS,HTTP 200 after deployment,Pass,checks.txt
+HOST-summary-first,site74 HTTP,656.4 ms then two later 503 responses,Open,checks.txt
+HOST-detail-first,site74 HTTP,503 then 37247.6 ms then 1101 ms,Open,checks.txt
+HOST-idle-login,site81 HTTPS after 35s idle,9619 ms and HTTP 200,Pass with latency risk,checks.txt
+HOST-idle-summary,site74 HTTP after idle,1207.8 ms and HTTP 200,Pass with latency risk,checks.txt
+HOST-idle-detail,site74 HTTP after idle,1388 ms and HTTP 200,Pass with latency risk,checks.txt
+BROWSER-desktop,site75 browser,Dashboard and both stock reports loaded with expected demo totals,Pass,browser.md
+BROWSER-mobile,site75 390x844,Dashboard rendered without visible horizontal overflow,Pass,browser.md

@@ -1,0 +1,24 @@
+Z4-20261220-49 | 20 December 2026 | SC06 SC09 SC10 SC12
+Working tree based on backend 8bd00aaf. New tests only. No runtime edits, deployment or hosted writes.
+From SigmaBackend, pre-restored dependencies, .NET 10 Release:
+$env:SIGMA_STOCK_SQL_TEST='1'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~StockMovementSqlTests.TransferValuation|FullyQualifiedName~StockMovementSqlTests.TransferBetweenDifferentOpeningCosts|FullyQualifiedName~StockMovementSqlTests.ReceiptOnlySummaryUsesOpeningCost|FullyQualifiedName~StockMovementSqlTests.PeriodCost|FullyQualifiedName~StockMovementSqlTests.OtherCompanyReceiptCannotFundIssue|FullyQualifiedName~StockMovementSqlTests.StockDemoReceiptsBillsWorkshopTransferAndReturn|FullyQualifiedName~StockMovementSqlTests.SourceReaderSeesOnlyOutgoingEffect|FullyQualifiedName~StockMovementSqlTests.DestinationReaderSeesOnlyIncomingEffect' --logger 'trx;LogFileName=valuation.trx'
+Exit 0. 12 passed, 0 failed, 0 skipped in 3m58s. Existing xUnit2031 warnings outside the new test file.
+CurrencySqlFixture uses temporary tables in local SQL Express tempdb. Test authorizer, no live application account.
+tests.csv is the TRX extract. sources.sha256 covers the focused test files and report service.
+Tests characterize existing report behavior. They do not approve, correct or post a new costing method.
+
+Three units from a branch with opening unit cost 125. Observed change in the sum of branch values:
+Destination absent opening -375, opening 100 -75, opening 125 zero, opening 150 +75.
+Company total unchanged in all four examples. Reversal restored branch values.
+The pre-existing 100 case checks Summary. The new three also compare Detailed, filtered totals and quantities.
+
+Hosted read-only: repeat the movement section of ../Z4-20261220-48/verify.sql through FROM ev ORDER BY t,branch
+and sources.sql on confirmed trial 1007. Save the four ordered results as history.csv, receipts.csv, bills.csv,
+stock-account.csv using PowerShell 7 Export-Csv. history.csv matched Z4-48 byte for byte.
+From this directory, run ./reconcile.ps1 to compare saved evidence. No network or database connection.
+11 effects at identical receipt prices. Closing 9 in branch 2 and 0 in branch 3. Unbilled GRNs 6/7, no currency.
+Only as a same-currency illustration: net 900 or gross 945 depending on tax inclusion. No journal proposed.
+Bill 7 is a separate general bill for a different supplier. Account 111 has zero active posted lines.
+Previous model checked again with node ../Z4-20261219-14/model.cjs and ../Z4-20261219-14/check-balances.ps1:
+54 scenarios, 143 rows, 42 keys and seven paired transfers. These are independent model checks, not extra SQL tests.

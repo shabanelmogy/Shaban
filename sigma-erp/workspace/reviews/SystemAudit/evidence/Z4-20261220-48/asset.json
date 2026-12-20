@@ -1,0 +1,32 @@
+{
+  "repeatSaveAvailable": false,
+  "rows": [
+    [
+      37,
+      1,
+      1000,
+      35000
+    ]
+  ],
+  "annual": {
+    "rows": [
+      {
+        "assetId": 37,
+        "assetName": "DEMO-EQ-001",
+        "typeName": "Demo Office Equipment",
+        "assetNo": "ASSET-639333339926265390",
+        "assetTitle": "Demo Office Equipment",
+        "cost": 36000,
+        "purchaseDate": "2026-12-01T00:00:00",
+        "depreciationStart": "2026-12-01T00:00:00",
+        "prevDepreciation": 0,
+        "currentYearDepreciation": 1000,
+        "bookValueFy": 35000
+      }
+    ],
+    "totalCost": 36000,
+    "totalPreviousDepreciation": 0,
+    "totalCurrentYearDepreciation": 1000,
+    "totalBookValue": 35000
+  }
+}

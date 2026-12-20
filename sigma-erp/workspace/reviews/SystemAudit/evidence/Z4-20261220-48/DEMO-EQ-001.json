@@ -1,0 +1,20 @@
+{
+  "reference": "Z4-48-EQ-001",
+  "purpose": "Synthetic trial fixture only. No real contribution or supplier invoice.",
+  "subscription": 1007,
+  "branch": 2,
+  "assetId": 37,
+  "asset": "DEMO-EQ-001",
+  "date": "2026-12-01",
+  "description": "Owner supplies one office equipment package in kind for demo branch 02 at its demo register cost. No cash movement.",
+  "currency": "AED",
+  "debit": {
+    "account": 29,
+    "amount": 36000
+  },
+  "credit": {
+    "account": 13,
+    "amount": 36000
+  },
+  "basis": "Asset 37, type 13. Separate depreciation document 1, JV 259."
+}

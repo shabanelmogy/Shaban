@@ -1,0 +1,42 @@
+Z4-20261220-47 | 20 December 2026 | Hosted screen and output verification
+Host: site 75 over HTTP in the approved experimental environment. Account input was supplied interactively and is not stored in this evidence.
+Viewport set: desktop 1366x768 and mobile 390x844.
+Routes checked: TripBooking, TransportationAgreements, TransportationTripSheets, TransportationTrips, EquipmentMasterAgreement, DeliveryNote, TimeSheet, asset, depreciationReportFy, depreciationSummary, depreciationDetail.
+
+Navigation and data
+- Login reached the dashboard. Startup, health, authentication, authorization, branch and language requests returned 200 or 204 in the measured run.
+- Every route loaded with no page errors and no response >=400.
+- Browser document overflow was 0px at both viewports for every route.
+- TripBooking returned 1 row. TransportationTripSheets returned 15 rows. TransportationTrips returned 15 rows. EquipmentMasterAgreement returned 1 row.
+- TransportationAgreements, DeliveryNote, TimeSheet and asset returned empty data in the selected default filters. Their empty states and controls remained usable.
+- DepreciationReportFy, DepreciationSummary and DepreciationDetail returned no rows. Print and Excel stayed disabled as designed when no output exists.
+- The equipment title is ellipsized on the 390px viewport. It remains readable as a title control and does not create overflow. This is a visual observation, not a source change.
+
+Excel
+- 8 files downloaded successfully from TripBooking, TransportationTripSheets, TransportationTrips and EquipmentMasterAgreement at both viewports.
+- The same route produced identical row and column counts and identical content hashes across desktop and mobile.
+- TripBooking: 2 rows x 16 columns.
+- TransportationTripSheets: 78 rows x 7 columns.
+- TransportationTrips: 78 rows x 10 columns.
+- EquipmentMasterAgreement: 2 rows x 10 columns.
+
+Print invocation
+- TripBooking and TransportationTripSheets invoked the application print session on desktop and mobile.
+- The print control returned to enabled state after the intercepted print lifecycle and document overflow stayed 0px.
+- TransportationTrips and EquipmentMasterAgreement do not expose a print action in the loaded list contract, so no print claim is made for those routes.
+- The print check intercepts window.print and does not claim physical PDF or printer acceptance.
+
+Read-only hosted SQL
+- counts.sql is a separate SELECT-only read for trial subscription 1007. It was run through the verified read-only helper. No hosted write, migration, reset or delete occurred.
+- It confirmed no live assets and no depreciation entries for the selected trial subscription. The annual and detail depreciation reports being empty is therefore consistent with the data.
+- The active asset type Fixed Assets has no configured account links and contains extreme demo defaults for life and residual fields. It has five deleted asset references and four purchase-order detail references. The findings are recorded as protected historical data and were not rewritten in this screen pass.
+
+Build and source
+- No source, configuration or database change was made in this browser pass.
+- Evidence files include verified.json, print.json, XLSX outputs and screenshots. The source test and application builds belong to prior scoped runs and are not repeated here.
+- The phase remains open for owner financial review, production-style approval, physical printer/device testing and a decision on demo asset-type cleanup.
+
+Navigation and return
+- The TripBooking Actions menu opened View Details for a populated row at desktop, and the Back control returned to the list with the date range and branch query state.
+- The EquipmentMasterAgreement Actions menu opened View Details for a populated row at desktop, and the Back control returned to the list with the existing filter and sort query state.
+- These are read-only navigation checks. No save, approve, delete or workflow action was submitted.

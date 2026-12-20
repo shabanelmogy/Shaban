@@ -83,6 +83,8 @@
 
 **سياسة المخزون · [4.2.1](PHASE_FOUR_STOCK_COSTING_PLAN.md#baseline)**
 
+اعتُمد [المتوسط المتحرك](BUSINESS_RULES_DECISION_REGISTER.md#d26) كأساس لقراءة التقريرين لكل شركة وفرع وصنف. لا يوجد مفتاح جديد لتغييره أو للسماح بالصرف السالب. يعتمد التقرير على الافتتاحية المرحّلة وصافي الاستلام والفاتورة المرتبطة وسعر التحويل المالي المحفوظ وأصل الحركة.
+
 لم يظهر في [إعدادات الاستلام والصرف](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/17f0ad911da33785a2b4b0abf1174ba9c41b89ae/src/app/modules/Administration/Settings/components/common/common.component.html#L1356-L1375) أو نماذج [الورشة](#set-workshopsetting) المفحوصة مفتاح يسمح بتجاوز الرصيد. خيار الصرف التلقائي من الاستلام لا يمنح استثناءً عند الاعتماد. لا تضف مفتاحًا افتراضيًا إلى حصر الحقول الفعلية.
 
 - بدأنا [SC05](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings) باختبار تحويل قيم الإعدادات. في [Z4-16](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) حفظنا القيم وأعدنا قراءتها على SQL Express. بقي إنشاء مسودة الصرف مرتبطًا باختيار [إذن الاستلام](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-goodsreceivednote) في كل تركيبات الإعداد العام واختيار المستند. لم نغيّر القيمة الافتراضية.

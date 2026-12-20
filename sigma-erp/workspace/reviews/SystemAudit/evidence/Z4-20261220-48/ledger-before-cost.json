@@ -1,0 +1,249 @@
+[
+  {
+    "branch": 2,
+    "a": 0,
+    "status": 200,
+    "totals": {
+      "totalDebit": 97110.67,
+      "totalCredit": 97110.67
+    },
+    "lines": [
+      {
+        "accountId": 111,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 29,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 31,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 1000,
+        "endingBalance": -1000
+      },
+      {
+        "accountId": 53,
+        "beginningBalance": 0,
+        "debit": 2000,
+        "credit": 0,
+        "endingBalance": 2000
+      }
+    ]
+  },
+  {
+    "branch": 2,
+    "a": 53,
+    "status": 200,
+    "totals": {
+      "accountId": 53
+    },
+    "lines": [
+      {
+        "journalVoucherId": 101
+      },
+      {
+        "journalVoucherId": 259
+      }
+    ]
+  },
+  {
+    "branch": 2,
+    "a": 31,
+    "status": 200,
+    "totals": {
+      "accountId": 31
+    },
+    "lines": [
+      {
+        "journalVoucherId": 259
+      }
+    ]
+  },
+  {
+    "branch": 2,
+    "a": 111,
+    "status": 200,
+    "totals": {
+      "accountId": 111
+    },
+    "lines": []
+  },
+  {
+    "branch": 2,
+    "a": 29,
+    "status": 200,
+    "totals": {
+      "accountId": 29
+    },
+    "lines": []
+  },
+  {
+    "branch": 3,
+    "a": 0,
+    "status": 200,
+    "totals": {
+      "totalDebit": 100,
+      "totalCredit": 100
+    },
+    "lines": [
+      {
+        "accountId": 111,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 29,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 31,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 53,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      }
+    ]
+  },
+  {
+    "branch": 3,
+    "a": 53,
+    "status": 200,
+    "totals": {
+      "accountId": 53
+    },
+    "lines": []
+  },
+  {
+    "branch": 3,
+    "a": 31,
+    "status": 200,
+    "totals": {
+      "accountId": 31
+    },
+    "lines": []
+  },
+  {
+    "branch": 3,
+    "a": 111,
+    "status": 200,
+    "totals": {
+      "accountId": 111
+    },
+    "lines": []
+  },
+  {
+    "branch": 3,
+    "a": 29,
+    "status": 200,
+    "totals": {
+      "accountId": 29
+    },
+    "lines": []
+  },
+  {
+    "branch": 0,
+    "a": 0,
+    "status": 200,
+    "totals": {
+      "totalDebit": 104061.71,
+      "totalCredit": 104061.71
+    },
+    "lines": [
+      {
+        "accountId": 111,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 29,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 0,
+        "endingBalance": 0
+      },
+      {
+        "accountId": 31,
+        "beginningBalance": 0,
+        "debit": 0,
+        "credit": 1000,
+        "endingBalance": -1000
+      },
+      {
+        "accountId": 53,
+        "beginningBalance": 0,
+        "debit": 2000,
+        "credit": 0,
+        "endingBalance": 2000
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "a": 53,
+    "status": 200,
+    "totals": {
+      "accountId": 53
+    },
+    "lines": [
+      {
+        "journalVoucherId": 101
+      },
+      {
+        "journalVoucherId": 259
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "a": 31,
+    "status": 200,
+    "totals": {
+      "accountId": 31
+    },
+    "lines": [
+      {
+        "journalVoucherId": 259
+      }
+    ]
+  },
+  {
+    "branch": 0,
+    "a": 111,
+    "status": 200,
+    "totals": {
+      "accountId": 111
+    },
+    "lines": []
+  },
+  {
+    "branch": 0,
+    "a": 29,
+    "status": 200,
+    "totals": {
+      "accountId": 29
+    },
+    "lines": []
+  }
+]

@@ -125,3 +125,16 @@ Actual DataTable header/body loops track column.field alone. The approved append
 | حدود العقد | لا تغيير للخادم أو الحسابات أو بيانات الفترة أو عدد طلبات البحث الواحد أو مصدر كاش جديد. لا تعميم على عائلات التقارير الأخرى خارج stockReports. |
 | الأدلة | UI20/24/22/2/28، Master1/2/4/5/7؛ فحص الحزم الثماني ناجح. المرجع المحلي28 أكتوبر: R0586/C1697، شاشة09 وسطور init التي تستدعي getDetailedStockReport؛ دليل27 أكتوبر فصل16 وS113 شرح عام لا يحدد توقيت الفتح. التوقيت المعتمد قرار المالك الصريح، وليس استنتاج قاعدة خادم من المرجع. |
 
+<a id="d26-moving"></a>
+## 20 December 2026 · D26 owner amendment for Summary and Detailed
+
+Owner approved moving weighted average per company, branch and item, transfers at source cost and restoration of original movement cost. This supersedes the opening-only basis above. The existing quantities, approvals, dates, visible scope, DTO fields, paging and exports remain. Both reports use one chronological replay through the requested cutoff. Company cost is total visible carrying value divided by total visible quantity. The operational report does not write journals or reopen periods.
+
+| Concern | Owner and reference | Implementation boundary |
+|---|---|---|
+| Report totals | BE17 · StockReportsService, StockMovementSqlTests.PeriodCost | Keep SQL quantity projections and full filtered totals. Replay ordered cost events on the server, then attach values to the returned page. Never sum page unit prices. |
+| Transfers and permissions | BE9 · StockBranchBalanceReader, BranchAccessContext | Source costing needs linked branch effects under the same subscription. Expose only the authorized branch totals. No additional document, lookup or action access. |
+| Sources and returns | BE18 · GoodsReceivedNoteDetail.Amount, BillDetail.PostedNetAmount, ItemReturnItem.Sources | Use net receipt amount, replace only posted linked portions once as of journal date. Exclude separately recorded tax. Apply saved conversion rates. Legacy unlabelled trial receipts use base amounts. Use issue allocations for workshop returns and original receipt or linked net portion for supplier returns. Dated reversals remove the recorded replay value. |
+| Screen | UI20 · stock-guide.ts | Existing report fields and filters. Explain the new calculation in Arabic and English. |
+
+At equal effective times, openings and receipts precede ordinary deductions. The final unit carries the remaining value. Unlinked workshop returns cannot establish an original issue price and must be distinguished from linked returns. Posting, landed costs, tax recoverability, closed-period adjustments and independent sign-off are separate.

@@ -1,0 +1,30 @@
+Z4-20261220-46 | 20 December 2026 | Focused backend checks and hosted readback
+Run from SigmaBackend with Release dependencies already restored.
+PowerShell
+$env:SIGMA_OPERATIONS_SQL_TEST='1'
+$env:SIGMA_ASSET_SQL_TEST='1'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~TransportationPeriodBillingTests|FullyQualifiedName~EquipmentBillingTimeSheetSettingTests|FullyQualifiedName~AssetPostingSqlTests|FullyQualifiedName~LimousinePricingRegressionTests' --logger 'trx;LogFileName=bound.trx'
+
+Final run bound passed 25/25, no skips, test duration 1 m 30 s. Six SQL cases and 19 other regression cases.
+tests.csv lists the final TRX cases. attempts.csv preserves overlapping runs. Never sum their counts.
+test-sources.sha256 identifies the seven local test files under tests/SiGma.BranchAccess.Tests.
+The build emitted existing xUnit2031 warnings in other files. No application or schema change in this run.
+CurrencySqlFixture redirects SQL to isolated, connection-lifetime global temporary tables in local SQL Express tempdb.
+Test numbering and account lookup are controlled. No migrated application database, hosted posting, browser, printer or physical device test in this run.
+No hosted changes. verify.sql is a separate trial-only SELECT. Compare its two result sets with units.csv and issues.csv.
+
+Attempt notes
+trip failed twice with DocumentApprovalForbidden. A restricted actor needed LimousineInvoice.View and LimousineInvoice.ManageApproval.
+cycle passed after granting both test permissions. The third case checked asset branch separation.
+post passed 25 cases including three invoice types and daily trial balance and ledger assertions.
+settle passed return and allocation against preloaded approved hours and a posted receipt.
+hours failed because the test expected a workflow decision to change the source time sheet approval.
+close called the native time sheet decision but its test HttpContext lacked RequestServices.
+bound uses the native TimeSheetService decision, DocumentApprovalOperationAuthorizer and the ERP access provider.
+Invoices use DocumentApprovalService.DecideAsync plus InvoiceApprovalPosting. No production gate was disabled.
+T42 uses a restricted actor. T43 and T44 use administrative test scopes. T45 reopens the reports with two separate restricted branch scopes for the same fixture actor.
+T44 uses an approved master agreement and an existing delivery. The test creates time sheets using SaveBatchAsync.
+The posted base-currency receipt and its balanced journal are fixture inputs. The allocation, return, closure and reopening use application services.
+The last pending two-hour estimate is corrected to a zero-work day only in the isolated fixture after checking the closure block.
+Test assertions compare customer, revenue and VAT ledgers before allocation. The finance reader, receipt targets and agreement then verify settlement.
+Test timings include startup and fixture creation. They do not estimate production performance.

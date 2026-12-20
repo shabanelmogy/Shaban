@@ -1,0 +1,22 @@
+Z4-20261220-50 | 20 December 2026 | owner-approved D26 operational report valuation
+Backend working tree based on 8bd00aaf with previous pending changes. No commit, deployment or hosted write.
+From SigmaBackend, Release, pre-restored dependencies:
+dotnet build SiGma.Business/SiGma.Business.csproj -c Release --no-restore
+$env:SIGMA_STOCK_SQL_TEST='1'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.TransferValuation|FullyQualifiedName~.TransferBetweenDifferentOpeningCosts|FullyQualifiedName~.ReceiptOnlySummary|FullyQualifiedName~.PeriodCost|FullyQualifiedName~.OtherCompanyReceiptCannotFundIssue|FullyQualifiedName~.StockDemoReceiptsBillsWorkshopTransferAndReturn|FullyQualifiedName~.SourceReaderSeesOnlyOutgoingEffect|FullyQualifiedName~.DestinationReaderSeesOnlyIncomingEffect|FullyQualifiedName~.BothReportsBlend|FullyQualifiedName~.ZeroBalanceThenNew|FullyQualifiedName~.FractionalOpeningCost|FullyQualifiedName~.RegisteredSupplierBillPosts|FullyQualifiedName~.ExemptSupplierBillPosts|FullyQualifiedName~.ClosedMonthBlocksBillPosting|FullyQualifiedName~.ReturnAfterHigherPricedBill|FullyQualifiedName~.ReturnSourcesTwoLines|FullyQualifiedName~.Detailed_stock_preserves_prior_period_issue|FullyQualifiedName~.BackdatedReceiptsRestate|FullyQualifiedName~.MovingAverage|FullyQualifiedName~.StockOpeningReplacementRetainsBranchLedger|FullyQualifiedName~.StockOpeningCannotCollapseTwoBranches' --logger 'trx;LogFileName=final.trx' --logger 'console;verbosity=normal'
+Standalone business build succeeded. The final test command rebuilt dependencies, ServerAPI and the test project.
+Final TRX 29 passed, 0 failed, 0 skipped, 5.1870 minutes. The earlier 22 passing cases overlap the final run.
+26 use isolated SQL Express tempdb tables. Two replay-only checks and one in-memory boundary check.
+Existing warnings in other files include CS0114, CS0108, CS8601 and xUnit2031.
+From SiGmaAngularFrontEnd:
+node node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/stock-guide.ts
+node node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target es2022 --moduleResolution bundler --module es2022 src/app/modules/UserGuide/content/stock-guide.ts
+Both returned exit 0. Only the bilingual guide was changed on the frontend in this batch.
+tests.csv is the final TRX extract. sources.sha256 lists focused source and test files relative to the Sigma folder.
+Synthetic trial sequence reproduced locally. No hosted API, live browser, device or printer check of the new code.
+The hosted 2026-12-20 Z4-48 spreadsheets predate this change. No new ledger, schema or data writes.
+Pending: hosted report/export comparison, representative large-history performance, financial reconciliation and external acceptance.
+
+Re-run 20 December 2026: dotnet build SiGma.Business Release passed 0 warnings / 0 errors. Focused test rerun passed 29/29, 0 skipped, 6m03s, final-2.trx. ESLint and TypeScript rerun passed exit 0.
+
+Local algorithm benchmark: 3 isolated runs of MovingAverageReplay with 10,000 receipt events. Calculation times 44.9 ms, 48.1 ms, 49.9 ms. Each run passed with 10,000 quantity and 1,000,000 value. This measures the replay algorithm only, not SQL, API, browser or hosted performance.
