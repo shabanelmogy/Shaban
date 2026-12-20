@@ -1196,9 +1196,9 @@ For each operation record source findings independently from observed behavior. 
 <a id="z6-20261220-02"></a>
 ### Z6-20261220-02 · 21 December 2026 · phase six execution follow-up
 
-نجح بناء Backend Release دون أخطاء وبناء Angular المستضاف. أعادت 15 عينة عامة عبر ثلاث جولات HTTP 200، منها جولة أولى بطيئة نسبيًا ثم جولتان أسرع بعد فاصل خمول 35 ثانية، ولم يظهر 503. نجحت إعادة تشغيل Platform Tests بنتيجة 226 من 226 بعد تسجيل `SubscriptionAccessClient` في حاوية الاختبار. فحص Angular lint استنفد ذاكرة Node، وتوقفت مجموعة Branch Access الطويلة بعد إخفاقات متكررة في تجهيز Currency وترجمة استعلام مرفقات InMemory، لذلك لم تُحسب ناجحة. أُنشئت نسختا Security وSubscription، بينما تعذر Backup لقاعدة Operations والتحقق من Restore بصلاحية الاستضافة الحالية. المرحلة السادسة مغلقة تقنيًا مع بقاء بوابات SSL والاستعادة والاختبارات المفتوحة والطابعة والاعتماد المالي والخارجي.
+نجح بناء Backend Release دون أخطاء وبناء Angular المستضاف. أعادت 15 عينة عامة عبر ثلاث جولات HTTP 200، منها جولة أولى بطيئة نسبيًا ثم جولتان أسرع بعد فاصل خمول 35 ثانية، ولم يظهر 503. نجحت إعادة تشغيل Platform Tests بنتيجة 226 من 226 بعد تسجيل `SubscriptionAccessClient` في حاوية الاختبار. فحص Angular lint استنفد ذاكرة Node، وتوقفت مجموعة Branch Access الطويلة بعد إخفاقات متكررة في تجهيز Currency وترجمة استعلام مرفقات InMemory، لذلك لم تُحسب ناجحة. أُنشئت نسختا Security وSubscription، بينما تعذر Backup لقاعدة Operations والتحقق من Restore بصلاحية الاستضافة الحالية. فحوص الجاهزية جزئية والمرحلة السادسة مفتوحة لمطابقة التقارير مع بقاء بوابات SSL والاستعادة والاختبارات المفتوحة والطابعة والاعتماد المالي والخارجي.
 
-[الأدلة](evidence/Z6-20261220-02/README.md) · [محضر الإغلاق](PHASE_SIX_CLOSEOUT.md)
+[الأدلة](evidence/Z6-20261220-02/README.md) · [متابعة الإغلاق](PHASE_SIX_CLOSEOUT.md)
 
 
 <a id="z6-20261220-03"></a>

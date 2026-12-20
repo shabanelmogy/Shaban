@@ -1,8 +1,27 @@
 # المرحلة السادسة — خطة التنفيذ
 
-الحالة: بدأت بعد الإغلاق التقني للمرحلة الخامسة
+| Status | Owner verification pending |
+| --- | --- |
+| Draft | yes |
 
-## الهدف
+المرحلة مفتوحة. مرجع النطاق هو [المرحلة 6](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) وعمود المرحلة في [سجل الشاشات](SYSTEM_SCREEN_REVIEW_TRACKER.md). يشمل ذلك 32 مدخلًا، منها 28 برقم K وأربعة دون رقم. لا يُستنتج النجاح من إغلاق المرحلة الخامسة.
+
+## نطاق التنفيذ ومعايير القبول
+
+1. تتبع تمويل المركبات والأصول والمخزون والمشتريات والورشة والنقل والموارد البشرية والمتابعة والبنوك إلى مستنداتها. افحص إعدادات كل مدخل والفرع والفترة والصلاحية وسلوك البيانات الفارغة.
+2. طابق الأستاذ والميزان والدخل والأرصدة الافتتاحية والحركات والإلغاء والإقفال وفق [T25](END_TO_END_TEST_SCENARIOS.md#t25) و[A15](ACCOUNTING_VALIDATION_MATRIX.md#a15). أعد فحص [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing) على بيانات معزولة.
+3. راجع العربية والإنجليزية والعرض الضيق والكمبيوتر والطباعة والتصدير وفق [T28](END_TO_END_TEST_SCENARIOS.md#t28). سجّل عدد الطلبات وحجم النتائج والوقت وفق [R12](REGRESSION_TEST_MATRIX.md#r12). تظل D12 استرشادية.
+4. قارن كل نتيجة ببيانات المصدر. لا يكفي فتح الرابط أو نجاح HTTP أو ملف فارغ. افصل غياب الخيار عن فشله، وفحص المتصفح عن الطابعة الفعلية.
+
+| موضوع | المعيار والمرجع | ما يجب التحقق منه |
+| --- | --- | --- |
+| التقرير | UI20 وUI21، مكونا report-page وreport-actions، وكشف StatementOfAccount | الفلتر المرسل والنتائج والطباعة والتصدير لنفس النطاق |
+| الحسابات | BE17 وواجهة TrailBalance | إجماليات الخادم، وعزل الفروع، وعدم تكرار الآباء والأبناء |
+| التجهيز | Master5 واختبارات BranchDataScope وDriverTimeSheet | فصل إنشاء بيانات الاختبار عن صلاحية المستخدم الخاضع للفحص |
+
+## ملحق جاهزية النشر
+
+### هدف الملحق
 
 تحويل نتائج التدقيق التجريبي إلى حزمة جاهزية إصدار قابلة للمراجعة، مع معالجة عناصر التشغيل والأمان والمراقبة التي ظهرت في المراحل السابقة.
 
@@ -33,11 +52,11 @@ The first readiness round passed profile validation and repeated login stability
 
 ## Z6-20261220-02 result
 
-The follow-up completed the workstation build and public cold-start checks. Backend Release and Angular hosted builds passed with existing warnings. Fifteen public root probes across three rounds returned HTTP 200 with no 503, with the first round slower than the two later rounds. Platform tests passed 226/226 after correcting the test-container registration. Angular lint exhausted available Node memory, and the long Branch Access suite still contains known fixture/InMemory failures. Security and Subscription backups exist, while Operations backup and provider-side restore verification remain blocked by hosting path and permission limitations. See [Z6-20261220-02](evidence/Z6-20261220-02/README.md).
+The follow-up completed the workstation build and public root probes after short intervals. Backend Release and Angular hosted builds passed with existing warnings. Fifteen public root probes across three rounds returned HTTP 200 with no 503, with the first round slower than the two later rounds. Platform tests passed 226/226 after correcting the test-container registration. Angular lint exhausted available Node memory, and the long Branch Access suite still contains known fixture/InMemory failures. Security and Subscription backups exist, while Operations backup and provider-side restore verification remain blocked by hosting path and permission limitations. See [Z6-20261220-02](evidence/Z6-20261220-02/README.md).
 
-## Technical closeout
+## Readiness evidence only
 
-The executable phase-six checks available from this workstation are complete. The phase remains blocked from Production approval by provider SSL, provider-assisted backup/restore evidence, unresolved automated test findings, physical output verification, and independent financial/external acceptance. See [PHASE_SIX_CLOSEOUT.md](PHASE_SIX_CLOSEOUT.md) and [PHASE_SIX_ACCEPTANCE_REGISTER.md](PHASE_SIX_ACCEPTANCE_REGISTER.md).
+The readiness checks below do not close the report audit. The phase remains blocked from Production approval by provider SSL, provider-assisted backup/restore evidence, unresolved automated test findings, physical output verification, and independent financial/external acceptance. See [PHASE_SIX_CLOSEOUT.md](PHASE_SIX_CLOSEOUT.md) and [PHASE_SIX_ACCEPTANCE_REGISTER.md](PHASE_SIX_ACCEPTANCE_REGISTER.md).
 
 
 
