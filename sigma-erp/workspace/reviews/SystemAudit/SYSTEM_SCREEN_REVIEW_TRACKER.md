@@ -6,6 +6,8 @@
 | Owner verification pending | yes |
 | تاريخ لقطة المصدر | 14 ديسمبر 2026 |
 
+**إضافة بعد اللقطة في 18 ديسمبر 2026** · الحسابات ← [تسوية العملات الأجنبية](PHASE_THREE_SEVEN_CURRENCY.md#settlement-page) · `/CurrencySettlement` · مدخل مباشر للمعاينة والحاسبة و[الربط والترحيل والسجل والإلغاء حسب الصلاحيات](PHASE_THREE_SEVEN_CURRENCY.md#settlement-live). تظل أعداد اللقطة أدناه تاريخية. يتبع التحقق [FX08](QA_EXECUTION_TRACKER.md#currency-settlement) دون احتساب الشاشة مرتين مع تقييم العملات.
+
 [الخطة](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [الشاشات](SYSTEM_SCREEN_REVIEW_TRACKER.md) · [المسارات](ROUTE_AND_MENU_INVENTORY.md) · [الإعدادات](SETTINGS_MASTER_MATRIX.md) · [الحقول](SETTINGS_FIELD_INVENTORY.md) · [الأثر بين الشاشات](CROSS_SCREEN_IMPACT_REGISTER.md) · [القرارات](BUSINESS_RULES_DECISION_REGISTER.md) · [الاختبارات](END_TO_END_TEST_SCENARIOS.md)
 
 [تغطية المسح](DATA_RESET_COVERAGE.md) · [سجل التنفيذ](QA_EXECUTION_TRACKER.md) · [العيوب](DEFECT_REGISTER.md) · [المحاسبة](ACCOUNTING_VALIDATION_MATRIX.md) · [التكامل](INTEGRATION_TEST_MATRIX.md) · [التجاوب](RESPONSIVE_UI_QA_MATRIX.md) · [اختبارات منع التراجع](REGRESSION_TEST_MATRIX.md) · [القبول](QA_ACCEPTANCE_CRITERIA.md)

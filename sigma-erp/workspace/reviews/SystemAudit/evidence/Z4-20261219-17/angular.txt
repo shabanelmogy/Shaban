@@ -1,0 +1,25 @@
+Z4-20261219-17 | 2026-12-19 | Angular local checks
+Receipt editor tests use mocked dependencies. No hosted writes or SQL run in this batch.
+
+Before fix | new regression cases
+> ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Vouchers/GRNs/GoodsReceivedNote/**/*.spec.ts
+Chrome Headless 159.0.0.0 (Windows 10) GRN detail-only purchase-order provenance preserves manual opt-out on reload and does not send a hidden job on a new receipt FAILED
+Chrome Headless 159.0.0.0 (Windows 10) GRN detail-only purchase-order provenance waits for the base currency and does not preselect an issue for foreign currency or assets FAILED
+Chrome Headless 159.0.0.0 (Windows 10) GRN detail-only purchase-order provenance applies the preference only after a successful retry FAILED
+Chrome Headless 159.0.0.0 (Windows 10) GRN detail-only purchase-order provenance uses the existing settings read to preselect an issue and requires an explicit job FAILED
+TOTAL: 4 FAILED, 12 SUCCESS
+
+After fix | receipt suite
+> ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Vouchers/GRNs/GoodsReceivedNote/**/*.spec.ts
+TOTAL: 17 SUCCESS
+
+Final | expanded receipt suite and Common settings | exit 0
+> ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Vouchers/GRNs/GoodsReceivedNote/**/*.spec.ts --include=src/app/modules/Administration/Settings/components/common/common.component.spec.ts
+TOTAL: 45 SUCCESS
+19 12 2026 15:35:41.591:WARN [launcher]: ChromeHeadless was not killed in 2000 ms, sending SIGKILL.
+19 12 2026 15:35:43.604:WARN [launcher]: ChromeHeadless was not killed by SIGKILL in 2000 ms, continuing.
+
+Development build | exit 0
+Application bundle generation complete. [231.258 seconds] - 2026-12-19T13:34:04.516Z
+
+ESLint | receipt TS, HTML, source-provenance spec, purchase guide, ar and en vocabularies | exit 0

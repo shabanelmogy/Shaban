@@ -1,0 +1,22 @@
+Z4-20261219-21 | Workshop return report | 2026-12-19
+SQL Express tempdb, isolated fixtures, Release net10.0, test actor branch snapshot. No business database writes.
+First two fixtures needed a branch snapshot to expose the seeded returns. These empty reads were excluded from the defect evidence.
+Before the report fix after supplying the snapshot:
+Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceUsesEligibleDocumentDayAndEffectiveTimeInPagesAndCompleteOutput [15 s]
+Expected: 102
+Actual:   101
+Expected: 102
+Actual:   101
+Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceStaysBlankWithoutAnEligiblePositiveIssue [6 s]
+Expected: null
+Actual:   102
+Failed!  - Failed:     2, Passed:     1, Skipped:     0, Total:     3, Duration: 34 s - SiGma.BranchAccess.Tests.dll (net10.0)
+Final selection (see sql.csv, not additive to the earlier run):
+Passed!  - Failed:     0, Passed:    12, Skipped:     0, Total:    12, Duration: 6 m 12 s - SiGma.BranchAccess.Tests.dll (net10.0)
+The local test process had one observed RESOURCE_SEMAPHORE wait. Duration includes SQL fixture creation and is not a report performance benchmark.
+Two effective returns, 1 row per page: expected issue 102 for both pages and complete output. Missing prices stayed null, whole-filter unpriced count 2, total 0.
+No eligible positive issue: return remains visible with a null issue reference.
+Mixed receipt prices: 1 at 100, 2 at 160, zero balance between issues, return 2. Report: inferred header 101, unit job price 210, amount 420. No stored allocation.
+Independent allocation model: 19/19 scenarios checked, exact replay of source-costs.csv. No GL valuation implied.
+ESLint: ar.ts, en.ts and stock-guide.ts exit 0. TypeScript: standalone invocation missed src/* alias, scoped config extending project tsconfig.json with noEmit and skipLibCheck exit 0.
+No browser, generated export file, actual printer, deployment or hosted check in this batch.

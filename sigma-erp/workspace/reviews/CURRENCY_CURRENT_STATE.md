@@ -3,20 +3,18 @@
 | Item | Value |
 |---|---|
 | Status | Implemented — source-only |
+| Trial verification | Selected postings passed on site 74. Financial and external acceptance open. |
 | Owner verification pending | yes |
-| Latest implementation recorded | 2026-11-05, saved combined revaluation |
+| Latest implementation recorded | 2026-12-19, [hosted EUR bank disposal and reconciliation](SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md#bank-disposal-hosted) |
 | Full review | [Currency full-stack review](CURRENCY_FULL_STACK_REVIEW.md), sections 13 and 14 |
 
-## Governing decisions
+## Current scope
 
-- The [ledger and settlement contract](CURRENCY_LEDGER_SETTLEMENT_CONTRACT_FREEZE.md) keeps foreign posting closed. Ledger opening balances and movements use stored original amounts per currency. The [ledger reconciliation](CURRENCY_LEDGER_SETTLEMENT_FINAL_RECONCILIATION.md) records the correction to the earlier foreign-posting round.
-- The [revaluation persistence contract](CURRENCY_REVALUATION_PERSISTENCE_CONTRACT_FREEZE.md) governs the valuation date, dated rate, saved contributions, combined journal and guarded void. Realized settlement, two-sided allocation amounts and bank revaluation remain separate work.
+The [pair settlement contract](CURRENCY_PAIR_SETTLEMENT_CONTRACT_FREEZE.md) and [phase 3.7 execution record](SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md) extend the November baseline. The hosted trial covers selected foreign invoice, bill, receipt and payment sources, same-currency matches, guarded reversals and cash and bank revaluation. [Database evidence](SystemAudit/DATA_CORRECTION_REGISTER.md#fx-storage) and [current statement totals](SystemAudit/PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md#bank-review) are recorded separately. General foreign posting, split tenders across invoices, cross-currency matching, internal bank transfers and fees are outside this evidence. Verify permissions, load, devices, print, downloads and period close before extending acceptance.
 
-## Latest evidence and next check
+## Historical scope on 5 November 2026
 
-The [revaluation reconciliation](CURRENCY_REVALUATION_FINAL_RECONCILIATION.md) traced preview, save, detail and void through the service and screen, including source cutoffs, duplicate prevention and allocation guards. This was a source review on 2026-11-05. It recorded the proposed migration `AddCurrencyRevaluationSessionsAndContributions` and left schema application and runtime acceptance pending.
-
-Before accepting this slice, establish the actual migration and schema on the verified experimental database, then exercise duplicate posting, concurrent source changes and guarded void using the [manual acceptance scenarios](CURRENCY_MANUAL_ACCEPTANCE_SCENARIO_AR.md). The [dated-rate record](CURRENCY_DATED_RATES_FINAL_RECONCILIATION.md) covers its own earlier slice.
+The [ledger contract](CURRENCY_LEDGER_SETTLEMENT_CONTRACT_FREEZE.md) then kept foreign posting closed. The [ledger reconciliation](CURRENCY_LEDGER_SETTLEMENT_FINAL_RECONCILIATION.md) covered stored original amounts. The [persistence contract](CURRENCY_REVALUATION_PERSISTENCE_CONTRACT_FREEZE.md) and [source review](CURRENCY_REVALUATION_FINAL_RECONCILIATION.md) covered dated rates, contributions, combined journals and guarded void. Verification of AddCurrencyRevaluationSessionsAndContributions, concurrency and [manual acceptance](CURRENCY_MANUAL_ACCEPTANCE_SCENARIO_AR.md) was pending at that date. See also the [dated-rate record](CURRENCY_DATED_RATES_FINAL_RECONCILIATION.md).
 
 ## Experimental currency data refresh — 2026-11-27
 

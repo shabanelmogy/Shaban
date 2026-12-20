@@ -1,0 +1,83 @@
+Z4-20261220-37 | 20 December 2026 | hosted trial 1007, local backend 8bd00aaf and frontend 17f0ad91 plus working changes
+No deployment, repository publication, production test, data reset, physical print or independent approval.
+
+Hosted vehicle preparation
+Confirmed the operations target against the trial register, verified the opened database and server, used encrypted SQL with certificate validation.
+First ran ../Z4-20261220-34/verify-vehicles.sql. 78 cards, 77 active, 78 distinct displays, 11 absent years, two unresolved card branches, 2/4 label matches, 0/4 same branch.
+Scoped synthetic years for the December demo batch with null purchase, insurance and registration dates and no linked rental invoice rows.
+314 2025; 318 2025; 319 2024; 320 2025; 321 2026; 322 2026; 323 2025; 336 2025; 337 2024; 340 2025; 341 2026.
+Door labels 3 and 4 previously showed 1233 and 3333. Replaced only the plate, make/model and year with existing same-branch demo examples.
+No original vehicle identity asserted. No new foreign key. Stored No, hence the QR payload on this build, did not change.
+Protected recovery set outside Git under %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-37
+fleet-demo.ps1, before.json, desired.json and hashes.txt. Restore this batch before any older fleet rollback.
+Verified the full selected records, all tenant label rows and rental line identities and plates. Only 17 field values changed.
+Serializable prepare and exact reverse in a rolled-back transaction. Rehearse matched, then Apply committed.
+New connection Verify matched. RehearseRestore matched before image and rolled back. Second Verify matched after image.
+Reran ../Z4-20261220-34/verify-vehicles.sql
+cards,active,plates,fleetNumbers,displays,validModels,fleetFormatted,plateFormatted,cardCodes,cleared,markers,missingYear,branchReview
+78,77,78,78,78,78,70,69,26,5,0,0,2
+rentalLines,matchingPlate,matchingInvoice
+3,3,3
+labels,matched,sameBranch
+4,4,2
+verify.sql
+movements,vehicles,latestRows,differentBranch
+15,3,3,0
+completeYears,distinctPlates
+78,78
+label,vehicle,labelBranch,vehicleBranch,matches,activeLabelBranch
+1,3,1,2,1,0
+2,3,1,2,1,0
+3,275,3,3,1,1
+4,139,2,2,1,1
+Labels 1 and 2 remain in deleted branch 1. No branch reassignment or deletion.
+
+Browser intake
+Trial site 75 in English with Demo Branch 02. Existing build, exact published revision unknown. In-app browser, 1366x768 and 390x844.
+Used visible sidebar search and links or the actual href of a rendered link. Returned viewport to default. A session returned to login while loading QR options.
+After signing in again, dashboard and QR options loaded and Door Label generated one visible QR for DXB-T-41139. Print became available. No scan or print claimed.
+Compare hosted-entries.csv with ../Z4-20261220-35/phase4-roots.csv. All 71 roots with a menu link sampled via one path each.
+Measurements cover title, outer document size and the noted visible state. Counts are observations with active filters, not a completeness assertion.
+The 15 imports were opened only. No file uploaded. The data reset screen indicated that reset was off. No reset attempted.
+Seven roots without menu links were not counted as visited. No mobile hardware, per-control geometry, RTL or delegated role acceptance.
+Workshop vehicles had six rows for vehicle 2, seven for 3 and two for 8. Detail on 8 showed Toyota Camry and two recent entries on 10 August at 20 km.
+Stored movement history confirmed both visits. The local fix does not delete or edit them.
+The historical transfer dated 10 December 2025 shows branch 04 on both ends and 100 units of item 5. No approval actions or decisions. Do not treat as an approved transfer.
+Stock Summary all branches and Detailed December showed 4 positive, 24 zero and one negative, valuation 0.00.
+Item 28 began and ended at -8400 with zero December in/out. Item 4 began and ended at 10. Branch 2 summary had 1 positive, 28 zero and 0 negative.
+Parts Moving showed 29 entries. Purchase Orders Detail, Purchases Detail, Issues, Returns and GRN Pending showed no data under initial filters.
+Some automated sidebar clicks reached another report after resizing. Used actual menu href and verified URL and heading before crediting each report.
+Replayed ../Z4-20261220-33/verify-trial.ps1 against trial. Nine exact comparisons including 20 movements, six balances and seven missing base units.
+Reran ../Z4-20261220-35/check-roots.ps1, 78 roots, 156 components, 20 redirects. Display checks are separate from T39, T40 and D26.
+
+Local regression
+Run from SigmaBackend in PowerShell with local SQL Express and the existing opt-in tempdb fixture. No application connection or schema changes.
+$env:SIGMA_STOCK_SQL_TEST='1'
+$filter='FullyQualifiedName~WorkshopVehicleGridUsesLatest|FullyQualifiedName~WorkshopAccessContractTests|FullyQualifiedName~WorkshopMovementAccessContractTests'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter $filter --logger "console;verbosity=normal"
+Before: the new single SQL case failed with InvalidOperationException (nullable value) when a visit referenced a hidden vehicle.
+After: Release build and all 39 cases passed, no skips. Existing unrelated test analyzer warnings remain.
+The SQL case includes a later-created backdated visit, a tie, a soft deletion, an invisible branch, a foreign tenant,
+a hidden vehicle, a vehicle without visits, status chronology and paging. Matching old mileage returned zero.
+Two database reads for the normal page (count and results). No per-row materialization of the history. No index or permission change. Hosted latency not measured.
+From SiGmaAngularFrontEnd
+./node_modules/.bin/eslint.cmd src/app/modules/UserGuide/content/workshop-guide.ts
+./node_modules/.bin/tsc.cmd --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/workshop-guide.ts
+npm run test -- --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/Workshop/workshopVehicles/**/*.spec.ts" --include="src/app/modules/Fleet/VehicleQRLabel/**/*.spec.ts" --include="src/app/modules/Stock/StockTransfer/**/*.spec.ts"
+ESLint and guide TypeScript exited 0. ChromeHeadless passed 39/39. These focused checks overlap previous runs.
+Suggested commits
+fix(workshop): show the latest visible movement once per vehicle
+docs(workshop): explain current meter and fuel readings
+docs(qa): reconcile hosted screen intake and fleet label preparation
+Migration
+Verified target from Sigma.ServerAPI/appsettings.json against the trial register. The prior migration baseline was 20261218190152_AddCurrencySettlement. Generated SQL for only 20261219163643_LinkWorkshopReturnSources was reviewed. A preflight transaction saw 16 ItemIssueItem and 11 ItemReturnItem rows for tenant 1007 and no existing source table. Applied only the generated up SQL in separate GO batches with XACT_ABORT supplied by the migration transaction. Re-read the target and confirmed one ItemReturnSource table, one IX_ItemReturnSource_ItemIssueItemId index, one history row and unchanged issue/return counts 16/11. No backfill was run. The down script was generated and reviewed but not executed.
+Full StockMovementSqlTests filter was started with SIGMA_STOCK_SQL_TEST=1. It produced no test result before the run was interrupted after prolonged silence. It is not counted as a pass. The focused 39-case run remains the accepted local result for this batch.
+T39/T40 local continuation
+With SIGMA_STOCK_SQL_TEST=1 and SQL Express tempdb, four scoped cases passed:
+PurchaseOrderThroughWorkshopInvoicePostingAndGatePass,
+WorkshopStockThroughMonthAndFiscalYearClosing,
+StockDemoReceiptsBillsWorkshopTransferAndReturnReconcileWithoutLegacyStock,
+and TransferReversalWaitsForDestinationConsumptionToBeUndone.
+This covers the local workshop posting/close, demo reconciliation, transfer approval and reversal guard. It does not cover the hosted UI save/approval, physical print, or finance sign-off.
+Direct non-menu routes
+The seven baseline roots without menu links were attempted directly on hosted 75. Results are in direct-routes.txt. EquipmentRentalOrder redirected to the dashboard. TripGridCustomization, Transaction, TransactionItem and TransportationAgreementItem rendered generic disabled shells without feature titles or usable records. ChangeVoucherNo rendered a generic disabled page; it remains hidden and is not a renumber operation. Error resolved to 404. None is credited as a screen or operation.

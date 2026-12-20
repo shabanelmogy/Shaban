@@ -1,0 +1,25 @@
+Z4-20261219-19 | 2026-12-19 | Local workshop posting and closing checks
+Server: SiGma.BranchAccess.Tests, Release net10.0, SIGMA_STOCK_SQL_TEST=1
+SQL Express tempdb, per-fixture isolated tables. No application or hosted database writes.
+Integrated scenarios used seeded prior months, an approved order, a test approval provider and a save-validation substitute. No HTTP or device coverage.
+Selected filter: FullyQualifiedName~.StockMovementSqlTests.WorkshopStockThrough|FullyQualifiedName~.StockMovementSqlTests.PurchaseOrderThroughWorkshop|FullyQualifiedName~.MiscInvoiceBranchScopeTests|FullyQualifiedName~.WorkshopClosureTests|FullyQualifiedName~.VehicleProfitLossSummaryTests|FullyQualifiedName~.VehicleProfitLossExclusionTests|FullyQualifiedName~.VehicleProfitLossPermissionTests|FullyQualifiedName~.BranchProfitLossTests|FullyQualifiedName~.AccountReportClosingBoundaryTests|FullyQualifiedName~.LedgerOpeningTests|FullyQualifiedName~.MonthCloseAdministratorTests|FullyQualifiedName~.FiscalYearDateBoundaryTests|FullyQualifiedName~.RentalSettlementPhasesTests.Billing_miscellaneous_currency
+
+Vehicle report before attribution fix (repro.log):
+Expected: 300
+Actual:   0.00
+Draft edit before journal replacement fix (after.log):
+SiGma.Helpers.Exceptions.BranchAccessDeniedException : AuthorizationBranchAccessDenied
+
+First scoped run (regression.log):
+Failed!  - Failed:     2, Passed:   124, Skipped:     0, Total:   126, Duration: 3 m 52 s - SiGma.BranchAccess.Tests.dll (net10.0)
+Corrected actor scope and dated currency-rate fixtures (fixtures.log, subset):
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 32 s - SiGma.BranchAccess.Tests.dll (net10.0)
+Final rerun of the same scope (final.log, do not add prior counts):
+Passed!  - Failed:     0, Passed:   126, Skipped:     0, Total:   126, Duration: 3 m 39 s - SiGma.BranchAccess.Tests.dll (net10.0)
+
+Before close / month-end / year-end: stock units 0/0/0, stock debit 250/250/250, vehicle and branch revenue 300/300/300, branch expense 0/0/0.
+Trial balance each side 632.50/632.50/932.50. Single annual journal Dr 509 Cr 511 for 300. Repeat close rejected.
+Draft vehicle 43 -> 45 -> none -> 43: 3 live lines, 345 each side, 9 archived lines retaining journal and branch.
+Independent timing.csv: 11 scenarios reproduced. 50 after illustrative cost recognition is a model output only. D26 pending.
+Angular guide files workshop-guide.ts and vehicle-profit-loss-topic.ts only: ESLint exit 0, TypeScript noEmit exit 0.
+Documentation: Generate-SigmaRecipes.ps1 -Check and Check-BookReferences.ps1 passed.

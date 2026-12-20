@@ -1,0 +1,71 @@
+Z4-20261220-35 | 20 December 2026 | Release test runs on Windows
+Pending working copies based on backend 8bd00aaf and frontend 17f0ad91.
+This is focused evidence. No full suite, data reset, deployment, Git publication or independent sign-off.
+The test principals and EGP fixtures are synthetic. The 5% examples do not set company policy.
+
+Backend
+operational.trx 161/201 initially. The failing 40 were 22 catalog expectations and 18 scope fixtures.
+recheck.trx 45/45. transport.trx and asset.trx each passed 1/1.
+consolidated.trx 205/205 across 24 groups. administration.trx 37/37 across five other groups.
+Initial InMemory previews for T42 and T44 were extended to call the real invoice writers.
+The first limousine write lacked active posting accounts in the fixture. Added fixture leaf accounts.
+InMemory lacks the SQL ownership view. Persisted detail IDs were verified separately and matched
+the restricted branch reader under SQL. No authorization policy was removed or changed.
+enhanced.trx 18/18. sqlcycles.trx 3/3 with SQL Express local tempdb and production write locks.
+operations-final.trx 23/23 in the four latest groups, including all four opt-in SQL cases.
+Final union = 205 + 37 - 20 superseded cases + 23 final = 245 unique cases across 29 groups.
+backend-cases.csv uses the last run for each case. All original 201 inputs reconciled by group
+and case after matching the new explicit action argument on unsupported-route tests.
+SQL fixture uses isolated temporary tables, no application database. Its DDL does not reproduce
+every production constraint. Transport and equipment use two separate EF contexts. T42 tests a
+sequential retry. T45 verifies one ledger posting. Tests do not certify hosted throughput.
+
+Run in SigmaBackend with the evidence directory in $evidence
+$env:SIGMA_OPERATIONS_SQL_TEST='1'
+$env:SIGMA_ASSET_SQL_TEST='1'
+$groups=(Import-Csv (Join-Path $evidence 'backend-groups.csv')).Group
+$filter=($groups | ForEach-Object { "FullyQualifiedName~.$_" }) -join '|'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter $filter --logger 'console;verbosity=normal'
+
+Frontend
+First run stopped after 15 cases due to missing contextReads in a manually constructed test owner.
+Next run 227/238. Five route fixture failures, four timer fixture failures, two NG0100 errors.
+Operations 238/238 then included recursive NG0101 messages in five specifications. A temporary
+diagnostic reporter identified the owning specs and was removed. Replaced global flushEffects
+with fixture.detectChanges in two affected suites. No console errors were suppressed.
+operations-clean.log 238/238 and admin-ui.log 70/70, no ERROR lines. Chrome Headless 159.
+Karma forced Chrome termination after the successful operations run. Exit status 0.
+ESLint on six touched files and tsc --noEmit -p tsconfig.json --pretty false both exited 0.
+These component checks have intercepted services. Device and hosted acceptance remain open.
+
+Run in SiGmaAngularFrontEnd
+$env:NG_BUILD_MAX_WORKERS='2'
+npm run test -- --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/Equipment Rental/**/*.spec.ts" --include="src/app/modules/Limousine/**/*.spec.ts" --include="src/app/modules/Transportation/**/*.spec.ts" --include="src/app/modules/Sales/**/*.spec.ts" --include="src/app/modules/Assets/depreciation/**/*.spec.ts"
+npm run test -- --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/Administration/DataImport/**/*.spec.ts" --include="src/app/modules/Administration/ErrorLogs/**/*.spec.ts" --include="src/app/modules/Administration/correctVehicleStatus/**/*.spec.ts" --include="src/app/modules/Support/**/*.spec.ts" --include="src/app/modules/Data Entry Corrections/**/*.spec.ts" --include="src/app/modules/UserGuide/**/*.spec.ts" --include="src/app/modules/errors/**/*.spec.ts" --include="src/app/modules/Administration/administrative-definition-access.spec.ts"
+./node_modules/.bin/eslint.cmd "src/app/modules/Equipment Rental/DeliveryNote/components/invoices/invoices.component.html" "src/app/modules/Equipment Rental/DeliveryNote/components/list/list.access.spec.ts" "src/app/modules/Limousine/limousineTariffReport/components/limousine-tariff-report.access.spec.ts" "src/app/modules/Equipment Rental/EquipmentRentalInvoice/components/details/details.component.spec.ts" "src/app/modules/Equipment Rental/EquipmentRentalInvoice/components/finance/finance.component.spec.ts" "src/app/modules/Sales/SalesQuotation/components/list/list-owned-dialog-lifetime.spec.ts"
+./node_modules/.bin/tsc.cmd --noEmit -p tsconfig.json --pretty false
+
+Inventory
+./check-roots.ps1 compared the frozen root list with the route register.
+78 roots, 156 component registrations, 20 redirects. This is not UI or financial acceptance.
+
+Hosted trial subscription 1007
+history.sql and source-check.sql are read-only. See trial-counts.txt.
+Class 42 and tariff 12 display correction only. Recovery files held privately in
+%LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-35 with before.json, before.sha256 and class-label.ps1.
+The first JSON comparison rejected an escaped slash during rehearsal and rolled back.
+The final labels were rehearsed before commit. Class and tariff records, rate row and booking and
+vehicle links were compared in a serializable transaction. Target verified against trial register.
+Mode=Rehearse rows=2 fields=3 committed=False
+Mode=Apply rows=2 fields=3 committed=True
+Verify: 0 differences
+Mode=RehearseRestore rows=2 fields=3 committed=False
+Verify: 0 differences
+class-check.sql returned Premium Automatic Sedan, Premium Automatic Sedan Daily, two cars,
+one booking, one rate, zero matched class placeholders. The earlier fleet recheck still passed.
+No change to prices, documents, postings, vehicle IDs or branches.
+
+Suggested separate commits
+test(operations): verify trip, transport, equipment and asset workflows with SQL retries
+fix(equipment): bind receipt exit to its live owner and stabilize access tests
+docs(audit): reconcile phase four sources, trial labels and focused operations coverage

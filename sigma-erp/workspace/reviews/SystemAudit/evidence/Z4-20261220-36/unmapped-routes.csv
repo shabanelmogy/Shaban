@@ -1,0 +1,32 @@
+entry,category,observedOwner,nextCheck
+/error,system,Error route,Check outside business menu and compare direct guard
+/DriversTracker,static,Fixed map centre in FleetDriversTrackerComponent,No live tracking claim
+/Transaction,transport,Transaction list and editor,Reconcile actual CRUD grant requirements before enablement
+/TransactionItem,transport,TransactionItem list and editor,Check parent ownership and separate grants
+/TransportationAgreements,transport,TransportationAgreement and CloseAgreement,Separate list from closing agreements
+/TransportationAgreementItem,transport,TransportationAgreementItem,Check parent and write scope
+/TransportationTripSheets,transport,TransportationAgreement.GetScheduledTrips and GetExtraTrips,Separate AddExtraTrip and DeleteExtraTrip
+/TransportationTrips,transport,TransportationAgreement.GetAllTrips,Verify row projection and branch filters
+/LabourTariff,workshop,LabourRate.GetTariff,Separate LabourRate.SaveTariff
+/workshopVehicles,workshop,Workshop.SearchVehicles,Separate Workshop.GetVehicleDetails and movement history
+/ImportVehicles,import,ImportData.VehiclesImportData,Check in-flight import and branch enforcement
+/CorrectVehicleStatus,correction,VehicleStatusCorrection.GetVehiclesDropdown and GetCurrentStatus,Separate VehicleStatusCorrection.Update
+/ImportSalikTolls,preview,CSV workspace with no prepare or submit,No import persistence contract
+/ImportDarbTolls,preview,CSV workspace with no prepare or submit,No import persistence contract
+/ImportFines,preview,CSV workspace with no prepare or submit,No import persistence contract
+/ImportStaff,import,ImportData.StaffsImportData,Review chunk and identity rules
+/ImportSuppliers,import,ImportData.SupplierImportData,Review persistence and reference lookup refresh
+/ImportIndividualPartner,import,ImportData.IndividualPartnerData,Review persistence and reference lookup refresh
+/ImportCompanies,import,ImportData.CompaniesImportData,Review persistence and reference lookup refresh
+/ImportCustomers,preview,CSV workspace with no prepare or submit,No import persistence contract
+/ImportItems,import,ImportData.ItemsImportData,Check units and branch scope
+/ImportRentalAgreements,import,ImportData.RentalAgreementImportData,Check vehicle assignment and contract ownership
+/ImportClosedRentalAgreements,import,ImportData.ClosedRentalAgreementImportData,Review closed period handling separately
+/ImportLeaseAgreements,import,ImportData.LeaseAgreementsData,Check vehicle assignment and contract ownership
+/ImportClosedLeaseAgreements,import,ImportData.ClosedLeaseAgreementsData,Review closed period handling separately
+/ChangeVoucherNo,unavailable,Hidden sidebar entry and disabled mock form,Do not infer a renumbering operation
+/Language,language,Language service and separate default or options,Confirm read and edit operations independently
+/auditTrail,logs,AuditTrail.Get and GetUsers,Confirm log visibility and user lookup scope
+/messageLogs,logs,MessageLogs.Get,Review protected fields and list policy
+/DataReset,admin,TenantAdmin controller and DatabaseReset enabled flag,Do not exercise a reset
+/errorLogs,logs,ErrorLogs.Get and GetById,Review list and detail grants separately

@@ -1,0 +1,14 @@
+Z4-20261219-23 | Workshop returns | Local QA | 19 December 2026
+Release test project SiGma.BranchAccess.Tests | SIGMA_STOCK_SQL_TEST=1 | .\SQLEXPRESS / tempdb | tenant 1007 | job 55 | branch 10 | item 61
+Filter ReturnSources or ReturnChronologySerializes. One new SQL case and four regressions. Build succeeded with pre-existing warnings.
+Two pending returns targeted the only unit on issue 101. Issue 102 had two spare units.
+One approval succeeded. The other got 409 ItemReturnInvalidSources, retained the chosen line and remained pending. One decision log existed.
+Voiding issue 101 was blocked. Voiding the winner restored the unit without losing the original link. The pending return then approved. The two units on issue 102 remained available. Stock summary closed at three.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesCompetingDraftsCannotBorrowFromAnotherIssueAndVoidRestoresCapacity [41 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesPreserveSplitAcrossEditWhenIssueAndReturnShareAnId [8 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesRejectDuplicateOrOverallocatedSourceLines [10 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [23 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines [10 s]
+Test Run Successful.
+Total tests: 5
+ Total time: 1.7523 Minutes

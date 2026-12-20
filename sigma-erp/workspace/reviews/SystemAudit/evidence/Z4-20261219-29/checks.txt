@@ -1,0 +1,63 @@
+Z4-20261219-29 | SC04 / SC10 / SC12 | Z4-OB04 | 19 December 2026
+Local SQL Express tempdb. CurrencySqlFixture. Company 1007, branch 10, transfer destination 11, item 61. Opening source 72, journal 71 dated January 1, 2026. Five units worth 500.
+Before: two new SQL tests. Exit 1.
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [26 s]
+Expected: 409
+Actual:   null
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [15 s]
+   Opening reduced to 3. Day 5 ended at -1.00 despite later receipt.
+Total tests: 2
+     Failed: 2
+Test Run Failed.
+ Total time: 52.2453 Seconds
+After: two retests. Exit 0.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [25 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [17 s]
+Test Run Successful.
+Total tests: 2
+     Passed: 2
+ Total time: 55.3550 Seconds
+Final filter, exit 0. Six new tests and ten regressions. Retests are included, not counted twice. Existing build warnings.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryTransferAndWorkshopReturnUseTheirOwnDays [28 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryUsesApprovalDayAndIgnoresPendingIssues [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRefusesDuplicateMovedUnknownInactiveAndReadOnlyBranches [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistorySupplierReturnConsumesTheEarlierReceipt [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [9 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryReceiptVoidAtMidnightStartsANewShortage [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRecreationRequiresAnExplicitBranchAndReconcilesTheLedger [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [15 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningPreservesLegacyUnassignedBranchWithoutGuessing [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningSameItemInTwoBranchesIsReadBackAndCannotBorrowStock [9 s]
+Test Run Successful.
+Total tests: 16
+     Passed: 16
+ Total time: 3.0225 Minutes
+Dec 5 issue 4 then Dec 6 receipt 6. Reducing opening to 3 was rejected, as was deleting it. Reducing to 4 left Dec 5 at zero and Dec 6 at 6.
+Later issue void preserved day 5 consumption. Receipt reversed at midnight produced closing quantities 3, 0 and 3. Pending issue ignored. Approved transfers, workshop and supplier returns entered the branch calculation.
+Limits: end of each affected day, only opening reductions/removals. No intraday sequence or other-source cancellation guarantee. No hosted DB, customer data, migration or deploy.
+Frontend: guide only. ESLint and standalone TypeScript exit 0. Both message resources parsed as XML.
+Independent reference model and sensitivity checks, outside the application
+54 scenarios passed, 143 replay rows. Verified.
+Decimal cross-check verified 143 rows, 42 balance keys and 7 transfer pairs
+SC10 checks in model: 12
+Extra issue 0 | ending units 15 | dated reversal usage 0 stock 2000 | retrospective usage 0 stock 2000 | stock difference 0
+Extra issue 3 | ending units 12 | dated reversal usage 450 stock 1550 | retrospective usage 400 stock 1600 | stock difference 50
+Replay commands from backend, frontend and documentation roots respectively
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockOpening' --logger 'console;verbosity=normal'
+node ./node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/accounts-guide.ts --max-warnings=0
+node ./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/accounts-guide.ts
+Set-Location workspace/reviews/SystemAudit/evidence/Z4-20261219-14
+node --check model.cjs
+node model.cjs
+./check-balances.ps1
+../Z4-20261219-29/compare-reversal.ps1
+Suggested commits (not executed)
+Backend | fix(stock): reject opening reductions that overdraw earlier branch days
+Frontend | docs(accounts): explain the day-end stock check for opening edits
+Docs | docs(qa): record Z4-29 historical stock and reversal timing evidence

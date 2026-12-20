@@ -1,0 +1,13 @@
+Local Angular Karma, Chrome Headless 159 on Windows. Editor and shared picker specs. Angular test bundle compiled in 98.835 s. Last run 31/31 passed, exit 0. ESLint passed for the six changed TypeScript and HTML files with --max-warnings=0.
+1. Initial 22/26. At 390 px the allocation button had a left edge near -230 px in RTL and a right edge near 678 px in LTR. Four scenarios also queried the wrong retry selector. This was a test problem, not a missing Retry action.
+2. After changing the row layout and retry selector, 24/26. At 390 px the issue quantity input extended to about -257 px in RTL or 634 px in LTR. Both desktop cases passed.
+3. The unitless table variant, wrapping references and compact quantity inputs passed 30/30 with 360 and 768 px added.
+4. Final 31/31. Includes 8 real-template editor flows and a shared table unit-column default and toggle regression. Totals are successive runs, not additive. The fixtures resized the Karma iframe and checked window.innerWidth and innerHeight. The eight flows used the actual PrimeNG preset, global styles and translated text.
+Matrix below shows CSS viewport, language, operation and outcome.
+360x740   ar RTL  create  PASS    en LTR  update  PASS
+390x844   ar RTL  update  PASS    en LTR  create  PASS
+768x1024  ar RTL  update  PASS    en LTR  create  PASS
+1366x768  ar RTL  create  PASS    en LTR  update  PASS
+
+Real templates and ItemReturnService, stubbed dropdowns, simulated identity and permissions, intercepted HTTP. Create headers and item seeded in the form. Edits seeded with an intercepted GET. Click Items and allocation. Check action-specific URL, job, branch, item and date. Inject 503 once, click retry, select one line for two units, check translated rejection, select a second line, apply and check POST/PUT including quantities and IDs. Reopen with View only using a separate mocked detail response. Verify saved source summary and absence of allocation controls. No unexpected HTTP.
+Bounds checked for dialogs, allocation button, both quantity fields and Apply. Horizontal scroll width checked for editable rows, source table and read-only detail. No assertion on screenshot fidelity, real touch keyboard, full application navigation, authentication, hosted transport, printing or export. No full Angular app build, migration, commit or deployment.

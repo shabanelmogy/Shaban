@@ -29,6 +29,8 @@ Select the union of all matching rows. Ranges include both endpoints. Each row s
 
 | Trigger | Required comparisons |
 | --- | --- |
+| R03 · Dated rates, valuation, settlement, gain/loss links or foreign amounts | Select [FX01–FX10](QA_EXECUTION_TRACKER.md#currency-settlement) by impact. Repeat T05 and A16. Include R09 for settings and R12 for output. Keep read-only projection separate from posting. |
+| R06 · Negative stock, valuation, units, approvals, reversals or historical corrections | Select [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing) by impact. Repeat T21, T27, T39, T40 and T25 as applicable, including ledger and output comparisons. A settings change also triggers R09. |
 | R02 and affected R03, R04, R06 or R08 | [Pilot IDs](QA_EXECUTION_TRACKER.md#pilot), [voucher variants](VOUCHER_QA_VARIANTS.md), relevant LC keys, changed accounts, source-owned links, denial and historical output. |
 | Approval change across any pack | [lifecycle matrix](DOCUMENT_LIFECYCLE_MATRIX.md), affected key and native action. For a shared eligibility change include all four [exceptions](DOCUMENT_LIFECYCLE_MATRIX.md#exceptions) and a permitted control. |
 | R01, R09, R10, R11 or R12 for platform changes | Select every affected PORT row in the [platform ledger](PLATFORM_QA_MATRIX.md) and the actual cross-site journey. Include the registration and resume control for provisioning changes. |

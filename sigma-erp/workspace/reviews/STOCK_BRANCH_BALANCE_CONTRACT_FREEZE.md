@@ -27,3 +27,10 @@ Stock Transfer list columns: Actions, No, Date & Time, Approval Status. ListVM: 
 2026-10-21 implementation amendment: Stock Transfer's list action opens the approval contract on demand, so its minimal ListVM is Id, No, DateAndTime, ApprovalStatus, IsVoided, CanEdit and CanDelete. `CanApprove`, `CanReject`, `CanVoid`, history and the legacy marker are returned by the separate approval read only. This follows the Master ListVM minimum rule without changing the frozen lifecycle.
 
 Routes remain the existing list and modal editor routes; GET/POST `StockTransfer/{id}/approval` and POST `StockTransfer/{id}/void` use typed server results. Existing Issue/Return endpoints stay. Scope includes GRN approval's generated Issue and requisition's Create Issue action as direct producers, plus stock guards and reports as direct consumers. Migrations and snapshot changes are owner-run only. Source-only verification applies; no build, test, lint, browser, database or migration command is authorized.
+
+<a id="intraday"></a>
+## Phase four amendment · 20 December 2026
+
+[Z4-30](SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-intraday) checks the current balance and then every distinct effective timestamp per affected item and branch when an opening is reduced or removed, or a receipt approval is withdrawn. A withdrawal removes the approved quantity at the original approval timestamp. A final void offsets the quantity at cancellation time. Existing reference, access and serialization checks remain in place. The approval read exposes CanUnapprove and CanVoid independently, and each write checks its own eligibility again. The request and response shapes are unchanged.
+
+The quantity guard nets effects with the exact same timestamp. This avoids using unrelated document identifiers as a cross-document sequence. Valuation, unresolved historic ties and financial sign-off remain separate.

@@ -75,6 +75,23 @@
 
 ### العامة · /Settings/common
 
+**ضوابط العملات · [المرحلة 3.7](PHASE_THREE_SEVEN_CURRENCY.md)**
+
+تتبّع عملة الأساس النشطة ودقة العملتين وسعر التحويل المؤرخ وروابط الربح والخسارة المحققة وغير المحققة لكل شركة. افحص فرع السطر وصلاحياته والفترة المفتوحة. وجود روابط الحسابات لا يتيح ترحيل تسوية بلا تخصيص مثبت. لا يوجد إعداد جديد لتجاوز المنع.
+
+<a id="stock-policy"></a>
+
+**سياسة المخزون · [4.2.1](PHASE_FOUR_STOCK_COSTING_PLAN.md#baseline)**
+
+لم يظهر في [إعدادات الاستلام والصرف](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/17f0ad911da33785a2b4b0abf1174ba9c41b89ae/src/app/modules/Administration/Settings/components/common/common.component.html#L1356-L1375) أو نماذج [الورشة](#set-workshopsetting) المفحوصة مفتاح يسمح بتجاوز الرصيد. خيار الصرف التلقائي من الاستلام لا يمنح استثناءً عند الاعتماد. لا تضف مفتاحًا افتراضيًا إلى حصر الحقول الفعلية.
+
+- بدأنا [SC05](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings) باختبار تحويل قيم الإعدادات. في [Z4-16](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) حفظنا القيم وأعدنا قراءتها على SQL Express. بقي إنشاء مسودة الصرف مرتبطًا باختيار [إذن الاستلام](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-goodsreceivednote) في كل تركيبات الإعداد العام واختيار المستند. لم نغيّر القيمة الافتراضية.
+- [عناصر تقييم المخزون المقترحة](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#decisions) تخص قرار D26. افتراضات الشحن والعبوة وقابلية استرداد الضريبة في النموذج ليست حقولًا مثبتة في شاشة الإعدادات. لم يتغيّر حصر الحقول.
+- في [فحص الاستلام Z4-12](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-edit) كانت قيمة AutoIssueOfItemsInJcFromGrn في صف الإعداد العام الوحيد للشركة التجريبية false. وثّقت [Z4-16](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) غياب تأثير الإعداد العام على قرار الخادم. في [Z4-17](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-preference) أصبح محرر الإذن يقرأ التفضيل لاختيار مسودة الصرف افتراضيًا في إنشاء إذن مخزون بالعملة الأساسية. يبقى قرار المستخدم هو المرسل، ولا تتغير الأذونات المحفوظة. عند تعطيل الخيار يمكن طلب الصرف يدويًا. لا يُخصم الرصيد إلا باعتماد إذن الصرف.
+- [افتتاحية المخزون](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-replacement) تعتمد على تاريخ الدفعة في أول السنة المالية وفترة مفتوحة وربط حساب المخزون وحقوق ملكية الأرصدة الافتتاحية. يحدد القيد المرتبط فرع الرصيد القائم. يتطلب [الصف الجديد](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-branches) فرعًا نشطًا من فروع الجلسة المسموح بالحركة عليها (canTransact). لا يلزم Branch.Lookup إضافي. يحتفظ الصف التاريخي غير المحدد بحالته. لا تستخدم الفرع الافتراضي للصنف لإثبات رصيد فرع. تفحص [حماية التخفيض والحذف](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-history) المتاح الحالي و[رصيد كل توقيت محفوظ](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-intraday) للصنف والفرع، دون مفتاح تجاوز جديد. إلغاء اعتماد الاستلام يزيل أثره من توقيت الاعتماد الأصلي، والإبطال يعكس الأثر في توقيت الإبطال. تظل صلاحيات الإجراءين مستقلة.
+- تتبع في SC05 شاشة الإعداد ثم الطلب والحفظ وإعادة القراءة والمستهلك الفعلي في الخادم. وثّق غياب المسار إن لم يوجد. لا تفترض وجود إعداد لمتوسط التكلفة.
+- إذا تقررت إضافة استثناء وفق [D25](BUSINESS_RULES_DECISION_REGISTER.md#d25)، اختبر القيمة عند غياب الإعداد، تغييرها ومن يملك التغيير وسريانها بعد إعادة الدخول وتبديل الشركة والفرع. حدّد أثرها عند الاعتماد المتزامن وراجع تقييم العجز مع [D26](BUSINESS_RULES_DECISION_REGISTER.md#d26).
+
 - نقطة الدخول [تعريف المسار L65](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/settings.routes.ts#L65) · [المكوّن](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/components/common/common.component.ts) · [المفاتيح](SETTINGS_FIELD_INVENTORY.md#keys-common) · [الدليل المرتبط](../COMMON_SETTINGS_FEATURE_REVIEW.md).
 - مصدر القراءة أو الحفظ حسب الحصر السابق — `SettingsCommonModel/GetMySetting`, shared Angular singleton cache.
 - المداخل المطلوب مطابقتها — [/RentalAgreement](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-rentalagreement) · [/Invoice](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-invoice) · [/Receipt](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-receipt) · [/Bill](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-bill) · [/ProcessPayroll](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-processpayroll) · [/FleetVehicle](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-fleetvehicle).
@@ -192,6 +209,8 @@
 
 ### خيارات الحقول · /Settings/fields
 
+- [اختبار الحفظ والأثر](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) · يعيد [مرتجع الأصناف](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-itemreturn) تقييم إلزام السبب عند إنشاء المسودة وتعديلها واعتمادها. يفرض [أمر العمل](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-job) فحص الجودة عند الإغلاق إذا فُعّل. إيقاف إلزام السبب وحده حافظ على شرط الجودة.
+
 - نقطة الدخول [تعريف المسار L246](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/settings.routes.ts#L246) · [المكوّن](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/components/fields/fields.component.ts) · [المفاتيح](SETTINGS_FIELD_INVENTORY.md#keys-fields) · [الدليل المرتبط](../FIELDS_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
 - مصدر القراءة أو الحفظ حسب الحصر السابق — `FieldsSettings` batch GET/POST.
 - المداخل المطلوب مطابقتها — [/IndividualPartner](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-individualpartner) · [/CompanyPartner](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-companypartner) · [/FleetVehicle](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-fleetvehicle) · [/RentalAgreement](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-rentalagreement) · [/PurchaseOrder](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-purchaseorder) · [/PurchaseRequest](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-purchaserequest) · [/Invoice](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-invoice) · [/Payment](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-payment) · [/JournalVoucher](SYSTEM_SCREEN_REVIEW_TRACKER.md#ui-journalvoucher).
@@ -245,6 +264,8 @@
 <a id="set-workshopsetting"></a>
 
 ### الورشة · /Settings/workshopSetting
+
+- [اختبار حفظ إعدادات سعر القطع](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) · ثبت حفظ الهامش في المدى من صفر إلى 100 حتى منزلتين. لم يتغير سعر المهمة عند الصرف في المقارنة المحلية. يظل مصدر آخر شراء وتوقيت إعادة التسعير وإلزام قابلية التحرير بحاجة إلى عقد تشغيل. لا تعتبر هذه الخيارات طريقة تقييم مخزون.
 
 - نقطة الدخول [تعريف المسار L171](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/settings.routes.ts#L171) · [المكوّن](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Administration/Settings/components/workshop/workshop.component.ts) · [المفاتيح](SETTINGS_FIELD_INVENTORY.md#keys-workshopsetting) · [الدليل المرتبط](../WORKSHOP_SETTINGS_SCREEN_CONTRACT_FREEZE.md).
 - مصدر القراءة أو الحفظ حسب الحصر السابق — `WorkshopSetting/Mine`.

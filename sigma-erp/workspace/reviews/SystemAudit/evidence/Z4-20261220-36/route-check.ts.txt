@@ -1,0 +1,32 @@
+// Diagnostic specification. The accompanying script supplies the frozen 78 audit entry paths.
+import { RouteAccessPolicyRegistry } from './app/modules/shared/authorization/route-access-policy';
+import { CurrentAccess } from './app/modules/shared/models/current-access';
+
+const entries: string[] = __ROOT_PATHS__;
+const reader: CurrentAccess = {
+  identityUserId: 'phase-four', subscriptionId: 1001, erpUserId: 9, isTenantAdmin: false, permissionKeys: [],
+  revision: 'phase-four', branchAccessRevision: 'phase-four',
+};
+
+describe('Phase four root access checks', () => {
+  const registry = new RouteAccessPolicyRegistry();
+  for (const entry of entries) {
+    it('checks ' + entry + ' for a missing identity, an empty role, the resolved grants and an administrator', () => {
+      const policy = registry.policyFor(entry);
+      const requirement = policy?.requirement;
+      const keys = [...new Set((JSON.stringify(requirement) ?? '').match(/[A-Za-z0-9_]+\.[A-Za-z0-9_.]+/g) ?? [])];
+      const admin = registry.allows({ ...reader, isTenantAdmin: true }, entry);
+      const empty = registry.allows(reader, entry);
+      const granted = registry.allows({ ...reader, permissionKeys: keys }, entry);
+      const anonymous = registry.allows(null, entry);
+      const data = { entry, policy: JSON.stringify(requirement) ?? '', keys: keys.join(' '), anonymous, empty, granted, admin };
+      console.log('P4ROW=' + encodeURIComponent(JSON.stringify(data)));
+      expect(anonymous).toBeFalse();
+      expect(empty).toBe(entry === '/UserGuide');
+      expect(admin).toBeTrue();
+      expect(registry.allows(reader, entry + '/?source=audit#test')).toBe(empty);
+      if (keys.length) expect(granted).toBeTrue();
+      if (!policy) expect(registry.allows({ ...reader, permissionKeys: ['Unrelated.View'] }, entry)).toBeFalse();
+    });
+  }
+});

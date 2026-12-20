@@ -1,0 +1,60 @@
+Z4-20261220-35 | Hosted trial 1007 | read-only aggregate recheck, 20 December 2026
+history.sql
+entity,records
+Asset,0
+DeliveryNote,1
+DepreciationEntry,0
+EquipmentMasterAgreement,1
+EquipmentRentalInvoice,30
+LimousineInvoice,6
+LimousineInvoiceTrip,1
+SalesAgreement,5
+SalesAgreementInvoice,1
+SalesAgreementInvoiceAllocation,0
+TimeSheet,0
+TransportationAgreement,11
+TransportationAgreementItem,9
+TransportationInvoice,0
+TripBooking,32
+tripState,trips,missingBranch,positiveGross
+0,30,29,25
+5,2,1,2
+agreements,missingBillingBranch,missingVerifiedStart,nonpositiveMonthlyRate
+11,5,5,0
+sheets,approved,linkedWithoutApproval,negativeHours
+0,0,0,0
+installments,missingAsset,checkJournal,negativeValues
+0,0,0,0
+duplicatePeriods
+0
+equipmentInvoices,deliveryMatches,noDeliveryId,noPositiveQuantity,withJournal
+30,30,0,0,0
+limoInvoices,withLines,singleHeaderMatch,unresolvedHeader,withJournal
+6,1,5,0,1
+salesLinks,noAllocationRows,checkAllocatedTotal
+1,1,0
+
+source-check.sql
+agreements,bothMissing,missingClosed,onlyOneMissing,dateExceptions
+11,5,3,0,0
+BillingUnit,drafts,overlappingPeriods,dateExceptions,sourceMismatch,amountExceptions
+0,30,0,0,0,0
+Status,trips,billedParts,branchMissing,sourceMismatches,aboveFare,positiveFullyBilled,zeroPairs,partialBills,positiveFlagMismatch
+0,5,5,5,3,0,2,1,2,4
+5,1,1,0,0,0,1,0,0,0
+links,liveInvoices,liveAgreements,totalDifferences,differentCustomers
+1,1,1,0,0
+
+../Z4-20261220-34/verify-vehicles.sql
+cards,active,plates,fleetNumbers,displays,validModels,fleetFormatted,plateFormatted,cardCodes,cleared,markers,missingYear,branchReview
+78,77,78,78,78,78,70,69,26,5,0,11,2
+rentalLines,matchingPlate,matchingInvoice
+3,3,3
+labels,matched,sameBranch
+4,2,0
+
+Source review: on the five New trips, customer differs in three cases, both branch fields are null.
+Four positive-fare flags disagree with the simple full-payment comparison. The zero pair is listed separately.
+Two transport datetime values include a time. Verified billing dates match StartDate on their calendar day.
+Counts reflect active history as filtered by the scripts (non-deleted, including closed contracts).
+No trial writes, status changes, backdated approvals or fiscal changes.

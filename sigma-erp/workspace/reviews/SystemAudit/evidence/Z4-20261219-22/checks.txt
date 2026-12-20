@@ -1,0 +1,33 @@
+Z4-20261219-22 | 2026-12-19 | Workshop return allocations
+Local scope: .\SQLEXPRESS / tempdb, isolated SQL fixture, test subscription 1007.
+Generated migration 20261219163643_LinkWorkshopReturnSources was not applied to any runtime database.
+No application or hosted data changes, journal or valuation changes, historical rewrite, deployment or external acceptance.
+
+Backend
+Release build of SiGma.BranchAccess.Tests including ServerAPI succeeded with existing warnings.
+The earlier 5-test run is superseded by the broader run below. ReturnReference alone selects only three tests.
+An overlapping retry failed in ReturnReferenceIsNotAnAllocationAcrossDifferentReceiptPrices during the stock summary read (2/3). The separate retry passed 3/3. Root cause unconfirmed.
+Combined filter ReturnReference | ReturnSources | ReturnChronology, SIGMA_STOCK_SQL_TEST=1.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesPreserveSplitAcrossEditWhenIssueAndReturnShareAnId [27 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceUsesEligibleDocumentDayAndEffectiveTimeInPagesAndCompleteOutput [11 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesRejectDuplicateOrOverallocatedSourceLines [11 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [37 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [32 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyChecksEveryAffectedDayWhenApprovingAnEarlierDraft [25 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyRequiresAnIssueByTheDocumentDayOnSaveEditAndApproval [20 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines [24 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceStaysBlankWithoutAnEligiblePositiveIssue [18 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceIsNotAnAllocationAcrossDifferentReceiptPrices [37 s]
+Test Run Successful.
+Total tests: 10
+ Total time: 4.4470 Minutes
+The issue query now keeps IDs matching the current return. Only the return history excludes that ID.
+The test saved a 1+2 split, edited it to 2+1, read each draft back, approved and checked the remaining 2 units on issue 101.
+
+Frontend
+The original single-select implementation built successfully but dropped multi-line allocations and called the create endpoint in edit mode. It has been replaced with the shared SourceDocumentPicker in table mode.
+The first project TypeScript run failed with TS2741 in the editor fixture. Added the required sources array. Project tsc --noEmit -p tsconfig.json exited 0. Targeted Angular ngc --noEmit inherited the strict template options from tsconfig.json and passed for the updated editor.
+Chrome Headless 159 on Windows: 22/22 component checks passed with exit 0. The first run warned during Chrome shutdown after completion. The final run after the unchanged-header regression assertion passed 22/22, exit 0, with no shutdown warning. ESLint passed for all nine touched frontend files with --max-warnings=0. The editor suite uses a stub template and mocked services. The shared picker suite is separate.
+The editor reads available issue lines on demand with the matching create/update action, preserves quantities by line and omits issue headers from writes. A failed read, cancelled selection or access change leaves saved allocations intact.
+No full application build after replacing the single-select control. No visual desktop/mobile, hosted session, print, export or physical-device checks in this batch. D26 remains open.
+Documentation: eight recipe checks passed. Check-BookReferences passed for documentation links only.

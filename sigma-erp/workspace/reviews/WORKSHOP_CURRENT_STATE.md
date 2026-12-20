@@ -26,6 +26,10 @@ Read this first, then open only the needed section of the full review by heading
 - [Workshop settings contract and verification](WORKSHOP_SETTINGS_SCREEN_CONTRACT_FREEZE.md) covers the Administration tab, saved preferences and open workflow decisions.
 - The 2026-10-31 contracts are "عقد …" sections inside the full review, each before its implementation section.
 
+## Phase four · 2026-12-20
+
+The [vehicle list correction](SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) returns the latest accessible visit per visible vehicle before mileage filters and paging. The visit log is unchanged. SQL Express passed locally. The hosted list still showed 15 rows for three vehicles in branch 2.
+
 ## Pending
 
 - Runtime, visual and measured open-time checks by the owner.

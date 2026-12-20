@@ -73,6 +73,8 @@ Use [K001–K200](QA_EXECUTION_TRACKER.md#variants) alongside the applicable T j
 
 ### T05 · عميل بلا عملة ثم بعملة أساسية ثم أجنبية. أنشئ Miscellaneous وقارن بالإيجار
 
+يتبع [تنفيذ المرحلة 3.7](PHASE_THREE_SEVEN_CURRENCY.md) الرصيد من سعر الاعتراف حتى التقييم والتخصيص والعكس. اختبر التحصيل والسداد الجزئي والكامل دون تجاوز منع الترحيل الحالي.
+
 افحص منع العملة الأجنبية في مسار الإنشاء الحالي دون قيد جزئي، ورفض تبديل العميل لعملة مختلفة عند التعديل، وتوليد الإيجار بالأساسية.
 
 المرجع — [X05](CROSS_SCREEN_IMPACT_REGISTER.md#x05). النتيجة — تنفيذ جزئي على سندات القبض والصرف فقط بواسطة Codex يوم 14 ديسمبر 2026. [اختبار العملة](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#variant-follow-up). [التجربة الأولى](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cases) · [النتائج وحدود التحقق](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · 16 ديسمبر 2026 · Codex.
@@ -374,6 +376,12 @@ Separate the accrual and disbursement. Check remaining payable by employee and p
 Simulate a lost reply after one committed allocation. Distinguish replay from a new allocation of the same amount by business reference.
 
 [X29](CROSS_SCREEN_IMPACT_REGISTER.md#x29) · [A13](ACCOUNTING_VALIDATION_MATRIX.md#a13) · [Attempt status](QA_EXECUTION_TRACKER.md#qt38) · [Allocation and replay](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-03) · [Z2-06](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-06)
+
+<a id="stock-costing"></a>
+
+### امتداد دورة المخزون · 4.2.1
+
+نفّذ [حالات الرصيد والاعتماد](PHASE_FOUR_STOCK_COSTING_PLAN.md#quantity) مع [T27](#t27) و[T39](#t39) و[T40](#t40). اربط [حالات التكلفة](PHASE_FOUR_STOCK_COSTING_PLAN.md#average) باستلام ومرتجع [T21](#t21) والمطابقة في [T25](#t25). احتفظ بنتيجة مستقلة للكمية وأخرى للتقييم. تسجَّل المحاولات في [سجل المرحلة](QA_EXECUTION_TRACKER.md#stock-costing).
 
 <a id="t39"></a>
 

@@ -1,0 +1,11 @@
+Direct route retest on hosted trial 75, subscription 1007, English
+
+/EquipmentRentalOrder -> redirected to /dashboard. The route has no menu link and was not counted as a screen.
+/TripGridCustomization -> rendered a generic editor shell with heading value 1 and disabled controls, without a feature title or usable record. Not accepted.
+/Transaction -> rendered a generic editor shell with heading value 1 and disabled controls, without a feature title or usable record. Not accepted.
+/TransactionItem -> rendered a generic editor shell with heading value 1 and disabled controls, without a feature title or usable record. Not accepted.
+/TransportationAgreementItem -> rendered a generic editor shell with heading value 1 and disabled controls, without a feature title or usable record. Not accepted.
+/ChangeVoucherNo -> rendered a generic page with numeric headings 1 and 3 and disabled branch selection. The sidebar entry is hidden. Not accepted as a renumber operation.
+/error -> resolved to /error/404. Error route only.
+
+These routes remain outside the 71 menu-linked screen observations. No write or upload was attempted.

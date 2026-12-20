@@ -1,0 +1,55 @@
+Z4-20261219-25 | 19 December 2026 | SC06, SC10 | Z4-VAL03
+Local Release | .\SQLEXPRESS / tempdb isolated fixture | tenant 1007 | item 61 | branches 10 and 11
+New tests in tests/SiGma.BranchAccess.Tests/StockMovementSqlTests.PeriodCost.cs
+Before fix: exit 1. All three failures were unit cost assertions. December 1 end quantities passed before each failure.
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostFirstOpeningCannotPriceAnEarlierReceipt [33 s]
+Expected: 0
+Actual:   125.000000
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostLaterOpeningCannotRepriceAnEarlierDay [14 s]
+Expected: 100
+Actual:   200.000000
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostEndDayIncludesBothBranchesButExcludesNextMidnight [14 s]
+Expected: 150
+Actual:   300.000000
+Test Run Failed.
+Total tests: 3
+     Failed: 3
+ Total time: 1.3830 Minutes
+
+After fix: exit 0. Eleven isolated SQL tests and one EF InMemory service test. Existing build warnings.
+Three separate fixtures for 1 and 2 December 2026. Values in these checks use the existing posted opening basis.
+1. Previous opening 4 @ 100 plus GRN 2 @ 150. Added opening 4 @ 300 dated 2 Dec 00:00.
+   1 Dec stayed 6 @ 100 = 600 for paged and complete output. 2 Dec, no date filters and summary each ended 10 @ 200 = 2000.
+2. GRN 3 @ 150 plus an unposted journal for 1 @ 900. The only posted opening was 2 @ 125 dated 2 Dec.
+   1 Dec showed 3 @ 0 = 0 under the existing basis. 2 Dec showed 5 @ 125 = 625. D26 remains open.
+3. Branch 10, 2 @ 100 at 23:59. Branch 11, 2 @ 200 plus a next-day opening 2 @ 600 at 00:00.
+   Company 4 @ 150 = 600 then 6 @ 300 = 1800. Checked row and whole-result totals for quantity and value.
+  Passed SiGma.BranchAccess.Tests.StockMovementServiceBoundaryTests.Detailed_stock_preserves_prior_period_issue_and_places_reversal_in_void_period [22 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.DestinationReaderSeesOnlyIncomingEffectAndCannotOpenTransfer [55 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptOnlySummaryUsesOpeningCostEvenAfterLaterPurchases [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.SourceReaderSeesOnlyOutgoingEffectAndCannotOpenTransfer [27 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ZeroBalanceThenNewReceiptRetainsQuantityAndCurrentCostBasis [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.BackdatedReceiptsRestateOnlyAffectedPeriodsAndVoidAtNextMidnight [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.BothReportsRetainPostedOpeningCostAfterHigherPricedReceipt [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.FractionalOpeningCostPersistsThroughAPriceChangeAndPartialWorkshopReturn [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostFirstOpeningCannotPriceAnEarlierReceipt [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostLaterOpeningCannotRepriceAnEarlierDay [19 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostEndDayIncludesBothBranchesButExcludesNextMidnight [16 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.OtherCompanyReceiptCannotFundIssueOrChangeEitherCompanyReport [17 s]
+Test Run Successful.
+Total tests: 12
+     Passed: 12
+ Total time: 4.1226 Minutes
+
+Backend replay, red run on pre-fix code and green run on corrected code
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.PeriodCost' --logger 'console;verbosity=normal'
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.PeriodCost|FullyQualifiedName~.StockMovementSqlTests.BothReportsRetainPostedOpeningCost|FullyQualifiedName~.StockMovementSqlTests.FractionalOpeningCost|FullyQualifiedName~.StockMovementSqlTests.BackdatedReceipts|FullyQualifiedName~.StockMovementSqlTests.ReceiptOnlySummary|FullyQualifiedName~.StockMovementSqlTests.ZeroBalanceThenNewReceipt|FullyQualifiedName~.StockMovementSqlTests.SourceReaderSeesOnly|FullyQualifiedName~.StockMovementSqlTests.DestinationReaderSeesOnly|FullyQualifiedName~.StockMovementSqlTests.OtherCompanyReceipt|FullyQualifiedName~.StockMovementServiceBoundaryTests.Detailed_stock_preserves' --logger 'console;verbosity=normal'
+Frontend guide only. Both commands exited 0.
+node ./node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/stock-guide.ts --max-warnings=0
+node ./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/stock-guide.ts
+No runtime data changes, hosted deployment, UI, print or export run. No inventory costing policy change.
+
+Suggested commits (not executed)
+Backend | fix(stock): exclude later opening journals from detailed period costs
+Frontend | docs(stock): clarify opening date cutoff in detailed stock guide
+Docs | docs(qa): record Z4-25 period valuation regression and retest

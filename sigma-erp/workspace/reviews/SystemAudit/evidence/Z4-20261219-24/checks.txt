@@ -1,0 +1,55 @@
+Z4-20261219-24 | 19 December 2026 | SC08 and SC11 | Z4-RET05
+Local .\SQLEXPRESS / tempdb | isolated fixture tables | subscription 1007, branch 10, job 55, item 61
+Before fix, initial three cases only. Exit 1. Filter ReturnSourcesLegacy or ReturnSourcesTwoLines.
+The invalid allocation was already rejected on save, but issue 101 still appeared in the picker.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesTwoLinesOfOneIssueKeepOneReferenceAndSeparateQuantities [18 s]
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageLimitsEachLineAndChecksSharedCapacityTogether [5 s]
+Expected: int[]                                             [1, 1, 2]
+Actual:   ListSelectIterator<ItemReturnSourceOptionVM, int> [2, 2, 2]
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageExcludesAnExhaustedIssueWithoutRewritingHistory [4 s]
+   Assert.Single() Failure: The collection contained 2 items
+Collection: [ItemReturnSourceOptionVM { Available = 1, DateAndTime = 2026-12-01T14:00:00.0000000, ItemIssueId = 101, ItemIssueItemId = 101 }, ItemReturnSourceOptionVM { Available = 2, DateAndTime = 2026-12-03T14:00:00.0000000, ItemIssueId = 102, ItemIssueItemId = 102 }]
+Test Run Failed.
+Total tests: 3
+     Passed: 1
+     Failed: 2
+ Total time: 36.9470 Seconds
+
+After fix, four new cases and eleven regressions. Release build with existing warnings. Exit 0.
+1-3 Dec: return 201 exhausted 101. Only 102 qualified on 3 Dec. Approval linked the new return without rewriting 201.
+1-3 Dec: two 2-unit lines and an unlinked 3-unit return left a shared unit. Limits 1/1 on 1 Dec and 1/1/2 on 3 Dec.
+101+102 was rejected. 101+103 approved. One unit remained on 103. Void restored limits 1/1/2.
+A return preceding the first issue left no options. A later positive balance could not repair the deficit.
+Issue 101, lines 101 and 102 with 2 and 3 units. Returned 1 and 2, leaving 1 on each line. Both report modes kept header 101.
+Job price and amount null. Summary 3 units valued at 0 under current opening cost. Receipt benchmark 3 x 125 = 375 only. D26 open.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesCompetingDraftsCannotBorrowFromAnotherIssueAndVoidRestoresCapacity [31 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyDeficitCannotBeCoveredByALaterIssue [4 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesTwoLinesOfOneIssueKeepOneReferenceAndSeparateQuantities [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesPreserveSplitAcrossEditWhenIssueAndReturnShareAnId [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceUsesEligibleDocumentDayAndEffectiveTimeInPagesAndCompleteOutput [4 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesRejectDuplicateOrOverallocatedSourceLines [4 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageLimitsEachLineAndChecksSharedCapacityTogether [4 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyChecksEveryAffectedDayWhenApprovingAnEarlierDraft [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyRequiresAnIssueByTheDocumentDayOnSaveEditAndApproval [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines [4 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceStaysBlankWithoutAnEligiblePositiveIssue [3 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnReferenceIsNotAnAllocationAcrossDifferentReceiptPrices [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesLegacyCoverageExcludesAnExhaustedIssueWithoutRewritingHistory [4 s]
+Test Run Successful.
+Total tests: 15
+     Passed: 15
+ Total time: 2.1024 Minutes
+
+Backend replay
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.ReturnReference|FullyQualifiedName~.StockMovementSqlTests.ReturnSources|FullyQualifiedName~.StockMovementSqlTests.ReturnChronology' --logger 'console;verbosity=normal'
+Frontend guide only. Both commands exited 0.
+node ./node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/stock-guide.ts --max-warnings=0
+node ./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/stock-guide.ts
+No hosted migration, runtime data edit, browser run or financial acceptance in this batch.
+
+Suggested commits (not executed)
+Backend | fix(stock): limit workshop return sources by unlinked return history
+Frontend | docs(stock): explain shared quantities in the return picker
+Docs | docs(qa): record Z4-24 return coverage and SQL results

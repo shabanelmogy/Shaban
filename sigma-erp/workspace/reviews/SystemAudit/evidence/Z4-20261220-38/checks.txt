@@ -1,0 +1,40 @@
+Z4-20261220-38 | 20 December 2026 | Hosted trial vehicle internal number normalization
+
+Scope: subscription 1007, non-deleted Vehicle rows only. This is demo-data correction, not a production data migration.
+Reason: Vehicle.No contained 47 generated VEHICLE-<timestamp> values and 5 null values. These appeared as random vehicle identifiers in vehicle selectors and were not useful for a customer demo.
+Target: deterministic VEH-<four digit Vehicle.Id> values, preserving plate, fleet number, make, model, type, year, branch, active state, custom fields and all financial documents.
+
+Preflight independent read:
+- 78 non-deleted vehicles in subscription 1007.
+- 47 random VEHICLE-* values, 5 null values, 26 already formatted VEH-* values.
+- 78 distinct No values after normalization are required.
+- Four QR labels exist. VehicleQRLabel.No is separate and is not changed.
+- No other dbo table with a column named No contained VEHICLE-* values.
+- No Vehicle.No snapshot column was found in the schema. Vehicle references remain by VehicleId or PlateNo.
+
+Recovery:
+- Private recovery set: %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-38
+- before.txt and before.sha256 are outside Git. The SQL guard is normalize-vehicle-no.sql.
+
+Execution:
+- Rehearsal was represented by the preflight count and guarded transaction.
+- SQL transaction committed with 52 changed rows and 78 rows in scope.
+- Guards rejected a changed scope, unexpected change count, unexpected values, non-normalized rows or duplicate values.
+- No financial, agreement, booking, workshop, QR-label or branch row was edited.
+
+Independent post-read:
+- total=78, normalized=78, random=0, missing=0, distinctNos=78, qrLabels=4.
+- after.txt and after.sha256 are stored beside this record.
+- The dashboard login on hosted site 75 succeeded. FleetVehicle loaded at desktop viewport with the branch filter and 24 visible entries. The list itself displays plate, make, model and fleet number. The normalized No value is consumed by vehicle selector data and was verified at SQL level.
+
+Disposition: PASS for the vehicle demo-data correction. This closes the vehicle-number data sub-gate only. Phase 4 remains OPEN because D25 is still missing, D26 is still awaiting financial decision, hosted save/approve and print/device checks are incomplete, and independent financial/external acceptance is open.
+
+Focused regression attempt:
+- dotnet test Release --no-restore filtered for WorkshopVehicleGridUsesLatestVisibleReadingBeforeFilteringCountingAndPaging, VehicleProfitLossSummaryTests, VehicleProfitLossExclusionTests and VehicleAccessTests compiled all projects successfully but produced no test result after 90 seconds. The run was stopped and is NOT counted as a pass. This matches the existing SQL test timeout noted in the phase record.
+- A second non-workshop filter compiled successfully but also produced no result within 30 seconds and was stopped. No test disposition was changed by this attempt.
+
+Focused vehicle regression rerun (sequential filters, Release, no restore):
+- WorkshopVehicleGridUsesLatestVisibleReadingBeforeFilteringCountingAndPaging: 1/1 passed in 17.700s.
+- VehicleProfitLossExclusionTests: 3/3 passed in 24.608s.
+- VehicleProfitLossSummaryTests: 2/2 passed in 18.391s.
+These runs are local tests and do not replace hosted write/approval or independent finance acceptance.

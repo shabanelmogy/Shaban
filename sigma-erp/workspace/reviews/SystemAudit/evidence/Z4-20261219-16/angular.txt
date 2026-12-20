@@ -1,0 +1,3 @@
+> ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Administration/Settings/components/common/common.component.spec.ts --include=src/app/modules/Administration/Settings/components/fields/fields.component.spec.ts --include=src/app/modules/Administration/Settings/components/workshop/workshop.component.spec.ts
+Application bundle generation complete. [68.606 seconds] - 2026-12-19T13:18:19.319Z
+TOTAL: 33 SUCCESS

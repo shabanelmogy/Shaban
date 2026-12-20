@@ -1,0 +1,62 @@
+Z4-20261219-27 | 19 December 2026 | SC01/03/04/06 | Z4-OB01 and Z4-OB02
+Local .\SQLEXPRESS / tempdb. CurrencySqlFixture isolated tables. No live application connection.
+Company 1007, branches 10 and 11, item 61. Generated opening 71, source 72, January 1 2026, debit stock 505, credit opening equity 511.
+Before fix, original three tests only. Exit 1. A reduction to 3 after issuing 4 of 5 succeeded. A safe edit cleared header branch 10.
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [17 s]
+Expected: False
+Actual:   True
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [7 s]
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [4 s]
+Expected: 10
+Actual:   null
+Total tests: 3
+Test Run Failed.
+     Passed: 1
+     Failed: 2
+ Total time: 40.2215 Seconds
+
+After fix: first 14 cases. Exit 0. Existing build warnings.
+  Passed SiGma.BranchAccess.Tests.OpeningBalancePeriodLockTests.Empty_replacement_checks_destination_period_before_deleting_generated_journal [1 s]
+  Passed SiGma.BranchAccess.Tests.OpeningBalancePeriodLockTests.Empty_replacement_checks_existing_period_after_the_destination_period [568 ms]
+  Passed SiGma.BranchAccess.Tests.OpeningBalancePeriodLockTests.State_marks_a_closed_batch_period_as_an_accounting_period_lock [256 ms]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.IssueAndTransferShareTheSameStockLock [28 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [10 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [8 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostFirstOpeningCannotPriceAnEarlierReceipt [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostLaterOpeningCannotRepriceAnEarlierDay [21 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [8 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.PeriodCostEndDayIncludesBothBranchesButExcludesNextMidnight [20 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.CompetingIssuesCannotBothConsumeFourOfFive [11 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.DraftShortageExactDepletionAndReplayStayInTheSourceBranch [8 s]
+Test Run Successful.
+Total tests: 14
+     Passed: 14
+ Total time: 2.5893 Minutes
+Follow-up: 2 additional cases plus the issue vs reduction race repeated. Exit 0.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRemovingUnusedBalanceAndRecreatingDoesNotInventABranch [20 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [7 s]
+Test Run Successful.
+Total tests: 3
+     Passed: 3
+ Total time: 45.2437 Seconds
+16 distinct passing cases, 13 SQL and 3 InMemory. Seven new SQL tests. Accounting comparisons cover January only.
+Manual journal void and reset requests refused in isolated fixture. Source replacement preserves branch on header and both journal lines.
+500 debit and 500 credit became 400 and 400. Ledger and trial balance matched. Stale replacement failed with 409.
+After issuing four of five, reducing opening to three or clearing it failed. Reducing to four left zero. A simultaneous reduction by four and issue of four had one winner and one conflict with one remaining.
+Overlapping item openings in two branches were not merged. Unattributed prior issue blocked reduction but permitted an increase.
+Unused opening removed successfully. Fresh unassigned opening created three units worth 300 company-wide and zero in branch 10.
+Scope: current branch availability. No dated replay of subsequent replenishments, new branch picker, D26 implementation or hosted verification.
+
+Backend replay on final code (the two extra tests are included in the first filter on the final tree)
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockOpening|FullyQualifiedName~.StockMovementSqlTests.PeriodCost|FullyQualifiedName~.StockMovementSqlTests.DraftShortageExactDepletion|FullyQualifiedName~.StockMovementSqlTests.CompetingIssuesCannot|FullyQualifiedName~.StockMovementSqlTests.IssueAndTransferShare|FullyQualifiedName~.OpeningBalancePeriodLockTests.' --logger 'console;verbosity=normal'
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockOpeningUnassignedIssue|FullyQualifiedName~.StockMovementSqlTests.StockOpeningRemovingUnused|FullyQualifiedName~.StockMovementSqlTests.StockOpeningIssueAndReduction' --logger 'console;verbosity=normal'
+Frontend guide, exit 0
+node ./node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/accounts-guide.ts --max-warnings=0
+node ./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/accounts-guide.ts
+Suggested commits (not executed)
+Backend | fix(stock): preserve opening branches and protect used balances during replacement
+Frontend | docs(accounts): explain opening stock reduction and branch checks
+Docs | docs(qa): record Z4-27 opening stock, concurrency and ledger comparisons

@@ -1,0 +1,24 @@
+Z4-20261219-20 | 2026-12-19 | Workshop issue and return dates
+Release, net10.0, SQL Express tempdb with isolated tables. SIGMA_STOCK_SQL_TEST=1.
+No application database writes. Service-level tests use a fixture authorizer, not hosted HTTP permissions.
+
+Before: all three invalid operations unexpectedly succeeded.
+Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [16 s]
+Expected: False
+Actual:   True
+Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyChecksEveryAffectedDayWhenApprovingAnEarlierDraft [8 s]
+Expected: False
+Actual:   True
+Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyRequiresAnIssueByTheDocumentDayOnSaveEditAndApproval [4 s]
+Expected: False
+Actual:   True
+Failed!  - Failed:     3, Passed:     0, Skipped:     0, Total:     3, Duration: 29 s - SiGma.BranchAccess.Tests.dll (net10.0)
+
+First rerun with existing boundary and access tests, before adding the concurrency case:
+Passed!  - Failed:     0, Passed:    84, Skipped:     0, Total:    84, Duration: 3 m 50 s - SiGma.BranchAccess.Tests.dll (net10.0)
+Final SQL selection, including concurrency and workshop cycles (see sql.csv):
+Passed!  - Failed:     0, Passed:     9, Skipped:     0, Total:     9, Duration: 1 m 40 s - SiGma.BranchAccess.Tests.dll (net10.0)
+Five SQL cases overlap. 84 + 9 - 5 = 88 distinct tests. No skipped tests.
+Approval and cancellation race: one action commits, one conflict, persisted quantity and logs verified from a third context.
+No claim about which command wins all races. No financial valuation or historical rewrite.
+stock-guide.ts only: ESLint exit 0 and tsc --noEmit exit 0. Both message XML files parsed with one entry per affected key.

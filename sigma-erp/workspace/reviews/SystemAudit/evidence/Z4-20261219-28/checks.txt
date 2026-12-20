@@ -1,0 +1,40 @@
+Z4-20261219-28 | 19 December 2026 | SC02/04/06 | Z4-OB03
+Isolated SQL Express tempdb tables via CurrencySqlFixture. Company 1007, item 61, branches 10 and 11. Source 72 and opening journal 71. January 2026.
+Backend | exit 0 | existing build warnings
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRefusesDuplicateMovedUnknownInactiveAndReadOnlyBranches [18 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [8 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRecreationRequiresAnExplicitBranchAndReconcilesTheLedger [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [9 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningPreservesLegacyUnassignedBranchWithoutGuessing [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningSameItemInTwoBranchesIsReadBackAndCannotBorrowStock [20 s]
+Test Run Successful.
+Total tests: 10
+     Passed: 10
+ Total time: 2.1204 Minutes
+After removing unused stock, a new row without a branch failed. Three units in branch 11 cost 300. Branch 10 quantity zero. Branch 11 ledger 505 = +300. Trial 505 = +300 and 511 = -300.
+Separate case: branch 10 opened with 5 worth 500, branch 11 with 3 worth 450. Issued 4 from branch 10. Reordered input. Reduction to 3 refused, reduction to 4 left 0 and branch 11 still worth 450. Journal headers matched lines.
+Duplicate key, changed source branch, unknown, inactive and view-only branches refused. Legacy null branch retained.
+
+Browser | Angular TestBed with real stock template and HTTP service, intercepted responses, session, policy, lookup lists and opening version supplied by fixtures.
+Initial pass showed NG0956. Form groups now survive a reordered refresh. Intermediate focus assertion failed in English when calling onSave directly. Retested using submit button focus and click in both languages.
+Final run | exit 0 | no NG0956. Node DEP0060 reported by test tooling.
+Chrome Headless 159.0.0.0 (Windows 10): Executed 13 of 13 SUCCESS (1.006 secs / 0.963 secs)
+TOTAL: 13 SUCCESS
+Arabic RTL and English LTR each covered 390x844, 768x1024 and 1366x768 in a Karma frame. Editor width reduced by 32 px on narrow screens and 300 px on desktop. Checked nonzero panel width, no horizontal table overflow, labelled stacked rows at 390, tabular rows at 768 and 1366.
+Read saved and legacy rows, reject missing, duplicate, view-only and stale branch access. Submit with expectedVersion and sourceId, reload reordered response, check field identities, refreshed description and clean state.
+ESLint | eight files | exit 0 with --max-warnings=0
+Scope | local only. No API deployment, real user session, physical devices, migration or operational-data change. Historical deficits after later receipts, D26 and independent acceptance are open.
+
+Replay from each repository root
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockOpening' --logger 'console;verbosity=normal'
+$env:NG_BUILD_MAX_WORKERS='2'
+node ./node_modules/@angular/cli/bin/ng.js test --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/Accounts/openingBalances/components/stock/stock.component.spec.ts" --include="src/app/modules/Accounts/openingBalances/shared/opening-balance-editor.base.spec.ts" --include="src/app/modules/Accounts/openingBalances/shared/opening-balance-access.spec.ts"
+node ./node_modules/eslint/bin/eslint.js src/app/modules/Accounts/openingBalances/components/stock/stock.component.ts src/app/modules/Accounts/openingBalances/components/stock/stock.component.spec.ts src/app/modules/Accounts/openingBalances/components/stock/stock.component.html src/app/modules/Accounts/openingBalances/models/create.ts src/app/modules/Accounts/openingBalances/models/list.ts src/app/modules/UserGuide/content/accounts-guide.ts src/app/modules/i18n/vocabs/ar.ts src/app/modules/i18n/vocabs/en.ts --max-warnings=0
+Suggested commits (not executed)
+Backend | fix(stock): validate opening branches and preserve item balances by branch
+Frontend | fix(accounts): select stock opening branches and retain rows on refresh
+Docs | docs(qa): record Z4-28 stock opening branch and ledger verification

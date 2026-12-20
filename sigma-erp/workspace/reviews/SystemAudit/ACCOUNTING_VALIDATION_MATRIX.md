@@ -49,6 +49,53 @@ Use [FX03–FX06](EXECUTION_READINESS.md#fixtures) and the [voucher variants](VO
 | <a id="a15"></a>A15 | Period and output · [T25](END_TO_END_TEST_SCENARIOS.md#t25) | Start from known balances. Collect, allocate, cancel where allowed and close a test period. Test both endpoints. | Reconcile opening plus signed movements to closing, equal base debit and credit, and the relevant income lines. Match filters, pagination totals, print and export. Deny closed-period mutations. |
 | <a id="a16"></a>A16 | Foreign currency · [T05](END_TO_END_TEST_SCENARIOS.md#t05) | Use the primary currency, a permitted alternative with a dated rate and a disallowed alternative. | Record rate direction, effective date, scale and rounding point. Compare document and base totals and residuals to approved precision. Retain historical amounts after rate change. Apply each document’s own eligibility. |
 
+### A16 · Settlement reconciliation
+
+[Phase 3.7](PHASE_THREE_SEVEN_CURRENCY.md) extends A16. For each consumed slice, compare the signed realized result with the additional impact plus the prior unrealized amounts reclassified on both sides. Reconcile quantities, base carrying amounts, gain and loss accounts, branch, partner and journal lineage. A preview must leave journals, allocations and balances unchanged. [FX01–FX10](QA_EXECUTION_TRACKER.md#currency-settlement) separate calculation evidence from posting and reversal.
+
+<a id="operations-accounting-35"></a>
+## Operating cycles · 20 December 2026
+
+[Z4-35](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) used isolated fixtures. T42 produced a prepared, unposted journal. Account 501 had a 105 customer debit, 502 a 100 revenue credit and 503 a 5 VAT credit. The test supplies account mappings. T43 generated a 3412.50 transport draft without a posted charge. T44 persisted 500 and 250 of hourly equipment billing, excluding two unapproved hours. T45 used a separate chart and posted exactly one January depreciation journal for 100, debiting expense 503 and crediting accumulated depreciation 502. Carrying amount fell from 1200 to 1100. Reconcile the reports and obtain independent financial review before acceptance.
+
+<a id="stock-costing"></a>
+
+## Stock quantity and value · Phase 4.2.1
+
+[Local comparison, 19 December](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#valuation) reproduced the opening-only unit cost. [Branch values](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#transfer-valuation) lost 75 in aggregate on transfer and recovered on reversal. [Net workshop usage](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-cycle) was one unit at a job price of 150 versus a receipt price of 125. No separate journal appeared for operational movements. The later [Z4-18 workshop posting](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#job-posting) reconciled the two three-line journals and the revenue cost centre. Stock remained debited by 250 with zero units. The 50 spread between 300 and 250 is not an accepted profit figure. D26 and stock ledger reconciliation remain open.
+
+[Z4-19 month and year close](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-close) kept stock at a 250 debit in both the ledger and trial balance with zero units. November turnover was 632.50 on each side before the annual entry and 932.50 afterwards. The year closed 300 into retained earnings at branch 10 and centre 701. The observed result exceeds the two-part spread by 250. [Cost timing comparison](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#job-cost-timing) awaits D26.
+
+[Z4-20 return dates](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-dates) verified daily issue coverage for a job, branch and item, including an intervening deficit hidden by a later issue. This does not establish a unique source line or its cost. Return valuation and any financial reversal still require D26.
+
+[Z4-21 return report](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-source) displayed 420 for two units at a job rate of 210. The inferred issue supplied only one unit. With assumed original costs of 100 and 160, the [feasible return amounts](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#return-source) were 260 or 320. Neither amount was posted. Require explicit source-line quantities before assigning a financial value.
+
+[Z4-13 supplier cycle](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#bill-reconciliation) verified the receipt quantity, linked bill, stock and input-tax accounts, supplier control, closed-month rejection and two credit journals. The first posting debited stock by 65 with zero value on the stock report. The split credits recovered exactly 23.21 net and 3.75 tax. A supplier exemption does not establish treatment for nonrecoverable VAT. Keep the control-account reconciliation and independent review open.
+
+[Z4-14 independent model](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#bridge) split a late bill increase of 100 into 70 in stock and 30 consumed. In separate last-unit cases the physical return at average cost cleared quantity and value while the supplier credit differed by +50 or −50 from the amount removed. Review the sign, account, open-period treatment and any outstanding receipt or credit at cut-off. No journal was generated and no trial balance was read in this run.
+
+[Z4-25 opening cutoff](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#opening-cutoff) held a six-unit day at 600 after a later-dated opening changed the next day’s cost to 200 per unit. The two-branch closing value was 600 on day one and 1,800 on day two. These separate samples verify the date boundary under the existing opening basis. D26 and ledger reconciliation remain open.
+
+[Z4-27 stock opening replacement](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-replacement) matched branch 10 opening stock to ledger 505 and trial balances for stock and equity 511. Five units at 100 gave +500 and −500. An allowed replacement to four gave +400 and −400. The ledger checks cover January, before the December operational issue. They do not establish recognition of the issue cost under D26.
+
+[Z4-28 stock openings by branch](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-branches) recreated three units worth 300 in branch 11. January 2026 ledger 505 and trial balance 505 were +300, trial balance 511 was −300, and branch 10 quantity was zero. In a separate two-branch case the approved issue of four in branch 10 blocked reducing its opening from five to three even though branch 11 held three more. Reducing to four left zero available in branch 10 and retained the value of 450 in branch 11.
+
+[Z4-29 opening history](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-history) reproduced a negative day-end before the fix. Rejected changes kept the original opening debit of 500. A safe reduction to four left zero on 5 December and six after the receipt. A separate [D26 calculation](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#reversal-sensitivity) produced the same final 12 units but 1550 vs 1600 in stock and 450 vs 400 in consumption. These are proposed alternatives in an isolated calculation. No journal for the difference was posted or authorized.
+
+[Z4-30 intraday effects](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-intraday) blocked deletion after a 09:00 issue reversed at noon. Opening journal 71, ledger 505 and trial balances 505/511 remained +500 and −500 for the stock and equity sides. A separate dated GRN cancellation kept the prior day at 7 and reduced current quantity to 2. The tests concern quantities and opening journal integrity. No new operational posting or costing decision was introduced.
+
+[Z4-31 hosted reconciliation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-intraday) matched all six live item totals. [Receipts 6 and 7](DATA_CORRECTION_REGISTER.md#sc12-dec20) have combined quantity 10, line net 1000 and tax 50. A duplicate is unproven. Neither receipt has a direct bill line. The comparison does not establish stock cost, currency equivalence, tax recovery or a link to bill 7. No accounting adjustment was made.
+
+[Z4-32 isolated cycle](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-demo-rehearsal) posted three balanced supplier journals with inventory debits of 1000, 1500 and 825. No extra quantity from billing or extra journal from workshop issue, transfer or return. The report valued 21 units at zero without an opening. [Independent D26 comparison](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#demo-return-cost) reconciled inventory plus consumption as 2825 + 500 or 2835 + 490. Neither comparison authorizes a journal or closes valuation.
+
+[Z4-33 hosted catalogue](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-demo-catalog) changed 14 unused item cards including illustrative prices. The protected scope excluded referenced lines, openings, quantities and journals. Six active-item totals and 20 movement rows matched the baseline. Master prices are excluded from the D26 cost comparison.
+
+Extend [A15](#a15) for [SC06–SC12](PHASE_FOUR_STOCK_COSTING_PLAN.md#average). Apply [A14](#a14) and [A16](#a16) where a financial void or supported currency is involved.
+
+1. Rebuild quantity and value per item and approved costing scope from opening, receipts, supplier returns, issues, job returns and net transfers. Reconcile in base units. Show quantity, unit cost, extended value and rounding difference after every movement. Compare report values against an independent calculation and disclose the opening-cost or job-price basis.
+2. Identify the posting owner for each document. Match the supplier invoice and credit to stock, tax, payables and their effective journals. Separate operational quantities from financial recognition. Explain timing differences, pending receipts and any account with no posting. Do not create a second posting for a movement already recognized elsewhere.
+3. Tie net parts usage to the work order, vehicle, expense or work in progress where applicable, cost centre and profitability. Reconcile the approved closing valuation to the inventory control account and trial balance at the same cut-off. Preserve [independent line branches](#mixed-branches). Record each unexplained difference and require finance disposition before sign-off.
+
 ## Repeat for every applicable type
 
 | Operation | Acceptance and evidence |

@@ -136,12 +136,19 @@ The original inventory below remains pinned to e49c832c and 75fd8122. Later impa
 | 3 | 51 | الأسطول والعملاء والموردون والتأجير وLease والحركات. راجع سعر العقد والمرفقات والتسليم والإقفال والتسويات. | [T11](END_TO_END_TEST_SCENARIOS.md#t11) · [T12](END_TO_END_TEST_SCENARIOS.md#t12) · [T22](END_TO_END_TEST_SCENARIOS.md#t22) · [T41](END_TO_END_TEST_SCENARIOS.md#t41) · [R05](REGRESSION_TEST_MATRIX.md#r05) |
 | 3.5 | 0 | أداء أول تشغيل بعد الخمول. قِس ظهور تسجيل الدخول وتهيئة الخدمات ثم ظهور بيانات لوحة التحكم والعقود. لا تُحتسب الشاشات مرتين. | [PF07–PF09](PERFORMANCE_AND_RECOVERY.md#startup) · [نتائج المرحلة](PHASE_THREE_HALF_STARTUP_RESULTS.md) |
 | 3.6 | 0 | وضوح تاريخ البداية والنهاية في فلاتر البحث بعد فتح القائمة الجانبية وطيّها. يشمل القوائم والتقارير دون زيادة عدد الشاشات. | [معيار العرض](RESPONSIVE_UI_QA_MATRIX.md#range-visibility) · [نتائج الاختبار](evidence/Z36-20261218-01/README.md) |
-| 4 | 78 | الورشة والمخزون والمبيعات والمعدات والليموزين والنقل والإدارة وباقي الوحدات. أضف سيناريو مستقلًا لكل دورة وفق وثيقتها قبل الإغلاق. | [T13](END_TO_END_TEST_SCENARIOS.md#t13) · [T21](END_TO_END_TEST_SCENARIOS.md#t21) · [T27](END_TO_END_TEST_SCENARIOS.md#t27) · [T39](END_TO_END_TEST_SCENARIOS.md#t39) · [T40](END_TO_END_TEST_SCENARIOS.md#t40) · [T42](END_TO_END_TEST_SCENARIOS.md#t42) · [T43](END_TO_END_TEST_SCENARIOS.md#t43) · [T44](END_TO_END_TEST_SCENARIOS.md#t44) · [T45](END_TO_END_TEST_SCENARIOS.md#t45) |
+| 3.7 | 0 | فروق العملة قبل المخزون. تتبع التقييم والتحصيل والسداد والتحويل والعكس. أُضيفت [شاشة التسوية](PHASE_THREE_SEVEN_CURRENCY.md#settlement-page) بعد لقطة الجذور المبدئية. | [خطة التنفيذ](PHASE_THREE_SEVEN_CURRENCY.md) · [FX01–FX10](QA_EXECUTION_TRACKER.md#currency-settlement) |
+| 4 | 78 | [بدأ التنفيذ المحلي للورشة والمخزون](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md). تشمل المرحلة الورشة والمخزون والمبيعات والمعدات والليموزين والنقل والإدارة وباقي الوحدات. أضف سيناريو مستقلًا لكل دورة وفق وثيقتها قبل الإغلاق. | [T13](END_TO_END_TEST_SCENARIOS.md#t13) · [T21](END_TO_END_TEST_SCENARIOS.md#t21) · [T27](END_TO_END_TEST_SCENARIOS.md#t27) · [T39](END_TO_END_TEST_SCENARIOS.md#t39) · [T40](END_TO_END_TEST_SCENARIOS.md#t40) · [T42](END_TO_END_TEST_SCENARIOS.md#t42) · [T43](END_TO_END_TEST_SCENARIOS.md#t43) · [T44](END_TO_END_TEST_SCENARIOS.md#t44) · [T45](END_TO_END_TEST_SCENARIOS.md#t45) |
 | 5 | 24 | الموظفون والدوام والرواتب والإجازات ونهاية الخدمة. تتبع إعداد الموظف والبند وصولًا للصرف والقيد. | [T14](END_TO_END_TEST_SCENARIOS.md#t14) · [T18](END_TO_END_TEST_SCENARIOS.md#t18) · [T37](END_TO_END_TEST_SCENARIOS.md#t37) · [R08](REGRESSION_TEST_MATRIX.md#r08) |
 | 6 | 32 | تقارير تمويل المركبات وتقارير كل دورة بعد مستنداتها ثم المطابقة عبر الوحدات، بما فيها العرض والطباعة والفلاتر. راجع أي تقرير خارج مجلد التقارير مع مستنده. | [T25](END_TO_END_TEST_SCENARIOS.md#t25) · [T28](END_TO_END_TEST_SCENARIOS.md#t28) · [A15](ACCOUNTING_VALIDATION_MATRIX.md#a15) · [R12](REGRESSION_TEST_MATRIX.md#r12) |
 | R | 11 | تحقق من وجهة التحويل وسياق الرجوع والصلاحيات بالتزامن مع مالك المسار الجديد. | [T28](END_TO_END_TEST_SCENARIOS.md#t28) · [U01](RESPONSIVE_UI_QA_MATRIX.md#u01) · [U07](RESPONSIVE_UI_QA_MATRIX.md#u07) |
 | القبول الشامل | دون عدّ إضافي | اجمع نتائج المراحل، راجع أثر أي تغيير على السيناريوهات السابقة وقرارات إعادة الضبط، وأغلق كل فجوة أو اذكر قرار تأجيلها. | [T23](END_TO_END_TEST_SCENARIOS.md#t23) · [T24](END_TO_END_TEST_SCENARIOS.md#t24) |
 
+
+<a id="phase-4-2-1"></a>
+
+### المرحلة 4.2.1 · سياسات المخزون والتكلفة
+
+تبدأ مراجعة [الصرف بالسالب ومتوسط التكلفة](PHASE_FOUR_STOCK_COSTING_PLAN.md) مع دورة المخزون 4.2 وقبل اعتماد تكلفة الورشة 4.1. طابق الكمية لكل صنف وفرع، ثم تكلفة الحركة وأثرها في أمر العمل والمركبة والحسابات. راجع الاستلام ومرتجعات المورد من المرحلة الثانية، وأعد اختبار التقارير في المرحلة السادسة. تتبع [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing) السيناريوهات القائمة دون إضافة شاشات أو تغيير أعداد الاختبارات الأساسية. الموافقة على المراجعة لا تفعّل الصرف بالسالب ولا تعتمد أسلوب تقييم جديدًا.
 
 ### أول دفعة جاهزة للمراجعة
 

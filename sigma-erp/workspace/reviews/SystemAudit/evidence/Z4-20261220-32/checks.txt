@@ -1,0 +1,40 @@
+Z4-20261220-32 | 20 December 2026 | SC06 SC08 SC09 SC12
+Local Backend working tree based on 8bd00aaf, including prior uncommitted fixtures.
+PowerShell 7, .NET 10 Release, local SQL Express tempdb. No app database or hosted connection.
+No migration, production code change, UI run, deployment, commit or financial approval.
+
+Backend root (fresh fixture on each invocation)
+$env:SIGMA_STOCK_SQL_TEST='1'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockDemoReceipts|FullyQualifiedName~.StockMovementSqlTests.ReceiptOnlySummaryUsesOpeningCost|FullyQualifiedName~.StockMovementSqlTests.ExemptSupplierBillPostsNetStock|FullyQualifiedName~.StockMovementSqlTests.TransferReversalWaits|FullyQualifiedName~.StockMovementSqlTests.ReturnSourcesAutoLinkUnique' --logger 'console;verbosity=normal'
+dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --no-build --filter 'FullyQualifiedName~.StockMovementSqlTests.StockDemoReceipts' --logger 'console;verbosity=normal'
+
+Initial isolated demo attempt failed, expected 21 and got 11. The shared item 61 already had
+approved issue 201 in branch 30 for 4 + 6. Changed demo test fixture only to seed item 76.
+Asserted zero starting quantity for the new item company-wide and in both branches.
+Control item 61 in branch 30 remained at -10 before and after this run.
+Final selected tests passed 5/5, exit 0, 1.7002 minutes. Unrelated analyzer warnings remain.
+  StockDemoReceiptsBillsWorkshopTransferAndReturnReconcileWithoutLegacyStock
+  ExemptSupplierBillPostsNetStockWithoutAnInputTaxLine
+  ReceiptOnlySummaryUsesOpeningCostEvenAfterLaterPurchases
+  TransferReversalWaitsForDestinationConsumptionToBeUndone
+  ReturnSourcesAutoLinkUniqueAndRequireSelectionForAmbiguousLines
+Separate demo repeat passed 1/1, exit 0, 1.0997 minutes. This is the same case, not additional coverage.
+Document dates 1-6 Dec 2026. Approval calls ran during the test with a test authorizer.
+No duplicate quantity at billing. Branch 10 ended at 18, branch 11 at 3, company at 21.
+Three balanced journals, account 505 debit 3325. Report value 0. Return approval retry rejected.
+
+Evidence directory, default mode verifies captured CSVs without rewriting
+./check-branch-subsets.ps1
+./compare-demo-cost.ps1
+Both also support -WriteEvidence for explicit regeneration only.
+SHA-256 checked four archived inputs. Seven nonempty subsets of the three open lines rolled back.
+Five subsets had a deficit, four had an unmatched return, two had both. Eligible 0/7.
+20 original lines, 18 unassigned, 0 open transactions after rollback. No hosted correction.
+14 comparison rows, two bases, seven steps including rejected retry.
+Original issue basis 2825 + 500 = 3325. Current basis 2835 + 490 = 3325.
+This decimal model does not execute posting or read service results. D26 is undecided.
+See DEMO-AR.md for the operator walkthrough. Z4-VAL01 and Z4-DATA01 remain open.
+
+Suggested commit subjects only
+Backend: test(stock): reconcile isolated receipts, supplier bills, workshop issue, transfer and return
+Docs: docs(audit): document demo balances, branch rollback checks and return cost alternatives

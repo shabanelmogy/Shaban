@@ -1,0 +1,17 @@
+Z4-20261219-26 | 19 December 2026 | SC06, SC10 | Chrome Headless, Angular Karma
+Real DetailedStockReportComponent template and service, translated ar/RTL and en/LTR. HTTP intercepted, select lists stubbed, simulated access.
+Initial run: 2 passed, 2 failed. Both new tests expected two body rows. Actual output included indicator heading and three stock counts. Test expectation corrected. No application change.
+Final run: two detailed report language flows plus two existing summary access tests. Four workbooks parsed in memory.
+Selected item 61 and branch 10. GET asserted Filters[fromDate], Filters[toDate], Filters[branchId], Filters[itemId] and Filters[completeReport].
+01 Dec 2026: quantity 6, unit cost 100.00, row and total 600.00. Blank total unit cost. Positive/zero/negative counts 1/0/0.
+Print session invoked once per language. Changing filters cleared output. Pending and incomplete reads blocked printing and export.
+02 Dec 2026 retry: quantity 10, unit cost 200.00, row and total 2,000.00. Both report grids displayed the matching values.
+Intercepted anchor click and parsed the generated XLSX Blob using SheetJS. No disk download, Excel desktop, print rendering, real printer or hosted end-to-end run.
+Application bundle generation complete. [54.987 seconds] - 2026-12-19T19:22:52.228Z
+Frontend commands. Both exited 0.
+$env:NG_BUILD_MAX_WORKERS='2'
+node ./node_modules/@angular/cli/bin/ng.js test --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/stockReports/DetailedStockReport/component/detailed-stock-report/detailed-stock-report.component.spec.ts" --include="src/app/modules/stockReports/StockSummary/component/stock-summary/stock-summary.component.spec.ts"
+node ./node_modules/eslint/bin/eslint.js src/app/modules/stockReports/DetailedStockReport/component/detailed-stock-report/detailed-stock-report.component.spec.ts --max-warnings=0
+Suggested commits (not executed)
+Frontend | test(stock): verify detailed report exports, cutoff dates and retry in both languages
+Docs | docs(qa): record Z4-26 browser and workbook results

@@ -1,0 +1,79 @@
+module,entry,screen,area,menuLinks,components,redirects,settings,accessBaseline,status
+Access,/error,ui-error,area-error,0,3,2,,خارج الجرد,مفتوح
+UserGuide,/UserGuide,ui-userguide,area-userguide,33,2,0,,context-only,مفتوح
+Dashboard,/dashboard,ui-dashboard,area-dashboard,1,1,0,enterprisedashboard,operation-confirmed,مفتوح
+Data Entry Corrections,/DataEntryCorrection,ui-dataentrycorrection,area-dataentrycorrection,2,1,2,,operation-confirmed,مفتوح
+Data Entry Corrections,/DataEntryCorrectionModel,ui-dataentrycorrectionmodel,area-dataentrycorrectionmodel,1,1,2,,operation-confirmed,مفتوح
+Equipment Rental,/DeliveryNote,ui-deliverynote,area-deliverynote,1,1,0,equipment,operation-confirmed,مفتوح
+Equipment Rental,/TimeSheet,ui-timesheet,area-timesheet,1,5,0,equipment,operation-confirmed,مفتوح
+Equipment Rental,/EquipmentQuotation,ui-equipmentquotation,area-equipmentquotation,1,4,1,equipment,operation-confirmed,مفتوح
+Equipment Rental,/EquipmentRentalOrder,ui-equipmentrentalorder,area-equipmentrentalorder,0,2,2,equipment,operation-confirmed,مفتوح
+Equipment Rental,/EquipmentMasterAgreement,ui-equipmentmasteragreement,area-equipmentmasteragreement,1,4,0,equipment,operation-confirmed,مفتوح
+Sales,/Fleet,ui-fleet,area-fleet,1,4,1,documentnumber,operation-confirmed,مفتوح
+Sales,/SalesAgreement,ui-salesagreement,area-salesagreement,1,4,1,documentnumber,operation-confirmed,مفتوح
+Sales,/DueInstallments,ui-dueinstallments,area-dueinstallments,1,1,0,documentnumber,operation-confirmed,مفتوح
+Sales,/SalesQuotation,ui-salesquotation,area-salesquotation,1,5,0,documentnumber,operation-confirmed,مفتوح
+Limousine,/LimoQuotation,ui-limoquotation,area-limoquotation,1,5,0,limousinesettings,operation-confirmed,مفتوح
+Limousine,/DriversTracker,ui-driverstracker,area-driverstracker,1,1,0,limousinesettings,unknown,مفتوح
+Limousine,/Location,ui-location,area-location,1,1,0,limousinesettings,operation-confirmed,مفتوح
+Limousine,/LimousineTariff,ui-limousinetariff,area-limousinetariff,1,1,0,limousinesettings,operation-confirmed,مفتوح
+Limousine,/TripType,ui-triptype,area-triptype,1,1,0,limousinesettings,operation-confirmed,مفتوح
+Limousine,/TripBooking,ui-tripbooking,area-tripbooking,1,5,0,limousinesettings,operation-confirmed,مفتوح
+Limousine,/TripGridCustomization,ui-tripgridcustomization,area-tripgridcustomization,0,1,0,limousinesettings,operation-confirmed,مفتوح
+Stock,/Item,ui-item,area-item,1,3,0,fields documentnumber,operation-confirmed,مفتوح
+Stock,/UnitsOfMeasures,ui-unitsofmeasures,area-unitsofmeasures,1,3,0,fields documentnumber,operation-confirmed,مفتوح
+Stock,/ItemIssue,ui-itemissue,area-itemissue,1,3,0,workshopsetting fields documentnumber,operation-confirmed,مفتوح
+Stock,/ItemTypes,ui-itemtypes,area-itemtypes,1,3,0,fields documentnumber,operation-confirmed,مفتوح
+Stock,/ItemRequisition,ui-itemrequisition,area-itemrequisition,1,4,0,fields documentnumber,operation-confirmed,مفتوح
+Stock,/ItemReturn,ui-itemreturn,area-itemreturn,1,3,0,fields documentnumber,operation-confirmed,مفتوح
+Stock,/StockTransfer,ui-stocktransfer,area-stocktransfer,1,3,0,fields documentnumber,operation-confirmed,مفتوح
+Transportation,/Transaction,ui-transaction,area-transaction,0,5,0,common documentnumber,resource-only,مفتوح
+Transportation,/TransactionItem,ui-transactionitem,area-transactionitem,0,5,0,common documentnumber,resource-only,مفتوح
+Transportation,/TransportationAgreements,ui-transportationagreements,area-transportationagreements,1,4,1,common documentnumber,resource-only,مفتوح
+Transportation,/TransportationAgreementItem,ui-transportationagreementitem,area-transportationagreementitem,0,5,0,common documentnumber,resource-only,مفتوح
+Transportation,/TransportationTripSheets,ui-transportationtripsheets,area-transportationtripsheets,1,1,2,common documentnumber,resource-only,مفتوح
+Transportation,/TransportationTrips,ui-transportationtrips,area-transportationtrips,1,2,2,common documentnumber,resource-only,مفتوح
+Workshop,/Job,ui-job,area-job,1,5,1,profile formsandfields workshopsetting,resource-only,مفتوح
+Workshop,/JobEstimation,ui-jobestimation,area-jobestimation,1,5,0,workshopsetting,resource-only,مفتوح
+Workshop,/LubricationJob,ui-lubricationjob,area-lubricationjob,1,3,1,workshopsetting,operation-confirmed,مفتوح
+Workshop,/JobCategory,ui-jobcategory,area-jobcategory,1,1,0,workshopsetting,operation-confirmed,مفتوح
+Workshop,/LabourTariff,ui-labourtariff,area-labourtariff,1,1,0,workshopsetting,unknown,مفتوح
+Workshop,/LabourActivities,ui-labouractivities,area-labouractivities,1,1,0,workshopsetting,operation-confirmed,مفتوح
+Workshop,/WorkOrder,ui-workorder,area-workorder,1,4,1,workshopsetting,resource-only,مفتوح
+Workshop,/workshopVehicles,ui-workshopvehicles,area-workshopvehicles,1,1,0,workshopsetting,unknown,مفتوح
+Administration,/ImportVehicles,ui-importvehicles,area-importvehicles,1,1,0,,unknown,مفتوح
+Administration,/CorrectVehicleStatus,ui-correctvehiclestatus,area-correctvehiclestatus,1,1,0,,resource-only,مفتوح
+Administration,/ImportSalikTolls,ui-importsaliktolls,area-importsaliktolls,1,1,0,esalik,unknown,مفتوح
+Administration,/ImportDarbTolls,ui-importdarbtolls,area-importdarbtolls,1,1,0,edarb,unknown,مفتوح
+Administration,/ImportFines,ui-importfines,area-importfines,1,1,0,finessettings,unknown,مفتوح
+Administration,/ImportStaff,ui-importstaff,area-importstaff,1,1,0,,unknown,مفتوح
+Administration,/ImportSuppliers,ui-importsuppliers,area-importsuppliers,1,1,0,,unknown,مفتوح
+Administration,/ImportIndividualPartner,ui-importindividualpartner,area-importindividualpartner,1,1,0,,unknown,مفتوح
+Administration,/ImportCompanies,ui-importcompanies,area-importcompanies,1,1,0,,unknown,مفتوح
+Administration,/ImportCustomers,ui-importcustomers,area-importcustomers,1,1,0,directdebitauthorizationsetting,unknown,مفتوح
+Administration,/ImportAssets,ui-importassets,area-importassets,1,1,0,,operation-confirmed,مفتوح
+Administration,/ImportItems,ui-importitems,area-importitems,1,1,0,,unknown,مفتوح
+Administration,/ImportRentalAgreements,ui-importrentalagreements,area-importrentalagreements,1,1,0,,unknown,مفتوح
+Administration,/ImportClosedRentalAgreements,ui-importclosedrentalagreements,area-importclosedrentalagreements,1,1,0,,unknown,مفتوح
+Administration,/ImportLeaseAgreements,ui-importleaseagreements,area-importleaseagreements,1,1,0,,unknown,مفتوح
+Administration,/ImportClosedLeaseAgreements,ui-importclosedleaseagreements,area-importclosedleaseagreements,1,1,0,,unknown,مفتوح
+Administration,/ChecklistItem,ui-checklistitem,area-checklistitem,1,1,0,,operation-confirmed,مفتوح
+Administration,/ChangeVoucherNo,ui-changevoucherno,area-changevoucherno,0,1,0,,unknown,مفتوح
+Administration,/ContactGroup,ui-contactgroup,area-contactgroup,1,1,0,,operation-confirmed,مفتوح
+Administration,/Country,ui-country,area-country,1,1,0,,operation-confirmed,مفتوح
+Administration,/SponserShip,ui-sponsership,area-sponsership,1,1,0,,operation-confirmed,مفتوح
+Administration,/CustomerProject,ui-customerproject,area-customerproject,1,1,0,,operation-confirmed,مفتوح
+Administration,/CustomerRequest,ui-customerrequest,area-customerrequest,1,1,0,,operation-confirmed,مفتوح
+Administration,/CustomLookup,ui-customlookup,area-customlookup,1,1,0,,operation-confirmed,مفتوح
+Administration,/Industry,ui-industry,area-industry,1,1,0,,operation-confirmed,مفتوح
+Administration,/Language,ui-language,area-language,1,2,0,,resource-only,مفتوح
+Administration,/ReplacementReason,ui-replacementreason,area-replacementreason,1,1,0,,operation-confirmed,مفتوح
+Administration,/SaleOrigin,ui-saleorigin,area-saleorigin,1,1,0,,operation-confirmed,مفتوح
+Administration,/VehicleNotReadyReason,ui-vehiclenotreadyreason,area-vehiclenotreadyreason,1,1,0,,operation-confirmed,مفتوح
+Administration,/VoucherReason,ui-voucherreason,area-voucherreason,1,1,0,,operation-confirmed,مفتوح
+Administration,/auditTrail,ui-audittrail,area-audittrail,1,1,0,,unknown,مفتوح
+Administration,/messageLogs,ui-messagelogs,area-messagelogs,1,1,0,,unknown,مفتوح
+Administration,/DataReset,ui-datareset,area-datareset,1,1,0,,خارج الجرد,مفتوح
+Administration,/errorLogs,ui-errorlogs,area-errorlogs,1,2,1,,unknown,مفتوح
+Support,/SupportRequest,ui-supportrequest,area-supportrequest,1,1,0,,resource-only,مفتوح
+Support,/SupportSlaAgreement,ui-supportslaagreement,area-supportslaagreement,1,1,0,,resource-only,مفتوح

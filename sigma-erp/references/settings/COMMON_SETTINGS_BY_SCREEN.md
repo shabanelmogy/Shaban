@@ -21,8 +21,8 @@ A label states intent only; trace the actual reader before relying on it
 |---|---|---|
 | Missing | Not on Sigma's Common page | 0 |
 | Not saved | On the page, but `SettingsCommonModel` has no matching field, so Save drops it | 0 |
-| Saved, no reader | Saved; no backend service or frontend screen outside Settings reads it | 289 |
-| Read | Saved and read outside Settings (reader files listed; the rule itself still needs review) | 20 |
+| Saved, no reader | Saved; no backend service or frontend screen outside Settings reads it | 288 |
+| Read | Saved and read outside Settings (reader files listed; the rule itself still needs review) | 21 |
 
 Sigma control names are the form controls of the Common page. "Readers" lists files
 outside the Settings module that reference the saved property (automatic search;
@@ -325,7 +325,7 @@ Consumers: Purchase Order, GRN, Items, Job Card issue.
 | Create Multiple Bills On Purchase Order | `createMultipleBillsOnPurchaseOrder` | Saved, no reader |  |
 | Auto-fetch Unit Price in PO from Last Supplier Purchase Based on GRN | `autoFetchUnitPriceInPoFromLastSupplierPurchaseBasedOnGrn` | Saved, no reader |  |
 | Purchase And Sales History In Purchase Order | `purchaseAndSalesHistoryInPurchaseOrder` | Saved, no reader |  |
-| Auto Issue of Items in JC from GRN | `autoIssueOfItemsInJcFromGrn` | Saved, no reader |  |
+| Auto Issue of Items in JC from GRN | `autoIssueOfItemsInJcFromGrn` | Read | [GRN create editor](../../workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-preference) · base-currency stock receipts only. The user can clear this default. Approval still uses the saved document choice. |
 | Grn As Financial Voucher | `grnAsFinancialVoucher` | Saved, no reader |  |
 | Do Not Allow Discount In PO | `doNotAllowDiscountInPo` | Saved, no reader |  |
 | Is po no mandatory for company in | `isPoNoMandatoryForComapnyIn` | Saved, no reader |  |

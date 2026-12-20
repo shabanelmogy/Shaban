@@ -1,0 +1,79 @@
+entry,module,baseline,policy,resolvedKeys,anonymous,emptyRole,allResolvedKeys,tenantAdmin
+/error,Access,خارج الجرد,,,False,False,False,True
+/UserGuide,UserGuide,context-only,"""linked""",,False,True,True,True
+/dashboard,Dashboard,operation-confirmed,"""Dashboard.Snapshot""",Dashboard.Snapshot,False,False,True,True
+/DataEntryCorrection,Data Entry Corrections,operation-confirmed,"""DataEntryCorrection.View""",DataEntryCorrection.View,False,False,True,True
+/DataEntryCorrectionModel,Data Entry Corrections,operation-confirmed,"""DataEntryCorrectionModel.View""",DataEntryCorrectionModel.View,False,False,True,True
+/DeliveryNote,Equipment Rental,operation-confirmed,"""DeliveryNote.View""",DeliveryNote.View,False,False,True,True
+/TimeSheet,Equipment Rental,operation-confirmed,"""TimeSheet.View""",TimeSheet.View,False,False,True,True
+/EquipmentQuotation,Equipment Rental,operation-confirmed,"""Quotation.View""",Quotation.View,False,False,True,True
+/EquipmentRentalOrder,Equipment Rental,operation-confirmed,"""SaleOrder.EquipmentRentalOrders""",SaleOrder.EquipmentRentalOrders,False,False,True,True
+/EquipmentMasterAgreement,Equipment Rental,operation-confirmed,"""EquipmentMasterAgreement.View""",EquipmentMasterAgreement.View,False,False,True,True
+/Fleet,Sales,operation-confirmed,"""Equipment.View""",Equipment.View,False,False,True,True
+/SalesAgreement,Sales,operation-confirmed,"""SalesAgreement.View""",SalesAgreement.View,False,False,True,True
+/DueInstallments,Sales,operation-confirmed,"""SalesAgreement.GetDueInstallments""",SalesAgreement.GetDueInstallments,False,False,True,True
+/SalesQuotation,Sales,operation-confirmed,"""SalesQuotation.View""",SalesQuotation.View,False,False,True,True
+/LimoQuotation,Limousine,operation-confirmed,"""LimoQuotation.View""",LimoQuotation.View,False,False,True,True
+/DriversTracker,Limousine,unknown,,,False,False,False,True
+/Location,Limousine,operation-confirmed,"""Location.View""",Location.View,False,False,True,True
+/LimousineTariff,Limousine,operation-confirmed,"[""LimousineTariff.GetTariffs"",""Location.Lookup"",""VehicleType.Lookup"",""Currency.GetFinancialNumberPolicy""]",LimousineTariff.GetTariffs Location.Lookup VehicleType.Lookup Currency.GetFinancialNumberPolicy,False,False,True,True
+/TripType,Limousine,operation-confirmed,"""TripType.View""",TripType.View,False,False,True,True
+/TripBooking,Limousine,operation-confirmed,"""TripBooking.View""",TripBooking.View,False,False,True,True
+/TripGridCustomization,Limousine,operation-confirmed,"""TripGridCustomization.View""",TripGridCustomization.View,False,False,True,True
+/Item,Stock,operation-confirmed,"""Item.View""",Item.View,False,False,True,True
+/UnitsOfMeasures,Stock,operation-confirmed,"""UnitsOfMeasures.View""",UnitsOfMeasures.View,False,False,True,True
+/ItemIssue,Stock,operation-confirmed,"""ItemIssue.View""",ItemIssue.View,False,False,True,True
+/ItemTypes,Stock,operation-confirmed,"""ItemType.View""",ItemType.View,False,False,True,True
+/ItemRequisition,Stock,operation-confirmed,"""ItemRequisition.View""",ItemRequisition.View,False,False,True,True
+/ItemReturn,Stock,operation-confirmed,"""ItemReturn.View""",ItemReturn.View,False,False,True,True
+/StockTransfer,Stock,operation-confirmed,"""StockTransfer.View""",StockTransfer.View,False,False,True,True
+/Transaction,Transportation,resource-only,,,False,False,False,True
+/TransactionItem,Transportation,resource-only,,,False,False,False,True
+/TransportationAgreements,Transportation,resource-only,,,False,False,False,True
+/TransportationAgreementItem,Transportation,resource-only,,,False,False,False,True
+/TransportationTripSheets,Transportation,resource-only,,,False,False,False,True
+/TransportationTrips,Transportation,resource-only,,,False,False,False,True
+/Job,Workshop,resource-only,"{""allOf"":[""Job.GetWorkshopGrid"",{""anyOf"":[""Job.View"",""LubricationJob.View""]}]}",Job.GetWorkshopGrid Job.View LubricationJob.View,False,False,True,True
+/JobEstimation,Workshop,resource-only,"""JobEstimation.View""",JobEstimation.View,False,False,True,True
+/LubricationJob,Workshop,operation-confirmed,"[""LubricationJob.Create"",""Customer.Lookup"",""Vehicle.Lookup""]",LubricationJob.Create Customer.Lookup Vehicle.Lookup,False,False,True,True
+/JobCategory,Workshop,operation-confirmed,"""JobCategory.View""",JobCategory.View,False,False,True,True
+/LabourTariff,Workshop,unknown,,,False,False,False,True
+/LabourActivities,Workshop,operation-confirmed,"""LabourActivities.View""",LabourActivities.View,False,False,True,True
+/WorkOrder,Workshop,resource-only,"""WorkOrder.View""",WorkOrder.View,False,False,True,True
+/workshopVehicles,Workshop,unknown,,,False,False,False,True
+/ImportVehicles,Administration,unknown,,,False,False,False,True
+/CorrectVehicleStatus,Administration,resource-only,,,False,False,False,True
+/ImportSalikTolls,Administration,unknown,,,False,False,False,True
+/ImportDarbTolls,Administration,unknown,,,False,False,False,True
+/ImportFines,Administration,unknown,,,False,False,False,True
+/ImportStaff,Administration,unknown,,,False,False,False,True
+/ImportSuppliers,Administration,unknown,,,False,False,False,True
+/ImportIndividualPartner,Administration,unknown,,,False,False,False,True
+/ImportCompanies,Administration,unknown,,,False,False,False,True
+/ImportCustomers,Administration,unknown,,,False,False,False,True
+/ImportAssets,Administration,operation-confirmed,"""ImportData.AssetsImportData""",ImportData.AssetsImportData,False,False,True,True
+/ImportItems,Administration,unknown,,,False,False,False,True
+/ImportRentalAgreements,Administration,unknown,,,False,False,False,True
+/ImportClosedRentalAgreements,Administration,unknown,,,False,False,False,True
+/ImportLeaseAgreements,Administration,unknown,,,False,False,False,True
+/ImportClosedLeaseAgreements,Administration,unknown,,,False,False,False,True
+/ChecklistItem,Administration,operation-confirmed,"""ChecklistItem.View""",ChecklistItem.View,False,False,True,True
+/ChangeVoucherNo,Administration,unknown,,,False,False,False,True
+/ContactGroup,Administration,operation-confirmed,"""ContactGroup.View""",ContactGroup.View,False,False,True,True
+/Country,Administration,operation-confirmed,"""Country.View""",Country.View,False,False,True,True
+/SponserShip,Administration,operation-confirmed,"""SponserShip.View""",SponserShip.View,False,False,True,True
+/CustomerProject,Administration,operation-confirmed,"""CustomerProject.View""",CustomerProject.View,False,False,True,True
+/CustomerRequest,Administration,operation-confirmed,"""CustomerRequest.View""",CustomerRequest.View,False,False,True,True
+/CustomLookup,Administration,operation-confirmed,"""CustomLookup.View""",CustomLookup.View,False,False,True,True
+/Industry,Administration,operation-confirmed,"""Industry.View""",Industry.View,False,False,True,True
+/Language,Administration,resource-only,,,False,False,False,True
+/ReplacementReason,Administration,operation-confirmed,"""ReplacementReason.View""",ReplacementReason.View,False,False,True,True
+/SaleOrigin,Administration,operation-confirmed,"""SaleOrigin.View""",SaleOrigin.View,False,False,True,True
+/VehicleNotReadyReason,Administration,operation-confirmed,"""VehicleNotReadyReason.View""",VehicleNotReadyReason.View,False,False,True,True
+/VoucherReason,Administration,operation-confirmed,"""VoucherReason.View""",VoucherReason.View,False,False,True,True
+/auditTrail,Administration,unknown,,,False,False,False,True
+/messageLogs,Administration,unknown,,,False,False,False,True
+/DataReset,Administration,خارج الجرد,,,False,False,False,True
+/errorLogs,Administration,unknown,,,False,False,False,True
+/SupportRequest,Support,resource-only,"""SupportRequest.View""",SupportRequest.View,False,False,True,True
+/SupportSlaAgreement,Support,resource-only,"""SupportSlaAgreement.View""",SupportSlaAgreement.View,False,False,True,True

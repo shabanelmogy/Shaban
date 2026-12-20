@@ -8,6 +8,16 @@
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Test runs](QA_EXECUTION_TRACKER.md) · [Defects](DEFECT_REGISTER.md) · [Accounting](ACCOUNTING_VALIDATION_MATRIX.md) · [Integration](INTEGRATION_TEST_MATRIX.md) · [Responsive UI](RESPONSIVE_UI_QA_MATRIX.md) · [Regression](REGRESSION_TEST_MATRIX.md) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md) · [Data Reset](DATA_RESET_COVERAGE.md)
 
+<a id="hosted-frame-37"></a>
+## Hosted menu and report frames · 20 December 2026
+
+[Trial observations](evidence/Z4-20261220-37/hosted-entries.csv) record one rendered path per menu-linked root. Outer document dimensions matched 1366×768 and 390×844 for the sampled states. The workshop list duplicated vehicle identities at both widths. Job and Work Order retained 15 and 8 results respectively after clearing dates and resizing. [Stock and QR evidence](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-grid-37) includes branch switching within the report and a visible door QR preview. Internal clipping, all child modes, RTL, physical devices, print and scan acceptance remain separate.
+
+<a id="fleet-trip-layout-36"></a>
+## Fleet and trip checks · 20 December 2026
+
+[Hosted run](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#fleet-and-trips-36) · English LTR. At 1366×768 with navigation expanded, plate search on the fleet list returned the expected vehicle after clearing the branch filter. At 390×844, expanding the filter panel and switching to fleet number returned the second vehicle. The table had its own horizontal scroll. At both widths the trips grid showed four New airport transfers plus one Finished trip after removing the date filter. The July 16 detail preserved its route and amounts. The list and trip detail document widths matched the viewport. [Back navigation](DEFECT_REGISTER.md#z4-ui04) dropped the cleared date selection in the hosted build. RTL, actual devices, disk output, the native print dialog and a physical printer remain unverified by this run.
+
 Use [T28](END_TO_END_TEST_SCENARIOS.md#t28) with the [UI29 responsive gate](../../../ui/29-verification-expectations.md#responsive-consistency-gate) and [quality gates](../../../master/05-continuous-quality-gates.md). Record the screen, mode, shared owner, local selectors and effective viewport and container breakpoints first.
 
 | ID | Surface | Apply to | Required observation |
@@ -22,6 +32,8 @@ Use [T28](END_TO_END_TEST_SCENARIOS.md#t28) with the [UI29 responsive gate](../.
 | <a id="u08"></a>U08 | Accessible interaction | Every applicable template and local override | Check labels, visible focus, error association, text scaling, translated accessible names, contrast in both themes and keyboard access to every action. Confirm layout at 200% zoom. |
 
 For U07 and U08 include [plan creation](PLATFORM_QA_MATRIX.md#port-19), [plan editing](PLATFORM_QA_MATRIX.md#port-20), both Angular admin entries and the active registration journey. Record the [variant context](QA_EXECUTION_TRACKER.md#scope) separately for each layout. Verify that long prices, features and errors remain readable in the plan preview and that Save and Cancel remain reachable.
+
+[U04 and U05 · workshop return editor](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-ui) · [Eight rendered flows](evidence/Z4-20261219-23/ui.txt) with intercepted HTTP in Chrome Headless. Arabic and English at 360×740, 390×844, 768×1024 and 1366×768. The source action, inline quantities, partial-allocation error, retry and saved summary were checked. [Z4-RET04](DEFECT_REGISTER.md#z4-ret04) passed locally. Physical devices, on-screen keyboard, full hosted workflow and print/export remain pending.
 
 [U03 component evidence](PHASE_ONE_VOUCHER_AUDIT_RESULTS.md#extended-tests) · Debit Note create, 400, 760 and 1240 px host widths. Two 400 px failures in the first run, both passed on repeat. [UI-V01](DEFECT_REGISTER.md#wave-one-follow-up) remains open for device confirmation.
 

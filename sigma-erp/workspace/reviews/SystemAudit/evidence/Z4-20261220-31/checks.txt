@@ -1,0 +1,27 @@
+Z4-20261220-31 | SC10 and SC12 | 20 December 2026 | hosted trial, read only
+ServerAPI operations catalog and host matched the recorded trial. Tenant 1007. TLS certificate verified, ApplicationIntent ReadOnly.
+Only SELECT statements and scope guards. Zero hosted data or schema writes. Local evidence only. No deployment or application changes.
+Final verification against historical and receipt evidence
+Read counts: 20 movements / 6 balances / 30 unit references / 4 fiscal years / 24 months
+Exact ordered comparison: history.csv / 20 rows / 14 fields
+Exact ordered comparison: summary.csv / 6 rows / 6 fields
+Exact ordered comparison: unit-sources.csv / 30 rows / 9 fields
+Exact ordered comparison: periods.csv / 4 rows / 4 fields
+Exact ordered comparison: months.csv / 24 rows / 3 fields
+Exact ordered comparison: pair.csv / 1 rows / 13 fields
+Exact ordered comparison: links.csv / 2 rows / 17 fields
+Offline verification of historical rows at their stored precision
+Checked 20 lines, 15 item timestamps, 3 multi-line single-document groups, 0 cross-document ties.
+Synthetic control found only the intended masked deficit, independently of input order.
+All 6 live summaries agree. Item 28 first -700 and last -8400. No negative intraday company balance hidden at day close.
+Five unmatched returns. Item 2 return preceded the next issue by 968 seconds. Simulated branch 2 for item 5 ends at -2.
+Receipts 6 and 7: no verified duplicate. Keeping both gives 10 units and net 1000. A one-receipt scenario gives 5 units and net 500.
+The control is synthetic and excluded from the trial counts. 18 of 20 rows have no branch. Five earlier returns have no qualifying prior issue for the same job/item, even ignoring branch.
+24 is an unavailable item. Its raw -100 is outside the live summary. The five negative checkpoints for live item 28 all fall in closed periods.
+The branch 2 simulation only applies open-period, previously unassigned movements with corresponding job branch 2. No branch assignments were written.
+GRNs 6 and 7: 20.852164 seconds apart by creation time. Supplier invoice dates differ by seven days. No direct order line, bill line or issue link. No decision to merge.
+Scope is confined to this snapshot. Source rebuild.sql stops on new openings, supplier goods return rows, approved transfers or dated cancellations. No exchange-rate, cost, posting, user interface or hosted write verification.
+Replay from this evidence folder in PowerShell 7
+./check-intraday.ps1
+./verify-trial.ps1 -ServerApiSettings <local path to ServerAPI appsettings.json>
+Suggested documentation commit (not executed): docs(qa): reconcile hosted intraday stock and unresolved receipt links

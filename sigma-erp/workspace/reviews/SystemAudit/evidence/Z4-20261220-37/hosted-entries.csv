@@ -1,0 +1,79 @@
+entry,module,desktop,mobile,observed,operationAcceptance
+/error,Access,,,No menu link in baseline. Not visited,Open
+/UserGuide,UserGuide,1366x768,390x844,Support Guide via /UserGuide/support,Open
+/dashboard,Dashboard,1366x768,390x844,Operations overview and fleet cards,Open
+/DataEntryCorrection,Data Entry Corrections,1366x768,390x844,0 entries,Open
+/DataEntryCorrectionModel,Data Entry Corrections,1366x768,390x844,0 entries,Open
+/DeliveryNote,Equipment Rental,1366x768,390x844,0 December notes,Open
+/TimeSheet,Equipment Rental,1366x768,390x844,0 entries,Open
+/EquipmentQuotation,Equipment Rental,1366x768,390x844,1 December quotation,Open
+/EquipmentRentalOrder,Equipment Rental,,,No menu link in baseline. Not visited,Open
+/EquipmentMasterAgreement,Equipment Rental,1366x768,390x844,1 December agreement,Open
+/Fleet,Sales,1366x768,390x844,7 active vehicles in branch 2,Open
+/SalesAgreement,Sales,1366x768,390x844,0 December agreements,Open
+/DueInstallments,Sales,1366x768,390x844,0 entries,Open
+/SalesQuotation,Sales,1366x768,390x844,0 December quotations,Open
+/LimoQuotation,Limousine,1366x768,390x844,1 December quotation,Open
+/DriversTracker,Limousine,1366x768,390x844,Heading and frame only. No live tracking verified,Open
+/Location,Limousine,1366x768,390x844,36 entries,Open
+/LimousineTariff,Limousine,1366x768,390x844,One Time and Half Day sections,Open
+/TripType,Limousine,1366x768,390x844,16 entries,Open
+/TripBooking,Limousine,1366x768,390x844,1 December trip,Open
+/TripGridCustomization,Limousine,,,No menu link in baseline. Not visited,Open
+/Item,Stock,1366x768,390x844,29 entries,Open
+/UnitsOfMeasures,Stock,1366x768,390x844,11 entries,Open
+/ItemIssue,Stock,1366x768,390x844,0 entries at initial observation,Open
+/ItemTypes,Stock,1366x768,390x844,2 entries,Open
+/ItemRequisition,Stock,1366x768,390x844,0 entries at initial observation,Open
+/ItemReturn,Stock,1366x768,390x844,0 entries at initial observation,Open
+/StockTransfer,Stock,1366x768,390x844,0 December entries. One historical record without dates,Open
+/Transaction,Transportation,,,No menu link in baseline. Not visited,Open
+/TransactionItem,Transportation,,,No menu link in baseline. Not visited,Open
+/TransportationAgreements,Transportation,1366x768,390x844,0 December agreements,Open
+/TransportationAgreementItem,Transportation,,,No menu link in baseline. Not visited,Open
+/TransportationTripSheets,Transportation,1366x768,390x844,December scheduled tab,Open
+/TransportationTrips,Transportation,1366x768,390x844,77 December trips,Open
+/Job,Workshop,1366x768,390x844,0 December entries. 15 after clearing dates,Open
+/JobEstimation,Workshop,1366x768,390x844,0 entries at initial observation,Open
+/LubricationJob,Workshop,1366x768,390x844,Create form via /LubricationJob/create. No save,Open
+/JobCategory,Workshop,1366x768,390x844,17 entries,Open
+/LabourTariff,Workshop,1366x768,390x844,Loading resolved to labour rows. No edit,Open
+/LabourActivities,Workshop,1366x768,390x844,12 entries,Open
+/WorkOrder,Workshop,1366x768,390x844,0 December entries. 8 after clearing dates,Open
+/workshopVehicles,Workshop,1366x768,390x844,15 rows for three vehicles. Hosted duplicate defect Z4-UI05,Open
+/ImportVehicles,Administration,1366x768,390x844,Vehicles,Open
+/CorrectVehicleStatus,Administration,1366x768,390x844,Heading and frame only. No update,Open
+/ImportSalikTolls,Administration,1366x768,390x844,Salik,Open
+/ImportDarbTolls,Administration,1366x768,390x844,Darb,Open
+/ImportFines,Administration,1366x768,390x844,Fines,Open
+/ImportStaff,Administration,1366x768,390x844,Staff,Open
+/ImportSuppliers,Administration,1366x768,390x844,Suppliers,Open
+/ImportIndividualPartner,Administration,1366x768,390x844,Individual Partner,Open
+/ImportCompanies,Administration,1366x768,390x844,Companies,Open
+/ImportCustomers,Administration,1366x768,390x844,Customers,Open
+/ImportAssets,Administration,1366x768,390x844,Assets,Open
+/ImportItems,Administration,1366x768,390x844,Items,Open
+/ImportRentalAgreements,Administration,1366x768,390x844,Rental Agreements,Open
+/ImportClosedRentalAgreements,Administration,1366x768,390x844,Closed Rental Agreements,Open
+/ImportLeaseAgreements,Administration,1366x768,390x844,Lease Agreements,Open
+/ImportClosedLeaseAgreements,Administration,1366x768,390x844,Closed Lease Agreements,Open
+/ChecklistItem,Administration,1366x768,390x844,4 entries,Open
+/ChangeVoucherNo,Administration,,,No menu link in baseline. Not visited,Open
+/ContactGroup,Administration,1366x768,390x844,3 entries,Open
+/Country,Administration,1366x768,390x844,15 entries,Open
+/SponserShip,Administration,1366x768,390x844,3 entries,Open
+/CustomerProject,Administration,1366x768,390x844,7 entries,Open
+/CustomerRequest,Administration,1366x768,390x844,2 requests,Open
+/CustomLookup,Administration,1366x768,390x844,3 entries,Open
+/Industry,Administration,1366x768,390x844,9 entries,Open
+/Language,Administration,1366x768,390x844,14 entries,Open
+/ReplacementReason,Administration,1366x768,390x844,6 entries,Open
+/SaleOrigin,Administration,1366x768,390x844,5 entries,Open
+/VehicleNotReadyReason,Administration,1366x768,390x844,15 entries,Open
+/VoucherReason,Administration,1366x768,390x844,2 entries,Open
+/auditTrail,Administration,1366x768,390x844,1235 rows at observation. No details captured,Open
+/messageLogs,Administration,1366x768,390x844,0 rows at observation. Message Error column,Open
+/DataReset,Administration,1366x768,390x844,Disabled environment notice. No reset,Open
+/errorLogs,Administration,1366x768,390x844,Heading and frame only. No error payload captured,Open
+/SupportRequest,Support,1366x768,390x844,1 request after loading,Open
+/SupportSlaAgreement,Support,1366x768,390x844,1 agreement after loading,Open

@@ -1,0 +1,80 @@
+Z4-20261220-36 | 20 December 2026
+Trial hosting 75 with the existing mixed HTTP/HTTPS setup and a permitted test account.
+Frontend base 17f0ad91 with local changes. No source deployment in this run.
+No physical mobile device, printed page, downloaded workbook or independent acceptance claimed.
+
+Local route check
+Run check-routes.ps1 -FrontendRoot <path to SiGmaAngularFrontEnd> in PowerShell 7.
+The script inserts a temporary test with the frozen paths, runs only this specification and
+removes its own unchanged temporary file. The registry passed 78/78 ChromeHeadless checks.
+47 policy matches = 46 explicit grants or combinations plus one linked-user guide.
+31 fallback paths. unmapped-routes.csv covers those paths exactly. A reviewed server operation
+does not imply the same grant is ready to be adopted in the UI. No new grants were added.
+Checks used null, an empty role, the union of keys collected from each resolved requirement and
+an unrestricted tenant administrator. These checks do not prove minimal grants, plan flags,
+endpoint enforcement or every child route. No data reset was invoked.
+
+Local UI
+Vehicle, QR, workshop and CSV baseline 82/82. Retest 84/84 including two new Excel tests.
+Each XLSX blob was parsed after the Angular action. The download anchor was intercepted.
+The summary and detailed sheets have one data row and 7 and 14 columns respectively.
+The full fleet number is included in the detail sheet. The matching print row was prepared,
+not physically printed. Access expiry cleared the print data.
+TripBooking 14/14, including two new filter regression tests. Twelve overlap Z4-35.
+Both final suites had zero console ERROR entries. ESLint and TypeScript exited 0.
+npm run test -- --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/shared/components/csv-import-workspace/**/*.spec.ts" --include="src/app/modules/shared/components/import-csv/**/*.spec.ts" --include="src/app/modules/Workshop/LabourTariff/**/*.spec.ts" --include="src/app/modules/Workshop/workshopVehicles/**/*.spec.ts" --include="src/app/modules/Fleet/Vehicle/**/*.spec.ts" --include="src/app/modules/Fleet/VehicleQRLabel/**/*.spec.ts"
+npm run test -- --watch=false --browsers=ChromeHeadless --progress=false --include="src/app/modules/Limousine/TripBooking/**/*.spec.ts"
+./node_modules/.bin/eslint.cmd "src/app/modules/Fleet/Vehicle/components/list/list-access.spec.ts" "src/app/modules/Limousine/TripBooking/components/list/list.component.ts" "src/app/modules/Limousine/TripBooking/components/list/list.component.spec.ts"
+./node_modules/.bin/tsc.cmd --noEmit -p tsconfig.json --pretty false
+
+Trial readback
+Login succeeded. The dashboard vehicle card opened the register.
+1366 x 768 / FleetVehicle: branch 2 returned no match for DXB-B-41340. Clearing only the list
+branch filter returned exactly one row, BMW 3 Series, Premium Automatic Sedan, FL-1340.
+390 x 844 / FleetVehicle: expanding filters and changing to fleet FL-1341 returned one row,
+DXB-B-41341, same make/model and new class, Default Branch. The grid scrolled internally.
+The report action returned control. The browser could not verify print output or disk download.
+TripBooking branch 2 with the December default showed one entry. Clearing the range showed five.
+The four July rows were New on both viewports. Matched gross amounts 126, 131.25, 147 and 157.50.
+The July 16 detail showed Abu Dhabi to AUH, amount 150, tax 7.50, total 157.50.
+Back restored the December default unexpectedly. Fixed locally and tested, hosted retest pending.
+Document width equalled viewport width on both lists and trip details. Viewport override reset.
+
+Trial repair: synthetic New trips 51 to 54 only, 1007, open July 2026.
+Read trip-review.sql before the write. For missing-branch trips without a live invoice:
+2025 New 20, 2026 New 4, 2026 Finished 1. Four unlinked 2026 New trips had a zero fare,
+an external flag without a supplier or external vehicle details and a stale billed flag.
+No invoice headers or lines, customer attachments, history or assigned vehicle or driver.
+Inspected current TripBookingService requirements. Used branch 2, valid internal compact vehicles
+65, 93, 109 and 112 without a conflicting booking, agreement, movement, workshop or trip use.
+Synthetic airport transfers within the same open month. Customer and identifiers retained.
+Fares are demonstration values. The common tax percentage was 5. Guest text was replaced
+and dummy phone and email fields cleared. Contacts and before images remain private.
+Recovery set %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-36
+before.json, desired.json, plan.sha256 and new-trips.ps1. Verified TLS and trial register.
+A serializable transaction compared every stored trip column except SQL-generated RowVersion.
+Rehearse: four rows, rolled back. A fresh read confirmed four original rows.
+Round-trip: 4 restored before rollback
+Mode=Rehearse rows=4 committed=False
+Mode=Apply rows=4 committed=True
+Verify: zero differences
+Mode=RehearseRestore rows=4 committed=False
+Verify: zero differences
+
+trip-check.sql
+activeTrips,missingBranch,missingInClosedYear,missingInOpenYear
+32,26,25,1
+trips,vehicles,matchingCars,unbilledNew,validDates,charges,tax,gross,taxMatched
+4,4,4,4,4,535.00,26.75,561.75,4
+overlappingVehicles
+0
+linkedTrips
+0
+Reran Z4-35 source-check.sql. The four result sets were unchanged.
+Exclude the five legacy header-only links from branch repair. The remaining 2026 trip
+has mismatched booked/vehicle types and assignment timestamps after finish. No editing.
+
+Suggested commits
+fix(limousine): preserve cleared trip date range on return
+test(fleet): read back filtered summary and detail workbooks
+docs(audit): record role coverage, fleet checks and reversible demo trip repair

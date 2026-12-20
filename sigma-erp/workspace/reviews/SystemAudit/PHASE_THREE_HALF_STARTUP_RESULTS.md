@@ -76,3 +76,37 @@ Four sign-ins completed without 503 or repeat POST. Both injected GET resets rec
 2. Compare independent idle periods with the same filters, browser widths and known build. Capture OPTIONS and login separately, then snapshot, visible dashboard, first and repeated lease loads. Record failed requests, retries and any 503. Obtain process start, server timing and dependency logs if available. Measure the internal subscription check separately from the health probe.
 3. Confirm the 24-row cohort, session isolation and authorization again. For formal thresholds follow [D12](PERFORMANCE_AND_RECOVERY.md#targets). No performance sign-off from the small samples. Financial review, physical device, printer and Arabic print acceptance remain independent.
 4. To roll back, restore the matching prior UI bundle and the corresponding ERP, Security and Subscription API builds. No database rollback is necessary. StartupWarmup:Enabled controls optional ERP work independently of browser requests.
+
+<a id="fx-recheck-19"></a>
+## 19 December 2026 · FX-H11 follow-up on the trial sites
+
+The 3.7 browser run saw a connectivity alert and a saved-translation load failure after idle. Reload recovered. The failing HTTP response was not captured. Before the bill-message deployment, startup on 74 and 81 returned 204 in 594 and 860 ms. Health on 10 and the root on 75 returned 200 in 699 and 600 ms. Language options took 848 ms. English and Arabic returned 200 in 2557 and 2866 ms.
+
+After the site 74 publication, the first measured authenticated read of bill 14 returned 200 in 25,691 ms. Two subsequent reads of the same route took 929 and 578 ms. Warm probes on 74 and 81 returned 204 in 519 and 754 ms. Sites 10 and 75 returned 200 in 753 and 590 ms. English and Arabic both returned successful payloads in 3423 and 2830 ms with correct direction flags and the site 75 origin allowed. Decoded response sizes were 1,056,012 and 1,309,045 bytes. These samples do not measure wire compression or isolate the cause of latency. This was a post-deployment read, not an independent idle interval or a measured login. Keep FX-H11 open until an idle browser run captures the request, response and retry. No 503 was observed in these probes.
+
+### Warm preflight on 19 December
+
+The language bootstrap requests Language/Options before Localization/Runtime. Both keep the read during navigation. The shared HTTP error interceptor displays the offline dialog on a status-zero response even when the request opts out of normal error dialogs. The translation service separately retains existing text and surfaces the load error. Both notices can therefore have one cause. The original network event was not captured.
+
+With site 75 as Origin and GET requesting authorization and x-skip-error-interceptor, OPTIONS on 74 returned 204 for options, English and Arabic in 559, 403 and 419 ms. All three allowed the exact origin, GET and both requested headers. These preflights sent no credentials. The next idle capture must separate both OPTIONS requests, the two GETs, any browser cancellation and the gateway response.
+
+<a id="pf09-cold-retest-19"></a>
+## 19 December 2026 · authenticated idle retest
+
+The five hosted entry points responded during the same check. Site 74 startup returned 204 in 416 ms, site 81 startup returned 204 in 659 ms, site 10 health returned 200 in 642 ms, site 75 root returned 200 in 533 ms, and site 14 root returned 200 in 1154 ms. After a 35-second idle interval, a fresh login on site 81 returned 200 in 1014 ms. The first authenticated Dashboard/Snapshot ownership own and fleetType rental read on site 74 returned 200 in 25,338 ms. A second ownership all and fleetType all read returned 200 in 1,069 ms. Language options returned 200 in 441 ms and the English runtime dictionary returned 200 in 2,463 ms.
+
+No 503 appeared. The first filtered snapshot remains the measured slow path. These two reads do not justify a performance sign-off. The likely warm-up effect remains a follow-up for PF09 and FX-H11.
+
+<a id="pf09-repeat-19"></a>
+## 19 December 2026 · repeated idle comparison
+
+A second isolated run logged in after 35 seconds of inactivity and then requested the same dashboard filters. The first all/all read returned 200 in 572 ms, the following own/rental read returned 200 in 460 ms, and the repeated all/all read returned 200 in 454 ms. This run produced no 503. Together with the earlier 25,338 ms filtered read, the evidence points to an intermittent cold-path delay rather than a consistently slow filter. Keep PF09 open for process-level timing instead of adding a cache based on this small sample.
+
+<a id="pf09-browser-19"></a>
+## 19 December 2026 · Browser sign-in after session expiry
+
+Chrome reached the dashboard route on site 75 in 3,237 ms from initiating the sign-in click after the previous session expired. This interval includes browser automation and route navigation. It does not measure the snapshot API or time to final paint. The dashboard subsequently showed 63 vehicles and 4 open agreements for Demo Branch 02 at 1440×675 and 390×844 in the same session. Document widths were 1440 and 390 CSS pixels respectively. Restored the viewport. A browser dialog interrupted the [statement follow-up](PHASE_THREE_SEVEN_CURRENCY.md#fx-workbook-19). No verified process restart or independent mobile login in this sample.
+
+At 08:09 Cairo, sequential anonymous GET probes returned 204 on 74 startup (452 ms), 200 on 75 root (664 ms), 204 on 81 startup (797 ms), 200 on 10 health (745 ms) and 200 on 14 root (760 ms). No 503 in these probes. These requests do not exercise authenticated dashboard reads.
+
+The ERP ErrorLogsMiddleware captures unexpected exceptions and 5xx responses. A successful 25,338 ms response does not enter that log. DashboardController.Snapshot delegates to GetSnapshotAsync without its own duration breakdown. For the next slow sample, correlate UTC request time, server process start, access and subscription reads, SQL duration and total request time. FX-H14 and FX-H16 track the same slow sample. No new evidence of a second incident or a confirmed cause. PF09 and FX-H11 remain open.

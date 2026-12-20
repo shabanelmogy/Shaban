@@ -1,0 +1,33 @@
+Z4-20261220-40 | 20 December 2026 | Hosted phase-four closing retest
+Scope: trial subscription 1007, site 75, demo account string1005@string1005.com, Demo Branch 02.
+
+Vehicle display correction
+- Vehicle has no standalone Name column in the inspected schema. The random values seen in selectors are Vehicle.No values.
+- Independent post-read after Z4-38: 78 live vehicles, 78 distinct normalized VEH-#### values, 0 random VEHICLE-* values and 0 blank values.
+- Make/model display values were inspected in the hosted fleet/workshop list and remain populated. No plate, model, branch, financial link, QR label or document row was changed by the normalization.
+
+T39 hosted quantity cycle
+- Existing approved issue ITEMISSUE-639333206151462058, job JOB-639008568548418323, item فلتر تكييف - 4, quantity 1.
+- New issue ITEMISSUE-639333210569256214 was saved in the UI for the same job and item, quantity 1, source Demo Branch 02, then approved.
+- The approval dialog confirmed inclusion in stock. The approval history recorded the user and time.
+- Existing hosted return ITEMRETURN-639333206931870280 for the same job/item, quantity 1, was approved earlier in this cycle.
+- Items Issue Report showed two rows, issue numbers 11 and 12, quantity 1 each. Items Return Report showed one row for issue 11, quantity 1. Stock Summary showed quantity 9 for item code 0000000004 after the two issues and one return.
+- Unit cost and amount remained unavailable in the report because the historical job-item price source is absent. The quantity/reversal part passes. Cost reconciliation remains blocked pending a trusted valuation source and D26.
+
+T40 hosted transfer cycle
+- STOCKTRANSFER-639333202952932618 moved three units of فلتر تكييف - 4 from Demo Branch 02 to Demo Branch 03.
+- Save and approval succeeded. Reversal was accepted with a reason and the approval/reversal history remained visible.
+- The transfer quantity and source/destination branch values matched the local T40 expectation. No duplicate transfer reference was observed.
+
+UI and output retest
+- Items Issue Report was opened at desktop and 390x844 CSS viewport. Filters collapsed on mobile, the table remained available, and no horizontal page-level layout failure was observed.
+- Print was invoked on the report. No preview window or printable artifact was exposed to the automation session.
+- Export to Excel was invoked on Stock Summary and Items Issue Report. No file appeared in the browser Downloads folder during this session, so download acceptance is not claimed.
+
+Disposition
+- Vehicle display-number sub-gate: PASS.
+- Hosted T39 quantity/reversal: PASS for quantity, PARTIAL for cost.
+- Hosted T40: PASS for save, approval and reversal.
+- Mobile report layout: PASS for observed viewport.
+- Print/download evidence: BLOCKED for independent artifact/device proof.
+- Phase-four final acceptance remains OPEN for D25/D26 owner or finance decision, valuation-to-ledger reconciliation, physical printer/device evidence, Vitest browser package installation, and independent financial/external acceptance.

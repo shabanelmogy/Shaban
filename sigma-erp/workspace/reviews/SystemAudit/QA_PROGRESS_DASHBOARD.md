@@ -8,7 +8,65 @@
 
 [Plan](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md) · [Readiness](EXECUTION_READINESS.md) · [Progress](QA_PROGRESS_DASHBOARD.md) · [Vouchers](VOUCHER_QA_VARIANTS.md) · [Lifecycle](DOCUMENT_LIFECYCLE_MATRIX.md) · [Platform](PLATFORM_QA_MATRIX.md) · [Performance and recovery](PERFORMANCE_AND_RECOVERY.md) · [Attempts](QA_EXECUTION_TRACKER.md#attempts) · [Acceptance](QA_ACCEPTANCE_CRITERIA.md)
 
-## Current position · 2026-12-18
+## Current position · 2026-12-20
+
+[Phase 3.7](PHASE_THREE_SEVEN_CURRENCY.md) · [FX01–FX11](QA_EXECUTION_TRACKER.md#currency-settlement) in progress. The earlier focused checks passed 144/144 on the backend and 24/24 in Chrome with intercepted HTTP. [Cash valuation 2](PHASE_THREE_SEVEN_CURRENCY.md#cash-retest) was posted once under concurrent retry and reversed on the trial server. Hosted statements and ageing matched after FX corrections. [Finance review](PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md) pending. Five sites published. See [hosted checks](PHASE_THREE_SEVEN_CURRENCY.md#hosted) for actual transactions and outstanding acceptance.
+
+[Phase 4 local results](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-11) include 152/152 access and workshop checks, 19/19 SQL stock cases and one additional SQL [branch isolation check](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#access-retest). [Open valuation differences](DEFECT_REGISTER.md#z4-val01) include zero value without opening stock and a 75 difference across branch totals after transfer. [SC01–SC12](QA_EXECUTION_TRACKER.md#stock-costing), the 78-entry review and financial acceptance remain open.
+
+[Z4-12 receipt editing and approval](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-edit) passed two focused backend groups of six cases and eight Angular checks. [Read-only trial history](DATA_CORRECTION_REGISTER.md#sc12-dec19) found 18 effective lines without a branch, including five unmatched returns. Stock corrections and financial acceptance remain open.
+
+[Z4-13 supplier posting](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#bill-reconciliation) passed 27 SQL cases and a later four-case billing run with three overlaps. After a higher-priced purchase and split credits, the stock debit was 141.79 for eight units while the stock report showed zero. [Branch and unit simulation](DATA_CORRECTION_REGISTER.md#sc12-rehearsal) rolled back locally. Of 18 unassigned lines, 15 fall in closed periods and three have unresolved source or quantity conflicts.
+
+[Z4-14 independent costing model](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#cost-model) passed 54/54 checks. [Returning the last unit](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#bridge) exposed a residual-value risk in the original-price proposal. Finance must decide how to value the return and account for the difference. No application, data, acceptance or screen-count change.
+
+[Z4-15 stock access and recovery](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#sql-boundaries) passed 9/9 local SQL tests including two lost HTTP responses and 25/25 Angular component tests. A cancelled transaction left no decision. Losing the response after commit left exactly one decision. Hosted and financial acceptance remain open.
+
+[Z4-16 settings and workshop](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) passed 12/12 backend checks including five SQL cases and 33/33 Angular checks. Return reasons and job quality requirements affected operations. The receipt choice controlled issue creation and the supplied job price stayed unchanged in both pricing configurations. No policy change.
+
+[Z4-17 receipt preference](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-preference) passed 45/45 local Angular tests, ESLint and the development build. A new stock receipt in the base currency respects the company default and the user's override. Hosted verification of the full cycle remains open.
+
+[Z4-18 workshop posting](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#job-posting) passed 17/17 backend and 36/36 Angular checks locally. A competing receipt was rejected. Customer invoicing, revenue cost centre and vehicle release passed. [Stock at zero units](DEFECT_REGISTER.md#z4-val02) retained a debit of 250. Cost recognition, hosted workflow and finance review remain open.
+
+[Z4-19 workshop closing](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-close) passed 126/126 selected backend tests locally on rerun. Workshop revenue now follows the vehicle on each charge, and draft edits preserve journal history and branch ownership. Month-end and year-end both left a stock debit of 250 at zero units. Annual closing transferred 300 to retained earnings. The [11 timing scenarios](evidence/Z4-20261219-19/timing.csv) are illustrative. Cost recognition under D26, hosted checks and financial acceptance remain open.
+
+[Z4-20 workshop return dates](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-dates) passed 88 distinct local tests including [9 SQL cases](evidence/Z4-20261219-20/sql.csv). Future issues cannot cover earlier returns. Competing return approval and issue cancellation produced one commit and one conflict. Daily quantity coverage is separate from return valuation under D26. Financial and hosted acceptance remain open.
+
+[Z4-21 workshop return references](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-source) passed [12 SQL tests](evidence/Z4-20261219-21/sql.csv), including three new cases. Paged and complete output agreed. The report excludes future-dated and nonpositive issues. [19 independent allocation checks](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#return-source) showed why an inferred header cannot determine return cost. D26 and hosted acceptance remain open.
+
+[Z4-22 workshop source links](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-source-links) passed 10/10 local SQL tests and 22/22 Chrome component checks. The editor allocates a return across issue lines, preserves splits on edit and uses the correct action permission. Matching issue and return IDs no longer exclude a valid source. Runtime migration, hosted workflow, visual checks, print/export, D26 and external acceptance remain open.
+
+[Z4-23 return editor and competing approvals](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-ui) passed 31/31 Chrome component checks including eight real-template flows with intercepted HTTP, and 5/5 local SQL tests. Allocation and saved details fit at 360, 390, 768 and 1366 px in Arabic and English. Competing drafts could not silently use a different issue. Runtime migration, hosted workflow, devices, output, valuation and acceptance remain open.
+
+[Z4-24 workshop return capacity](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-legacy) passed 15/15 local SQL cases after two failures in the initial three. Legacy returns now reduce the individual limits without receiving invented links. The server checks the combined allocation. Two lines on one issue retain a single report reference. Hosted migration, valuation and acceptance remain open.
+
+[Z4-25 detailed stock valuation](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#opening-cutoff) passed 11 local SQL cases and one in-memory reversal check after three new tests exposed later opening journals repricing earlier days. Dated unit costs and quantities now use the same cutoff. The opening-only valuation basis, D26 and hosted acceptance remain open.
+
+[Z4-26 detailed stock export](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#period-workbook) passed 4/4 Chrome checks. Two translated flows parsed four XLSX files and rejected stale and incomplete output. Two summary access checks passed. HTTP was intercepted and print invocation simulated. Hosted and physical verification remain open.
+
+[Z4-27 stock openings](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-replacement) passed 16 distinct local cases including 13 SQL tests. Existing branches survived replacement, reductions could not overdraft stock and January ledger and trial balances agreed. The missing branch selector was addressed in Z4-28. Historical replay, D26 and hosted acceptance remain open.
+
+[Z4-28 stock opening branches](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-branches) passed 10 local SQL and 13 Chrome cases. An item can open in two branches without pooling availability. New rows require a writable branch. Existing unassigned rows retain their identity. The editor passed Arabic and English layout checks at 390, 768 and 1366 px with intercepted HTTP. Hosted and independent acceptance remain open.
+
+[Z4-29 opening history](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-history) passed 16 local SQL tests including six new cases. Reductions and deletions now check earlier day-end quantities even after replenishment or cancellation. [D26 sensitivity](PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#reversal-sensitivity) identified a 50 difference in closing value at the same 12 units. Intraday sequencing, hosted data review and independent acceptance remain open.
+
+[Z4-30 intraday stock](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-intraday) passed 27 distinct SQL cases after correcting two receipt fixtures. Later replenishment cannot cover earlier consumption on opening reduction or receipt unapproval. Final void retains its own date. Identical timestamps share a checkpoint. Hosted validation, D26 and independent acceptance remain open.
+
+[Z4-31 hosted stock](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-intraday) matched 20 movements and six live item totals in the trial. All three equal-time groups were within one document each. Item 28 remains at −8400, 18 lines lack branch assignments, and five workshop returns have no earlier issue for the same job and item. [Receipts 6 and 7](DATA_CORRECTION_REGISTER.md#sc12-dec20) remain separate pending source evidence. Read-only review. No hosted action or deployment test.
+
+[Z4-32 local stock demo](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-demo-rehearsal) passed five SQL tests and a separate repeat of the full cycle. Branch totals 18 and 3 reconcile to 21. Three balanced bills debited inventory by 3325. The report still shows zero without an opening. [All seven branch choices](DATA_CORRECTION_REGISTER.md#sc12-demo-rehearsal) failed at least one check. Hosted data, D26 and external sign-off remain open.
+
+[Z4-33 hosted catalogue](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#hosted-demo-catalog) corrected 14 unlinked trial items for company 1007. Of 29 live items, 22 now have a unit. Rechecking the same set found zero differences. All 20 movements and six balances matched the original evidence. [Seven linked exceptions](DATA_CORRECTION_REGISTER.md#sc12-catalog-repair) and account-level verification remain open.
+
+[Z4-34 vehicle display](QA_EXECUTION_TRACKER.md#vehicle-display-run) corrected 70 trial fleet cards and two QR labels. All 78 non-deleted vehicles have distinct plate-based displays. [Phase 4 remains open](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#vehicle-display-review). Vehicle counts do not measure screen coverage.
+
+[Z4-35 operating cycles](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#operations-35) passed 245 distinct server cases and 308 ChromeHeadless cases across focused runs. SQL Express covered trip billing, transport and hourly billing retries, and asset depreciation. [Hosted review](DATA_CORRECTION_REGISTER.md#operations-history-35) reconciled 30 daily equipment periods and flagged five legacy limousine links. The 78-entry inventory is reconciled structurally. Screen acceptance remains open.
+
+[Z4-37](QA_EXECUTION_TRACKER.md#hosted-37) reached one path for each of the 71 menu-linked roots at two widths. Seven other roots have no menu link. These are observations, not accepted operations. The workshop vehicle list fix awaits hosted retest. [Demo labels and years](DATA_CORRECTION_REGISTER.md#fleet-37) were updated on the trial. The historical stock deficit, D26 and owner acceptance remain open.
+
+[Z4-38](QA_EXECUTION_TRACKER.md#hosted-38) normalized 52 random or empty vehicle internal numbers on the hosted trial. Independent readback returned 78 distinct `VEH-####` values and no changes to plates, relationships, QR labels or financial documents. The vehicle-data sub-gate passed. Phase 4 remains open for D25, D26, hosted write/approval, print/device checks and independent financial/external acceptance.
+
+[Z4-36](QA_EXECUTION_TRACKER.md#route-run-36) verified two hosted vehicle searches, four repaired trips and read-only detail navigation at desktop and mobile viewport widths. A lost trip date filter was fixed locally. The [31 fallback paths](evidence/Z4-20261220-36/unmapped-routes.csv) have a separate review list. No screen closure or finance acceptance was added.
 
 [Phase 3.6](QA_EXECUTION_TRACKER.md#date-range-layout) · Date range clipping was reproduced with expanded navigation. Local checks passed on 17 routes and the hosted retest passed on three routes in both directions. Physical display verification remains open. No screen counts changed.
 
@@ -155,3 +213,18 @@ The 10 temporary CustomerMVC views are held in the [retirement inventory](PLATFO
 | Z2-20261216-04 | Runtime and output · Codex | U04 started | 8/8 backend, 47/47 components, four races | Core 10 / 0 / 0 / 18 plus 52 open | 1 deferred | No module rate | [B22–B28](QA_EXECUTION_TRACKER.md#wave-two-04) | Open · D03 and operator acceptance pending |
 | Z2-20261216-03 | Billing and procurement · Codex | 13 partial cases | 93/93 backend, 20/20 components | Core 10 / 0 / 0 / 19 plus 51 open | 1 deferred | No module rate | [B15–B21](QA_EXECUTION_TRACKER.md#wave-two-03) | Open · D03 and operational checks pending |
 | {cycle} | owner | pending | 0 | pending | pending | not measured | references | open |
+
+19 December 2026 · [Hosted cash cards verified](PHASE_THREE_SEVEN_CURRENCY.md#cash-cards-hosted) on three viewport sizes. After idle the saved translations failed to load once, then recovered on reload. Follow up [FX-H11](PHASE_THREE_HALF_STARTUP_RESULTS.md#fx-recheck-19). The [bank mappings](DATA_CORRECTION_REGISTER.md#fx-bank-repair) were corrected. Financial and external acceptance remain open.
+
+<a id="fx-bank-status"></a>
+19 December 2026 · [Bank disposal on site 74](PHASE_THREE_SEVEN_CURRENCY.md#bank-disposal-hosted) consumed valuation 3 and closed account 235 at zero. All 7 journals balanced. [Combined reconciliation](PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md#bank-review) matched 14 statement lines and seven cutoffs per party. Bill 14 retained its supplier date and passed approval after a new demo recognition date. Fees, internal transfers, startup after idle, restricted access, load, financial and external checks remain open.
+
+<a id="remaining-hosted-checks"></a>
+19 December 2026 · [Hosted completion retest](PHASE_THREE_SEVEN_CURRENCY.md#remaining-ui-checks) passed login, dashboard rendering, balanced customer statement data and responsive width checks. Print invocation, Excel download, physical device and external financial acceptance remain open. The first filtered dashboard read after idle remains the measured PF09 slow path.
+
+<a id="financial-repeat-status"></a>
+19 December 2026 · [Financial reconciliation repeat](PHASE_THREE_SEVEN_CURRENCY.md#financial-review-repeat-19) confirmed seven balanced hosted journals and zero net balance on the documented currency accounts. The idle comparison was fast on its second run, so the first slow read remains an intermittent follow-up rather than a closed defect.
+
+19 December 2026 · [Statement workbook validation](PHASE_THREE_SEVEN_CURRENCY.md#fx-workbook-19) passed in memory for both exports. [Browser sign-in and site probes](PHASE_THREE_HALF_STARTUP_RESULTS.md#pf09-browser-19) succeeded. Hosted file saving, native output, physical devices, finance and the cause of the intermittent delay remain open.
+
+في إعادة [Z4-40](PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-40) نجحت دورة T39 المستضافة من حيث الكمية والعكس، ونجح T40 في الحفظ والاعتماد والعكس. استقر رصيد صنف الديمو `0000000004` عند 9 بعد صرف وحدتين ومرتجع وحدة. عولجت أرقام المركبات العشوائية بالكامل في Z4-38، ولا يوجد حقل اسم مستقل يحتاج كتابة. فحص 390×844 مرّ بصريًا. لم يظهر ملف تنزيل أو معاينة طباعة مستقلة في جلسة الأتمتة، وتظل مطابقة التقييم بالأستاذ وقرارات D25/D26 والاعتماد المالي والخارجي مفتوحة.

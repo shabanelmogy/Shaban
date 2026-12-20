@@ -1,5 +1,73 @@
 # Sigma documentation changes
 
+## 2026-12-19 — Workshop return source links
+
+Recorded [source-line persistence and validation](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-source-links). Generated the local migration but did not apply it. The editor picker and D26 valuation remain open.
+
+## 2026-12-19 — Workshop return source eligibility
+
+Recorded [issue reference eligibility](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-source) and [19 independent allocation examples](workspace/reviews/SystemAudit/PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#return-source). The displayed issue number cannot establish historical cost.
+
+## 2026-12-19 — Workshop return dates
+
+Recorded [daily issue coverage for returns](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-return-dates) and the difference between a valid ending quantity and an uncovered return on an earlier day. Inventory valuation and financial acceptance remain open.
+
+## 2026-12-19 — Workshop revenue and year-end stock reconciliation
+
+Recorded the [SQL closing cycle and vehicle attribution](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#workshop-close) and the [cost timing alternatives](workspace/reviews/SystemAudit/PHASE_FOUR_MOVING_AVERAGE_DESIGN.md#job-cost-timing). The costing decision remains open.
+
+## 2026-12-19 — Workshop invoicing and stock reconciliation
+
+Recorded the [partial receipt, job issue, supplier and customer posting cycle](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#job-posting), cost centre checks and vehicle release. Tracked the remaining stock debit separately from sales revenue.
+
+## 2026-12-19 — Job issue preference on new stock receipts
+
+Updated the [Common settings inventory](references/settings/COMMON_SETTINGS_BY_SCREEN.md) and [receipt checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-preference). The editor now reads the company default and clears a hidden job ID on creation when the user opts out. The two approvals remain separate.
+
+## 2026-12-19 — Workshop and inventory settings
+
+Recorded [settings persistence and operational checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#settings-sql) for return reasons, job quality, receipt-generated issues and job prices. Updated the [settings matrix](workspace/reviews/SystemAudit/SETTINGS_MASTER_MATRIX.md#stock-policy) to distinguish saved preferences from observed behavior.
+
+## 2026-12-19 — Stock approval recovery and report scope
+
+Recorded [local approval and transfer checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#sql-boundaries) covering cancellation before commit, lost responses after commit, restricted branch reports, company isolation and Angular state recovery. Only test files and audit evidence changed.
+
+## 2026-12-19 — Inventory valuation comparison
+
+Added a [draft costing design](workspace/reviews/SystemAudit/PHASE_FOUR_MOVING_AVERAGE_DESIGN.md) and [54 independent checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#cost-model) covering late supplier bills, branch transfers, cost allocation and last-unit returns. D26 remains open. No changes to the application, journals or hosted data.
+
+## 2026-12-19 — Supplier posting and stock history
+
+Added [SQL Server supplier posting and credit checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#bill-reconciliation), corrected the provider recorded for the earlier in-memory procurement test and documented a [local branch and unit rehearsal](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#sc12-rehearsal). The hosted trial was read only.
+
+## 2026-12-19 — Receipt edits and historical inventory
+
+Recorded [the receipt edit fix and approval tests](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#grn-edit), separated the general setting from the document choice and added the [read-only trial stock reconciliation](workspace/reviews/SystemAudit/DATA_CORRECTION_REGISTER.md#sc12-dec19). No data changes.
+
+## 2026-12-19 — Phase four inventory retest
+
+Recorded [completed local runs](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#z4-11) separately from stopped attempts. Verified issue visibility, approval replay, workshop usage and historical quantity reports. Corrected the equal-cost transfer example and documented the [75 branch valuation difference](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#transfer-valuation).
+
+## 2026-12-19 — Phase four started
+
+Recorded [workshop and inventory checks](workspace/reviews/SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md), interface fixes, isolated SQL Server approval tests and an [open valuation finding](workspace/reviews/SystemAudit/DEFECT_REGISTER.md#z4-val01). Cost policy and prior financial approvals remain open.
+
+## 2026-12-19 — Statement exports and startup follow-up
+
+Recorded [two workbook read-backs and stale-output checks](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md#fx-workbook-19) and [browser timing after session expiry](workspace/reviews/SystemAudit/PHASE_THREE_HALF_STARTUP_RESULTS.md#pf09-browser-19). Hosted file saving and external acceptance remain open.
+
+## 2026-12-19 — Hosted EUR bank cycle
+
+Updated the [phase 3.7 evidence](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md#bank-disposal-hosted), [current currency scope](workspace/reviews/CURRENCY_CURRENT_STATE.md), bank mappings, trial documents, approval diagnostics and [finance worksheet](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md#bank-review). Preserved the earlier cutoffs and added the combined totals. Separated the post-publication latency measurements from the unresolved idle alert.
+
+## 2026-12-18 — Currency settlement audit
+
+Started [phase 3.7](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md) before inventory. Track preview, ledger, banking, historical and external checks independently. The second pass added a balanced journal projection, validated historical contributions and fixed opposite-side allocation checks. Read-only trial inventory found no identified foreign journals. The third pass verified valuation posting and void with rollback in SQLite, tightened replay checks and tested both contribution slices plus isolated SQL Server lock contention. Added a standalone read-only settlement page, separate customer and supplier filters, and a calculator for dated rates. The new route is tracked separately from the 14 December snapshot. No change to the foreign posting gate.
+
+## 2026-12-18 — Inventory and workshop costing plan
+
+Added [phase 4.2.1](workspace/reviews/SystemAudit/PHASE_FOUR_STOCK_COSTING_PLAN.md) and 12 planned subcases. Separated current branch shortage checks from a possible negative-stock exception and the proposed moving-average comparison. Linked the setting, financial, regression and historical verification steps. No application, data or policy change.
+
 ## 2026-12-18 — Filter range visibility
 
 Added [phase 3.6 observations](workspace/reviews/SystemAudit/evidence/Z36-20261218-01/README.md) and updated the U02 check to verify text fit independently from page overflow. Recorded local results, the five-site rollout and 174 hosted checks in both directions. Physical display verification remains open.
@@ -1098,3 +1166,23 @@ archived with updated links. Business contracts and application source are uncha
 Earlier entries, including their original source-only and owner-verification
 qualifications, are preserved in
 [the previous changelog](archive/2026-10-23/CHANGELOG-before-current-state.md).
+
+## 2026-12-18 — Hosted FX reconciliation and output
+
+Reconstructed the earlier [phase 3.7 record](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md) from available evidence. Recorded the hosted approval defects, trial data, cancellation, partial revaluation, replacement settlement, ledger and ageing retests, and separate [finance review](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_FINANCE_REVIEW_AR.md). Tracked native print and download checks separately from in-memory workbook tests.
+
+## 2026-12-18 — Cash revaluation and bank disposal
+
+Recorded [phase 3.7 cash replay](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md#cash-retest), weighted disposal, receipt matching after valuation, hosted duplicate submission and reversal. Added an open finance check for journal 251. The isolated month-close test did not change any hosted period.
+
+## 2026-12-19 — Hosted cash cards and post-idle check
+
+Documented [the responsive retest](workspace/reviews/SystemAudit/PHASE_THREE_SEVEN_CURRENCY.md#cash-cards-hosted), verified the deployed frontend bundle and kept the startup connectivity issue open. Recorded the two trial bank links pending review.
+
+## 2026-12-19 — Remaining hosted acceptance
+
+Published the current hosted-development Angular bundle to site 75 after a successful production build and 24 focused currency screen tests. Recorded the authenticated idle retest, balanced customer statement, responsive width checks, native print invocation and the unobservable Excel download in the phase 3.7 and phase 3.5 evidence. The first filtered dashboard read remains a measured warm-up risk. Device, printer, download, financial and external acceptance remain open.
+
+## 2026-12-19 — Performance and acceptance follow-up
+
+Repeated the hosted idle comparison and the financial reconciliation. The second idle run was fast with no 503, while one earlier cold filtered dashboard read remained slow. Kept PF09 and FX-H16 open for process timing. Print, download, device and independent financial acceptance remain separate gates.

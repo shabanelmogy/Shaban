@@ -1,0 +1,41 @@
+Z4-20261220-33 | 20 December 2026 | SC07 and SC12 | hosted development operations trial
+Scope: subscription 1007 only. Verified ServerAPI target against the trial register before connecting.
+TLS certificate verification enabled. No credentials in evidence. No production, schema or application changes.
+The Z4-31 read-only baseline passed twice before the correction including after the rollback rehearsal.
+29 live master rows, 17 with no base unit. 14 selected items had no references in 13 tables, including inactive or deleted lines.
+Private recovery set: %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-33
+Contents: before.json, others.json, desired.json, rehearsed.json, catalog-guard.ps1. No passwords.
+The private guard compares hashes, server and database, full rows and relationships before any bounded write.
+Recovery must stop on any later change or reference. Only RehearseRestore was exercised, no persistent restoration.
+Changes: dbo.Item Name, No (missing or placeholder only), Type, UnitsOfMeasuresId, Price,
+MaximumQuantity, SupplierItemCode, Note. Preserved IDs, GUIDs, barcodes, branch, activity, tenant, audit metadata.
+No changes to quantities, suppliers, unit definitions, periods, branch assignments, bills or journal entries.
+
+Separate connections, serializable scope and locked references
+Mode=Rehearse, delta=14, committed=False, 14 rows verified, 13 reference tables clear, other items unchanged
+Mode=Apply, delta=14, committed=True, 14 rows verified, 13 reference tables clear, other items unchanged
+Mode=Verify, delta=0, committed=False, 14 rows verified, 13 reference tables clear, other items unchanged
+Mode=RehearseRestore, delta=14, committed=False, 14 rows verified, 13 reference tables clear, other items unchanged
+Mode=Verify, delta=0, committed=False, 14 rows verified, 13 reference tables clear, other items unchanged
+
+Read-only recheck from the evidence directory using PowerShell 7
+./verify-trial.ps1 -ServerApiSettings <path-to-ServerAPI-appsettings.json>
+This supersedes the pre-correction Z4-31 verifier for the current hosted catalogue.
+Only ten item placeholders with null unit and no source line were removed from the expected unit-source result.
+Two verifier issues during preparation (PowerShell array Item member and decimal precision formatting)
+were fixed in the read-only comparison. No additional data edits.
+Read counts: 20 movements / 6 balances / 20 unit references / 4 fiscal years / 24 months
+Exact ordered comparison: history.csv / 20 rows / 14 fields
+Exact ordered comparison: summary.csv / 6 rows / 6 fields
+Exact ordered comparison: unit-sources.csv / 20 rows / 9 fields
+Exact ordered comparison: periods.csv / 4 rows / 4 fields
+Exact ordered comparison: months.csv / 24 rows / 3 fields
+Exact ordered comparison: pair.csv / 1 rows / 13 fields
+Exact ordered comparison: links.csv / 2 rows / 17 fields
+Exact ordered comparison: catalog.csv / 14 rows / 8 fields
+Exact ordered comparison: remaining.csv / 7 rows / 3 fields
+14 items verified, 13 reference tables clear, 22 of 29 with a base unit. No stock quantity change.
+
+Current scope is a database check only. No account-level UI, export, printing or application runtime test.
+The seven historical items still require review. No D26 decision. No commit, push or deployment.
+Suggested documentation commit: docs(audit): record scoped hosted trial catalogue cleanup and reconciliation

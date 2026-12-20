@@ -1,0 +1,32 @@
+Z4-20261220-34 | 20 December 2026 | Fleet data and phase 4 closure review
+Hosted development operations trial, subscription 1007. Verified target against the trial register.
+Encrypted SQL connection with certificate validation. No server credentials in evidence.
+VehicleService projects plate, fleet number, make, model and vehicle type.
+LeaseAgreementService.FormatVehicleDisplay renders the plate followed by make and model.
+No standalone Vehicle.Name column. No changes to model, make, type, year, chassis or branch.
+Before: 78 non-deleted vehicle records, 77 active. Reviewed all make/model relationships.
+Changed: 70 vehicle records, 70 fleet numbers, 69 plates, 26 demo card numbers, 5 placeholder custom values.
+Preserved 8 already usable pairs and the plate on vehicle 282 (three live rental invoices).
+Two existing matching QR records had vehicle 3's exact prior plate. Changed only plate, make/model and year.
+Two unrelated QR labels remain unassigned. No branch changes, including QR label conflicts.
+Private recovery set: %LOCALAPPDATA%\SiGma\AuditRollback\Z4-20261220-34
+Files: before.json, desired.json, fleet-guard.ps1. Hash checks and frozen scope required for recovery.
+Serializable transaction with validation before commit and new non-pooled connections for rechecks.
+Mode=Rehearse delta=70 committed=False
+Mode=Apply delta=70 committed=True
+Mode=Verify delta=0 committed=False
+Mode=RehearseRestore delta=70 committed=False
+Mode=Verify delta=0 committed=False
+Scoped relationships and invoice snapshots compared in each run, including deleted history.
+Vehicle references checked: 51 agreements, 19 jobs, 2 bookings, 33 statuses, 3 journal lines,
+18 workshop movements, 1 service booking. 28 invoice plate snapshots and 3 rental invoice items unchanged.
+These counts include archived rows where present. No financial posting or edits to invoice snapshots.
+Independent read-only SQL results (verify-vehicles.sql)
+cards,active,plates,fleetNumbers,displays,validModels,fleetFormatted,plateFormatted,cardCodes,cleared,markers,missingYear,branchReview
+78,77,78,78,78,78,70,69,26,5,0,11,2
+rentalLines,matchingPlate,matchingInvoice
+3,3,3
+labels,matched,sameBranch
+4,2,0
+SQL display reconstruction only. No application source changes, browser, physical QR printing, build or deployment.
+Suggested documentation commit: docs(audit): reconcile hosted trial vehicle labels and record phase four closure gaps

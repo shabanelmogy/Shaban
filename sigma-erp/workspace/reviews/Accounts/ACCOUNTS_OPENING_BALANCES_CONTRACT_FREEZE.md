@@ -20,11 +20,17 @@ Each existing OpeningBalance{Account,CostCenter,Customer,Supplier,Staff,Stock,Pr
 | Customer | optional saved id, customerId, voucherDate, voucherDetail, agreementNo, debit/credit |
 | Supplier | supplierId, voucherDate, voucherDetail, debit/credit |
 | Staff | staffId, voucherDate, voucherDetail, debit/credit |
-| Stock | itemId, integer quantity (1..int.MaxValue), description, debit/credit |
+| Stock | sourceId for saved rows, branchId (required for new rows), itemId, integer quantity (1..int.MaxValue), description, debit/credit |
 | Prepaid | accountId, vehicleId, voucherDetail, debit/credit |
 | Deposit | optional saved id, agreementNo/contactCode, customerId, depositType 0/1, amount, notes |
 
 Keep existing limits (detail/notes 1000, references 100), exactly one positive debit/credit side, monetary precision from FinancialNumberPolicyService. Source voucherDate is document metadata, never GL openingDate. Fix frontend real-date validation/serialization with shared owner without changing server date policy. Totals during editing remain labelled preview values and never enter the write payload. No new prepaid dates, amortization rules, settlement actions or deposit voucher metadata are in scope.
+
+## Stock branch amendment — 2026-12-19
+
+[Phase four, Z4-28](../SystemAudit/PHASE_FOUR_OPERATIONS_AUDIT_RESULTS.md#stock-opening-branches) changes the Stock tab only. GET includes branchId and branchName from the linked journal. The editor sends the saved id as sourceId and preserves itemId and branchId, including a null legacy branch. Each new row needs an explicit active branch with transaction access. Options come from CurrentBranchService, filtered by canTransact, with no extra Branch.Lookup permission. The server validates access and active status independently.
+
+AddList still replaces the entire source in scope under expectedVersion. Each item and branch pair may appear once. The server rejects mismatched saved identities and ambiguous legacy requests. An older request without either identifier can update a single existing match for its item. An omitted row requests deletion and remains subject to stock availability checks. The generated journal and lines carry the chosen branch. No automatic backfill or schema change. Deploy the API before or together with the editor because the earlier API ignores the new fields.
 
 ## Confirmed conformance repairs
 

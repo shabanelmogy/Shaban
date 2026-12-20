@@ -1,0 +1,16 @@
+Z4-20261219-18 | local | 2026-12-19
+Backend 8bd00aaf + local work | frontend 17f0ad91 + local work
+
+Release | SIGMA_STOCK_SQL_TEST=1 | SQL Express tempdb | isolated temporary tables
+Filter: FullyQualifiedName~.StockMovementSqlTests.PurchaseOrderThroughWorkshop|FullyQualifiedName~.StockMovementSqlTests.RegisteredSupplierBillPosts|FullyQualifiedName~.StockMovementSqlTests.ReceiptApprovalCreatesOne|FullyQualifiedName~.StockMovementSqlTests.WorkOrderRequisitionReturnQualityGate|FullyQualifiedName~.StockMovementSqlTests.CommonAutoIssue|FullyQualifiedName~.WorkshopClosureTests
+Passed!  - Failed:     0, Passed:    17, Skipped:     0, Total:    17, Duration: 1 m 19 s - SiGma.BranchAccess.Tests.dll (net10.0)
+
+Angular TestBed | ChromeHeadless | mocked services
+> ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Workshop/Job/components/invoice-customer/invoice-customer.component.spec.ts --include=src/app/modules/Vouchers/GRNs/GoodsReceivedNote/**/*.spec.ts --include=src/app/modules/Stock/ItemIssue/components/approval-cycle/approval-cycle.component.spec.ts
+TOTAL: 36 SUCCESS
+ESLint | invoice-customer.component.spec.ts | exit 0
+
+SQL characterization: PO 3, accepted 2, remaining 1, stock after issue 0.
+Supplier: stock Dr 250, input VAT Dr 37.50, supplier Cr 287.50.
+Workshop: customer Dr 345, parts revenue Cr 300 (centre 701), output VAT Cr 45.
+Observed net stock debit 250. No cost-of-sales line in this cycle. No valuation acceptance.

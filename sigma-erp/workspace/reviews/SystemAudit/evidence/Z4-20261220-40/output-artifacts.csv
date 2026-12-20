@@ -1,0 +1,3 @@
+operation,result
+Print,Button invoked; no preview window or printable artifact exposed to automation
+Export to Excel,Button invoked on report; no xlsx appeared in browser Downloads folder during this session

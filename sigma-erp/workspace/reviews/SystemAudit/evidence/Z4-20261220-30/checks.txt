@@ -1,0 +1,77 @@
+Z4-20261220-30 | SC04 / SC10 / SC12 | Z4-OB05 and Z4-GRN30 | 20 December 2026
+Backend 8bd00aaf, frontend 17f0ad91, local working changes included. No push, deploy or migration.
+SQL Express .\SQLEXPRESS tempdb via CurrencySqlFixture. Synthetic tenant 1007, branch 10, transfer destination 11, item 61, supplier 44. Temporary tables only. No hosted changes.
+Before fix | isolated service calls before adding approval-read assertions | exit 1
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayRevokingReceiptCannotEraseMorningCoverageButDatedVoidCanReverseIt [14 s]
+Expected: 409
+Actual:   null
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayLaterReceiptCannotFundMorningIssue [14 s]
+Expected: 409
+Actual:   null
+Total tests: 2
+Test Run Failed.
+     Failed: 2
+ Total time: 35.3941 Seconds
+After fix | Release build and selected tests | exit 1. Both approval reads used an unseeded supplier. The SQL projection skipped the missing required supplier, resulting in an empty approval object. First test dereferenced it, second reported GoodsReceivedNoteNotFound.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnSourcesCompetingDraftsCannotBorrowFromAnotherIssueAndVoidRestoresCapacity [26 s]
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIdenticalTimestampsNetOnceAndKeepOpeningCoverageOnRevocation [17 s]
+   System.NullReferenceException : Object reference not set to an instance of an object.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryTransferAndWorkshopReturnUseTheirOwnDays [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryUsesApprovalDayAndIgnoresPendingIssues [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRefusesDuplicateMovedUnknownInactiveAndReadOnlyBranches [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.TransferReversalWaitsForDestinationConsumptionToBeUndone [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterIssueVoidDoesNotEraseConsumption [12 s]
+  Failed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayRevokingReceiptCannotEraseMorningCoverageButDatedVoidCanReverseIt [4 s]
+   GoodsReceivedNoteNotFound
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistorySupplierReturnConsumesTheEarlierReceipt [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningIssueAndReductionCannotBothSpendFourOfFive [9 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptWithoutAutoIssueRejectsWrongUnitAndCannotBeVoidedAfterUnlinkedConsumption [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryReceiptVoidAtMidnightStartsANewShortage [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayLaterReceiptCannotFundMorningIssue [11 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningCannotCollapseTwoBranchesForOneItem [5 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologySerializesIssueCancellationAndReturnApproval [9 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReductionCannotRemoveConsumedStock [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReturnChronologyPreventsVoidingTheOnlyIssueCoveringAnEarlierReturn [12 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.RevokingAndReapprovingReceiptReplacesItsDraftAndVoidCancelsOnlyTheLiveDraft [17 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningUnassignedIssueBlocksReductionButNotAnIncrease [10 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningRecreationRequiresAnExplicitBranchAndReconcilesTheLedger [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.ReceiptApprovalCreatesOneLinkedDraftAndApprovedIssueBlocksReceiptVoid [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningHistoryLaterReceiptCannotCoverEarlierDeficit [15 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningManualVoidAndResetCannotRemovePostedInventory [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningReplacementRetainsBranchLedgerAndVersion [7 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIssueVoidAtNoonDoesNotFundMorningIssue [14 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningPreservesLegacyUnassignedBranchWithoutGuessing [6 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockOpeningSameItemInTwoBranchesIsReadBackAndCannotBorrowStock [9 s]
+Total tests: 27
+Test Run Failed.
+     Passed: 25
+     Failed: 2
+ Total time: 5.3253 Minutes
+Final focused rerun | separate Release output | exit 0. Both fixtures reference an existing supplier. The tests assert approval read success before checking flags.
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIdenticalTimestampsNetOnceAndKeepOpeningCoverageOnRevocation [26 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayRevokingReceiptCannotEraseMorningCoverageButDatedVoidCanReverseIt [15 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayLaterReceiptCannotFundMorningIssue [13 s]
+  Passed SiGma.BranchAccess.Tests.StockMovementSqlTests.StockIntradayIssueVoidAtNoonDoesNotFundMorningIssue [12 s]
+Test Run Successful.
+Total tests: 4
+     Passed: 4
+ Total time: 1.4455 Minutes
+27 unique passing cases across the two post-fix filters. Both earlier failures passed in the rerun. Standard build warnings remain.
+Opening 5, issue 4 at 09:00, receipt 6 at 16:00. Reduction to 3 refused with 409, 4 accepted. Daily close 7 before change, 6 after.
+Issue at 09:00, void at noon. Opening deletion refused, both opening journal sides unchanged at 500.
+Withdrawal removes the original receipt. Approval returned CanUnapprove false and CanVoid true. Withdrawal refused with 409. Dated void succeeded once, prior close 7, current 2. Retry returned 409.
+Identical stored times: 1 opening + 3 receipt - 4 issue = 0. With 4 opening, unapproving the receipt was safe and left 0.
+For the workshop return regression, total issue 3 was split into two before the return and one after it. Previously all three preceded the return, so the reduced balance reached -1 within that day.
+No shared event ordering at identical timestamps. Timestamp netting is for quantity guards, not a costing algorithm. No new financial journal.
+Frontend | ESLint, standalone TypeScript exit 0 on both bilingual guide files. Shared approval consumers inspected. No browser, HTTP run, physical device or hosted data verification.
+Both GeneralMessage resources parsed. No extra setting, API field or permission.
+Replay from backend root on final code
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --filter 'FullyQualifiedName~.StockMovementSqlTests.StockIntraday|FullyQualifiedName~.StockMovementSqlTests.StockOpening|FullyQualifiedName~.StockMovementSqlTests.RevokingAndReapprovingReceipt|FullyQualifiedName~.StockMovementSqlTests.ReceiptWithoutAutoIssue|FullyQualifiedName~.StockMovementSqlTests.ReceiptApprovalCreates|FullyQualifiedName~.StockMovementSqlTests.TransferReversalWaits|FullyQualifiedName~.StockMovementSqlTests.ReturnChronologySerializes|FullyQualifiedName~.StockMovementSqlTests.ReturnChronologyPrevents|FullyQualifiedName~.StockMovementSqlTests.ReturnSourcesCompetingDrafts' --logger 'console;verbosity=normal'
+$env:SIGMA_STOCK_SQL_TEST='1'; dotnet test tests/SiGma.BranchAccess.Tests/SiGma.BranchAccess.Tests.csproj -c Release --no-restore --output "$env:TEMP\sigma-z430-retest" -m:2 --filter 'FullyQualifiedName~.StockMovementSqlTests.StockIntraday' --logger 'console;verbosity=normal'
+From frontend root
+node ./node_modules/eslint/bin/eslint.js src/app/modules/UserGuide/content/accounts-guide.ts src/app/modules/UserGuide/content/purchase-documents-topics.ts --max-warnings=0
+node ./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --target ES2022 --module ESNext --moduleResolution bundler src/app/modules/UserGuide/content/accounts-guide.ts src/app/modules/UserGuide/content/purchase-documents-topics.ts
+Suggested commits (not executed)
+Backend | fix(stock): guard intraday opening reductions and receipt unapproval
+Frontend | docs(stock): explain approval withdrawal and dated cancellation
+Docs | docs(qa): record Z4-30 intraday balances and reversal checks

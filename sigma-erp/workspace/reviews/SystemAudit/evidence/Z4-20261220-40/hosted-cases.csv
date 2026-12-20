@@ -1,0 +1,7 @@
+case,expected,observed,status
+T39 issue #1,1 unit issue,ITEMISSUE-639333206151462058 qty=1 Approved,Pass
+T39 issue #2,1 unit issue,ITEMISSUE-639333210569256214 qty=1 Approved,Pass
+T39 return,1 unit return,ITEMRETURN-639333206931870280 qty=1 Approved,Pass
+T39 net quantity,10 - 2 + 1 = 9,Stock Summary item 0000000004 quantity=9,Pass
+T39 cost,one-unit approved cost,Price Unavailable because historical job-item source absent,Blocked
+T40 transfer,3 units branch 02 to 03,STOCKTRANSFER-639333202952932618 saved approved and reversed,Pass
