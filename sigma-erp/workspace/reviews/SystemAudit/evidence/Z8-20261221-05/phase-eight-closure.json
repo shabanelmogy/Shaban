@@ -1,0 +1,52 @@
+{
+  "id": "Z8-20261221-05",
+  "title": "Technical closure matrix for phase eight",
+  "checkedAtLocal": "2026-12-21T22:30:38.027Z",
+  "readOnlyProbe": {
+    "rounds": 3,
+    "site10Root": [
+      302,
+      302,
+      302
+    ],
+    "site10Swagger": [
+      200,
+      200,
+      200
+    ],
+    "site81Root": [
+      302,
+      302,
+      302
+    ],
+    "site14Root": [
+      200,
+      200,
+      200
+    ],
+    "site75Http": [
+      200,
+      200,
+      200
+    ],
+    "site74Http": [
+      301,
+      301,
+      301
+    ]
+  },
+  "closedTechnicalGates": [
+    "subscription API recovery monitoring",
+    "portal login and dashboard data load from Z8-03",
+    "hosted release fingerprint and unauthenticated API checks"
+  ],
+  "remainingExternalGates": [
+    "independent financial sign-off",
+    "physical printer verification",
+    "SSL for 74 and 75",
+    "backup and restore proof",
+    "hosted limited-role verification",
+    "product-owner Go or No-Go decision"
+  ],
+  "dataChanged": false
+}
