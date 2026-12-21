@@ -1,0 +1,1233 @@
+{
+  "summaries": [
+    {
+      "run": "post6en",
+      "loginToDashboardMs": 29982,
+      "failures": [],
+      "requestTimings": []
+    },
+    {
+      "run": "post6ar",
+      "loginToDashboardMs": 45583,
+      "failures": [],
+      "requestTimings": []
+    },
+    {
+      "run": "typed6",
+      "loginToDashboardMs": 52660,
+      "failures": [],
+      "requestTimings": []
+    },
+    {
+      "run": "final6en",
+      "loginToDashboardMs": 72964,
+      "failures": [],
+      "requestTimings": [
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 33860
+        },
+        {
+          "kind": "permissions",
+          "status": 200,
+          "ms": 26189
+        },
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 23540
+        },
+        {
+          "kind": "permissions",
+          "status": 200,
+          "ms": 26258
+        },
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 422
+        }
+      ]
+    },
+    {
+      "run": "finalFixedar",
+      "loginToDashboardMs": 43974,
+      "failures": [],
+      "requestTimings": [
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 1362
+        },
+        {
+          "kind": "permissions",
+          "status": 200,
+          "ms": 910
+        },
+        {
+          "kind": "dashboard",
+          "status": 200,
+          "ms": 787
+        },
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 821
+        },
+        {
+          "kind": "dashboard",
+          "status": 200,
+          "ms": 1812
+        },
+        {
+          "kind": "dashboard",
+          "status": 200,
+          "ms": 515
+        },
+        {
+          "kind": "post",
+          "status": 200,
+          "ms": 518
+        },
+        {
+          "kind": "dashboard",
+          "status": 200,
+          "ms": 930
+        },
+        {
+          "kind": "permissions",
+          "status": 200,
+          "ms": 4306
+        }
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "run": "post6en",
+      "route": "HRM/Reports",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 8439,
+      "searchMs": 3452,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/PayrollsReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 12
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "BalanceSheet",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 3586,
+      "searchMs": 3084,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/BalanceSheet",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-21"
+          ],
+          "offset": "120",
+          "counts": {
+            "assets": 1,
+            "liabilities": 1,
+            "equity": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "CashFlowStatement",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 8025,
+      "searchMs": 2388,
+      "overflow": 0,
+      "emptyWithNoRequest": true,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/CashFlow",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-20"
+          ],
+          "counts": {
+            "operatingActivities": 11,
+            "investingActivities": 3,
+            "financingActivities": 2,
+            "diagnostics": 3
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        29
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "DetailedStockReport",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 30754,
+      "searchMs": 1990,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "StockSummary",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 5033,
+      "searchMs": 2606,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetStockSummary",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/StockReports/GetStockSummary",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "Reports/TrialBalance",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 10293,
+      "searchMs": 4286,
+      "overflow": 0,
+      "requestsAtSearch": 2,
+      "requests": [
+        {
+          "path": "/AccountReports/TrialBalance",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 5
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        211
+      ],
+      "pdfPages": 12,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "IncomeStatement",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 2767,
+      "searchMs": 1675,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/IncomeStatement",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 2
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "Ledger",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 7076,
+      "searchMs": 2390,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/Ledger",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 37,
+            "currencySections": 0
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        43
+      ],
+      "pdfPages": 3,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6en",
+      "route": "depreciationReportFy",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 6525,
+      "searchMs": 1710,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/DepreciationReportFy/fiscal-years",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "counts": {
+            "rows": 1
+          }
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "counts": {
+            "rows": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        3
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "HRM/Reports",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 5406,
+      "searchMs": 1434,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/PayrollsReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 12
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "BalanceSheet",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 2438,
+      "searchMs": 1742,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/BalanceSheet",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-21"
+          ],
+          "offset": "120",
+          "counts": {
+            "assets": 1,
+            "liabilities": 1,
+            "equity": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "CashFlowStatement",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 5502,
+      "searchMs": 1743,
+      "overflow": 0,
+      "emptyWithNoRequest": true,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/CashFlow",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-20"
+          ],
+          "counts": {
+            "operatingActivities": 11,
+            "investingActivities": 3,
+            "financingActivities": 2,
+            "diagnostics": 3
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        29
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "DetailedStockReport",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 9188,
+      "searchMs": 1796,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "StockSummary",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 8663,
+      "searchMs": 1428,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetStockSummary",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/StockReports/GetStockSummary",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "Reports/TrialBalance",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 9811,
+      "searchMs": 2975,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/TrialBalance",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 5
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        211
+      ],
+      "pdfPages": 12,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "IncomeStatement",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 5556,
+      "searchMs": 4801,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/IncomeStatement",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 2
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "Ledger",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 12111,
+      "searchMs": 1588,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/Ledger",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "lines": 37,
+            "currencySections": 0
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        43
+      ],
+      "pdfPages": 3,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "depreciationReportFy",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 11359,
+      "searchMs": 1246,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/DepreciationReportFy/fiscal-years",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "fy": "5",
+          "counts": {
+            "rows": 1
+          }
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "fy": "5",
+          "counts": {
+            "rows": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        3
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "post6ar",
+      "route": "LabourActivitiesReport",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 17519,
+      "searchMs": 723,
+      "overflow": 0,
+      "requestsAtSearch": 0,
+      "requests": [],
+      "retained": true,
+      "verdict": "reproducedMissingSearch"
+    },
+    {
+      "run": "typed6",
+      "route": "LabourActivitiesReport",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 24941,
+      "searchMs": 857,
+      "overflow": 0,
+      "requestsAtSearch": 0,
+      "requests": [],
+      "retained": true,
+      "verdict": "reproducedMissingSearch"
+    },
+    {
+      "run": "typed6",
+      "route": "depreciationReportFy",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 7288,
+      "searchMs": 1608,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/DepreciationReportFy/fiscal-years",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "fy": "5",
+          "counts": {
+            "rows": 1
+          }
+        },
+        {
+          "path": "/DepreciationReportFy",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "fy": "4",
+          "counts": {
+            "rows": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        3
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "typed6",
+      "route": "PurchaseOrdersDetailReport",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 15539,
+      "searchMs": 3177,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetPurchaseOrdersDetail",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetPurchaseOrdersDetail",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        30
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "typed6",
+      "route": "GrnPendingReport",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 16685,
+      "searchMs": 1598,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetGrnPendingReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetGrnPendingReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        11
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "typed6",
+      "route": "PurchaseDetailsReport",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 14137,
+      "searchMs": 1611,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetPurchasesDetailReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetPurchasesDetailReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-01-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        7
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "final6en",
+      "route": "LabourActivitiesReport",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 39277,
+      "searchMs": 1537,
+      "overflow": 0,
+      "reversedRangeRequests": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/CurrentBranch/Options",
+          "status": 200,
+          "ok": true,
+          "dates": []
+        },
+        {
+          "path": "/Language/Options",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "counts": {
+            "languages": 8,
+            "sources": 3
+          }
+        },
+        {
+          "path": "/CurrentBranch/Mine",
+          "status": 200,
+          "ok": true,
+          "dates": [],
+          "counts": {}
+        },
+        {
+          "path": "/LabourActivitiesReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-01-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 11
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        12
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "final6en",
+      "route": "CashFlowStatement",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 34624,
+      "searchMs": 3564,
+      "overflow": 0,
+      "emptyWithNoRequest": true,
+      "requestsAtSearch": 2,
+      "requests": [
+        {
+          "path": "/AccountReports/CashFlow",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-20"
+          ],
+          "counts": {
+            "operatingActivities": 11,
+            "investingActivities": 3,
+            "financingActivities": 2,
+            "diagnostics": 3
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        29
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "final6en",
+      "route": "HRM/Reports",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 3488,
+      "searchMs": 1715,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/PayrollsReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 12
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "final6en",
+      "route": "BalanceSheet",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 2076,
+      "searchMs": 2019,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/BalanceSheet",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-21"
+          ],
+          "offset": "120",
+          "counts": {
+            "assets": 1,
+            "liabilities": 1,
+            "equity": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "final6en",
+      "route": "DetailedStockReport",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 1366,
+      "dir": "ltr",
+      "openMs": 6334,
+      "searchMs": 1952,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "finalFixedar",
+      "route": "LabourActivitiesReport",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 17420,
+      "searchMs": 1240,
+      "overflow": 0,
+      "reversedRangeRequests": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/LabourActivitiesReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-01-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 11
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        12
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "finalFixedar",
+      "route": "CashFlowStatement",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 5812,
+      "searchMs": 1918,
+      "overflow": 0,
+      "emptyWithNoRequest": true,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/AccountReports/CashFlow",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-20"
+          ],
+          "counts": {
+            "operatingActivities": 11,
+            "investingActivities": 3,
+            "financingActivities": 2,
+            "diagnostics": 3
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        29
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "finalFixedar",
+      "route": "HRM/Reports",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 6439,
+      "searchMs": 1597,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/PayrollsReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ],
+          "counts": {
+            "rows": 12
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "finalFixedar",
+      "route": "BalanceSheet",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 2128,
+      "searchMs": 5530,
+      "overflow": 0,
+      "requestsAtSearch": 2,
+      "requests": [
+        {
+          "path": "/AccountReports/BalanceSheet",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-21"
+          ],
+          "offset": "120",
+          "counts": {
+            "assets": 1,
+            "liabilities": 1,
+            "equity": 1
+          }
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        13
+      ],
+      "pdfPages": 1,
+      "verdict": "verifiedOutput"
+    },
+    {
+      "run": "finalFixedar",
+      "route": "DetailedStockReport",
+      "bundle": "main-QCDEFDIB.js",
+      "width": 390,
+      "dir": "rtl",
+      "openMs": 7486,
+      "searchMs": 1595,
+      "overflow": 0,
+      "requestsAtSearch": 1,
+      "requests": [
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        },
+        {
+          "path": "/StockReports/GetDetailedStockReport",
+          "status": 200,
+          "ok": true,
+          "dates": [
+            "2026-12-01",
+            "2026-12-31"
+          ]
+        }
+      ],
+      "retained": true,
+      "excelRows": [
+        35
+      ],
+      "pdfPages": 2,
+      "verdict": "verifiedOutput"
+    }
+  ]
+}
