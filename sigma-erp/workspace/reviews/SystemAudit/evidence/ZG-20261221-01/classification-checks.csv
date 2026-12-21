@@ -1,0 +1,8 @@
+key,missing,stale,duplicate,conflicting,unowned,matched
+classified,0,0,0,0,0,true
+three-missing,3,0,0,0,0,true
+child-missing,1,0,0,0,0,true
+rename,1,1,0,0,0,true
+duplicate,0,0,1,0,0,true
+conflict,0,0,1,1,0,true
+unowned,0,0,0,0,1,true

@@ -1,0 +1,4 @@
+child,parent,modes
+dbo.ItemReturnSource,dbo.ItemIssueItem,go-live|transactions|sales|purchasing|lease|fleet|assets|workshop|inventory|hr|crm-partners
+dbo.ItemReturnSource,dbo.ItemReturnItem,go-live|transactions|fleet|workshop|inventory|hr|crm-partners
+dbo.ReceiptChargeAllocation,dbo.Receipt,go-live|transactions|accounting|sales|fleet|assets|hr|crm-partners

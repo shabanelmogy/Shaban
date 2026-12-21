@@ -128,3 +128,7 @@ Use the [root comparisons](CROSS_SCREEN_IMPACT_REGISTER.md#root-traces) and [QA 
 ## التصحيح قبل الاعتماد
 
 اربط كل قرار ملكية بملف [تصحيح بيانات التجربة](DATA_CORRECTION_REGISTER.md#gate). تُعالج الأخطاء القابلة للإثبات مع الحفاظ على المستندات والتبعيات. لا تمنح موافقة التصحيح إذن مسح وحدة أو تغيير كل الفروع. راجع [دفعة ديسمبر](DATA_CORRECTION_REGISTER.md#batch-05) قبل إعادة اختبار المراحل المتأثرة.
+
+## بداية التحقق الشامل في 21 ديسمبر
+
+أُجريت [معاينة النموذج واختبارات T23 وT24](FINAL_ACCEPTANCE_REVIEW.md) مع بقاء اتصال SQL Server مغلقًا. يوسّع [الجرد الحالي](evidence/ZG-20261221-01/model-coverage.csv) العينة السابقة حتى 443 جدولًا ويصف ناتج الخدمة فقط. راجع خصوصًا ItemReturnSource وReceiptChargeAllocation. لا يُحوّل هذا الجرد D09 إلى قرار أو يجيز تنفيذ مسح.

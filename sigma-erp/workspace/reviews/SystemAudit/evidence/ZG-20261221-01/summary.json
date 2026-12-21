@@ -1,0 +1,14 @@
+{
+  "model": 443,
+  "previous": 52,
+  "previousDifferences": [],
+  "notInPriorSample": 391,
+  "unverifiedDecisions": 443,
+  "shared": 4,
+  "protected": 33,
+  "direct": 395,
+  "inherited": 11,
+  "checks": 812,
+  "mixed": 139,
+  "sharedEdges": 3
+}

@@ -1,0 +1,5 @@
+id,stage,http,type
+hostedR-armobile,login,502,fetch
+hostedRretry-armobile,login,503,fetch
+hostedRretry-armobile,login,503,fetch
+hostedRretry-armobile,login,503,fetch

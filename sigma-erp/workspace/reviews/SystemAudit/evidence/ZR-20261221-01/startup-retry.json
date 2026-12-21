@@ -1,0 +1,67 @@
+[
+  {
+    "category": "startup",
+    "site": "74",
+    "status": 503
+  },
+  {
+    "category": "startup",
+    "site": "10",
+    "status": 503
+  },
+  {
+    "category": "startup",
+    "site": "81",
+    "status": 503
+  },
+  {
+    "category": "authentication",
+    "site": "81",
+    "status": 200
+  },
+  {
+    "category": "access",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "branch",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "branch",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "localization",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "realtime",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "dashboard",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "localization",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "dashboard",
+    "site": "74",
+    "status": 200
+  },
+  {
+    "category": "localization",
+    "site": "74",
+    "status": 200
+  }
+]

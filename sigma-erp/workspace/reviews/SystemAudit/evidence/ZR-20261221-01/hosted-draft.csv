@@ -1,0 +1,3 @@
+id,width,returnUrl,noActionLeak,cancelKeptDraft,discardReturned,backOk
+hostedDeep-en,1366,true,true,true,true,true
+hostedDeep-enmobile,390,true,true,true,true,true

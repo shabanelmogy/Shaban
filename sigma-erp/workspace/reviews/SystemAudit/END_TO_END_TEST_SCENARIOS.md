@@ -237,7 +237,7 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 مستهدف لفحص التغطية المقترح. يرصد عدم التصنيف وفرق تغير الاسم واعتماديات الجداول دون حذف أي صف.
 
-المرجع — [قرار المسح](DATA_RESET_COVERAGE.md). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [قرار المسح](DATA_RESET_COVERAGE.md). النتيجة — تحقق جزئي في [جولة 21 ديسمبر](FINAL_ACCEPTANCE_REVIEW.md). ما زال اعتماد مالك البيانات مطلوبًا.
 
 <a id="t24"></a>
 
@@ -245,7 +245,7 @@ Extend T15 through [receipt controls](VOUCHER_QA_VARIANTS.md#vq15), including su
 
 المعاينة تفسر الاختيار والاستثناء. لا تشمل بيانات الشركة الأخرى أو تمس المحمي. التراجع الفعلي يحتاج تفويضًا ونسخة معزولة.
 
-المرجع — [قرار المسح](DATA_RESET_COVERAGE.md). النتيجة — لم يُنفذ. الدليل والمسؤول والتاريخ — بانتظار التحقق.
+المرجع — [قرار المسح](DATA_RESET_COVERAGE.md). النتيجة — تحقق جزئي في [جولة 21 ديسمبر](FINAL_ACCEPTANCE_REVIEW.md). ما زال اعتماد مالك البيانات مطلوبًا.
 
 For [D11](BUSINESS_RULES_DECISION_REGISTER.md#d11) verify the Data Reset entry against the tenant administrator policy and environment switch using a simulated authorization check. Denied users must not reach a protected preview. Do not issue a reset.
 

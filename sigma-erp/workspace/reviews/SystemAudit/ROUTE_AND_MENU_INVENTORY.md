@@ -268,11 +268,11 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /Equipment | تحويل | [المسار L4](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L4) | إلى /Fleet | — | مفتوح |
-| /Equipment/details/:id | تحويل | [المسار L9](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L9) | إلى /Fleet/view/:id | — | مفتوح |
-| /Equipment/create | تحويل | [المسار L14](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L14) | إلى /Fleet/create | — | مفتوح |
-| /Equipment/view/:id | تحويل | [المسار L19](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L19) | إلى /Fleet/view/:id | — | مفتوح |
-| /Equipment/edit/:id | تحويل | [المسار L20](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L20) | إلى /Fleet/edit/:id | — | مفتوح |
+| /Equipment | تحويل | [المسار L4](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L4) | إلى /Fleet | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /Equipment/details/:id | تحويل | [المسار L9](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L9) | إلى /Fleet/view/:id | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /Equipment/create | تحويل | [المسار L14](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L14) | إلى /Fleet/create | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /Equipment/view/:id | تحويل | [المسار L19](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L19) | إلى /Fleet/view/:id | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /Equipment/edit/:id | تحويل | [المسار L20](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Equipment%20Rental/Equipment/equipment.routes.ts#L20) | إلى /Fleet/edit/:id | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-fleet"></a>
 
@@ -1403,7 +1403,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /ItemIssueItem/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemIssueItem/itemissueitem.routes.ts#L6) | إلى () => inject(Router).parseUrl('/ItemIssue') | — | مفتوح |
+| /ItemIssueItem/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemIssueItem/itemissueitem.routes.ts#L6) | إلى () => inject(Router).parseUrl('/ItemIssue') | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-itemrequisition"></a>
 
@@ -1432,7 +1432,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /ItemRequisitionItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemRequisitionItem/itemrequisitionitem.routes.ts#L7) | إلى /ItemRequisition | — | مفتوح |
+| /ItemRequisitionItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemRequisitionItem/itemrequisitionitem.routes.ts#L7) | إلى /ItemRequisition | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-itemreturn"></a>
 
@@ -1460,7 +1460,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /ItemReturnItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemReturnItem/itemreturnitem.routes.ts#L7) | إلى /ItemReturn | — | مفتوح |
+| /ItemReturnItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/ItemReturnItem/itemreturnitem.routes.ts#L7) | إلى /ItemReturn | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-stocktransfer"></a>
 
@@ -1488,7 +1488,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /StockTransferItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/StockTransferItem/stocktransferitem.routes.ts#L7) | إلى /StockTransfer | — | مفتوح |
+| /StockTransferItem/** | تحويل | [المسار L7](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Stock/StockTransferItem/stocktransferitem.routes.ts#L7) | إلى /StockTransfer | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-purchaseordersdetailreport"></a>
 
@@ -2654,8 +2654,8 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /CardTransactionBankTransferDetail | تحويل | [المسار L1186](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1186) | إلى /CardTransactionBankTransfer | — | مفتوح |
-| /CardTransactionBankTransferDetail/** | تحويل | [المسار L1187](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1187) | إلى /CardTransactionBankTransfer | — | مفتوح |
+| /CardTransactionBankTransferDetail | تحويل | [المسار L1186](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1186) | إلى /CardTransactionBankTransfer | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /CardTransactionBankTransferDetail/** | تحويل | [المسار L1187](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1187) | إلى /CardTransactionBankTransfer | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-customerdeposit"></a>
 
@@ -3237,7 +3237,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /MiscInvoiceItem/** | تحويل | [المسار L8](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/Invoices/MiscInvoiceItem/miscinvoiceitem.routes.ts#L8) | إلى /MiscellaneousInvoice | — | مفتوح |
+| /MiscInvoiceItem/** | تحويل | [المسار L8](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/Invoices/MiscInvoiceItem/miscinvoiceitem.routes.ts#L8) | إلى /MiscellaneousInvoice | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-payment"></a>
 
@@ -3267,7 +3267,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /PaymentDetail/** | تحويل | [المسار L8](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/Payments/PaymentDetail/paymentdetail.routes.ts#L8) | إلى /Payment | — | مفتوح |
+| /PaymentDetail/** | تحويل | [المسار L8](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/Payments/PaymentDetail/paymentdetail.routes.ts#L8) | إلى /Payment | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-purchaseorder"></a>
 
@@ -3315,8 +3315,8 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /PurchaseRequestDetail | تحويل | [المسار L5](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseRequests/PurchaseRequestDetail/purchaserequestdetail.routes.ts#L5) | إلى /PurchaseRequest | — | مفتوح |
-| /PurchaseRequestDetail/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseRequests/PurchaseRequestDetail/purchaserequestdetail.routes.ts#L6) | إلى /PurchaseRequest | — | مفتوح |
+| /PurchaseRequestDetail | تحويل | [المسار L5](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseRequests/PurchaseRequestDetail/purchaserequestdetail.routes.ts#L5) | إلى /PurchaseRequest | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /PurchaseRequestDetail/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseRequests/PurchaseRequestDetail/purchaserequestdetail.routes.ts#L6) | إلى /PurchaseRequest | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-purchasereturn"></a>
 
@@ -3349,8 +3349,8 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /PurchaseReturnDetail | تحويل | [المسار L5](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseReturns/PurchaseReturnDetail/purchasereturndetail.routes.ts#L5) | إلى /PurchaseReturn | — | مفتوح |
-| /PurchaseReturnDetail/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseReturns/PurchaseReturnDetail/purchasereturndetail.routes.ts#L6) | إلى /PurchaseReturn | — | مفتوح |
+| /PurchaseReturnDetail | تحويل | [المسار L5](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseReturns/PurchaseReturnDetail/purchasereturndetail.routes.ts#L5) | إلى /PurchaseReturn | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
+| /PurchaseReturnDetail/** | تحويل | [المسار L6](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/modules/Vouchers/PurchaseReturns/PurchaseReturnDetail/purchasereturndetail.routes.ts#L6) | إلى /PurchaseReturn | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-receipt"></a>
 
@@ -3627,7 +3627,7 @@
 
 | المسار | التصنيف | الدليل | المكوّن أو التحويل | ربط إضافي | QA ودليل |
 | --- | --- | --- | --- | --- | --- |
-| /Setting | تحويل | [المسار L1598](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1598) | إلى HrmSetting | — | مفتوح |
+| /Setting | تحويل | [المسار L1598](https://github.com/hhelwany/SiGmaAngularFrontEnd/blob/e49c832c081e09b9c620f729b67185b1c44f521c/src/app/pages/routing.ts#L1598) | إلى HrmSetting | — | [تحقق الديمو](PHASE_R_REDIRECTS.md#hosted) |
 
 <a id="area-standalone-hrmsetting"></a>
 
