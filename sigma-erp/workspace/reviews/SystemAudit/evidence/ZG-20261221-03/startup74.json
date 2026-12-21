@@ -1,0 +1,8 @@
+[
+  {
+    "attempt": 1,
+    "swagger": 200,
+    "timeoutFieldInSchemas": true,
+    "unauthenticated": 401
+  }
+]

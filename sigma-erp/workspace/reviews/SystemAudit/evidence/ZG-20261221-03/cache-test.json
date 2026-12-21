@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "before",
+    "status": 200,
+    "bundle": "main-UAJ4C52Q.js",
+    "loginForm": true,
+    "assetErrors": 0,
+    "pass": true
+  },
+  {
+    "mode": "warm-root",
+    "status": 200,
+    "bundle": "main-677XBBOB.js",
+    "loginForm": true,
+    "assetErrors": 0,
+    "pass": true
+  },
+  {
+    "mode": "warm-deep",
+    "status": 200,
+    "bundle": "main-677XBBOB.js",
+    "loginForm": true,
+    "assetErrors": 0,
+    "pass": true
+  },
+  {
+    "mode": "clean-root",
+    "status": 200,
+    "bundle": "main-677XBBOB.js",
+    "loginForm": true,
+    "assetErrors": 0,
+    "pass": true
+  },
+  {
+    "mode": "clean-deep",
+    "status": 200,
+    "bundle": "main-677XBBOB.js",
+    "loginForm": true,
+    "assetErrors": 0,
+    "pass": true
+  }
+]

@@ -1,0 +1,405 @@
+{
+  "mode": "actual01",
+  "stage": "passed",
+  "started": "2026-12-21T13:22:38.786Z",
+  "idleStartsAt": "2026-12-21T13:23:00.68Z",
+  "expectedWarning": "2026-12-21T14:18:00.68Z",
+  "expectedExpiry": "2026-12-21T14:23:00.68Z",
+  "checks": {
+    "warned": true,
+    "renewed": true,
+    "bothSignedOut": true,
+    "oneLogin": true
+  },
+  "refresh": [
+    {
+      "tab": "mobile",
+      "status": 200,
+      "s": 1753,
+      "https": true
+    },
+    {
+      "tab": "mobile",
+      "status": 200,
+      "s": 3516,
+      "https": true
+    }
+  ],
+  "incidents": [],
+  "samples": [
+    {
+      "s": 23,
+      "label": "both-ready",
+      "desktop": {
+        "age": 2,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 2,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 51,
+      "label": "idle-30",
+      "desktop": {
+        "age": 30,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 30,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 111,
+      "label": "idle-90",
+      "desktop": {
+        "age": 90,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 90,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 321,
+      "label": "idle-300",
+      "desktop": {
+        "age": 300,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 300,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 921,
+      "label": "idle-900",
+      "desktop": {
+        "age": 900,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 900,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 1701,
+      "label": "idle-1680",
+      "desktop": {
+        "age": 1680,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 1680,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 1766,
+      "label": "idle-1745",
+      "desktop": {
+        "age": 1745,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 1745,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 1826,
+      "label": "idle-1805",
+      "desktop": {
+        "age": 1805,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 1805,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 1881,
+      "label": "idle-1860",
+      "desktop": {
+        "age": 1860,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 1860,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 2121,
+      "label": "idle-2100",
+      "desktop": {
+        "age": 2100,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 2100,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 2721,
+      "label": "idle-2700",
+      "desktop": {
+        "age": 2700,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 2700,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 3306,
+      "label": "idle-3285",
+      "desktop": {
+        "age": 3285,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3285,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    },
+    {
+      "s": 3323,
+      "label": "idle-3302",
+      "desktop": {
+        "age": 3302,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "Continue session",
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3302,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "استمرار الجلسة",
+        "overflow": false
+      }
+    },
+    {
+      "s": 3351,
+      "label": "idle-3330",
+      "desktop": {
+        "age": 3330,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "Continue session",
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3330,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "استمرار الجلسة",
+        "overflow": false
+      }
+    },
+    {
+      "s": 3531,
+      "label": "idle-3510",
+      "desktop": {
+        "age": 3510,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "Continue session",
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3510,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "استمرار الجلسة",
+        "overflow": false
+      }
+    },
+    {
+      "s": 3611,
+      "label": "idle-3590",
+      "desktop": {
+        "age": 3590,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "Continue session",
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3590,
+        "authenticated": true,
+        "dashboard": true,
+        "warning": true,
+        "buttonInViewport": true,
+        "continueLabel": "استمرار الجلسة",
+        "overflow": false
+      }
+    },
+    {
+      "s": 3629,
+      "label": "idle-3608",
+      "desktop": {
+        "age": 3608,
+        "authenticated": false,
+        "dashboard": false,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      },
+      "mobile": {
+        "age": 3608,
+        "authenticated": false,
+        "dashboard": false,
+        "warning": false,
+        "buttonInViewport": false,
+        "continueLabel": null,
+        "overflow": false
+      }
+    }
+  ]
+}

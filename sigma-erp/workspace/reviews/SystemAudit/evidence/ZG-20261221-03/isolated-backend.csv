@@ -1,0 +1,5 @@
+"suite","passed","failed","skipped"
+"ErpPlanAccessTests","7","0","0"
+"SessionIdlePolicyTests","6","0","0"
+"SettingsCommonEmptyTenantTests","1","0","0"
+"SettingsCommonPersistenceTests","5","0","0"

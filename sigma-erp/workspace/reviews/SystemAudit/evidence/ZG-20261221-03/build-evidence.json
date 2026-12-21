@@ -1,0 +1,20 @@
+{
+  "profile": "HostedDevelopment",
+  "sites": [
+    74,
+    75
+  ],
+  "entry": "main-677XBBOB.js",
+  "entryReferences": 14,
+  "reachableScripts": 600,
+  "requiredChecks": 8,
+  "sourceMaps": 0,
+  "sha256": {
+    "main-677XBBOB.js": "f8c7fbabda851cbd44470bc6706aa7a176fb3eb3ab1c851b9358fd9a6dbb7aa8",
+    "index.html": "838ec656656114d4881d99ec4a77397e37604b351b2440010d4c9af5c05a114c",
+    "SiGma.ServerAPI.dll": "0d24796fa76ec06de9dd468f9b9ddc9aac06e57571f78032a0a8298c0c7ac928",
+    "SiGma.Business.dll": "b460a05258653f011d90b4f61e137e425836cd3368306b468a6e28100ad6ee5b",
+    "SiGma.Helpers.dll": "ccbf6bd403251c9ddfe1fb2e6f47e0ba0699e88423d8936b8dc333ca27934ebe",
+    "SiGma.ViewModels.dll": "bf4edf1245a38093307c72a4c1b64fb189237ec61e1f636e73fde470a2b0292d"
+  }
+}

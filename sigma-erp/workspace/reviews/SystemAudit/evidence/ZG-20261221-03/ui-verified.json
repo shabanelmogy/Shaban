@@ -1,0 +1,20 @@
+[
+  {
+    "name": "main-677XBBOB.js",
+    "status": 200,
+    "matches": true,
+    "sha256": "F8C7FBABDA851CBD44470BC6706AA7A176FB3EB3AB1C851B9358FD9A6DBB7AA8"
+  },
+  {
+    "name": "chunk-YFGCHNCN.js",
+    "status": 200,
+    "matches": true,
+    "sha256": "69BFE8A70B0F8722045EDC6A8F4A9DF402EB4A94B676C9AF207862E11B1653BD"
+  },
+  {
+    "name": "chunk-2SLMDWCY.js",
+    "status": 200,
+    "matches": true,
+    "sha256": "58C5F09FA13445C83D0FA7F0482282C6B981BC72FDD22CFD9A5C29AE953CB1A7"
+  }
+]
