@@ -6,7 +6,7 @@
 
 | Target | Round 1 | Round 2 | Round 3 | Interpretation |
 | --- | ---: | ---: | ---: | --- |
-| 74 HTTP | 301 | 301 | 301 | Redirects toward HTTPS |
+| 74 HTTP | 301 | 301 | 301 | Redirect observed, target not captured |
 | 74 HTTPS | 000 | 000 | 000 | TLS request did not complete |
 | 75 HTTP | 200 | 200 | 200 | HTTP remains available |
 | 75 HTTPS | 000 | 000 | 000 | TLS request did not complete |
