@@ -1,0 +1,18 @@
+{
+  "run": "Z7-20261221-01",
+  "recordedAt": "2026-12-21T16:02:00Z",
+  "environment": "demo",
+  "scope": {"backendCommit": "0368a933", "frontendCommit": "808fc12e", "sites": [74,75,81,10,14]},
+  "probes": [
+    {"site":74,"url":"http://hassannla-002-site74.ktempurl.com/index.html","status":200},
+    {"site":74,"url":"http://hassannla-002-site74.ktempurl.com/swagger/v1/swagger.json","status":200,"bytes":3861529},
+    {"site":74,"url":"http://hassannla-002-site74.ktempurl.com/Authorization/me","status":401},
+    {"site":75,"url":"http://hassannla-002-site75.ktempurl.com/","status":200},
+    {"site":81,"url":"https://hassannla-002-site81.etempurl.com/","status":302,"location":"swagger/index.html"},
+    {"site":10,"url":"https://hassannla-002-site10.etempurl.com/","status":302,"location":"swagger/index.html"},
+    {"site":14,"url":"https://hassannla-002-site14.etempurl.com/","status":200}
+  ],
+  "transport": {"site74Https":"failed at provider TLS negotiation","site75Https":"failed at provider TLS negotiation","demoHttpExpected":true},
+  "frontendManifest": {"entry":"main-677XBBOB.js","sha256":"f8c7fbabda851cbd44470bc6706aa7a176fb3eb3ab1c851b9358fd9a6dbb7aa8","matchesLocal":true},
+  "gates": {"financialReview":"open","physicalPrinter":"open","limitedRole":"not_run_no_authorized_limited_account","backupRestore":"open_provider","productionApproval":"open"}
+}
