@@ -1,0 +1,33 @@
+{
+  "id": "Z8-20261221-03",
+  "title": "Subscription API 503 follow-up and portal data load",
+  "environment": "demo hosted sites",
+  "checkedAtLocal": "2026-12-22T00:20:21.8557546+02:00",
+  "site10": {
+    "url": "https://hassannla-002-site10.etempurl.com/",
+    "rounds": 5,
+    "rootStatus": [302,302,302,302,302],
+    "swaggerStatus": [200,200,200,200,200],
+    "result": "stable responses after the earlier transient 503",
+    "mutatedData": false
+  },
+  "portal": {
+    "url": "https://hassannla-002-site14.etempurl.com/admin/overview",
+    "login": "passed",
+    "dashboard": "loaded",
+    "refreshCounts": "passed",
+    "visibleIndicators": {
+      "totalCompanies": 3,
+      "activeSubscriptions": 1,
+      "trialSubscriptions": 0,
+      "pastDueSubscriptions": 0,
+      "newQuoteRequests": 1
+    },
+    "browserErrors": 0,
+    "mutatedData": false
+  },
+  "limitations": [
+    "The portal result is a hosted demo check using the authorized demo account.",
+    "This does not close financial, physical-printer, SSL, backup/restore, limited-role, or external owner approval gates."
+  ]
+}
