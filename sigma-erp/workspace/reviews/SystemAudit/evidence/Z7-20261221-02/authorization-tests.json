@@ -1,0 +1,15 @@
+{
+  "run": "Z7-20261221-02",
+  "recordedAt": "2026-12-21T16:23:00Z",
+  "mode": "local isolated test project",
+  "project": "tests/SiGma.BranchAccess.Tests",
+  "configuration": "Release",
+  "tests": [
+    {"filter":"Authorization171180EndpointTests","total":27,"passed":27,"failed":0,"skipped":0},
+    {"filter":"BranchDataScopeTests","total":59,"passed":59,"failed":0,"skipped":0},
+    {"filter":"PermissionPrerequisiteTests","total":56,"passed":56,"failed":0,"skipped":0}
+  ],
+  "total": {"total":142,"passed":142,"failed":0,"skipped":0},
+  "hostedLimitedRole": "not_run_no_authorized_limited_account",
+  "production": "not_touched"
+}

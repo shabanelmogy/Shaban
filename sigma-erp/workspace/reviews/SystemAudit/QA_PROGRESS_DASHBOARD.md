@@ -356,3 +356,7 @@ Automated hosted financial reconciliation passed for payroll run 4. Employee tot
 ## المرحلة السابعة · Z7-01
 
 نجح فحص Swagger وOpenAPI وبصمة الواجهة على الديمو. بقي SSL وBackup/Restore والاعتماد المالي والطباعة الفعلية والحساب المحدود مفتوحًا وفق [خطة المرحلة السابعة](PHASE_SEVEN_RELEASE_READINESS.md).
+
+### Z7-02 · الصلاحيات والعزل
+
+نجحت 142 من 142 حالة محددة محليًا. لم يُغلق هذا فحص الحساب محدود الصلاحيات على الاستضافة.
