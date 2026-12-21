@@ -111,9 +111,9 @@ Use [voucher variants](VOUCHER_QA_VARIANTS.md) for the subtype, legacy and lifec
 | <a id="qi05"></a>[I05](INTEGRATION_TEST_MATRIX.md#i05) | Entitlement unavailable | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (local) | [R08](#runtime-runs) |
 | <a id="qi06"></a>[I06](INTEGRATION_TEST_MATRIX.md#i06) | Registration to ERP | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Not Run | — |
 | <a id="qi07"></a>[I07](INTEGRATION_TEST_MATRIX.md#i07) | Company isolation | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (local) | [R10, H10, C01–C02](#close-runs) |
-| <a id="qi08"></a>[I08](INTEGRATION_TEST_MATRIX.md#i08) | ERP session | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (trial) | [H04–H05, H09, C04](#close-runs) |
+| <a id="qi08"></a>[I08](INTEGRATION_TEST_MATRIX.md#i08) | ERP session | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (trial) | [ZG-03 · real idle](FINAL_ACCEPTANCE_REVIEW.md#zg03-real-idle)
 | <a id="qi09"></a>[I09](INTEGRATION_TEST_MATRIX.md#i09) | Browser and service routing | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (trial) | [R04, H02–H05, C03](#close-runs) |
-| <a id="qi10"></a>[I10](INTEGRATION_TEST_MATRIX.md#i10) | Upgrade and cache | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Not Run | — |
+| <a id="qi10"></a>[I10](INTEGRATION_TEST_MATRIX.md#i10) | Upgrade and cache | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Pass (trial) | [ZG-03 · warm and clean](FINAL_ACCEPTANCE_REVIEW.md#zg03-hosted) |
 | <a id="qi11"></a>[I11](INTEGRATION_TEST_MATRIX.md#i11) | Recovery and retries | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Not Run | — |
 | <a id="qi12"></a>[I12](INTEGRATION_TEST_MATRIX.md#i12) | Profile isolation | [Matrix](INTEGRATION_TEST_MATRIX.md) | Platform QA | Deferred | [H06, C05](#close-runs) |
 | <a id="qu01"></a>[U01](RESPONSIVE_UI_QA_MATRIX.md#u01) | Register and paging | [Matrix](RESPONSIVE_UI_QA_MATRIX.md) | UI QA | Open | [V17](#wave-one-follow-up) · [V23–V25, V27](#wave-one-output) · [Cycle 09](#wave-one-devices) · [Cycle 10](#wave-one-layout) · [Z2-04](PHASE_TWO_BILLING_AUDIT_RESULTS.md#cycle-04) |
@@ -1238,3 +1238,17 @@ For each operation record source findings independently from observed behavior. 
 ## القبول الشامل · ZG-01
 
 بدأ T23 وT24 في 21 ديسمبر. [النتيجة الجزئية](FINAL_ACCEPTANCE_REVIEW.md) تفصل فحص مقارنة السجل عن معاينة الخدمة وفحص ملكية الصفوف. تم اختبار 406 شروط ملكية على شركتين افتراضيتين. لا يوجد تنفيذ مسح. يظل D09 مفتوحًا.
+
+<a id="zg-03"></a>
+## القبول الشامل · ZG-03 · جلسة ERP
+
+[تغيير سياسة الخمول واختباراتها](FINAL_ACCEPTANCE_REVIEW.md#zg03-session) في 21 ديسمبر 2026. نجح 19 اختبارًا للخلفية و93 للواجهة محليًا. نتائج الدورة صفر تخص سياسة الجلسة السابقة. تُعاد I08 على الديمو بعد نشر الواجهة وServerAPI.
+
+### ZG-03 · جاهزية حزم الجلسة
+
+نجح [بناء الديمو المعزول وفحص الحزم](FINAL_ACCEPTANCE_REVIEW.md#zg03-packages) محليًا للموقعين 74 و75. تكرار الاختبارات الـ19 على المصدر المعزول لا يضاف إلى تعداد الحالات السابقة. لم يتغير اعتماد I08.
+
+<a id="zg03-real-idle"></a>
+### ZG-03 · خمول الاستضافة الفعلي · 21 ديسمبر 2026
+
+أُعيد اختبار I08 بعد نشر 0368a933 و808fc12e على موقعي الديمو. استمر التبويبان 60 دقيقة دون إدخال، مع تجديدين عبر 81 HTTPS، ثم ظهر التحذير في الدقيقتين 55:02 تقريبًا على المقاسين. ظهر زر الاستمرار داخل الشاشة بالعربية والإنجليزية، ثم خرج التبويبان عند 60:08 واختفت بيانات الاعتماد واللوحة. لا توجد حوادث أو أخطاء مسجلة. [الدليل المنقح](evidence/ZG-20261221-03/real-idle.json). هذه نتيجة بيئة تجريبية ومحاكاة هاتف، وتبقى المراجعة المالية والخارجية والجهاز الفعلي مفتوحة.
