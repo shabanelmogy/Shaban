@@ -1,0 +1,17 @@
+{
+  "run":"Z8-20261221-01",
+  "recordedAt":"2026-12-21T16:35:00Z",
+  "mode":"final acceptance preflight",
+  "sites":[74,75,81,10,14],
+  "probes":[
+    {"site":74,"route":"/index.html","status":200},
+    {"site":74,"route":"/swagger/v1/swagger.json","status":200,"bytes":3861529},
+    {"site":74,"route":"/Authorization/me","status":401},
+    {"site":75,"route":"/","status":200},
+    {"site":81,"route":"/","status":302},
+    {"site":10,"route":"/","initialStatus":503,"retryStatuses":[302,302,302],"classification":"transient-503-recovered"},
+    {"site":14,"route":"/","status":200}
+  ],
+  "frontend":{"entry":"main-677XBBOB.js","sha256":"f8c7fbabda851cbd44470bc6706aa7a176fb3eb3ab1c851b9358fd9a6dbb7aa8","bytes":3913897,"matchesLocal":true},
+  "decision":{"status":"No-Go","reason":"external approvals and provider gates remain open; site10 had one transient 503 before three 302 retries"}
+}

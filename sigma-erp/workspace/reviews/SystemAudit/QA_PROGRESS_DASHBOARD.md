@@ -364,3 +364,7 @@ Automated hosted financial reconciliation passed for payroll run 4. Employee tot
 ## المرحلة الثامنة · الاعتماد النهائي
 
 أُغلقت المرحلة السابعة تقنيًا، وانتقلت بوابات التوقيع المالي والطباعة الفعلية وSSL وBackup/Restore والحساب المحدود إلى [المرحلة الثامنة](PHASE_EIGHT_FINAL_ACCEPTANCE.md). القرار النهائي ما زال No-Go حتى اكتمال الأدلة.
+
+## المرحلة الثامنة · Z8-01
+
+بدأ Final Acceptance Preflight. نجحت فحوص المواقع والبصمة، وسُجل 503 متقطع على الموقع 10 مع تعافٍ لاحق. القرار الحالي No-Go حتى الاعتمادات الخارجية والمتابعة.
