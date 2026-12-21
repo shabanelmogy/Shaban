@@ -201,3 +201,34 @@ The scoped Credit Notes list suite passed all eight tests at 1440px in Chrome
 Headless. It checked the field groups, the Voided Only count, persistent form
 values and the visibility of the main row and actions across disclosure.
 In-app visual acceptance is pending.
+
+## On Account party choice · 2026-12-22
+
+The owner requested the Payment customer/supplier choice on independent credit and debit notes. This supersedes the customer-only restriction for independent credits. Source-linked notes, rental settlements, approval rules, branch scope and existing allocations retain their contracts.
+
+| Concern | Owner | Reference and target |
+| --- | --- | --- |
+| Editor | UI08, UI13, UI19, UI26 | Workshop Job routed editor and Payment details partyRole. Use PrimeNG radios, one filtered selector, permission-aware lookups, clear obsolete references and use the selected party currency. |
+| Persistence | BE3, BE8, BE15, Master4 | InvoiceService and DebitNoteService. Require exactly one typed customerId or supplierId for On Account. Validate the actual tenant partner and role at the server. The existing credit FK targets Partner. Derive the detail role from the saved party. No migration or backfill. |
+| Posting and reporting | BE15 journal accounts, DebitNoteService | For a credit note, credit the selected control account. Debit the chosen line account and Tax Paid for suppliers or Tax Collected for customers. Isolate supplier input tax from sales. Preserve precision, locks and journal lifecycle. |
+| Authorization and verification | UI26, BE8, Master5 | Preserve Create or View plus Update and branch rules. Apply the chosen lookup permission and existing account or currency reads. Check role switches, invalid combinations, saved selection, journal direction, scoped builds and affected specs. |
+
+### Reconciliation
+
+- Both editors share NotePartyRoleComponent. The default is customer when permitted, otherwise supplier. With just one authorized role only its selector is shown. A switch clears both IDs and dependent contact and agreement values. Debit lines also drop the previous role's account or charge type and retain amounts. Credit uses Supplier.Lookup plus Supplier.View for the currency read or Customer.Lookup plus Partner.GetCurrency. The independent debit supplier path retains Account.Lookup. The saved partner determines the detail role. The bilingual note guide and credit party headings were updated.
+- The server enforces exclusive IDs, validates party scope and type, and keeps linked credit notes customer-only. Credit supplier VAT uses TaxPaid and enters the purchase side of the tax return once. Supplier credit is excluded from invoice sales. Supplier debits keep the selected account. No migration or backfill was required.
+- Local verification on 22 December 2026. Release dotnet test on SiGma.BranchAccess.Tests with CreditNote, DebitNote, InvoiceSaleReportTests and TaxReturnReportTests filters passed 42/42 with build warnings. Angular ng test in ChromeHeadless for both note folders passed 46/46 after updating the supplier lookup fixture. Angular ngc -p tsconfig.app.json --noEmit and ESLint on 15 changed UI files passed. The earlier wider run also reported a separate route-access-policy.spec.ts:924 failure for the EquipmentRentalInvoice list. The registry already exposes that list. Its policy and test remain unchanged.
+- Hosted follow-up. The first customer debit for Rental and Rent returned HTTP 400. The journal builder had used document enum ordinals as ledger keys. Revised customer debits resolve the module and charge by their posting catalog. Rent without a billing interval follows the daily rental default. Unsupported pairs fail before posting. No ledger settings changed. The same Release test filter passed 52/52 after adding ten mapping cases.
+
+### Hosted trial on 22 December 2026
+
+ServerAPI on site 74 used 6f30f679 followed by c15bed0b. Angular on site 75 used 9782e7b6. The deployment checks matched four served scripts. Anonymous access to Authorization/me returned 401. After the API correction, Chrome signed in, loaded the dashboard and reopened all four [demo drafts](SystemAudit/evidence/NOTES-20261222-01/hosted.json). Each save sent one party ID. The detail read matched its party, branch, currency and amounts. Each three-line journal showed the party on the credit side for credit notes and the debit side for debit notes. Amounts are in AED.
+
+| Document | Party | ID | Net | VAT | Gross | Journal debit | Journal credit |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| CreditNote | customer | 73 | 125.00 | 6.25 | 131.25 | 131.25 | 131.25 |
+| CreditNote | supplier | 74 | 180.00 | 9.00 | 189.00 | 189.00 | 189.00 |
+| DebitNote | customer | 31 | 95.00 | 4.75 | 99.75 | 99.75 | 99.75 |
+| DebitNote | supplier | 30 | 140.00 | 7.00 | 147.00 | 147.00 | 147.00 |
+
+The four drafts remain unposted. Approval, physical device behavior and financial sign-off are outside this check. One fresh session did not reach the dashboard within 120 seconds. A retry succeeded. Some lookup requests failed transiently and recovered after a page reload. Changing only the ID in an already open credit detail URL also left the previous record visible until reload. The detail checks used a fresh route and checked the detail response for each requested URL against the saved party and amounts.
