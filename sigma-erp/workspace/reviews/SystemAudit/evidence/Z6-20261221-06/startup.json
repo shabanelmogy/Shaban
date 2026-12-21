@@ -1,0 +1,13 @@
+{
+  "scope": "retryWarm6ar",
+  "submitToShellMs": 24986,
+  "scriptRequestsOver5sBeforeShell": 178,
+  "minMs": 5003,
+  "maxMs": 17404,
+  "status200": 178,
+  "otherAttempt": {
+    "run": "warm6ar",
+    "sidebarWaitTimeoutMs": 155000,
+    "httpStatus": null
+  }
+}

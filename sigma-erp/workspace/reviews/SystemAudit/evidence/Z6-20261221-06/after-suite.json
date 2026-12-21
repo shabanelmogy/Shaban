@@ -1,0 +1,62 @@
+[
+  {
+    "run": "idle6en",
+    "openToShellMs": 39095,
+    "submitToShellMs": 25986,
+    "loginRequestMs": 3515,
+    "permissionsRequestMs": 10222,
+    "dashboardRequestMs": 1171,
+    "signedIn": true,
+    "errors": [],
+    "reports": [
+      {
+        "route": "HRM/Reports",
+        "width": 1366,
+        "direction": "ltr",
+        "openMs": 31040,
+        "searchMs": 1853,
+        "excelRows": 13,
+        "pdfPages": 1
+      },
+      {
+        "route": "DetailedStockReport",
+        "width": 1366,
+        "direction": "ltr",
+        "openMs": 6323,
+        "searchMs": 1729,
+        "excelRows": 35,
+        "pdfPages": 2
+      }
+    ]
+  },
+  {
+    "run": "retryWarm6ar",
+    "openToShellMs": 44340,
+    "submitToShellMs": 24986,
+    "loginRequestMs": 4279,
+    "permissionsRequestMs": 5266,
+    "dashboardRequestMs": 1366,
+    "signedIn": true,
+    "errors": [],
+    "reports": [
+      {
+        "route": "HRM/Reports",
+        "width": 390,
+        "direction": "rtl",
+        "openMs": 5403,
+        "searchMs": 1578,
+        "excelRows": 13,
+        "pdfPages": 1
+      },
+      {
+        "route": "DetailedStockReport",
+        "width": 390,
+        "direction": "rtl",
+        "openMs": 6587,
+        "searchMs": 1416,
+        "excelRows": 35,
+        "pdfPages": 2
+      }
+    ]
+  }
+]

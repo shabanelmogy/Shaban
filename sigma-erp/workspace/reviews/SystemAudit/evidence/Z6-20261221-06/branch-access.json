@@ -1,0 +1,12 @@
+{
+  "commit": "51e33475",
+  "started": "2026-12-21T09:35:03.4457317+02:00",
+  "finished": "2026-12-21T10:53:14.3589270+02:00",
+  "durationSeconds": 4691.0,
+  "exitCode": 0,
+  "suites": 303,
+  "total": 3486,
+  "passed": 3486.0,
+  "failed": 0.0,
+  "other": 0.0
+}
