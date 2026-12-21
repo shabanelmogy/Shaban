@@ -1,0 +1,463 @@
+{
+  "run": "Z6-20261221-07",
+  "environment": "demo",
+  "recordedAt": "2026-12-21T15:49:19.154Z",
+  "scope": {
+    "sites": [
+      74,
+      75
+    ],
+    "frontendCommit": "808fc12e",
+    "backendCommit": "0368a933"
+  },
+  "browser": {
+    "engine": "ChromeHeadless 159",
+    "desktop": {
+      "width": 1366,
+      "height": 768,
+      "language": "en",
+      "direction": "ltr"
+    },
+    "mobileEmulation": {
+      "width": 390,
+      "height": 844,
+      "language": "ar",
+      "direction": "rtl"
+    }
+  },
+  "login": {
+    "englishMs": 9523,
+    "arabicMs": 11912,
+    "allObservedStatuses": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "no503": true
+  },
+  "reports": {
+    "english": [
+      {
+        "route": "HRM/Reports",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/HRM/Reports",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            37
+          ],
+          "numericCells": 60,
+          "matchedValues": 60
+        },
+        "print": {
+          "flow": true,
+          "rows": 36,
+          "bytes": 102410,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "DetailedStockReport",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/DetailedStockReport",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            35
+          ],
+          "numericCells": 30,
+          "matchedValues": 30
+        },
+        "print": {
+          "flow": true,
+          "rows": 29,
+          "bytes": 144811,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "StockSummary",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/StockSummary",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            35
+          ],
+          "numericCells": 45,
+          "matchedValues": 45
+        },
+        "print": {
+          "flow": true,
+          "rows": 29,
+          "bytes": 135971,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "BalanceSheet",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/BalanceSheet",
+        "rows": 11,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            13
+          ],
+          "numericCells": 11,
+          "matchedValues": 11
+        },
+        "print": {
+          "flow": true,
+          "rows": 11,
+          "bytes": 89986,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "CashFlowStatement",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/CashFlowStatement",
+        "rows": 26,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            29
+          ],
+          "numericCells": 26,
+          "matchedValues": 26
+        },
+        "print": {
+          "flow": true,
+          "rows": 26,
+          "bytes": 143316,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "Ledger",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/Ledger",
+        "rows": 37,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            43
+          ],
+          "numericCells": 111,
+          "matchedValues": 111
+        },
+        "print": {
+          "flow": true,
+          "rows": 37,
+          "bytes": 114916,
+          "pages": 3
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "depreciationReportFy",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/depreciationReportFy",
+        "rows": 1,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            3
+          ],
+          "numericCells": 4,
+          "matchedValues": 4
+        },
+        "print": {
+          "flow": true,
+          "rows": 1,
+          "bytes": 108789,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "PurchaseDetailsReport",
+        "lang": "en",
+        "dir": "ltr",
+        "actual": "#/PurchaseDetailsReport",
+        "rows": 2,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            7
+          ],
+          "numericCells": 4,
+          "matchedValues": 4
+        },
+        "print": {
+          "flow": true,
+          "rows": 2,
+          "bytes": 91664,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      }
+    ],
+    "arabic": [
+      {
+        "route": "HRM/Reports",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/HRM/Reports",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            37
+          ],
+          "numericCells": 60,
+          "matchedValues": 60
+        },
+        "print": {
+          "flow": true,
+          "rows": 36,
+          "bytes": 118373,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "DetailedStockReport",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/DetailedStockReport",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            35
+          ],
+          "numericCells": 30,
+          "matchedValues": 30
+        },
+        "print": {
+          "flow": true,
+          "rows": 29,
+          "bytes": 141475,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "StockSummary",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/StockSummary",
+        "rows": 15,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            35
+          ],
+          "numericCells": 45,
+          "matchedValues": 45
+        },
+        "print": {
+          "flow": true,
+          "rows": 29,
+          "bytes": 132867,
+          "pages": 2
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "BalanceSheet",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/BalanceSheet",
+        "rows": 11,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            13
+          ],
+          "numericCells": 11,
+          "matchedValues": 11
+        },
+        "print": {
+          "flow": true,
+          "rows": 11,
+          "bytes": 96335,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "CashFlowStatement",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/CashFlowStatement",
+        "rows": 26,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            29
+          ],
+          "numericCells": 26,
+          "matchedValues": 26
+        },
+        "print": {
+          "flow": true,
+          "rows": 26,
+          "bytes": 144923,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "Ledger",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/Ledger",
+        "rows": 37,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            43
+          ],
+          "numericCells": 111,
+          "matchedValues": 111
+        },
+        "print": {
+          "flow": true,
+          "rows": 37,
+          "bytes": 123619,
+          "pages": 3
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "depreciationReportFy",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/depreciationReportFy",
+        "rows": 1,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            3
+          ],
+          "numericCells": 4,
+          "matchedValues": 4
+        },
+        "print": {
+          "flow": true,
+          "rows": 1,
+          "bytes": 133303,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      },
+      {
+        "route": "PurchaseDetailsReport",
+        "lang": "ar",
+        "dir": "rtl",
+        "actual": "#/PurchaseDetailsReport",
+        "rows": 2,
+        "searchRequests": 1,
+        "excel": {
+          "sheetRows": [
+            7
+          ],
+          "numericCells": 4,
+          "matchedValues": 4
+        },
+        "print": {
+          "flow": true,
+          "rows": 2,
+          "bytes": 100761,
+          "pages": 1
+        },
+        "failure": null,
+        "errors": 0,
+        "overflow": 0
+      }
+    ]
+  },
+  "validation": {
+    "balanceAssets": "77,679.27",
+    "balanceLiabilities": "55,615.77",
+    "balanceEquity": "22,063.50",
+    "cashClosing": "48,409.62",
+    "cashDifference": "0.00",
+    "stockEquations": true,
+    "ledgerRows": 43,
+    "exportMatchedValues": true
+  },
+  "result": {
+    "automatedHostedChecks": "passed",
+    "financialOwnerApproval": "open",
+    "physicalPrinterApproval": "open",
+    "externalApproval": "open",
+    "physicalDevice": false
+  }
+}
