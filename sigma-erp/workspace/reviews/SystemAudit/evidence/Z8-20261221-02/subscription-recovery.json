@@ -1,0 +1,13 @@
+{
+  "run":"Z8-20261221-02",
+  "recordedAt":"2026-12-21T16:45:00Z",
+  "mode":"read-only recovery monitoring",
+  "rounds":5,
+  "sites":{
+    "site10":{"statuses":[302,302,302,302,302],"stable":true},
+    "site81":{"statuses":[302,302,302,302,302],"stable":true},
+    "site14":{"statuses":[200,200,200,200,200],"stable":true}
+  },
+  "priorIncident":"site10 returned one 503 in Z8-01 before recovery",
+  "decision":"recovered-but-monitor"
+}
