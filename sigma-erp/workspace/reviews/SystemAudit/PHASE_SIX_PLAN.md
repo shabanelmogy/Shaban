@@ -2,9 +2,9 @@
 
 | Status | Owner verification pending |
 | --- | --- |
-| Draft | yes |
+| Closed | yes |
 
-المرحلة مفتوحة. مرجع النطاق هو [المرحلة 6](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) وعمود المرحلة في [سجل الشاشات](SYSTEM_SCREEN_REVIEW_TRACKER.md). يشمل ذلك 32 مدخلًا، منها 28 برقم K وأربعة دون رقم. لا يُستنتج النجاح من إغلاق المرحلة الخامسة.
+أُغلقت المرحلة تقنيًا بعد Z6-07، وتنتقل بوابات الاعتماد المستقلة إلى [المرحلة السابعة](PHASE_SEVEN_RELEASE_READINESS.md). مرجع النطاق هو [المرحلة 6](FULL_SYSTEM_AUDIT_QA_MASTER_PLAN.md#waves) وعمود المرحلة في [سجل الشاشات](SYSTEM_SCREEN_REVIEW_TRACKER.md). يشمل ذلك 32 مدخلًا، منها 28 برقم K وأربعة دون رقم. لا يُستنتج النجاح من إغلاق المرحلة الخامسة.
 
 ## نطاق التنفيذ ومعايير القبول
 
