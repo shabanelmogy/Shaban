@@ -1,0 +1,75 @@
+{
+  "balance": {
+    "assets": 77679.27,
+    "liabilities": 55615.77,
+    "equity": 22063.5,
+    "difference": 0,
+    "unmappedAccountsWarning": 3
+  },
+  "income": {
+    "revenue": 1010.67,
+    "expenses": 36600,
+    "net": -35589.33,
+    "unmappedAccountsWarning": 2
+  },
+  "ledger": {
+    "entries": 37,
+    "opening": 83099.62,
+    "debit": 8340,
+    "credit": 52920,
+    "closing": 38519.62
+  },
+  "stock": {
+    "items": 29,
+    "opening": 10,
+    "in": 2,
+    "out": 3,
+    "closing": 9,
+    "value": 900,
+    "negative": 0
+  },
+  "finance": {
+    "loans": 3,
+    "installments": 3,
+    "currency": "AED",
+    "principal": 43498.5,
+    "paid": 972.18,
+    "due": 42526.32,
+    "interest": 3153.63,
+    "interestPaid": 70.48,
+    "interestDue": 3083.15
+  },
+  "cashFlow": {
+    "cashAccounts": 19,
+    "additionalWorkingCapitalRows": 2,
+    "cutoff": "2026-12-20",
+    "beginningCash": 1000,
+    "endingCash": 48409.62,
+    "reconciliationDifference": 0,
+    "isReconciled": false,
+    "unresolvedAmount": 2004.62,
+    "netChangeInCash": 47409.62,
+    "netCashFromOperating": 47409.62,
+    "netCashFromInvesting": 0,
+    "netCashFromFinancing": 0,
+    "diagnostics": 3
+  },
+  "trialBalance": {
+    "period": "2026-12",
+    "branch": 2,
+    "rows": 210,
+    "roots": 5,
+    "debit": 133110.67,
+    "credit": 133110.67,
+    "allBranches": {
+      "lines": 192,
+      "debit": 140061.71,
+      "credit": 140061.71,
+      "withoutBranch": {
+        "lines": 12,
+        "debit": 56.04,
+        "credit": 56.04
+      }
+    }
+  }
+}

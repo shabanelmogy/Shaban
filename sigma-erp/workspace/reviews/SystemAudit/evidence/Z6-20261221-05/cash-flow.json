@@ -1,0 +1,76 @@
+[
+  {
+    "stage": "cash",
+    "metrics": {
+      "oldCashAccounts": 0,
+      "newCashAccounts": 19,
+      "unchangedRows": 13,
+      "cutoff": "2026-12-20",
+      "beginningCash": 1000,
+      "endingCash": 48409.62,
+      "reconciliationDifference": 62221.12,
+      "isReconciled": false,
+      "unresolvedAmount": 141722.7,
+      "netChangeInCash": -14811.5,
+      "netCashFromOperating": -14811.5,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "diagnostics": 63
+    }
+  },
+  {
+    "stage": "working",
+    "metrics": {
+      "receivables": 3,
+      "payablesIncludingRentalDeposits": 11,
+      "unchangedOtherRows": 11,
+      "cutoff": "2026-12-20",
+      "beginningCash": 1000,
+      "endingCash": 48409.62,
+      "reconciliationDifference": -3023.1,
+      "isReconciled": false,
+      "unresolvedAmount": 14564.62,
+      "netChangeInCash": 50432.72,
+      "netCashFromOperating": 50432.72,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "diagnostics": 4
+    }
+  },
+  {
+    "stage": "finalcash",
+    "metrics": {
+      "cashAccounts": 19,
+      "addedClassifications": 3,
+      "cutoff": "2026-12-20",
+      "beginningCash": 1000,
+      "endingCash": 48409.62,
+      "reconciliationDifference": 5690,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "netChangeInCash": 41719.62,
+      "netCashFromOperating": 41719.62,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "diagnostics": 3
+    }
+  },
+  {
+    "stage": "mapped",
+    "metrics": {
+      "cashAccounts": 19,
+      "additionalWorkingCapitalRows": 2,
+      "cutoff": "2026-12-20",
+      "beginningCash": 1000,
+      "endingCash": 48409.62,
+      "reconciliationDifference": 0,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "netChangeInCash": 47409.62,
+      "netCashFromOperating": 47409.62,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "diagnostics": 3
+    }
+  }
+]

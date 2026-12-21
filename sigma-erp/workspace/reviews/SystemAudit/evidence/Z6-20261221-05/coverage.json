@@ -1,0 +1,90 @@
+{
+  "samples": 304,
+  "metrics": [
+    {
+      "lang": "en",
+      "width": 1366,
+      "child": false,
+      "routes": 32,
+      "excel": 27,
+      "pdf": 27,
+      "overflow": 0,
+      "review": [
+        "HRM/Reports"
+      ],
+      "searches": 30,
+      "crossRouteP50ms": 1533,
+      "crossRouteP95ms": 2001
+    },
+    {
+      "lang": "en",
+      "width": 1366,
+      "child": true,
+      "routes": 59,
+      "excel": 36,
+      "pdf": 27,
+      "overflow": 0,
+      "review": [],
+      "searches": 57,
+      "crossRouteP50ms": 1426,
+      "crossRouteP95ms": 2671
+    },
+    {
+      "lang": "ar",
+      "width": 390,
+      "child": false,
+      "routes": 32,
+      "excel": 27,
+      "pdf": 27,
+      "overflow": 0,
+      "review": [
+        "HRM/Reports"
+      ],
+      "searches": 30,
+      "crossRouteP50ms": 1244,
+      "crossRouteP95ms": 1614
+    },
+    {
+      "lang": "ar",
+      "width": 390,
+      "child": true,
+      "routes": 59,
+      "excel": 36,
+      "pdf": 27,
+      "overflow": 0,
+      "review": [],
+      "searches": 57,
+      "crossRouteP50ms": 1112,
+      "crossRouteP95ms": 2109
+    }
+  ],
+  "labour": [
+    {
+      "run": "periodEn",
+      "year": 2026,
+      "workbookLines": 11,
+      "recordedActuals": 1,
+      "minutes": 85,
+      "estimates": 0,
+      "differences": 0
+    },
+    {
+      "run": "periodAr",
+      "year": 2026,
+      "workbookLines": 11,
+      "recordedActuals": 1,
+      "minutes": 85,
+      "estimates": 0,
+      "differences": 0
+    },
+    {
+      "run": "phoneAr",
+      "year": 2026,
+      "workbookLines": 11,
+      "recordedActuals": 1,
+      "minutes": 85,
+      "estimates": 0,
+      "differences": 0
+    }
+  ]
+}

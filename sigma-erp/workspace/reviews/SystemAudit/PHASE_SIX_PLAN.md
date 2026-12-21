@@ -19,6 +19,22 @@
 | الحسابات | BE17 وواجهة TrailBalance | إجماليات الخادم، وعزل الفروع، وعدم تكرار الآباء والأبناء |
 | التجهيز | Master5 واختبارات BranchDataScope وDriverTimeSheet | فصل إنشاء بيانات الاختبار عن صلاحية المستخدم الخاضع للفحص |
 
+## قرارات إصلاح الجولة الميدانية
+
+| النطاق | المرجع والسلوك المطلوب | حدود التعديل |
+| --- | --- | --- |
+| الرواتب | BE17، PayrollsReportController وPayrollsReportService وطلب Angular عبر toFilterParams | الحفاظ على نطاق التاريخ الإلزامي والمفاتيح الاختيارية والتحقق من الصلاحيات. يجب أن يرى MVC نفس مجموعة القيم التي تحقق منها. |
+| التدفقات | UI20 وResolvePeriodAsync ومرجع Accounts/TrailBalance وAccountReportPageComponent | لا يُرسل طلب خالٍ من السنة والتاريخ. يكفي أحدهما، ويظل التاريخ متاحًا لمن لا يملك صلاحية قائمة السنوات. تظل حسابات النقدية قرار إعداد مالي مستقلًا. |
+| الميزانية | UI20 وBalanceSheetComponent وGetBalanceSheetAsync | تاريخ التقرير يوم تقويمي، منع المستقبل مستمر. يختبر فرق يوم المستخدم عن يوم الاستضافة دون تغيير تاريخ مستند أو فترة ترحيل. |
+
+## عقد الصلاحيات المرتبط بتشغيل التراجع
+
+يعتمد فحص عروض الليموزين [العقد المجمد](../Authorization/LIMO_QUOTATION_ACCESS_CONTRACT_FREEZE.md) ومرجع QuotationController. لكل موافقة ومراجعة مفتاحها مع View كما تطلب الواجهة وPermissionPrerequisites. لا تُمنح صلاحيات تلقائيًا. يختبر الكتالوج الإجراء والمورد المحددين مع وجود بقية المستندات. تبقى موافقة العميل منفصلة عن الموافقة الداخلية.
+
+## أداء المخزون التفصيلي
+
+وفق BE17 وR12 ومرجع StockReportsService.Page، يظل الفلتر والترتيب والتصفح وعزل المستند والفرع في قاعدة البيانات. تجميع الافتتاح والوارد والصادر على كامل النتيجة أساس صافي الحركة والختامي. لا يُعاد توليد الاستعلامات المترابطة لكل حقل مشتق في صفحة العرض. تثبت المقارنة ببيانات التحويل والمرتجع والافتتاح والصرف وبحالة متعددة الصفحات. لا تغيير بالفهارس أو الأسعار أو المهلة أو أسلوب التقييم.
+
 ## ملحق جاهزية النشر
 
 ### هدف الملحق
@@ -63,3 +79,7 @@ The readiness checks below do not close the report audit. The phase remains bloc
 ## Z6-20261220-03 result
 
 The focused regression slice completed at 71/71 after correcting fixture omissions and the non-relational attachment-history test path. A Backend Release rebuild passed with zero errors and four package warnings. See [Z6-20261220-03](evidence/Z6-20261220-03/README.md). The broad Branch Access suite remains an independent SQL-fixture gate.
+
+## نتيجة تنفيذ التقارير في 21 ديسمبر 2026
+
+راجع [التشغيل الأول وإعادة الإخفاقات](evidence/Z6-20261220-04/README.md)، و[قياسات المتصفح ومطابقة المصادر](evidence/Z6-20261221-05/README.md)، و[اختبارات التكلفة](evidence/Z6-20261221-05/STOCK.md). إقفال تقني شامل يتطلب فحص النسخة بعد النشر ومتابعة العينات الفارغة. الاعتماد المالي والخارجي منفصل.
