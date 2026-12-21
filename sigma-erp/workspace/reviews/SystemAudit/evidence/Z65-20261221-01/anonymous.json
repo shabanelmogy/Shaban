@@ -1,0 +1,32 @@
+[
+  {
+    "name": "root",
+    "ms": 795,
+    "blockedFonts": 1,
+    "blocked": 3,
+    "unsafe": 0,
+    "unexpected": 0,
+    "privateCode": 0,
+    "valid": true
+  },
+  {
+    "name": "login",
+    "ms": 627,
+    "blockedFonts": 1,
+    "blocked": 3,
+    "unsafe": 0,
+    "unexpected": 0,
+    "privateCode": 0,
+    "valid": true
+  },
+  {
+    "name": "protected",
+    "ms": 600,
+    "blockedFonts": 1,
+    "blocked": 3,
+    "unsafe": 0,
+    "unexpected": 0,
+    "privateCode": 0,
+    "valid": true
+  }
+]

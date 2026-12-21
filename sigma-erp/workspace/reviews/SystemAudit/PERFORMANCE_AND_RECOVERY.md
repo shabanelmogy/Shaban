@@ -90,3 +90,7 @@ Use a controlled test double and known transaction boundaries. Never repeat an u
 | RC08 | Candidate cannot read the restored isolated fixture | Stop the slice. Verify the prior compatible package and copy with the release owner. Reconcile schema, row counts, journals, pending work and control company before resuming. |
 
 Record [attempts](QA_EXECUTION_TRACKER.md#attempts) with PF, HX or RC and the parent operation. Use [R12](REGRESSION_TEST_MATRIX.md#r12) for measurement and the affected business packs for correctness and recovery.
+
+## Phase 6.5 · Protected workspace and first visible snapshot
+
+[Z65-20261221-01](PHASE_SIX_HALF_STARTUP.md) extends PF07–PF09. Compare the same browser profile from submit to a timestamped snapshot, separate the first page transfer, request start, first byte, branch reads and permission response. Check the [network evidence](evidence/Z65-20261221-01/README.md) before attributing a slow login to a service. Keep D12 advisory and record the actual idle interval.

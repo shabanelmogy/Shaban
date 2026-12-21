@@ -1,0 +1,16 @@
+id,utc,bundle,openToSubmitMs,submitToFrameMs,submitToDataMs,cards,overflow,ok,errorPhase,pageErrors,failedHttp,repeatStatus,repeatMs,nav
+before65-desktop,2026-12-21T09:21:43.022Z,main-QCDEFDIB.js,6310,24213,24809,15,false,true,,0,0,,,
+before65-mobile,2026-12-21T09:23:21.321Z,main-QCDEFDIB.js,6261,28014,29430,15,false,true,,0,0,,,
+before65-slowmobile,2026-12-21T09:23:57.756Z,main-QCDEFDIB.js,9695,22245,23094,15,false,true,,0,0,,,
+before65-desktop2,2026-12-21T09:24:30.799Z,main-QCDEFDIB.js,6076,19445,19894,15,false,true,,0,0,,,
+hosted65-desktop,2026-12-21T09:33:08.142Z,main-KGFRCCWG.js,5012,4445,4807,15,false,true,,0,0,,,
+hosted65-mobile,2026-12-21T09:33:19.012Z,main-KGFRCCWG.js,4057,3471,3722,15,false,true,,0,0,,,
+hosted65-slowmobile,2026-12-21T09:33:27.919Z,main-KGFRCCWG.js,7040,4837,5217,15,false,true,,0,0,,,
+hosted65-desktop2,2026-12-21T09:33:41.401Z,main-KGFRCCWG.js,3939,4353,4703,15,false,true,,0,0,,,
+hosted65-oldindex,2026-12-21T09:33:51.479Z,main-QCDEFDIB.js,3654,10859,11295,15,false,true,,0,0,,,
+hosted65-mobilerepeat,2026-12-21T09:34:07.446Z,main-KGFRCCWG.js,4030,3470,3842,15,false,true,,0,0,200,1302,
+hosted65-desktopnav,2026-12-21T09:34:17.140Z,main-KGFRCCWG.js,4863,5930,6666,15,false,true,,0,0,200,1828,rtl|Designations|Ledger|direct-reload|dashboard|logout|login-return-url
+extra65-slowmobile,2026-12-21T09:40:23.466Z,main-KGFRCCWG.js,5615,4135,4382,15,false,true,,0,0,,,
+extra65-idleMobile,2026-12-21T09:39:53.346Z,main-KGFRCCWG.js,4064,4717,4837,15,false,true,,0,0,,,
+extra65-desktop3,2026-12-21T09:40:03.414Z,main-KGFRCCWG.js,4489,4710,5113,15,false,true,,0,0,,,
+extra65-mobile3,2026-12-21T09:40:13.994Z,main-KGFRCCWG.js,3921,3411,3669,15,false,true,,0,0,,,
