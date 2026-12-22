@@ -1,0 +1,147 @@
+{
+  "local": true,
+  "entry": "main-GDXAOR4S.js",
+  "errors": [],
+  "visits": [
+    {
+      "width": 1366,
+      "id": 73,
+      "role": "customer",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 4134
+    },
+    {
+      "width": 1366,
+      "id": 74,
+      "role": "supplier",
+      "retry": true,
+      "requests": 2,
+      "matched": true,
+      "ms": 1918
+    },
+    {
+      "width": 1366,
+      "id": 73,
+      "role": "customer",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 842
+    },
+    {
+      "width": 1366,
+      "id": 30,
+      "role": "supplier",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 2379
+    },
+    {
+      "width": 1366,
+      "id": 31,
+      "role": "customer",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 788
+    },
+    {
+      "width": 1366,
+      "id": 30,
+      "role": "supplier",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 914
+    },
+    {
+      "width": 390,
+      "id": 73,
+      "role": "customer",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 544
+    },
+    {
+      "width": 390,
+      "id": 74,
+      "role": "supplier",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 452
+    },
+    {
+      "width": 390,
+      "id": 73,
+      "role": "customer",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 520
+    },
+    {
+      "width": 390,
+      "id": 30,
+      "role": "supplier",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 470
+    },
+    {
+      "width": 390,
+      "id": 31,
+      "role": "customer",
+      "retry": true,
+      "requests": 2,
+      "matched": true,
+      "ms": 1203
+    },
+    {
+      "width": 390,
+      "id": 30,
+      "role": "supplier",
+      "retry": false,
+      "requests": 1,
+      "matched": true,
+      "ms": 443
+    }
+  ],
+  "failures": [
+    [
+      "/CreditNote/GetByWithNavigationsId",
+      503
+    ],
+    [
+      "/DebitNote/GetByWithNavigationsId",
+      503
+    ],
+    [
+      "/Customer/GetSelect",
+      503
+    ]
+  ],
+  "login": [
+    200
+  ],
+  "writes": 0,
+  "step": "finished",
+  "loginMs": 34242,
+  "lookup": {
+    "customer": 3,
+    "supplier": 2,
+    "branch": 2,
+    "ms": 1905,
+    "simulated": true,
+    "policy": 1
+  },
+  "creditLookup": {
+    "policy": 0,
+    "ms": 1470
+  }
+}

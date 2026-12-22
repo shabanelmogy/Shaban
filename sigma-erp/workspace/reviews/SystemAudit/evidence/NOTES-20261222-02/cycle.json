@@ -1,0 +1,922 @@
+{
+  "environment": "HostedDevelopment",
+  "app": "ERP ServerAPI 74",
+  "date": "2026-12-22",
+  "branch": 2,
+  "currency": "AED",
+  "method": "Authenticated native API, no direct SQL",
+  "notes": [
+    [
+      "CreditNote",
+      73,
+      "customer"
+    ],
+    [
+      "CreditNote",
+      74,
+      "supplier"
+    ],
+    [
+      "DebitNote",
+      31,
+      "customer"
+    ],
+    [
+      "DebitNote",
+      30,
+      "supplier"
+    ]
+  ],
+  "staleApprovalHttp": [
+    [
+      73,
+      409
+    ],
+    [
+      74,
+      409
+    ],
+    [
+      31,
+      409
+    ],
+    [
+      30,
+      409
+    ]
+  ],
+  "snapshots": [
+    {
+      "stage": "draft",
+      "time": "2026-12-22T07:50:40.616Z",
+      "statements": [
+        [
+          0,
+          0,
+          5100,
+          5100,
+          0
+        ],
+        [
+          0,
+          0,
+          -50527.82,
+          -50527.82,
+          0
+        ]
+      ],
+      "tax": [],
+      "ledger": {
+        "1-01-002-003": [
+          0,
+          0,
+          5100,
+          0
+        ],
+        "2-02-004": [
+          0,
+          0,
+          -1500,
+          0
+        ],
+        "2-03-001": [
+          0,
+          0,
+          -255.73,
+          0
+        ],
+        "5-01-011": [
+          0,
+          0,
+          83.63,
+          0
+        ],
+        "5-01-004": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "4-01-001": [
+          0,
+          0,
+          -700,
+          0
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [],
+          "balanced": true
+        }
+      ],
+      "taxLines": []
+    },
+    {
+      "stage": "approved",
+      "time": "2026-12-22T07:51:21.640Z",
+      "statements": [
+        [
+          99.75,
+          131.25,
+          5068.5,
+          5068.5,
+          2
+        ],
+        [
+          147,
+          189,
+          -50569.82,
+          -50527.82,
+          2
+        ]
+      ],
+      "tax": [
+        [
+          "unassigned",
+          -30,
+          -1.5
+        ],
+        [
+          "8",
+          -30,
+          -1.5
+        ],
+        [
+          "9",
+          40,
+          2
+        ],
+        [
+          "11",
+          40,
+          2
+        ],
+        [
+          "12",
+          0,
+          -1.5
+        ],
+        [
+          "13",
+          0,
+          2
+        ],
+        [
+          "14",
+          0,
+          -3.5
+        ]
+      ],
+      "ledger": {
+        "1-01-002-003": [
+          99.75,
+          131.25,
+          5068.5,
+          2
+        ],
+        "2-02-004": [
+          147,
+          189,
+          -1542,
+          2
+        ],
+        "2-03-001": [
+          6.25,
+          4.75,
+          -254.23,
+          2
+        ],
+        "4-01-001": [
+          125,
+          95,
+          -670,
+          2
+        ],
+        "5-01-011": [
+          9,
+          7,
+          85.63,
+          2
+        ],
+        "5-01-004": [
+          180,
+          140,
+          40,
+          2
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0
+          ],
+          "balanced": true
+        }
+      ],
+      "taxLines": [
+        [
+          73,
+          "unassigned",
+          -125,
+          -6.25
+        ],
+        [
+          31,
+          "unassigned",
+          95,
+          4.75
+        ],
+        [
+          74,
+          "9",
+          180,
+          9
+        ],
+        [
+          30,
+          "9",
+          -140,
+          -7
+        ]
+      ],
+      "supplierBalanceDate": "2026-12-21"
+    },
+    {
+      "stage": "undone",
+      "time": "2026-12-22T07:52:04.735Z",
+      "statements": [
+        [
+          0,
+          0,
+          5100,
+          5100,
+          0
+        ],
+        [
+          0,
+          0,
+          -50527.82,
+          -50527.82,
+          0
+        ]
+      ],
+      "tax": [],
+      "ledger": {
+        "2-03-001": [
+          0,
+          0,
+          -255.73,
+          0
+        ],
+        "1-01-002-003": [
+          0,
+          0,
+          5100,
+          0
+        ],
+        "2-02-004": [
+          0,
+          0,
+          -1500,
+          0
+        ],
+        "5-01-004": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "4-01-001": [
+          0,
+          0,
+          -700,
+          0
+        ],
+        "5-01-011": [
+          0,
+          0,
+          83.63,
+          0
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 1,
+          "voided": false,
+          "approve": true,
+          "undo": false,
+          "void": false,
+          "history": [
+            1,
+            0
+          ],
+          "balanced": true
+        }
+      ],
+      "taxLines": [],
+      "supplierBalanceDate": "2026-12-21"
+    },
+    {
+      "stage": "reapproved",
+      "time": "2026-12-22T07:52:19.608Z",
+      "statements": [
+        [
+          99.75,
+          131.25,
+          5068.5,
+          5068.5,
+          2
+        ],
+        [
+          147,
+          189,
+          -50569.82,
+          -50527.82,
+          2
+        ]
+      ],
+      "tax": [
+        [
+          "unassigned",
+          -30,
+          -1.5
+        ],
+        [
+          "8",
+          -30,
+          -1.5
+        ],
+        [
+          "9",
+          40,
+          2
+        ],
+        [
+          "11",
+          40,
+          2
+        ],
+        [
+          "12",
+          0,
+          -1.5
+        ],
+        [
+          "13",
+          0,
+          2
+        ],
+        [
+          "14",
+          0,
+          -3.5
+        ]
+      ],
+      "ledger": {
+        "1-01-002-003": [
+          99.75,
+          131.25,
+          5068.5,
+          2
+        ],
+        "2-02-004": [
+          147,
+          189,
+          -1542,
+          2
+        ],
+        "2-03-001": [
+          6.25,
+          4.75,
+          -254.23,
+          2
+        ],
+        "5-01-011": [
+          9,
+          7,
+          85.63,
+          2
+        ],
+        "4-01-001": [
+          125,
+          95,
+          -670,
+          2
+        ],
+        "5-01-004": [
+          180,
+          140,
+          40,
+          2
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 0,
+          "voided": false,
+          "approve": false,
+          "undo": true,
+          "void": true,
+          "history": [
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        }
+      ],
+      "taxLines": [
+        [
+          73,
+          "unassigned",
+          -125,
+          -6.25
+        ],
+        [
+          31,
+          "unassigned",
+          95,
+          4.75
+        ],
+        [
+          74,
+          "9",
+          180,
+          9
+        ],
+        [
+          30,
+          "9",
+          -140,
+          -7
+        ]
+      ],
+      "supplierBalanceDate": "2026-12-21"
+    },
+    {
+      "stage": "voided",
+      "time": "2026-12-22T07:52:53.781Z",
+      "statements": [
+        [
+          0,
+          0,
+          5100,
+          5100,
+          0
+        ],
+        [
+          0,
+          0,
+          -50527.82,
+          -50527.82,
+          0
+        ]
+      ],
+      "tax": [],
+      "ledger": {
+        "1-01-002-003": [
+          0,
+          0,
+          5100,
+          0
+        ],
+        "2-02-004": [
+          0,
+          0,
+          -1500,
+          0
+        ],
+        "2-03-001": [
+          0,
+          0,
+          -255.73,
+          0
+        ],
+        "5-01-011": [
+          0,
+          0,
+          83.63,
+          0
+        ],
+        "4-01-001": [
+          0,
+          0,
+          -700,
+          0
+        ],
+        "5-01-004": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        }
+      ],
+      "taxLines": [],
+      "supplierBalanceDate": "2026-12-21"
+    },
+    {
+      "stage": "final",
+      "time": "2026-12-22T07:56:23.228Z",
+      "statements": [
+        [
+          0,
+          0,
+          5100,
+          5100,
+          0
+        ],
+        [
+          0,
+          0,
+          -50527.82,
+          -50527.82,
+          0
+        ]
+      ],
+      "tax": [],
+      "ledger": {
+        "2-02-004": [
+          0,
+          0,
+          -1500,
+          0
+        ],
+        "1-01-002-003": [
+          0,
+          0,
+          5100,
+          0
+        ],
+        "2-03-001": [
+          0,
+          0,
+          -255.73,
+          0
+        ],
+        "4-01-001": [
+          0,
+          0,
+          -700,
+          0
+        ],
+        "5-01-004": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "5-01-011": [
+          0,
+          0,
+          83.63,
+          0
+        ]
+      },
+      "notes": [
+        {
+          "id": 73,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 74,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 31,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        },
+        {
+          "id": 30,
+          "status": 0,
+          "voided": true,
+          "approve": false,
+          "undo": false,
+          "void": false,
+          "history": [
+            "void",
+            0,
+            1,
+            0
+          ],
+          "balanced": true
+        }
+      ],
+      "taxLines": []
+    }
+  ],
+  "legend": {
+    "statements": "Customer then supplier. Total debit, total credit, ending balance through document date, current balance, count",
+    "ledger": "Account code maps to total debit, total credit, ending balance, count",
+    "tax": "Box, amount, tax",
+    "taxLines": "Note ID, box, amount, tax",
+    "history": "Newest first. 0 approved, 1 pending, void retained",
+    "timing": "One login. API samples include first requests, repeated GET and intentional HTTP 409 checks. Times in milliseconds."
+  },
+  "timing": {
+    "count": 247,
+    "status": {
+      "200": 243,
+      "409": 4
+    },
+    "firstFive": [
+      {
+        "utc": "2026-12-22T07:48:57.414Z",
+        "method": "POST",
+        "path": "/auth/consolelogin",
+        "ms": 15588,
+        "status": 200
+      },
+      {
+        "utc": "2026-12-22T07:49:25.687Z",
+        "method": "GET",
+        "path": "/Authorization/me",
+        "ms": 28271,
+        "status": 200
+      },
+      {
+        "utc": "2026-12-22T07:49:51.273Z",
+        "method": "GET",
+        "path": "/CreditNote/GetVoucherDetails/73",
+        "ms": 25269,
+        "status": 200
+      },
+      {
+        "utc": "2026-12-22T07:49:52.352Z",
+        "method": "GET",
+        "path": "/CreditNote/73/approval",
+        "ms": 26350,
+        "status": 200
+      },
+      {
+        "utc": "2026-12-22T07:49:53.409Z",
+        "method": "GET",
+        "path": "/CreditNote/GetByWithNavigationsId/73",
+        "ms": 27408,
+        "status": 200
+      }
+    ],
+    "warmGet": {
+      "n": 222,
+      "p50": 350,
+      "p95": 673,
+      "max": 1759
+    }
+  }
+}

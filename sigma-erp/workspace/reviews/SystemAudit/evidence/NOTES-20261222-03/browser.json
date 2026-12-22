@@ -1,0 +1,274 @@
+{
+  "target": "HostedDevelopment",
+  "site": 75,
+  "commit": "c1109f2962d55c627e276d06e4317c0e2a51dbdf",
+  "changes": 1158,
+  "warnings": 0,
+  "hashes": [
+    {
+      "file": "index.html",
+      "sha256": "D87850998A39EDD09001A7F64CF1D93B0571B16E409122F03147EBD8368050E4",
+      "matched": true
+    },
+    {
+      "file": "main-GDXAOR4S.js",
+      "sha256": "7210AF786147EB771010B127AF7159591FC506C86D8CBDCBB1FF6756E996B508",
+      "matched": true
+    },
+    {
+      "file": "chunk-BACFMKVO.js",
+      "sha256": "116F26C023DABAB2E518203836A83FA7BE2A168CF8A4E1836E3FB2F49D563240",
+      "matched": true
+    },
+    {
+      "file": "chunk-JTL2MD3X.js",
+      "sha256": "1CC4CB9BC465622B18FC7B777495967BA076A1805E08F2614CA246ADD6891918",
+      "matched": true
+    },
+    {
+      "file": "chunk-YTYMZEDQ.js",
+      "sha256": "BE3684327E076E96421B1C2E099AF2AA15D5CCFA0F41192F641E65C2F65A3C33",
+      "matched": true
+    }
+  ],
+  "firstLoginToDashboardMs": 25951,
+  "readOnlyBrowser": {
+    "local": false,
+    "entry": "main-GDXAOR4S.js",
+    "errors": [],
+    "visits": [
+      {
+        "width": 1366,
+        "id": 73,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 4063
+      },
+      {
+        "width": 1366,
+        "id": 74,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 823
+      },
+      {
+        "width": 1366,
+        "id": 73,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 770
+      },
+      {
+        "width": 1366,
+        "id": 30,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 2019
+      },
+      {
+        "width": 1366,
+        "id": 31,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 734
+      },
+      {
+        "width": 1366,
+        "id": 30,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 804
+      },
+      {
+        "width": 390,
+        "id": 73,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 559
+      },
+      {
+        "width": 390,
+        "id": 74,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 492
+      },
+      {
+        "width": 390,
+        "id": 73,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 593
+      },
+      {
+        "width": 390,
+        "id": 30,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 486
+      },
+      {
+        "width": 390,
+        "id": 31,
+        "role": "customer",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 482
+      },
+      {
+        "width": 390,
+        "id": 30,
+        "role": "supplier",
+        "retry": false,
+        "requests": 1,
+        "matched": true,
+        "ms": 488
+      }
+    ],
+    "failures": [],
+    "login": [
+      200
+    ],
+    "writes": 0,
+    "step": "finished",
+    "loginMs": 5413,
+    "lookup": {
+      "customer": 2,
+      "supplier": 2,
+      "branch": 2,
+      "ms": 1136,
+      "simulated": false,
+      "policy": 1
+    },
+    "creditLookup": {
+      "policy": 0,
+      "ms": 1485
+    },
+    "CreditNoteSwitch": true,
+    "dirtyExitPrompt": true,
+    "DebitNoteSwitch": true
+  },
+  "creation": [
+    {
+      "id": 75,
+      "role": "customer",
+      "doc": "CreditNote",
+      "singleVisible": true,
+      "status": 200,
+      "reopened": true,
+      "sameName": true,
+      "samePartyId": true,
+      "sameBranch": true,
+      "sameCurrency": true,
+      "persistedAmounts": true,
+      "oneParty": true,
+      "netCents": 12500,
+      "taxCents": 625,
+      "grossCents": 13125,
+      "journal": {
+        "lines": 3,
+        "debitCents": 13125,
+        "creditCents": 13125,
+        "balanced": true,
+        "partySide": true
+      },
+      "verifiedUtc": "2026-12-22T11:38:56.990Z"
+    },
+    {
+      "id": 76,
+      "role": "supplier",
+      "doc": "CreditNote",
+      "singleVisible": true,
+      "status": 200,
+      "reopened": true,
+      "sameName": true,
+      "samePartyId": true,
+      "sameBranch": true,
+      "sameCurrency": true,
+      "persistedAmounts": true,
+      "oneParty": true,
+      "netCents": 18000,
+      "taxCents": 900,
+      "grossCents": 18900,
+      "journal": {
+        "lines": 3,
+        "debitCents": 18900,
+        "creditCents": 18900,
+        "balanced": true,
+        "partySide": true
+      },
+      "verifiedUtc": "2026-12-22T11:39:19.301Z"
+    },
+    {
+      "id": 32,
+      "role": "customer",
+      "doc": "DebitNote",
+      "singleVisible": true,
+      "status": 200,
+      "reopened": true,
+      "sameName": true,
+      "samePartyId": true,
+      "sameBranch": true,
+      "sameCurrency": true,
+      "persistedAmounts": true,
+      "oneParty": true,
+      "netCents": 9500,
+      "taxCents": 475,
+      "grossCents": 9975,
+      "journal": {
+        "lines": 3,
+        "debitCents": 9975,
+        "creditCents": 9975,
+        "balanced": true,
+        "partySide": true
+      },
+      "verifiedUtc": "2026-12-22T11:39:34.273Z"
+    },
+    {
+      "id": 33,
+      "role": "supplier",
+      "doc": "DebitNote",
+      "singleVisible": true,
+      "status": 200,
+      "reopened": true,
+      "sameName": true,
+      "samePartyId": true,
+      "sameBranch": true,
+      "sameCurrency": true,
+      "persistedAmounts": true,
+      "oneParty": true,
+      "netCents": 14000,
+      "taxCents": 700,
+      "grossCents": 14700,
+      "journal": {
+        "lines": 3,
+        "debitCents": 14700,
+        "creditCents": 14700,
+        "balanced": true,
+        "partySide": true
+      },
+      "verifiedUtc": "2026-12-22T11:39:48.561Z"
+    }
+  ]
+}
