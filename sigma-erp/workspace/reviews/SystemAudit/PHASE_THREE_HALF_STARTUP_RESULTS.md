@@ -168,3 +168,7 @@ For a hosting support case, request the following information for site 74 only.
 > Please correlate 22 December 2026, 11:40:19 UTC (13:40:19 Cairo), plus or minus two minutes, with the WAS application pool recycle/stop event, HTTPERR reason, IIS sc-status/sc-substatus/sc-win32-status, ANCM stop event and any provider resource limit or maintenance action. The process logged a graceful shutdown during active requests, three reads returned 503, and a new process started one second later. Please identify the initiating event and whether the site's pool is shared. Check the configured thresholds and actual usage at that time before recommending a change.
 
 After the provider confirms a cause, change only the implicated policy and repeat an authenticated sample past the relevant threshold. The previous verified site 74 package remains available for rollback. No pool change or keepalive workaround was applied.
+
+### App Pool panel follow-up · 22 December 2026
+
+The SmarterASP.NET customer panel was opened for a read-only follow-up. The Pool Manager view was not reached because the Edge ControlPanel tab was replaced during manual browser interaction. The deployment account also rejected read-only `appHostConfig` and `appPoolConfig` access. Therefore the site 74 pool name, idle timeout, recycle thresholds, start mode and rapid-fail settings remain unverified. No hosting setting changed. See [the panel review note](HOSTING_POOL_PANEL_REVIEW_2026-12-22.md).
