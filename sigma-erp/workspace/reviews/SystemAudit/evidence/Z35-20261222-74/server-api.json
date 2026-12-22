@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-22",
+  "environment": "HostedDevelopment",
+  "site": 74,
+  "scope": "Hosted demo API reads and Chrome, desktop 1366x768 and mobile viewport 390x844",
+  "version": "B50D0AFDDF5A1CC74258CE7C99AA92A52AA6ABEB5840D314A1323166F8EB60D8",
+  "deployChanges": 5,
+  "deployWarnings": 0,
+  "tests": {
+    "passed": 12,
+    "failed": 0
+  },
+  "incident": [
+    {
+      "failed": {
+        "utc": "2026-12-22T11:40:19.109Z",
+        "method": "GET",
+        "path": "/DebitNote/32/approval",
+        "ms": 205,
+        "status": 503
+      },
+      "retry": {
+        "utc": "2026-12-22T11:40:45.943Z",
+        "method": "GET",
+        "path": "/DebitNote/32/approval",
+        "ms": 25928,
+        "status": 200
+      }
+    },
+    {
+      "failed": {
+        "utc": "2026-12-22T11:40:19.111Z",
+        "method": "GET",
+        "path": "/DebitNote/GetVoucherDetails/32",
+        "ms": 206,
+        "status": 503
+      },
+      "retry": {
+        "utc": "2026-12-22T11:40:45.654Z",
+        "method": "GET",
+        "path": "/DebitNote/GetVoucherDetails/32",
+        "ms": 25638,
+        "status": 200
+      }
+    },
+    {
+      "failed": {
+        "utc": "2026-12-22T11:40:19.114Z",
+        "method": "GET",
+        "path": "/DebitNote/GetByWithNavigationsId/32",
+        "ms": 210,
+        "status": 503
+      },
+      "retry": {
+        "utc": "2026-12-22T11:40:47.196Z",
+        "method": "GET",
+        "path": "/DebitNote/GetByWithNavigationsId/32",
+        "ms": 27177,
+        "status": 200
+      }
+    }
+  ],
+  "workers": [
+    {
+      "startedUtc": "20261222113609",
+      "lastFileWrite": "2026-12-22T11:40:19",
+      "stdoutBytes": 11187803,
+      "gracefulShutdownSeen": true,
+      "sqlCommandMessages": 2839,
+      "exceptionTypes": [],
+      "stages": [
+        "AutoMapper configuration completed in 3308.3806 ms",
+        "permission definitions completed in 151.8131 ms",
+        "EF model completed in 14681.9821 ms",
+        "SQL connection completed in 265.8379 ms",
+        "shared dependencies completed in 18421.6373 ms"
+      ],
+      "workerEvents": [],
+      "app503": null
+    },
+    {
+      "startedUtc": "20261222114020",
+      "lastFileWrite": "2026-12-22T12:17:46",
+      "stdoutBytes": 6871000,
+      "gracefulShutdownSeen": true,
+      "sqlCommandMessages": 1422,
+      "exceptionTypes": [],
+      "stages": [
+        "AutoMapper configuration completed in 3776.8998 ms",
+        "permission definitions completed in 218.1786 ms",
+        "EF model completed in 15981.8503 ms",
+        "SQL connection completed in 256.7786 ms",
+        "shared dependencies completed in 20253.9622 ms"
+      ],
+      "workerEvents": [],
+      "app503": null
+    },
+    {
+      "startedUtc": "20261222122227",
+      "lastFileWrite": "2026-12-22T12:23:09",
+      "stdoutBytes": 3394,
+      "gracefulShutdownSeen": false,
+      "sqlCommandMessages": 0,
+      "exceptionTypes": [],
+      "stages": [
+        "AutoMapper configuration completed in 3878.7836 ms",
+        "permission definitions completed in 193.3965 ms",
+        "EF model completed in 16886.339 ms",
+        "SQL connection completed in 238.8672 ms",
+        "shared dependencies completed in 17142.2408 ms"
+      ],
+      "workerEvents": [
+        "Trial worker started uptimeMs=2575 requests=0 completed=0 app503=0 privateMiB=124 peakWorkingMiB=201 managedMiB=57 serverGC=True"
+      ],
+      "app503": 0
+    }
+  ],
+  "runs": [
+    {
+      "sample": "baseline",
+      "startedUtc": "2026-12-22T12:17:16.580Z",
+      "finishedUtc": "2026-12-22T12:17:46.044Z",
+      "loginToDashboardMs": 9224,
+      "reads": [
+        [
+          "Authorization/me",
+          200,
+          304
+        ]
+      ],
+      "visits": [
+        [
+          1366,
+          75,
+          5414
+        ],
+        [
+          1366,
+          76,
+          1099
+        ],
+        [
+          1366,
+          75,
+          1040
+        ],
+        [
+          1366,
+          33,
+          1856
+        ],
+        [
+          1366,
+          32,
+          1148
+        ],
+        [
+          1366,
+          33,
+          1079
+        ],
+        [
+          390,
+          75,
+          712
+        ],
+        [
+          390,
+          76,
+          511
+        ],
+        [
+          390,
+          75,
+          540
+        ],
+        [
+          390,
+          33,
+          529
+        ],
+        [
+          390,
+          32,
+          543
+        ],
+        [
+          390,
+          33,
+          555
+        ]
+      ],
+      "medianVisitMs": 876,
+      "parallel": [
+        {
+          "start": "2026-12-22T12:17:45.391Z",
+          "rows": [
+            [
+              "/DebitNote/32/approval",
+              200,
+              652,
+              true
+            ],
+            [
+              "/DebitNote/GetByWithNavigationsId/32",
+              200,
+              623,
+              true
+            ],
+            [
+              "/DebitNote/GetVoucherDetails/32",
+              200,
+              640,
+              true
+            ]
+          ]
+        }
+      ],
+      "failedStatuses": [],
+      "interrupted": [],
+      "pageErrors": []
+    },
+    {
+      "sample": "deployed",
+      "startedUtc": "2026-12-22T12:22:24.845Z",
+      "finishedUtc": "2026-12-22T12:23:09.595Z",
+      "loginToDashboardMs": 23489,
+      "reads": [
+        [
+          "Authorization/me",
+          200,
+          18606
+        ]
+      ],
+      "visits": [
+        [
+          1366,
+          75,
+          6033
+        ],
+        [
+          1366,
+          76,
+          987
+        ],
+        [
+          1366,
+          75,
+          838
+        ],
+        [
+          1366,
+          33,
+          2473
+        ],
+        [
+          1366,
+          32,
+          949
+        ],
+        [
+          1366,
+          33,
+          900
+        ],
+        [
+          390,
+          75,
+          619
+        ],
+        [
+          390,
+          76,
+          715
+        ],
+        [
+          390,
+          75,
+          547
+        ],
+        [
+          390,
+          33,
+          481
+        ],
+        [
+          390,
+          32,
+          495
+        ],
+        [
+          390,
+          33,
+          521
+        ]
+      ],
+      "medianVisitMs": 776.5,
+      "parallel": [
+        {
+          "start": "2026-12-22T12:23:08.721Z",
+          "rows": [
+            [
+              "/DebitNote/32/approval",
+              200,
+              873,
+              true
+            ],
+            [
+              "/DebitNote/GetByWithNavigationsId/32",
+              200,
+              657,
+              true
+            ],
+            [
+              "/DebitNote/GetVoucherDetails/32",
+              200,
+              722,
+              true
+            ]
+          ]
+        }
+      ],
+      "failedStatuses": [],
+      "interrupted": [],
+      "pageErrors": []
+    },
+    {
+      "sample": "continuity",
+      "startedUtc": "2026-12-22T12:23:17.456Z",
+      "finishedUtc": "2026-12-22T12:27:50.003Z",
+      "loginToDashboardMs": 4783,
+      "reads": [
+        [
+          "Authorization/me",
+          200,
+          243
+        ],
+        [
+          "Authorization/me",
+          200,
+          237
+        ],
+        [
+          "Authorization/me",
+          200,
+          227
+        ],
+        [
+          "Authorization/me",
+          200,
+          225
+        ],
+        [
+          "Authorization/me",
+          200,
+          227
+        ]
+      ],
+      "visits": [
+        [
+          1366,
+          75,
+          3864
+        ],
+        [
+          1366,
+          76,
+          797
+        ],
+        [
+          1366,
+          75,
+          768
+        ],
+        [
+          1366,
+          33,
+          1425
+        ],
+        [
+          1366,
+          32,
+          793
+        ],
+        [
+          1366,
+          33,
+          907
+        ],
+        [
+          390,
+          75,
+          579
+        ],
+        [
+          390,
+          76,
+          585
+        ],
+        [
+          390,
+          75,
+          508
+        ],
+        [
+          390,
+          33,
+          499
+        ],
+        [
+          390,
+          32,
+          482
+        ],
+        [
+          390,
+          33,
+          485
+        ]
+      ],
+      "medianVisitMs": 676.5,
+      "parallel": [
+        {
+          "start": "2026-12-22T12:23:38.701Z",
+          "rows": [
+            [
+              "/DebitNote/32/approval",
+              200,
+              578,
+              true
+            ],
+            [
+              "/DebitNote/GetByWithNavigationsId/32",
+              200,
+              561,
+              true
+            ],
+            [
+              "/DebitNote/GetVoucherDetails/32",
+              200,
+              549,
+              true
+            ]
+          ]
+        },
+        {
+          "start": "2026-12-22T12:27:49.294Z",
+          "rows": [
+            [
+              "/DebitNote/32/approval",
+              200,
+              709,
+              true
+            ],
+            [
+              "/DebitNote/GetByWithNavigationsId/32",
+              200,
+              667,
+              true
+            ],
+            [
+              "/DebitNote/GetVoucherDetails/32",
+              200,
+              625,
+              true
+            ]
+          ]
+        }
+      ],
+      "failedStatuses": [],
+      "interrupted": [],
+      "pageErrors": []
+    },
+    {
+      "sample": "quiet",
+      "startedUtc": "2026-12-22T12:32:54.084Z",
+      "finishedUtc": "2026-12-22T12:33:16.495Z",
+      "loginToDashboardMs": 5139,
+      "reads": [
+        [
+          "Authorization/me",
+          200,
+          242
+        ]
+      ],
+      "visits": [
+        [
+          1366,
+          75,
+          4147
+        ],
+        [
+          1366,
+          76,
+          801
+        ],
+        [
+          1366,
+          75,
+          812
+        ],
+        [
+          1366,
+          33,
+          1250
+        ],
+        [
+          1366,
+          32,
+          757
+        ],
+        [
+          1366,
+          33,
+          793
+        ],
+        [
+          390,
+          75,
+          570
+        ],
+        [
+          390,
+          76,
+          473
+        ],
+        [
+          390,
+          75,
+          475
+        ],
+        [
+          390,
+          33,
+          505
+        ],
+        [
+          390,
+          32,
+          482
+        ],
+        [
+          390,
+          33,
+          483
+        ]
+      ],
+      "medianVisitMs": 663.5,
+      "parallel": [
+        {
+          "start": "2026-12-22T12:33:15.767Z",
+          "rows": [
+            [
+              "/DebitNote/32/approval",
+              200,
+              727,
+              true
+            ],
+            [
+              "/DebitNote/GetByWithNavigationsId/32",
+              200,
+              714,
+              true
+            ],
+            [
+              "/DebitNote/GetVoucherDetails/32",
+              200,
+              726,
+              true
+            ]
+          ]
+        }
+      ],
+      "failedStatuses": [],
+      "interrupted": [],
+      "pageErrors": []
+    }
+  ]
+}

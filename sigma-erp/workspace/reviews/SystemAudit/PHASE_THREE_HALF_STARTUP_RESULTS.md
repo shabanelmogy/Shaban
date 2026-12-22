@@ -110,3 +110,61 @@ Chrome reached the dashboard route on site 75 in 3,237 ms from initiating the si
 At 08:09 Cairo, sequential anonymous GET probes returned 204 on 74 startup (452 ms), 200 on 75 root (664 ms), 204 on 81 startup (797 ms), 200 on 10 health (745 ms) and 200 on 14 root (760 ms). No 503 in these probes. These requests do not exercise authenticated dashboard reads.
 
 The ERP ErrorLogsMiddleware captures unexpected exceptions and 5xx responses. A successful 25,338 ms response does not enter that log. DashboardController.Snapshot delegates to GetSnapshotAsync without its own duration breakdown. For the next slow sample, correlate UTC request time, server process start, access and subscription reads, SQL duration and total request time. FX-H14 and FX-H16 track the same slow sample. No new evidence of a second incident or a confirmed cause. PF09 and FX-H11 remain open.
+
+### Site 74 recycle and startup investigation · 22 December 2026
+
+| Scope | Evidence and owner | Change boundary |
+| --- | --- | --- |
+| PF08 trial startup | StartupWarmupService, Program.cs, Master5 service performance | Isolate EF and mapping startup work, retain cancellation, existing access rules, EF filters and the bounded SQL open. No tenant data or keepalive. |
+| Diagnostics | IIS stdout and API logging | Keep warnings, failures, aggregate process counters and startup timings. Remove successful SQL command text from hosted development logs. |
+| PF09 reads | Same hosted demo and four existing voided notes | Compare browser, permission and note reads and worker continuity. Preserve demo data and posting status. No approval, financial writes or production changes. |
+
+#### Incident reconstruction
+
+[Sanitized time series](evidence/Z35-20261222-74/server-api.json) and [original transaction evidence](evidence/NOTES-20261222-03/cycle.json). Times are UTC. Only operational log metadata, aggregate events, measurements and test document IDs are retained.
+
+Three concurrent reads of debit 32 returned 503 at 11:40:19 in 205–210 ms. The work immediately before this included a successful approval and detail reads, so this was during active use. The site 74 stdout for the process started at 11:36:09 ends with a graceful application shutdown message and has last-write time 11:40:19. A replacement process started at 11:40:20. The same three reads returned 200 on retry after 25.64–27.18 s. No approval was replayed. No unhandled exception signature was found in the outgoing stdout.
+
+The correlated process transition explains the unavailability window and the subsequent cold delay. The 503 issuer and the reason the host stopped the old process are unconfirmed. The old API had no dedicated 503 marker. A process can be stopped for several reasons, and the application can separately return 503 when it cannot verify subscription access. Neither a memory limit, a provider restart nor a particular SQL query is established by these logs.
+
+#### Mitigation deployed to the trial
+
+Only site 74 was updated. Web Deploy reported five changes and zero warnings. The API package was prepared from the isolated previous build tree plus Program.cs and StartupWarmupService.cs. Hashes for Business, DataAccess, Helpers, Repos and ViewModels matched the previous package. No hosting pool settings, database schema, authorization or financial policy changed.
+
+| Process started | AutoMapper | EF model | SQL open/close | Total shared preparation |
+| --- | ---: | ---: | ---: | ---: |
+| 11:36:09 before | 3.31 s | 14.68 s | 0.27 s | 18.42 s |
+| 11:40:20 before | 3.78 s | 15.98 s | 0.26 s | 20.25 s |
+| 12:22:27 after | 3.88 s | 16.89 s | 0.24 s | 17.14 s |
+
+The trial prepares EF and mapping in parallel using separate dependency scopes, retaining cancellation and awaiting both. Model construction is still the largest stage. The combined time was 1.28–3.11 seconds lower in this sample. This is an observed difference across starts, not an SLA. Global tenant and branch filters were retained. [EF compiled model limitations](https://learn.microsoft.com/en-us/ef/core/performance/advanced-performance-topics#compiled-models) rule out dropping those filters for startup speed.
+
+The outgoing process logged 2,839 successful SQL commands and wrote 11,187,803 bytes in roughly four minutes. This is avoidable I/O and an operational concern. There is no evidence that the log volume triggered the shutdown. HostedDevelopment now omits these successful SQL command messages, retains warning and error logs and records startup/shutdown counters, memory snapshots and application-generated 503 events. Process logs are external to the timing runner. New metrics cannot be applied retroactively to the earlier incident.
+
+A Release run of SiGma.BranchAccess.Tests filtered to StartupWarmupTests, ErpPlanAccessTests and DatabaseLocalizationMiddlewareTests passed 12 tests with none skipped. The new test exercises simultaneous setup, separate scopes, waiting and optional failure handling. The existing non-trial startup order is unchanged.
+
+#### Demo verification and follow-up
+
+The runner used Chrome against hosted site 75 with its normal security endpoint on 81 and site 74 API calls. The browser blocked note mutations. Each visit checked the saved ID, void flag, party and visible name and number for credit 75/76 and debit 32/33 across 1366×768 and 390×844 emulation. It matched the served Angular entry and did not substitute local JS or inject failures. Separate authenticated GETs read the approval state, detail and voucher lines of debit 32 concurrently.
+
+| Sample | Login click to dashboard | First access GET | Median of 12 detail visits | Longest of three parallel reads |
+| --- | ---: | ---: | ---: | ---: |
+| Before release, running worker | 9.22 s | 304 ms | 876 ms | 652 ms |
+| Immediately after deployment, new worker | 23.49 s | 18.61 s | 777 ms | 873 ms |
+| Warm repeat | 4.78 s | 243 ms | 677 ms | 578 ms |
+| Same browser 250 s later | Same session | 225–243 ms during polling | No new navigation | 709 ms |
+| After 304 s without runner traffic | 5.14 s | 242 ms | 664 ms | 727 ms |
+
+All three post-deployment sign-ins succeeded. All 36 post-deployment detail navigations showed the intended record with a single detail request, and all 12 concurrent checks of the three affected routes succeeded with HTTP 200. The three measured browser runs reported no HTTP failures, navigation read interruptions or page errors. The latest available worker log was still the one started at 12:22:27 after the last check at 12:33:16. It contained no shutdown marker, no application 503 marker and zero successful EF command messages at inspection. Its size was 3,394 bytes. The pre- and post-release workloads differed, so log size is not a throughput benchmark. The build had compiler warnings, the deployment reported none. Site 74 remained slow on the first authenticated access after deployment.
+
+The 250-second session included background permission refreshes. The separate five-minute interval closed the test browser entirely. The test runner sent no requests to the demo during that interval. Other users' traffic and the IIS idle timer were not controlled. These observations are different from a forced cold start. The POST used for authentication was never replayed automatically. No financial records, settings or customer data were changed during the investigation.
+
+#### Remaining hosting evidence
+
+PF08 mitigation is deployed. PF09 and the operational 503 investigation remain open for the IIS trigger and cold-login latency. No provider support request was sent. The Web Deploy account provided access to site stdout. There was no authenticated hosting panel session or host-level WAS event export in the available workspace. The [IIS recycling reference](https://learn.microsoft.com/en-us/iis/configuration/system.applicationhost/applicationpools/add/recycling/) describes recycle reasons and logging. The [provider's pool management guide](https://www.smarterasp.net/support/kb/a2440/why-use-a-dedicated-application-pool-for-each-website.aspx) describes per-site isolation where supported. These are diagnostic references, not proof of this account's limits.
+
+For a hosting support case, request the following information for site 74 only.
+
+> Please correlate 22 December 2026, 11:40:19 UTC (13:40:19 Cairo), plus or minus two minutes, with the WAS application pool recycle/stop event, HTTPERR reason, IIS sc-status/sc-substatus/sc-win32-status, ANCM stop event and any provider resource limit or maintenance action. The process logged a graceful shutdown during active requests, three reads returned 503, and a new process started one second later. Please identify the initiating event and whether the site's pool is shared. Check the configured thresholds and actual usage at that time before recommending a change.
+
+After the provider confirms a cause, change only the implicated policy and repeat an authenticated sample past the relevant threshold. The previous verified site 74 package remains available for rollback. No pool change or keepalive workaround was applied.
