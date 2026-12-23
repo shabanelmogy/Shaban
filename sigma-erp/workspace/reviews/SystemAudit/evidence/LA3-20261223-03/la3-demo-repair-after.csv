@@ -1,0 +1,13 @@
+metric,value
+trial_balance_debit,324486.87
+trial_balance_credit,324486.87
+trial_balance_difference,0
+depreciation_current_year,1000
+depreciation_ledger_debit,1000
+accumulated_depreciation_credit,1000
+payroll_report_net,100800
+payroll_expense_basic,72000
+payroll_expense_house_allowance,19650
+payroll_expense_transport_allowance,9150
+payroll_staff_debit,100800
+payroll_staff_credit,100800

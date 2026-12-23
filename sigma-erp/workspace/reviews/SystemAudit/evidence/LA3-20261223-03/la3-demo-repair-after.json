@@ -1,0 +1,132 @@
+{
+  "capturedAt": "2026-12-23T16:20:28.733Z",
+  "scope": {
+    "site74": "http://hassannla-002-site74.ktempurl.com",
+    "site75": "http://hassannla-002-site75.ktempurl.com",
+    "subscriptionId": 1007,
+    "branchId": 2
+  },
+  "actions": {
+    "voidedPayment32": {
+      "id": 32,
+      "no": "PAY-12",
+      "date": "2026-12-05T00:00:00",
+      "branchId": 2,
+      "journalVoucherId": 101,
+      "isVoided": true,
+      "postingLines": [
+        {
+          "accountId": 53,
+          "accountName": "Vehicle Depreciation",
+          "amount": "1000"
+        }
+      ]
+    },
+    "payrollRuns": [
+      {
+        "id": 1,
+        "period": "2026-10",
+        "approved": true,
+        "paid": true,
+        "hasAccounting": true,
+        "revisionNumber": 2,
+        "totalNet": 33600,
+        "totalPaid": 33600,
+        "totalOutstanding": 0,
+        "accrualJournalVoucherId": 274
+      },
+      {
+        "id": 3,
+        "period": "2026-12",
+        "approved": true,
+        "paid": true,
+        "hasAccounting": true,
+        "revisionNumber": 1,
+        "totalNet": 33600,
+        "totalPaid": 33600,
+        "totalOutstanding": 0,
+        "accrualJournalVoucherId": 287
+      },
+      {
+        "id": 4,
+        "period": "2026-11",
+        "approved": true,
+        "paid": true,
+        "hasAccounting": true,
+        "revisionNumber": 1,
+        "totalNet": 33600,
+        "totalPaid": 33600,
+        "totalOutstanding": 0,
+        "accrualJournalVoucherId": 104
+      }
+    ]
+  },
+  "reconciliation": {
+    "trialBalance": {
+      "debit": 324486.87,
+      "credit": 324486.87,
+      "difference": 0
+    },
+    "depreciation": {
+      "assetRows": 1,
+      "totalCost": 36000,
+      "currentYearDepreciation": 1000,
+      "bookValue": 35000
+    },
+    "payrollReport": {
+      "rows": 36,
+      "earnings": 100800.0,
+      "netPay": 100800.0
+    },
+    "ledger": {
+      "31": {
+        "account": "Accumulated Depreciation",
+        "totalDebit": "0",
+        "totalCredit": "1000",
+        "netActivity": "-1000",
+        "endingBalance": "-1000",
+        "lineCount": 1
+      },
+      "53": {
+        "account": "Vehicle Depreciation",
+        "totalDebit": "1000",
+        "totalCredit": "0",
+        "netActivity": "1000",
+        "endingBalance": "1000",
+        "lineCount": 1
+      },
+      "168": {
+        "account": "STAFF1",
+        "totalDebit": "100800",
+        "totalCredit": "100800",
+        "netActivity": "0",
+        "endingBalance": "0",
+        "lineCount": 72
+      },
+      "195": {
+        "account": "Basic – Expense",
+        "totalDebit": "72000",
+        "totalCredit": "0",
+        "netActivity": "72000",
+        "endingBalance": "72000",
+        "lineCount": 36
+      },
+      "196": {
+        "account": "House Allowance – Expense",
+        "totalDebit": "19650",
+        "totalCredit": "0",
+        "netActivity": "19650",
+        "endingBalance": "19650",
+        "lineCount": 36
+      },
+      "197": {
+        "account": "Transportation Allowance – Expense",
+        "totalDebit": "9150",
+        "totalCredit": "0",
+        "netActivity": "9150",
+        "endingBalance": "9150",
+        "lineCount": 36
+      }
+    }
+  }
+}
