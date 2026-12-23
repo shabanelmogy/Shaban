@@ -1,0 +1,7 @@
+"testName","outcome","duration"
+"SiGma.BranchAccess.Tests.StockMovementSqlTests.Workshop_D26_void_sale_does_not_reopen_or_reverse_consumption","Passed","00:00:39.2324146"
+"SiGma.BranchAccess.Tests.WorkshopClosureTests.Grid_distinguishes_a_live_invoice_from_one_eligible_for_gate_pass(posted: False, voided: False, invoiceCustomerId: 11, invoiced: True, gatePassEligible: False)","Passed","00:00:08.0696075"
+"SiGma.BranchAccess.Tests.WorkshopClosureTests.Grid_distinguishes_a_live_invoice_from_one_eligible_for_gate_pass(posted: True, voided: False, invoiceCustomerId: 11, invoiced: True, gatePassEligible: True)","Passed","00:00:11.6751069"
+"SiGma.BranchAccess.Tests.WorkshopClosureTests.Grid_distinguishes_a_live_invoice_from_one_eligible_for_gate_pass(posted: True, voided: False, invoiceCustomerId: 12, invoiced: True, gatePassEligible: False)","Passed","00:00:08.3350366"
+"SiGma.BranchAccess.Tests.WorkshopClosureTests.Grid_distinguishes_a_live_invoice_from_one_eligible_for_gate_pass(posted: True, voided: True, invoiceCustomerId: 11, invoiced: False, gatePassEligible: False)","Passed","00:00:04.2728873"
+"SiGma.BranchAccess.Tests.WorkshopClosureTests.Grid_distinguishes_a_live_invoice_from_one_eligible_for_gate_pass(posted: True, voided: True, invoiceCustomerId: 12, invoiced: False, gatePassEligible: False)","Passed","00:00:08.8333455"

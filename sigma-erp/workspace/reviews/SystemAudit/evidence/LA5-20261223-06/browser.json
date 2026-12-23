@@ -1,0 +1,26 @@
+{
+  "assets": {
+    "main-A35JFFZG.js": "144ad29800bc9f65c0e42bee10f162070c6fedb6fb1b8095fe4441bfb66f02e3",
+    "chunk-SU5LKJCF.js": "60ab5df48c9ad6acdd85cf213f536ddc3cf8853a614375363fa6d9b595e6ca2a"
+  },
+  "observations": [
+    {
+      "width": 1366,
+      "grid": 200,
+      "closing": 200,
+      "blocked": true,
+      "listOverflow": 0,
+      "editorOverflow": 0,
+      "activeForm": 0
+    },
+    {
+      "width": 390,
+      "grid": 200,
+      "closing": 200,
+      "blocked": true,
+      "listOverflow": 0,
+      "editorOverflow": 0,
+      "activeForm": 0
+    }
+  ]
+}

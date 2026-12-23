@@ -1,0 +1,231 @@
+{
+  "tenant": 1007,
+  "branch": 2,
+  "job": 27,
+  "states": [
+    {
+      "phase": "baseline",
+      "closed": true,
+      "closedAt": "2026-12-23T19:00:00",
+      "items": 150,
+      "labour": 120,
+      "hasInvoice": true,
+      "posted": true,
+      "canReinvoice": false,
+      "source": null,
+      "gridReplacement": false,
+      "gridPosted": true,
+      "gridLive": true,
+      "gate": 200
+    },
+    {
+      "phase": "voided",
+      "closed": true,
+      "closedAt": "2026-12-23T19:00:00",
+      "items": 150,
+      "labour": 120,
+      "hasInvoice": false,
+      "posted": false,
+      "canReinvoice": true,
+      "source": 247,
+      "gridReplacement": true,
+      "gridPosted": false,
+      "gridLive": false,
+      "gate": 409
+    },
+    {
+      "phase": "draft",
+      "closed": true,
+      "closedAt": "2026-12-23T19:00:00",
+      "items": 150,
+      "labour": 120,
+      "hasInvoice": true,
+      "posted": false,
+      "canReinvoice": false,
+      "source": null,
+      "gridReplacement": false,
+      "gridPosted": false,
+      "gridLive": true,
+      "gate": 409
+    },
+    {
+      "phase": "final",
+      "closed": true,
+      "closedAt": "2026-12-23T19:00:00",
+      "items": 150,
+      "labour": 120,
+      "hasInvoice": true,
+      "posted": true,
+      "canReinvoice": false,
+      "source": null,
+      "gridReplacement": false,
+      "gridPosted": true,
+      "gridLive": true,
+      "gate": 200
+    }
+  ],
+  "responses": [
+    {
+      "step": "empty9",
+      "status": 200,
+      "success": true,
+      "id": 9,
+      "at": "2026-12-23T20:03:17.666Z"
+    },
+    {
+      "step": "empty18",
+      "status": 200,
+      "success": true,
+      "id": 18,
+      "at": "2026-12-23T20:03:18.827Z"
+    },
+    {
+      "step": "void",
+      "status": 200,
+      "success": true,
+      "id": 247,
+      "at": "2026-12-23T20:04:00.245Z"
+    },
+    {
+      "step": "stale",
+      "status": 409,
+      "success": false,
+      "at": "2026-12-23T20:04:12.226Z"
+    },
+    {
+      "step": "rebill",
+      "status": 200,
+      "success": true,
+      "id": 248,
+      "at": "2026-12-23T20:04:14.362Z"
+    },
+    {
+      "step": "repeat",
+      "status": 409,
+      "success": false,
+      "at": "2026-12-23T20:04:15.666Z"
+    },
+    {
+      "step": "approved",
+      "status": 200,
+      "success": true,
+      "at": "2026-12-23T20:04:29.060Z"
+    }
+  ],
+  "checkpoints": [
+    {
+      "step": "cleanup",
+      "sales": [
+        {
+          "Id": 247,
+          "JournalVoucherId": 308,
+          "IsPosted": true,
+          "IsVoided": false,
+          "ApprovalStatus": 0
+        }
+      ],
+      "trial": {
+        "dr": 493582.57,
+        "cr": 493582.57
+      }
+    },
+    {
+      "step": "void",
+      "sales": [
+        {
+          "Id": 247,
+          "JournalVoucherId": 308,
+          "IsPosted": true,
+          "IsVoided": true,
+          "ApprovalStatus": 0
+        }
+      ],
+      "trial": {
+        "dr": 493299.07,
+        "cr": 493299.07
+      }
+    },
+    {
+      "step": "replace",
+      "sales": [
+        {
+          "Id": 247,
+          "JournalVoucherId": 308,
+          "IsPosted": true,
+          "IsVoided": true,
+          "ApprovalStatus": 0
+        },
+        {
+          "Id": 248,
+          "JournalVoucherId": 311,
+          "IsPosted": false,
+          "IsVoided": false,
+          "ApprovalStatus": 1
+        }
+      ],
+      "trial": {
+        "dr": 493299.07,
+        "cr": 493299.07
+      }
+    },
+    {
+      "step": "approve",
+      "sales": [
+        {
+          "Id": 247,
+          "JournalVoucherId": 308,
+          "IsPosted": true,
+          "IsVoided": true,
+          "ApprovalStatus": 0
+        },
+        {
+          "Id": 248,
+          "JournalVoucherId": 311,
+          "IsPosted": true,
+          "IsVoided": false,
+          "ApprovalStatus": 0
+        }
+      ],
+      "trial": {
+        "dr": 493582.57,
+        "cr": 493582.57
+      }
+    }
+  ],
+  "reportBefore": {
+    "stock": 800,
+    "cash": 66166.96,
+    "warnings": 0,
+    "gap": 0,
+    "dr": 493582.57,
+    "cr": 493582.57,
+    "gl": {
+      "37": -365.89,
+      "59": 300,
+      "70": -100,
+      "111": 800,
+      "163": -1539.43,
+      "164": -158,
+      "193": -3740.7,
+      "237": 0
+    }
+  },
+  "reportAfter": {
+    "stock": 800,
+    "cash": 66166.96,
+    "warnings": 0,
+    "gap": 0,
+    "dr": 493582.57,
+    "cr": 493582.57,
+    "gl": {
+      "37": -365.89,
+      "59": 300,
+      "70": -100,
+      "111": 800,
+      "163": -1539.43,
+      "164": -158,
+      "193": -3740.7,
+      "237": 0
+    }
+  }
+}

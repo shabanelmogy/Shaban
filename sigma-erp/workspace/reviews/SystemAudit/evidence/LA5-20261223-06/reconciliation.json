@@ -1,0 +1,457 @@
+{
+  "before": {
+    "utc": "2026-12-23T19:58:58.2186488",
+    "jobs": [
+      {
+        "Id": 9,
+        "BranchId": 2,
+        "Status": 0,
+        "ItemsTotal": 0,
+        "LabourTotal": 0,
+        "TotalCharges": 0,
+        "n": 0
+      },
+      {
+        "Id": 18,
+        "BranchId": 2,
+        "Status": 0,
+        "ItemsTotal": 0,
+        "LabourTotal": 0,
+        "TotalCharges": 0,
+        "n": 0
+      },
+      {
+        "Id": 27,
+        "BranchId": 2,
+        "Status": 1,
+        "ClosedAt": "2026-12-23T19:00:00",
+        "ItemsTotal": 150,
+        "LabourTotal": 120,
+        "TotalCharges": 283.5,
+        "n": 5
+      }
+    ],
+    "bills": [
+      {
+        "Id": 247,
+        "InvoiceDate": "2026-12-23T00:00:00",
+        "BranchId": 2,
+        "jid": 308,
+        "IsPosted": true,
+        "IsVoided": false,
+        "ApprovalStatus": 0,
+        "parts": [
+          {
+            "Amount": 150,
+            "Tax": 7.5,
+            "ChargeType": 41,
+            "VehicleId": 2,
+            "Total": 157.5
+          },
+          {
+            "Amount": 120,
+            "Tax": 6,
+            "ChargeType": 42,
+            "VehicleId": 2,
+            "Total": 126
+          }
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "j": 306,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 200,
+        "cr": 0
+      },
+      {
+        "j": 306,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 111,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 200
+      },
+      {
+        "j": 307,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 111,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 307,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 100
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 193,
+        "br": 2,
+        "dr": 283.5,
+        "cr": 0
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 163,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 150
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 164,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 120
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 37,
+        "br": 2,
+        "dr": 0,
+        "cr": 13.5
+      },
+      {
+        "j": 309,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 59,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 309,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 100
+      },
+      {
+        "j": 310,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 59,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 310,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 70,
+        "br": 2,
+        "job": 27,
+        "dr": 0,
+        "cr": 100
+      }
+    ],
+    "totals": [
+      {
+        "n": 163,
+        "lines": 527,
+        "debit": 493582.57,
+        "credit": 493582.57
+      }
+    ]
+  },
+  "after": {
+    "utc": "2026-12-23T20:05:04.9934573",
+    "jobs": [
+      {
+        "Id": 9,
+        "BranchId": 2,
+        "Status": 2,
+        "ItemsTotal": 0,
+        "LabourTotal": 0,
+        "TotalCharges": 0,
+        "n": 1
+      },
+      {
+        "Id": 18,
+        "BranchId": 2,
+        "Status": 2,
+        "ItemsTotal": 0,
+        "LabourTotal": 0,
+        "TotalCharges": 0,
+        "n": 1
+      },
+      {
+        "Id": 27,
+        "BranchId": 2,
+        "Status": 1,
+        "ClosedAt": "2026-12-23T19:00:00",
+        "ItemsTotal": 150,
+        "LabourTotal": 120,
+        "TotalCharges": 283.5,
+        "n": 6
+      }
+    ],
+    "bills": [
+      {
+        "Id": 247,
+        "InvoiceDate": "2026-12-23T00:00:00",
+        "BranchId": 2,
+        "jid": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "ApprovalStatus": 0,
+        "parts": [
+          {
+            "Amount": 150,
+            "Tax": 7.5,
+            "ChargeType": 41,
+            "VehicleId": 2,
+            "Total": 157.5
+          },
+          {
+            "Amount": 120,
+            "Tax": 6,
+            "ChargeType": 42,
+            "VehicleId": 2,
+            "Total": 126
+          }
+        ]
+      },
+      {
+        "Id": 248,
+        "InvoiceDate": "2026-12-23T22:00:00",
+        "BranchId": 2,
+        "jid": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "ApprovalStatus": 0,
+        "parts": [
+          {
+            "Amount": 150,
+            "Tax": 7.5,
+            "ChargeType": 41,
+            "VehicleId": 2,
+            "Total": 157.5
+          },
+          {
+            "Amount": 120,
+            "Tax": 6,
+            "ChargeType": 42,
+            "VehicleId": 2,
+            "Total": 126
+          }
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "j": 306,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 200,
+        "cr": 0
+      },
+      {
+        "j": 306,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 111,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 200
+      },
+      {
+        "j": 307,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 111,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 307,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 100
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "a": 193,
+        "br": 2,
+        "dr": 283.5,
+        "cr": 0
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "a": 163,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 150
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "a": 164,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 120
+      },
+      {
+        "j": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "a": 37,
+        "br": 2,
+        "dr": 0,
+        "cr": 13.5
+      },
+      {
+        "j": 309,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 59,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 309,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 237,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 100
+      },
+      {
+        "j": 310,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 59,
+        "br": 2,
+        "job": 27,
+        "vehicle": 2,
+        "dr": 100,
+        "cr": 0
+      },
+      {
+        "j": 310,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 70,
+        "br": 2,
+        "job": 27,
+        "dr": 0,
+        "cr": 100
+      },
+      {
+        "j": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 193,
+        "br": 2,
+        "dr": 283.5,
+        "cr": 0
+      },
+      {
+        "j": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 163,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 150
+      },
+      {
+        "j": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 164,
+        "br": 2,
+        "vehicle": 2,
+        "dr": 0,
+        "cr": 120
+      },
+      {
+        "j": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "a": 37,
+        "br": 2,
+        "dr": 0,
+        "cr": 13.5
+      }
+    ],
+    "totals": [
+      {
+        "n": 163,
+        "lines": 527,
+        "debit": 493582.57,
+        "credit": 493582.57
+      }
+    ]
+  },
+  "unchangedCostRows": 8,
+  "saleRowsMatched": 4
+}

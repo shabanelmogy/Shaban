@@ -1,0 +1,116 @@
+{
+  "firstOrdinaryArabic": 500,
+  "firstRetry": [
+    {
+      "lang": "en",
+      "variant": "invoice",
+      "matched": true,
+      "status": 409,
+      "message": "Only an open job can be invoiced."
+    },
+    {
+      "lang": "en",
+      "variant": "replacement",
+      "matched": true,
+      "status": 409,
+      "message": "This job is not eligible for the requested invoice. Refresh the job and check the status of its latest invoice."
+    },
+    {
+      "lang": "ar",
+      "variant": "invoice",
+      "matched": true,
+      "status": 409,
+      "message": "يمكن إصدار فاتورة لأمر عمل مفتوح فقط."
+    },
+    {
+      "lang": "ar",
+      "variant": "replacement",
+      "matched": true,
+      "status": 409,
+      "message": "لا يمكن إصدار الفاتورة المطلوبة بحالة الأمر الحالية. حدّث بيانات الأمر وراجع حالة آخر فاتورة."
+    }
+  ],
+  "secondRetry": [
+    {
+      "lang": "ar",
+      "variant": "invoice",
+      "status": 409,
+      "message": "يمكن إصدار فاتورة لأمر عمل مفتوح فقط."
+    },
+    {
+      "lang": "ar",
+      "variant": "replacement",
+      "status": 409,
+      "message": "لا يمكن إصدار الفاتورة المطلوبة بحالة الأمر الحالية. حدّث بيانات الأمر وراجع حالة آخر فاتورة."
+    },
+    {
+      "lang": "en",
+      "variant": "invoice",
+      "status": 409,
+      "message": "Only an open job can be invoiced."
+    },
+    {
+      "lang": "en",
+      "variant": "replacement",
+      "status": 409,
+      "message": "This job is not eligible for the requested invoice. Refresh the job and check the status of its latest invoice."
+    }
+  ],
+  "finalSql": {
+    "jobs": [
+      {
+        "Id": 9,
+        "Status": 2,
+        "TotalCharges": 0.0,
+        "ItemsTotal": 0.0,
+        "LabourTotal": 0.0
+      },
+      {
+        "Id": 18,
+        "Status": 2,
+        "TotalCharges": 0.0,
+        "ItemsTotal": 0.0,
+        "LabourTotal": 0.0
+      },
+      {
+        "Id": 27,
+        "Status": 1,
+        "ClosedAt": "2026-12-23T19:00:00",
+        "TotalCharges": 283.5,
+        "ItemsTotal": 150.0,
+        "LabourTotal": 120.0
+      }
+    ],
+    "sales": [
+      {
+        "Id": 247,
+        "JournalVoucherId": 308,
+        "IsPosted": true,
+        "IsVoided": true,
+        "ApprovalStatus": 0
+      },
+      {
+        "Id": 248,
+        "JournalVoucherId": 311,
+        "IsPosted": true,
+        "IsVoided": false,
+        "ApprovalStatus": 0
+      }
+    ],
+    "totals": [
+      {
+        "dr": 493582.57,
+        "cr": 493582.57
+      }
+    ]
+  },
+  "angularSpecs": 11,
+  "lintExit": 0,
+  "deploy74": [
+    73,
+    4,
+    6
+  ],
+  "deploy75": 1158,
+  "deployWarnings": 0
+}
