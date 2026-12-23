@@ -1,0 +1,226 @@
+{
+  "capturedAt": "2026-12-23T16:26:26.338Z",
+  "vehicleReport": {
+    "nonZeroRows": 3,
+    "totalRevenue": 2645,
+    "totalExpense": 0,
+    "totalProfitLoss": 2645
+  },
+  "ledgerRevenue": {
+    "allCredit": 20142,
+    "taggedCredit": 2645,
+    "untaggedCredit": 17497,
+    "taggedLines": [
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 271,
+        "date": "2026-12-22T00:00:00",
+        "description": "Rental Invoice #243",
+        "credit": 520,
+        "vehicleId": 341,
+        "vehiclePlateNo": "DXB-B-41341",
+        "branchId": 20
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 90,
+        "date": "2026-12-30T00:00:00",
+        "description": "Rental Invoice #195",
+        "credit": 500,
+        "vehicleId": 282,
+        "vehiclePlateNo": "AI10015",
+        "branchId": 60
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 91,
+        "date": "2026-12-30T00:00:00",
+        "description": "Rental Invoice #196",
+        "credit": 500,
+        "vehicleId": 282,
+        "vehiclePlateNo": "AI10015",
+        "branchId": 60
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 92,
+        "date": "2026-12-30T00:00:00",
+        "description": "Rental Invoice #197",
+        "credit": 500,
+        "vehicleId": 282,
+        "vehiclePlateNo": "AI10015",
+        "branchId": 60
+      },
+      {
+        "accountId": 48,
+        "accountName": "Revenue – Vehicle Renting",
+        "journalId": 270,
+        "date": "2026-12-22T00:00:00",
+        "description": "Lease Invoice #242",
+        "credit": 625,
+        "vehicleId": 3,
+        "vehiclePlateNo": "DXB-T-41003",
+        "branchId": 2
+      }
+    ],
+    "untaggedLines": [
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 9,
+        "date": "2026-05-01T00:00:00",
+        "description": "Rental Invoice #173",
+        "credit": 1500,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 22,
+        "date": "2026-06-01T00:00:00",
+        "description": "Labour charge correction",
+        "credit": 200,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": 2
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 25,
+        "date": "2026-06-01T00:00:00",
+        "description": "Rental overcharge",
+        "credit": 500,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": 2
+      },
+      {
+        "accountId": 45,
+        "accountName": "Revenue – Car Renting",
+        "journalId": 1,
+        "date": "2026-11-05T00:00:00",
+        "description": "Rental Invoice #163",
+        "credit": 4995,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 7,
+        "date": "2026-05-26T15:38:26.704",
+        "description": "Limousine Invoice #171",
+        "credit": 123,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 8,
+        "date": "2026-05-26T15:38:26.704",
+        "description": "Limousine Invoice #172",
+        "credit": 123,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 93,
+        "date": "2026-12-03T00:00:00",
+        "description": "Limousine Invoice #199",
+        "credit": 1000,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": 2
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 3,
+        "date": "2026-12-17T00:00:00",
+        "description": "Limousine Invoice #166",
+        "credit": 14,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 4,
+        "date": "2026-12-17T00:00:00",
+        "description": "Limousine Invoice #167",
+        "credit": 14,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 5,
+        "date": "2026-12-17T00:00:00",
+        "description": "Limousine Invoice #168",
+        "credit": 14,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 46,
+        "accountName": "Revenue – Limousine Services",
+        "journalId": 6,
+        "date": "2026-12-17T00:00:00",
+        "description": "Limousine Invoice #169",
+        "credit": 14,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 48,
+        "accountName": "Revenue – Vehicle Renting",
+        "journalId": 10,
+        "date": "2026-05-01T00:00:00",
+        "description": "Rental Invoice #174",
+        "credit": 4500,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      },
+      {
+        "accountId": 48,
+        "accountName": "Revenue – Vehicle Renting",
+        "journalId": 11,
+        "date": "2026-05-01T00:00:00",
+        "description": "Rental Invoice #175",
+        "credit": 4500,
+        "vehicleId": null,
+        "vehiclePlateNo": null,
+        "branchId": null
+      }
+    ]
+  },
+  "expenseLedger": {
+    "taggedDebit": 0,
+    "taggedCredit": 0,
+    "taggedExpenseLines": 0
+  },
+  "legacyReview": {
+    "untaggedRevenueLines": 13,
+    "untaggedRevenueAmount": 17497,
+    "classification": "Historical demo revenue without vehicle identity. Excluded from vehicle profit report and left unchanged because no reliable vehicle mapping."
+  }
+}

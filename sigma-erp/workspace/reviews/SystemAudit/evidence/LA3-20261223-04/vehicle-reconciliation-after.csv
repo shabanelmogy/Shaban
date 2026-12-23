@@ -1,0 +1,9 @@
+metric,value
+vehicle_report_revenue,2645
+vehicle_report_expense,0
+vehicle_report_profit,2645
+ledger_vehicle_tagged_revenue,2645
+ledger_vehicle_tagged_expense,0
+legacy_untagged_revenue_lines,13
+legacy_untagged_revenue_amount,17497
+reconciliation_difference,0
