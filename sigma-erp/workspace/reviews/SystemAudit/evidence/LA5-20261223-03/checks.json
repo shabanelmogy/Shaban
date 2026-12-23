@@ -1,0 +1,152 @@
+{
+  "tenant": 1007,
+  "sqlUtc": "2026-12-23T17:59:31.0159975",
+  "apiUtc": "2026-12-23T17:58:49.705Z",
+  "apiReads": 84,
+  "apiErrors": 0,
+  "unchangedHeaders": 208,
+  "unchangedLines": 634,
+  "postedLive": 158,
+  "postedLines": 518,
+  "postingsBalanced": true,
+  "unassignedBranch": [
+    204
+  ],
+  "missingCurrency": [
+    49
+  ],
+  "notApproved": 22,
+  "missingInvoices": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "retainedLinks": 5,
+  "empty2025Payments": 10,
+  "linkChange": {
+    "general": 21,
+    "prior": 92,
+    "current": 237,
+    "otherThreeUnchanged": true
+  },
+  "stock": {
+    "beginningQuantity": 0,
+    "inQuantity": 15,
+    "outQuantity": 6,
+    "netQuantity": 9,
+    "endingQuantity": 9,
+    "stockValue": 900
+  },
+  "stockDelta": 0,
+  "wip": 100,
+  "jobDetails": [
+    {
+      "job": 1,
+      "status": 0,
+      "branch": 2,
+      "vehicle": 2,
+      "itemLine": 15,
+      "qty": 1,
+      "price": 125
+    },
+    {
+      "job": 16,
+      "status": 1,
+      "branch": 2,
+      "vehicle": 2,
+      "itemLine": 5,
+      "qty": 2147483647,
+      "price": 0
+    }
+  ],
+  "negativeCashMovementDays": 0,
+  "trialScopes": 18,
+  "accountComparisons": 309,
+  "ledgerScopes": 33,
+  "total2026": 492567.82,
+  "hostedWarnings": [
+    {
+      "journal": 82,
+      "amount": 2000,
+      "counterparts": [
+        [
+          37,
+          100,
+          0
+        ],
+        [
+          193,
+          0,
+          2100
+        ]
+      ],
+      "netDifference": 0
+    },
+    {
+      "journal": 248,
+      "amount": -2.02,
+      "counterparts": [
+        [
+          194,
+          0,
+          2.95
+        ],
+        [
+          229,
+          2.95,
+          0
+        ],
+        [
+          229,
+          2.02,
+          0
+        ]
+      ],
+      "netDifference": 0
+    },
+    {
+      "journal": 258,
+      "amount": -2.6,
+      "counterparts": [
+        [
+          194,
+          1.3,
+          0
+        ],
+        [
+          228,
+          0,
+          1.3
+        ],
+        [
+          230,
+          3.34,
+          0
+        ],
+        [
+          228,
+          0,
+          0.74
+        ]
+      ],
+      "netDifference": 0
+    }
+  ],
+  "localEndOfYear": {
+    "date": "2026-12-31",
+    "FiscalYearId": 4,
+    "NetIncome": -79196.5,
+    "BeginningCash": 1000,
+    "EndingCash": 66166.96,
+    "NetCashFromOperating": -19833.04,
+    "NetCashFromInvesting": 0,
+    "NetCashFromFinancing": 85000,
+    "ReconciliationDifference": 0,
+    "IsReconciled": true,
+    "UnresolvedAmount": 0,
+    "alerts": []
+  }
+}

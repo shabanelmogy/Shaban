@@ -1,0 +1,2225 @@
+{
+  "scope": 1007,
+  "snapshots": {
+    "before": "fb2621e8ed7d6cfedbdd19ea2a5c387c738bf4a7d77bf93c0f7d6d33736807f1",
+    "after": "1abfd3c023103506a80fdbf40896fb77dcec1bf59c680ea653071370f18f8616"
+  },
+  "countsDistinct": 74,
+  "updates": [
+    {
+      "table": "LoanPaymentPlan",
+      "field": "RecoveryBankAccountId",
+      "from": 185,
+      "to": 219,
+      "ids": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "table": "BillInstallmentPayment",
+      "field": "BankAccountId",
+      "from": 185,
+      "to": 219,
+      "ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "table": "JournalVoucherDetail",
+      "field": "AccountId",
+      "from": 185,
+      "to": 219,
+      "ids": [
+        185,
+        188
+      ]
+    },
+    {
+      "table": "MonthClose",
+      "field": "FiscalYearId",
+      "from": 1,
+      "to": 2,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "table": "LinkAccounts",
+      "field": "AccountId",
+      "from": null,
+      "to": 45,
+      "ids": [
+        299
+      ]
+    },
+    {
+      "table": "GoodsReceivedNote",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        6,
+        7
+      ]
+    },
+    {
+      "table": "InvoiceBase",
+      "field": "BranchId",
+      "from": null,
+      "to": 2,
+      "ids": [
+        186,
+        194
+      ]
+    },
+    {
+      "table": "Bill",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "table": "Payment",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        21,
+        22
+      ]
+    },
+    {
+      "table": "Receipt",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "table": "CreditNote",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        49,
+        50,
+        56,
+        58,
+        59
+      ]
+    },
+    {
+      "table": "DebitNote",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        19,
+        20,
+        22
+      ]
+    },
+    {
+      "table": "JournalVoucher",
+      "field": "BranchId",
+      "from": null,
+      "to": 2,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        63
+      ]
+    },
+    {
+      "table": "JournalVoucher",
+      "field": "CurrencyId",
+      "from": null,
+      "to": 1,
+      "ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        64,
+        65,
+        66
+      ]
+    }
+  ],
+  "inserted": {
+    "table": "CashFlowReportRowAccount",
+    "id": 21,
+    "row": 1,
+    "account": 53
+  },
+  "before": {
+    "atUtc": "2026-12-23T17:08:37.613Z",
+    "sqlUtc": "2026-12-23T17:07:04.0796614",
+    "readCount": 61,
+    "trial": [
+      {
+        "period": "2024",
+        "branch": 0,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2024",
+        "branch": 2,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2025",
+        "branch": 0,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2025",
+        "branch": 2,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 0,
+        "comparisons": 46,
+        "perSide": 404467.82,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 2,
+        "comparisons": 40,
+        "perSide": 319507,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 3,
+        "comparisons": 5,
+        "perSide": 6300,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 4,
+        "comparisons": 5,
+        "perSide": 20525,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 20,
+        "comparisons": 12,
+        "perSide": 35339.66,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 60,
+        "comparisons": 8,
+        "perSide": 3215,
+        "mismatches": 0
+      },
+      {
+        "period": "2027",
+        "branch": 0,
+        "comparisons": 5,
+        "perSide": 4979.87,
+        "mismatches": 0
+      },
+      {
+        "period": "2027",
+        "branch": 2,
+        "comparisons": 5,
+        "perSide": 4979.87,
+        "mismatches": 0
+      },
+      {
+        "period": "combined",
+        "branch": 0,
+        "comparisons": 48,
+        "perSide": 409447.69,
+        "mismatches": 0
+      },
+      {
+        "period": "combined",
+        "branch": 2,
+        "comparisons": 42,
+        "perSide": 324486.87,
+        "mismatches": 0
+      },
+      {
+        "period": "nov",
+        "branch": 0,
+        "comparisons": 14,
+        "perSide": 24442.37,
+        "mismatches": 0
+      },
+      {
+        "period": "nov",
+        "branch": 2,
+        "comparisons": 13,
+        "perSide": 19444.87,
+        "mismatches": 0
+      },
+      {
+        "period": "dec",
+        "branch": 0,
+        "comparisons": 28,
+        "perSide": 207634.96,
+        "mismatches": 0
+      },
+      {
+        "period": "dec",
+        "branch": 2,
+        "comparisons": 22,
+        "perSide": 199966.92,
+        "mismatches": 0
+      }
+    ],
+    "ledger": [
+      {
+        "branch": 20,
+        "account": 185,
+        "debit": "0",
+        "credit": "1042.66",
+        "ending": "-1042.66",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 20,
+        "account": 219,
+        "debit": "0",
+        "credit": "0",
+        "ending": "0",
+        "lines": 0,
+        "journals": []
+      },
+      {
+        "branch": 20,
+        "account": 169,
+        "debit": "972.18",
+        "credit": "30000",
+        "ending": "-29027.82",
+        "lines": 4,
+        "journals": [
+          64,
+          66,
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 20,
+        "account": 66,
+        "debit": "70.48",
+        "credit": "0",
+        "ending": "70.48",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 45,
+        "debit": "0",
+        "credit": "700",
+        "ending": "-700",
+        "lines": 2,
+        "journals": [
+          22,
+          25
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 46,
+        "debit": "0",
+        "credit": "1000",
+        "ending": "-1000",
+        "lines": 1,
+        "journals": [
+          93
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 48,
+        "debit": "0",
+        "credit": "625",
+        "ending": "-625",
+        "lines": 1,
+        "journals": [
+          270
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 191,
+        "debit": "4064.6",
+        "credit": "13565",
+        "ending": "-9500.4",
+        "lines": 12,
+        "journals": [
+          12,
+          14,
+          15,
+          18,
+          19,
+          21,
+          22,
+          51,
+          52,
+          53,
+          59,
+          74
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 37,
+        "debit": "206.43",
+        "credit": "493.41",
+        "ending": "-286.98",
+        "lines": 16,
+        "journals": [
+          12,
+          19,
+          241,
+          252,
+          270,
+          50,
+          51,
+          52,
+          53,
+          54,
+          74,
+          81,
+          82,
+          93,
+          94,
+          95
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 90,
+        "debit": "0",
+        "credit": "1500",
+        "ending": "-1500",
+        "lines": 1,
+        "journals": [
+          12
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 163,
+        "debit": "28.57",
+        "credit": "293",
+        "ending": "-264.43",
+        "lines": 6,
+        "journals": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          81
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 111,
+        "debit": "0",
+        "credit": "0",
+        "ending": "0",
+        "lines": 0,
+        "journals": []
+      },
+      {
+        "branch": 2,
+        "account": 53,
+        "debit": "1000",
+        "credit": "0",
+        "ending": "1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 31,
+        "debit": "0",
+        "credit": "1000",
+        "ending": "-1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 168,
+        "debit": "100800",
+        "credit": "100800",
+        "ending": "0",
+        "lines": 72,
+        "journals": [
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 195,
+        "debit": "72000",
+        "credit": "0",
+        "ending": "72000",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 196,
+        "debit": "19650",
+        "credit": "0",
+        "ending": "19650",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 197,
+        "debit": "9150",
+        "credit": "0",
+        "ending": "9150",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 185,
+        "debit": "0",
+        "credit": "1042.66",
+        "ending": "-1042.66",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 219,
+        "debit": "10000",
+        "credit": "1000",
+        "ending": "9000",
+        "lines": 2,
+        "journals": [
+          100,
+          237
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 53,
+        "debit": "1000",
+        "credit": "0",
+        "ending": "1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 31,
+        "debit": "0",
+        "credit": "1000",
+        "ending": "-1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 169,
+        "debit": "5472.18",
+        "credit": "56000",
+        "ending": "-50527.82",
+        "lines": 10,
+        "journals": [
+          117,
+          162,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          98,
+          99
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 66,
+        "debit": "70.48",
+        "credit": "0",
+        "ending": "70.48",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      }
+    ],
+    "live": 154,
+    "lines": 509,
+    "unassignedBranch": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17,
+      63,
+      204
+    ],
+    "branchTotals": [
+      19581.16,
+      19581.16
+    ],
+    "noCurrency": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      49,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      64,
+      65,
+      66
+    ],
+    "approvalFlag": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "cash23": {
+      "fiscalYearId": 4,
+      "netIncome": -46096.5,
+      "netCashFromOperating": 14809.62,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": 14809.62,
+      "beginningCash": 1000,
+      "endingCash": 15809.62,
+      "reconciliationDifference": 0,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "diagnostics": [
+        [
+          82,
+          2000
+        ],
+        [
+          248,
+          -2.02
+        ],
+        [
+          258,
+          -2.6
+        ]
+      ]
+    },
+    "cash26": {
+      "fiscalYearId": 4,
+      "netIncome": -79196.5,
+      "netCashFromOperating": -19790.38,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": -19790.38,
+      "beginningCash": 1000,
+      "endingCash": -17790.38,
+      "reconciliationDifference": 1000,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "diagnostics": [
+        [
+          82,
+          2000
+        ],
+        [
+          248,
+          -2.02
+        ],
+        [
+          258,
+          -2.6
+        ]
+      ]
+    },
+    "cash25": {
+      "fiscalYearId": 2,
+      "netIncome": 0,
+      "netCashFromOperating": 0,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": 0,
+      "beginningCash": 0,
+      "endingCash": 0,
+      "reconciliationDifference": 0,
+      "isReconciled": true,
+      "unresolvedAmount": 0,
+      "diagnostics": []
+    },
+    "inc23": {
+      "totalRevenue": 24475.99,
+      "totalExpenses": 70572.49,
+      "profitLoss": -46096.5
+    },
+    "inc26": {
+      "totalRevenue": 25975.99,
+      "totalExpenses": 105172.49,
+      "profitLoss": -79196.5
+    },
+    "bal23": {
+      "totalAssets": 46452.52,
+      "totalLiabilities": 55674.02,
+      "totalEquity": -9221.5
+    },
+    "tb23": {
+      "totalDebit": 334692.82,
+      "totalCredit": 334692.82
+    },
+    "periods": [
+      {
+        "fy": 1,
+        "yr": 2024,
+        "state": "Closed",
+        "monthYear": 2024,
+        "mstate": "Open",
+        "n": 12,
+        "months": "1,2,3,4,5,6,7,8,9,10,11,12"
+      },
+      {
+        "fy": 1,
+        "yr": 2024,
+        "state": "Closed",
+        "monthYear": 2025,
+        "mstate": "Closed",
+        "n": 1,
+        "months": "3"
+      },
+      {
+        "fy": 1,
+        "yr": 2024,
+        "state": "Closed",
+        "monthYear": 2025,
+        "mstate": "Open",
+        "n": 11,
+        "months": "4,5,6,7,8,9,10,11,12,1,2"
+      },
+      {
+        "fy": 2,
+        "yr": 2025,
+        "state": "Closed",
+        "n": 0
+      },
+      {
+        "fy": 4,
+        "yr": 2026,
+        "state": "Open",
+        "monthYear": 2026,
+        "mstate": "Closed",
+        "n": 3,
+        "months": "1,2,3"
+      },
+      {
+        "fy": 4,
+        "yr": 2026,
+        "state": "Open",
+        "monthYear": 2026,
+        "mstate": "Open",
+        "n": 9,
+        "months": "4,5,6,7,8,9,10,11,12"
+      },
+      {
+        "fy": 5,
+        "yr": 2027,
+        "state": "Open",
+        "monthYear": 2027,
+        "mstate": "Open",
+        "n": 12,
+        "months": "1,2,3,4,5,6,7,8,9,10,11,12"
+      }
+    ],
+    "monthsReturned": [
+      24,
+      0,
+      12
+    ],
+    "bank": [
+      {
+        "id": 4,
+        "bill": 8,
+        "bankId": 185,
+        "kind": "CurrentAssets",
+        "label": "Mechanical – Inventory",
+        "j": 64,
+        "appr": 0
+      },
+      {
+        "id": 5,
+        "bill": 9,
+        "bankId": 185,
+        "kind": "CurrentAssets",
+        "label": "Mechanical – Inventory",
+        "j": 65
+      },
+      {
+        "id": 6,
+        "bill": 10,
+        "bankId": 185,
+        "kind": "CurrentAssets",
+        "label": "Mechanical – Inventory",
+        "j": 66,
+        "appr": 0
+      }
+    ],
+    "installments": [
+      {
+        "id": 1,
+        "bankId": 185,
+        "interestAccount": 66,
+        "payment": 21,
+        "j": 67,
+        "emi": 85,
+        "amount": 521.33,
+        "principal": 486.09,
+        "interest": 35.24
+      },
+      {
+        "id": 2,
+        "bankId": 185,
+        "interestAccount": 66,
+        "payment": 22,
+        "j": 68,
+        "emi": 86,
+        "amount": 521.33,
+        "principal": 486.09,
+        "interest": 35.24
+      }
+    ],
+    "loanPlans": [
+      {
+        "id": 4,
+        "canPayDownPayment": false,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": 2500.5,
+        "recoveryBankAccountId": 185,
+        "billId": 8,
+        "financeBankAccountId": 170,
+        "loanAmount": 7499.5,
+        "totalAmount": 10000,
+        "loanWithInterest": 8043.21,
+        "interest": 543.71,
+        "emiNo": 36
+      },
+      {
+        "id": 5,
+        "canPayDownPayment": false,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": null,
+        "recoveryBankAccountId": 185,
+        "billId": 9,
+        "financeBankAccountId": 170,
+        "loanAmount": 18499.5,
+        "totalAmount": 20000,
+        "loanWithInterest": 19840.71,
+        "interest": 1341.21,
+        "emiNo": 36
+      },
+      {
+        "id": 6,
+        "canPayDownPayment": false,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": 2500.5,
+        "recoveryBankAccountId": 185,
+        "billId": 10,
+        "financeBankAccountId": 170,
+        "loanAmount": 17499.5,
+        "totalAmount": 20000,
+        "loanWithInterest": 18768.21,
+        "interest": 1268.71,
+        "emiNo": 36
+      }
+    ],
+    "link": {
+      "accountId": null,
+      "subType": 6,
+      "value": 5,
+      "type": 2
+    },
+    "slots": [
+      {
+        "typ": 1,
+        "n": 52,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 2,
+        "n": 102,
+        "missing": 1,
+        "bad": 0
+      },
+      {
+        "typ": 3,
+        "n": 6,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 4,
+        "n": 21,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 5,
+        "n": 21,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 6,
+        "n": 1,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 7,
+        "n": 9,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 8,
+        "n": 14,
+        "missing": 0,
+        "bad": 0
+      }
+    ],
+    "dep": [
+      {
+        "code": "depreciation",
+        "method": "NonCashAdjustment"
+      }
+    ],
+    "stock": {
+      "beginningQuantity": 0,
+      "inQuantity": 15,
+      "outQuantity": 6,
+      "netQuantity": 9,
+      "endingQuantity": 9,
+      "stockValue": 900
+    },
+    "purchases": {
+      "distinctItems": 1,
+      "distinctSuppliers": 1,
+      "unknownCurrencyLines": 2
+    },
+    "vehiclePL": {
+      "totalRevenue": "2645",
+      "totalExpense": "0",
+      "totalProfitLoss": "2645"
+    }
+  },
+  "after": {
+    "atUtc": "2026-12-23T17:12:24.257Z",
+    "sqlUtc": "2026-12-23T17:11:58.5867037",
+    "readCount": 61,
+    "trial": [
+      {
+        "period": "2024",
+        "branch": 0,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2024",
+        "branch": 2,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2025",
+        "branch": 0,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2025",
+        "branch": 2,
+        "comparisons": 0,
+        "perSide": 0,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 0,
+        "comparisons": 45,
+        "perSide": 404467.82,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 2,
+        "comparisons": 40,
+        "perSide": 338963.16,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 3,
+        "comparisons": 5,
+        "perSide": 6300,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 4,
+        "comparisons": 5,
+        "perSide": 20525,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 20,
+        "comparisons": 12,
+        "perSide": 35339.66,
+        "mismatches": 0
+      },
+      {
+        "period": "2026",
+        "branch": 60,
+        "comparisons": 8,
+        "perSide": 3215,
+        "mismatches": 0
+      },
+      {
+        "period": "2027",
+        "branch": 0,
+        "comparisons": 5,
+        "perSide": 4979.87,
+        "mismatches": 0
+      },
+      {
+        "period": "2027",
+        "branch": 2,
+        "comparisons": 5,
+        "perSide": 4979.87,
+        "mismatches": 0
+      },
+      {
+        "period": "combined",
+        "branch": 0,
+        "comparisons": 47,
+        "perSide": 409447.69,
+        "mismatches": 0
+      },
+      {
+        "period": "combined",
+        "branch": 2,
+        "comparisons": 42,
+        "perSide": 343943.03,
+        "mismatches": 0
+      },
+      {
+        "period": "nov",
+        "branch": 0,
+        "comparisons": 14,
+        "perSide": 24442.37,
+        "mismatches": 0
+      },
+      {
+        "period": "nov",
+        "branch": 2,
+        "comparisons": 14,
+        "perSide": 24442.37,
+        "mismatches": 0
+      },
+      {
+        "period": "dec",
+        "branch": 0,
+        "comparisons": 28,
+        "perSide": 207634.96,
+        "mismatches": 0
+      },
+      {
+        "period": "dec",
+        "branch": 2,
+        "comparisons": 23,
+        "perSide": 200022.96,
+        "mismatches": 0
+      }
+    ],
+    "ledger": [
+      {
+        "branch": 20,
+        "account": 185,
+        "debit": "0",
+        "credit": "0",
+        "ending": "0",
+        "lines": 0,
+        "journals": []
+      },
+      {
+        "branch": 20,
+        "account": 219,
+        "debit": "0",
+        "credit": "1042.66",
+        "ending": "-1042.66",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 20,
+        "account": 169,
+        "debit": "972.18",
+        "credit": "30000",
+        "ending": "-29027.82",
+        "lines": 4,
+        "journals": [
+          64,
+          66,
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 20,
+        "account": 66,
+        "debit": "70.48",
+        "credit": "0",
+        "ending": "70.48",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 45,
+        "debit": "0",
+        "credit": "7195",
+        "ending": "-7195",
+        "lines": 4,
+        "journals": [
+          1,
+          22,
+          25,
+          9
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 46,
+        "debit": "0",
+        "credit": "1302",
+        "ending": "-1302",
+        "lines": 7,
+        "journals": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          93
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 48,
+        "debit": "0",
+        "credit": "9625",
+        "ending": "-9625",
+        "lines": 3,
+        "journals": [
+          10,
+          11,
+          270
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 191,
+        "debit": "23420.76",
+        "credit": "13665",
+        "ending": "9755.76",
+        "lines": 26,
+        "journals": [
+          1,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          2,
+          21,
+          22,
+          3,
+          4,
+          5,
+          51,
+          52,
+          53,
+          59,
+          6,
+          63,
+          7,
+          74,
+          8,
+          9
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 37,
+        "debit": "206.43",
+        "credit": "552.57",
+        "ending": "-346.14",
+        "lines": 29,
+        "journals": [
+          1,
+          10,
+          11,
+          12,
+          17,
+          19,
+          2,
+          241,
+          252,
+          270,
+          3,
+          4,
+          5,
+          50,
+          51,
+          52,
+          53,
+          54,
+          6,
+          63,
+          7,
+          74,
+          8,
+          81,
+          82,
+          9,
+          93,
+          94,
+          95
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 90,
+        "debit": "100",
+        "credit": "4000",
+        "ending": "-3900",
+        "lines": 4,
+        "journals": [
+          12,
+          16,
+          17,
+          2
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 163,
+        "debit": "28.57",
+        "credit": "1293",
+        "ending": "-1264.43",
+        "lines": 7,
+        "journals": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          63,
+          81
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 111,
+        "debit": "0",
+        "credit": "0",
+        "ending": "0",
+        "lines": 0,
+        "journals": []
+      },
+      {
+        "branch": 2,
+        "account": 53,
+        "debit": "1000",
+        "credit": "0",
+        "ending": "1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 31,
+        "debit": "0",
+        "credit": "1000",
+        "ending": "-1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 168,
+        "debit": "100800",
+        "credit": "100800",
+        "ending": "0",
+        "lines": 72,
+        "journals": [
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290,
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 195,
+        "debit": "72000",
+        "credit": "0",
+        "ending": "72000",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 196,
+        "debit": "19650",
+        "credit": "0",
+        "ending": "19650",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 2,
+        "account": 197,
+        "debit": "9150",
+        "credit": "0",
+        "ending": "9150",
+        "lines": 36,
+        "journals": [
+          104,
+          274,
+          287
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 185,
+        "debit": "0",
+        "credit": "0",
+        "ending": "0",
+        "lines": 0,
+        "journals": []
+      },
+      {
+        "branch": 0,
+        "account": 219,
+        "debit": "10000",
+        "credit": "2042.66",
+        "ending": "7957.34",
+        "lines": 4,
+        "journals": [
+          100,
+          237,
+          67,
+          68
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 53,
+        "debit": "1000",
+        "credit": "0",
+        "ending": "1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 31,
+        "debit": "0",
+        "credit": "1000",
+        "ending": "-1000",
+        "lines": 1,
+        "journals": [
+          259
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 169,
+        "debit": "5472.18",
+        "credit": "56000",
+        "ending": "-50527.82",
+        "lines": 10,
+        "journals": [
+          117,
+          162,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          98,
+          99
+        ]
+      },
+      {
+        "branch": 0,
+        "account": 66,
+        "debit": "70.48",
+        "credit": "0",
+        "ending": "70.48",
+        "lines": 2,
+        "journals": [
+          67,
+          68
+        ]
+      }
+    ],
+    "live": 154,
+    "lines": 509,
+    "unassignedBranch": [
+      204
+    ],
+    "branchTotals": [
+      125,
+      125
+    ],
+    "noCurrency": [
+      49
+    ],
+    "approvalFlag": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "cash23": {
+      "fiscalYearId": 4,
+      "netIncome": -46096.5,
+      "netCashFromOperating": 13766.96,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": 13766.96,
+      "beginningCash": 1000,
+      "endingCash": 14766.96,
+      "reconciliationDifference": 0,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "diagnostics": [
+        [
+          82,
+          2000
+        ],
+        [
+          248,
+          -2.02
+        ],
+        [
+          258,
+          -2.6
+        ]
+      ]
+    },
+    "cash26": {
+      "fiscalYearId": 4,
+      "netIncome": -79196.5,
+      "netCashFromOperating": -19833.04,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": -19833.04,
+      "beginningCash": 1000,
+      "endingCash": -18833.04,
+      "reconciliationDifference": 0,
+      "isReconciled": false,
+      "unresolvedAmount": 2004.62,
+      "diagnostics": [
+        [
+          82,
+          2000
+        ],
+        [
+          248,
+          -2.02
+        ],
+        [
+          258,
+          -2.6
+        ]
+      ]
+    },
+    "cash25": {
+      "fiscalYearId": 2,
+      "netIncome": 0,
+      "netCashFromOperating": 0,
+      "netCashFromInvesting": 0,
+      "netCashFromFinancing": 0,
+      "netChangeInCash": 0,
+      "beginningCash": 0,
+      "endingCash": 0,
+      "reconciliationDifference": 0,
+      "isReconciled": true,
+      "unresolvedAmount": 0,
+      "diagnostics": []
+    },
+    "inc23": {
+      "totalRevenue": 24475.99,
+      "totalExpenses": 70572.49,
+      "profitLoss": -46096.5
+    },
+    "inc26": {
+      "totalRevenue": 25975.99,
+      "totalExpenses": 105172.49,
+      "profitLoss": -79196.5
+    },
+    "bal23": {
+      "totalAssets": 46452.52,
+      "totalLiabilities": 55674.02,
+      "totalEquity": -9221.5
+    },
+    "tb23": {
+      "totalDebit": 334692.82,
+      "totalCredit": 334692.82
+    },
+    "periods": [
+      {
+        "fy": 1,
+        "yr": 2024,
+        "state": "Closed",
+        "monthYear": 2024,
+        "mstate": "Open",
+        "n": 12,
+        "months": "1,2,3,4,5,6,7,8,9,10,11,12"
+      },
+      {
+        "fy": 2,
+        "yr": 2025,
+        "state": "Closed",
+        "monthYear": 2025,
+        "mstate": "Closed",
+        "n": 1,
+        "months": "3"
+      },
+      {
+        "fy": 2,
+        "yr": 2025,
+        "state": "Closed",
+        "monthYear": 2025,
+        "mstate": "Open",
+        "n": 11,
+        "months": "4,5,6,7,8,9,10,11,12,1,2"
+      },
+      {
+        "fy": 4,
+        "yr": 2026,
+        "state": "Open",
+        "monthYear": 2026,
+        "mstate": "Closed",
+        "n": 3,
+        "months": "1,2,3"
+      },
+      {
+        "fy": 4,
+        "yr": 2026,
+        "state": "Open",
+        "monthYear": 2026,
+        "mstate": "Open",
+        "n": 9,
+        "months": "4,5,6,7,8,9,10,11,12"
+      },
+      {
+        "fy": 5,
+        "yr": 2027,
+        "state": "Open",
+        "monthYear": 2027,
+        "mstate": "Open",
+        "n": 12,
+        "months": "1,2,3,4,5,6,7,8,9,10,11,12"
+      }
+    ],
+    "monthsReturned": [
+      12,
+      12,
+      12
+    ],
+    "bank": [
+      {
+        "id": 4,
+        "bill": 8,
+        "bankId": 219,
+        "kind": "BankAndCash",
+        "label": "Ajman Bank",
+        "j": 64,
+        "cur": 1,
+        "appr": 0
+      },
+      {
+        "id": 5,
+        "bill": 9,
+        "bankId": 219,
+        "kind": "BankAndCash",
+        "label": "Ajman Bank",
+        "j": 65,
+        "cur": 1
+      },
+      {
+        "id": 6,
+        "bill": 10,
+        "bankId": 219,
+        "kind": "BankAndCash",
+        "label": "Ajman Bank",
+        "j": 66,
+        "cur": 1,
+        "appr": 0
+      }
+    ],
+    "installments": [
+      {
+        "id": 1,
+        "bankId": 219,
+        "interestAccount": 66,
+        "payment": 21,
+        "j": 67,
+        "emi": 85,
+        "amount": 521.33,
+        "principal": 486.09,
+        "interest": 35.24
+      },
+      {
+        "id": 2,
+        "bankId": 219,
+        "interestAccount": 66,
+        "payment": 22,
+        "j": 68,
+        "emi": 86,
+        "amount": 521.33,
+        "principal": 486.09,
+        "interest": 35.24
+      }
+    ],
+    "loanPlans": [
+      {
+        "id": 4,
+        "canPayDownPayment": true,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": 2500.5,
+        "recoveryBankAccountId": 219,
+        "billId": 8,
+        "financeBankAccountId": 170,
+        "loanAmount": 7499.5,
+        "totalAmount": 10000,
+        "loanWithInterest": 8043.21,
+        "interest": 543.71,
+        "emiNo": 36
+      },
+      {
+        "id": 5,
+        "canPayDownPayment": false,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": null,
+        "recoveryBankAccountId": 219,
+        "billId": 9,
+        "financeBankAccountId": 170,
+        "loanAmount": 18499.5,
+        "totalAmount": 20000,
+        "loanWithInterest": 19840.71,
+        "interest": 1341.21,
+        "emiNo": 36
+      },
+      {
+        "id": 6,
+        "canPayDownPayment": true,
+        "canSettleEarly": false,
+        "canReschedule": false,
+        "loanStatus": 4,
+        "downPaymentOutstanding": 2500.5,
+        "recoveryBankAccountId": 219,
+        "billId": 10,
+        "financeBankAccountId": 170,
+        "loanAmount": 17499.5,
+        "totalAmount": 20000,
+        "loanWithInterest": 18768.21,
+        "interest": 1268.71,
+        "emiNo": 36
+      }
+    ],
+    "link": {
+      "accountId": 45,
+      "subType": 6,
+      "value": 5,
+      "type": 2
+    },
+    "slots": [
+      {
+        "typ": 1,
+        "n": 52,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 2,
+        "n": 102,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 3,
+        "n": 6,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 4,
+        "n": 21,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 5,
+        "n": 21,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 6,
+        "n": 1,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 7,
+        "n": 9,
+        "missing": 0,
+        "bad": 0
+      },
+      {
+        "typ": 8,
+        "n": 14,
+        "missing": 0,
+        "bad": 0
+      }
+    ],
+    "dep": [
+      {
+        "code": "depreciation",
+        "method": "NonCashAdjustment",
+        "a": 53
+      }
+    ],
+    "stock": {
+      "beginningQuantity": 0,
+      "inQuantity": 15,
+      "outQuantity": 6,
+      "netQuantity": 9,
+      "endingQuantity": 9,
+      "stockValue": 900
+    },
+    "purchases": {
+      "distinctItems": 1,
+      "distinctSuppliers": 1,
+      "unknownCurrencyLines": 0
+    },
+    "vehiclePL": {
+      "totalRevenue": "2645",
+      "totalExpense": "0",
+      "totalProfitLoss": "2645"
+    }
+  },
+  "loanTotals": {
+    "loan": "43498.5",
+    "loanPaid": "972.18",
+    "loanDue": "42526.32",
+    "interest": "3153.63",
+    "interestPaid": "70.48",
+    "interestDue": "3083.15",
+    "currencyId": 1,
+    "currencyCode": "AED",
+    "moneyDecimalPlaces": 2
+  },
+  "loanRows": [
+    {
+      "id": 4,
+      "status": "0/36",
+      "billId": 8,
+      "interest": "543.71",
+      "currencyId": 1
+    },
+    {
+      "id": 5,
+      "status": "0/36",
+      "billId": 9,
+      "interest": "1341.21",
+      "currencyId": 1
+    },
+    {
+      "id": 6,
+      "status": "2/36",
+      "billId": 10,
+      "interest": "1268.71",
+      "currencyId": 1
+    }
+  ],
+  "diagnosticBridge": [
+    {
+      "journal": 82,
+      "cashNet": 2000,
+      "indirectAmount": 2000,
+      "parts": [
+        {
+          "a": 81,
+          "kind": "cash",
+          "dr": 2000,
+          "cr": 0
+        },
+        {
+          "a": 37,
+          "kind": "workingCapital",
+          "dr": 100,
+          "cr": 0
+        },
+        {
+          "a": 193,
+          "kind": "workingCapital",
+          "dr": 0,
+          "cr": 2100
+        }
+      ]
+    },
+    {
+      "journal": 248,
+      "cashNet": -2.02,
+      "indirectAmount": -2.02,
+      "parts": [
+        {
+          "a": 194,
+          "kind": "workingCapital",
+          "dr": 0,
+          "cr": 2.95
+        },
+        {
+          "a": 229,
+          "kind": "Expense",
+          "dr": 2.95,
+          "cr": 0
+        },
+        {
+          "a": 81,
+          "kind": "cash",
+          "dr": 0,
+          "cr": 2.02
+        },
+        {
+          "a": 229,
+          "kind": "Expense",
+          "dr": 2.02,
+          "cr": 0
+        }
+      ]
+    },
+    {
+      "journal": 258,
+      "cashNet": -2.6,
+      "indirectAmount": -2.6,
+      "parts": [
+        {
+          "a": 194,
+          "kind": "workingCapital",
+          "dr": 1.3,
+          "cr": 0
+        },
+        {
+          "a": 228,
+          "kind": "Revenue",
+          "dr": 0,
+          "cr": 1.3
+        },
+        {
+          "a": 230,
+          "kind": "Revenue",
+          "dr": 3.34,
+          "cr": 0
+        },
+        {
+          "a": 235,
+          "kind": "cash",
+          "dr": 0,
+          "cr": 2.6
+        },
+        {
+          "a": 228,
+          "kind": "Revenue",
+          "dr": 0,
+          "cr": 0.74
+        }
+      ]
+    }
+  ],
+  "requestGroups": [
+    {
+      "scope": "CurrencySettlement",
+      "groupsChecked": 6,
+      "repeats": 0
+    },
+    {
+      "scope": "CurrencyRevaluation",
+      "groupsChecked": 3,
+      "repeats": 0
+    },
+    {
+      "scope": "BillInstallmentPayment",
+      "groupsChecked": 2,
+      "repeats": 0
+    },
+    {
+      "scope": "PayrollPayment",
+      "groupsChecked": 36,
+      "repeats": 0
+    }
+  ],
+  "stockSource": {
+    "goodsReceivedNotes": [
+      {
+        "kind": "GoodsReceivedNote",
+        "id": 6,
+        "br": 2,
+        "voided": false,
+        "item": 4,
+        "qty": 5,
+        "cur": 1
+      },
+      {
+        "kind": "GoodsReceivedNote",
+        "id": 7,
+        "br": 2,
+        "voided": false,
+        "item": 4,
+        "qty": 5,
+        "cur": 1
+      },
+      {
+        "kind": "GoodsReceivedNote",
+        "id": 8,
+        "br": 2,
+        "appr": 1,
+        "voided": false,
+        "item": 1,
+        "qty": 20,
+        "cur": 1
+      }
+    ],
+    "generalBill7": {
+      "billType": 0,
+      "branch": 2,
+      "item": 4,
+      "quantity": 10,
+      "unitPrice": 111,
+      "grnId": null,
+      "journal": 23,
+      "lines": [
+        [
+          32,
+          0,
+          1110.56
+        ],
+        [
+          100,
+          1110,
+          0
+        ],
+        [
+          63,
+          0.56,
+          0
+        ]
+      ]
+    }
+  }
+}

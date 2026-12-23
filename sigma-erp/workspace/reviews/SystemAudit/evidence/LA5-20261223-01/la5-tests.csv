@@ -1,0 +1,6 @@
+class,passed,failed,skipped
+FiscalYearDateBoundaryTests,32,0,0
+LinkAccountsSaveAuthorizationTests,4,0,0
+LoanReportAmountsTests,3,0,0
+MonthCloseAdministratorTests,27,0,0
+MonthCloseEndpointAuthorizationTests,20,0,0

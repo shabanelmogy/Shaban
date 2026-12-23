@@ -1,0 +1,149 @@
+{
+  "commit": "1d9a930228371df6b7b87bae9cf92ed361aa5e82",
+  "site": 74,
+  "tenant": 1007,
+  "sqlUtc": "2026-12-23T18:13:13.9366300",
+  "apiUtc": "2026-12-23T18:14:07.426Z",
+  "apiReads": 95,
+  "apiErrors": 0,
+  "actions": [
+    {
+      "action": "quality",
+      "status": 200,
+      "success": true,
+      "id": 4,
+      "at": "2026-12-23T18:09:50.799Z"
+    },
+    {
+      "action": "close",
+      "status": 200,
+      "success": true,
+      "id": 1,
+      "at": "2026-12-23T18:09:54.520Z"
+    },
+    {
+      "action": "repeat",
+      "status": 409,
+      "success": false,
+      "at": "2026-12-23T18:09:58.051Z"
+    },
+    {
+      "action": "approval",
+      "status": 200,
+      "success": true,
+      "at": "2026-12-23T18:12:18.025Z"
+    }
+  ],
+  "job": {
+    "id": 1,
+    "branchId": 2,
+    "vehicleId": 2,
+    "hasInvoice": true,
+    "status": 1,
+    "totalCharges": 131.25,
+    "itemsTotal": 125,
+    "taxAmount": 6.25
+  },
+  "gate": true,
+  "invoice": 246,
+  "invoiceJV": 304,
+  "costJV": 305,
+  "live": 160,
+  "lines": 523,
+  "unmodifiedPriorHeaders": 208,
+  "unmodifiedPriorLines": 634,
+  "entries": [
+    {
+      "Id": 304,
+      "AccountId": 193,
+      "BranchId": 2,
+      "Debit": 131.25,
+      "Credit": 0
+    },
+    {
+      "Id": 304,
+      "AccountId": 163,
+      "BranchId": 2,
+      "VehicleId": 2,
+      "Debit": 0,
+      "Credit": 125
+    },
+    {
+      "Id": 304,
+      "AccountId": 37,
+      "BranchId": 2,
+      "Debit": 0,
+      "Credit": 6.25
+    },
+    {
+      "Id": 305,
+      "AccountId": 59,
+      "BranchId": 2,
+      "VehicleId": 2,
+      "JobId": 1,
+      "Debit": 100,
+      "Credit": 0
+    },
+    {
+      "Id": 305,
+      "AccountId": 237,
+      "BranchId": 2,
+      "VehicleId": 2,
+      "JobId": 1,
+      "Debit": 0,
+      "Credit": 100
+    }
+  ],
+  "trialScopes": 18,
+  "accounts": 317,
+  "ledgers": 39,
+  "stock": {
+    "beginningQuantity": 0,
+    "inQuantity": 15,
+    "outQuantity": 6,
+    "netQuantity": 9,
+    "endingQuantity": 9,
+    "stockValue": 900
+  },
+  "wip": 0,
+  "trial2026": 492799.07,
+  "cash": {
+    "fiscalYearId": 4,
+    "netIncome": -79171.5,
+    "netCashFromOperating": -19833.04,
+    "netCashFromInvesting": 0,
+    "netCashFromFinancing": 85000,
+    "netChangeInCash": 65166.96,
+    "beginningCash": 1000,
+    "endingCash": 66166.96,
+    "reconciliationDifference": 0,
+    "isReconciled": true,
+    "unresolvedAmount": 0,
+    "diagnostics": []
+  },
+  "balance": {
+    "totalAssets": 132483.77,
+    "totalLiabilities": 56680.27,
+    "totalEquity": 75803.5
+  },
+  "incomeBefore": {
+    "totalRevenue": 25975.99,
+    "totalExpenses": 105172.49,
+    "profitLoss": -79196.5
+  },
+  "income": {
+    "totalRevenue": 26100.99,
+    "totalExpenses": 105272.49,
+    "profitLoss": -79171.5
+  },
+  "vehicleBefore": {
+    "totalRevenue": "2645",
+    "totalExpense": "0",
+    "totalProfitLoss": "2645"
+  },
+  "vehicleAfter": {
+    "totalRevenue": "2770",
+    "totalExpense": "100",
+    "totalProfitLoss": "2670"
+  }
+}

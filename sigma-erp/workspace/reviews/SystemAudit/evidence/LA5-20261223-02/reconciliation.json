@@ -1,0 +1,1048 @@
+{
+  "tenant": 1007,
+  "apiUtc": "2026-12-23T17:37:13.839Z",
+  "sqlUtc": "2026-12-23T17:36:27.3117959",
+  "reads": 84,
+  "errors": [],
+  "live": 158,
+  "lines": 518,
+  "priorLinesUnchanged": 625,
+  "changes": [
+    {
+      "j": 300,
+      "dt": "2026-10-01",
+      "branch": 2,
+      "entries": [
+        [
+          81,
+          85000,
+          0,
+          null
+        ],
+        [
+          236,
+          0,
+          85000,
+          null
+        ]
+      ]
+    },
+    {
+      "j": 301,
+      "dt": "2026-10-21",
+      "branch": 20,
+      "entries": [
+        [
+          219,
+          2000,
+          0,
+          null
+        ],
+        [
+          81,
+          0,
+          2000,
+          null
+        ]
+      ]
+    },
+    {
+      "j": 302,
+      "dt": "2026-04-08",
+      "branch": 2,
+      "entries": [
+        [
+          169,
+          0,
+          1000,
+          null
+        ],
+        [
+          111,
+          500,
+          0,
+          null
+        ],
+        [
+          111,
+          500,
+          0,
+          null
+        ]
+      ]
+    },
+    {
+      "j": 303,
+      "dt": "2026-12-20",
+      "branch": 2,
+      "entries": [
+        [
+          237,
+          100,
+          0,
+          1
+        ],
+        [
+          111,
+          0,
+          100,
+          1
+        ]
+      ]
+    }
+  ],
+  "trial": [
+    {
+      "scope": "2024-0",
+      "accounts": 0,
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    {
+      "scope": "2024-2",
+      "accounts": 0,
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    {
+      "scope": "2025-0",
+      "accounts": 0,
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    {
+      "scope": "2025-2",
+      "accounts": 0,
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    {
+      "scope": "2026-0",
+      "accounts": 48,
+      "before": 404467.82,
+      "after": 492567.82,
+      "delta": 0
+    },
+    {
+      "scope": "2026-2",
+      "accounts": 43,
+      "before": 338963.16,
+      "after": 425063.16,
+      "delta": 0
+    },
+    {
+      "scope": "2026-3",
+      "accounts": 5,
+      "before": 6300,
+      "after": 6300,
+      "delta": 0
+    },
+    {
+      "scope": "2026-4",
+      "accounts": 5,
+      "before": 20525,
+      "after": 20525,
+      "delta": 0
+    },
+    {
+      "scope": "2026-20",
+      "accounts": 12,
+      "before": 35339.66,
+      "after": 37339.66,
+      "delta": 0
+    },
+    {
+      "scope": "2026-60",
+      "accounts": 8,
+      "before": 3215,
+      "after": 3215,
+      "delta": 0
+    },
+    {
+      "scope": "2027-0",
+      "accounts": 5,
+      "before": 4979.87,
+      "after": 4979.87,
+      "delta": 0
+    },
+    {
+      "scope": "2027-2",
+      "accounts": 5,
+      "before": 4979.87,
+      "after": 4979.87,
+      "delta": 0
+    },
+    {
+      "scope": "combined-0",
+      "accounts": 50,
+      "before": 409447.69,
+      "after": 497547.69,
+      "delta": 0
+    },
+    {
+      "scope": "combined-2",
+      "accounts": 45,
+      "before": 343943.03,
+      "after": 430043.03,
+      "delta": 0
+    },
+    {
+      "scope": "nov-0",
+      "accounts": 14,
+      "before": 24442.37,
+      "after": 24442.37,
+      "delta": 0
+    },
+    {
+      "scope": "nov-2",
+      "accounts": 14,
+      "before": 24442.37,
+      "after": 24442.37,
+      "delta": 0
+    },
+    {
+      "scope": "dec-0",
+      "accounts": 30,
+      "before": 207634.96,
+      "after": 207734.96,
+      "delta": 0
+    },
+    {
+      "scope": "dec-2",
+      "accounts": 25,
+      "before": 200022.96,
+      "after": 200122.96,
+      "delta": 0
+    }
+  ],
+  "ledger": [
+    {
+      "branch": 20,
+      "account": 185,
+      "dr": 0,
+      "cr": 0,
+      "ending": 0,
+      "lines": 0,
+      "delta": 0
+    },
+    {
+      "branch": 20,
+      "account": 219,
+      "dr": 2000,
+      "cr": 1042.66,
+      "ending": 957.34,
+      "lines": 3,
+      "delta": 0
+    },
+    {
+      "branch": 20,
+      "account": 169,
+      "dr": 972.18,
+      "cr": 30000,
+      "ending": -29027.82,
+      "lines": 4,
+      "delta": 0
+    },
+    {
+      "branch": 20,
+      "account": 66,
+      "dr": 70.48,
+      "cr": 0,
+      "ending": 70.48,
+      "lines": 2,
+      "delta": 0
+    },
+    {
+      "branch": 20,
+      "account": 81,
+      "dr": 31740,
+      "cr": 3690,
+      "ending": 28050,
+      "lines": 11,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 45,
+      "dr": 0,
+      "cr": 7195,
+      "ending": -7195,
+      "lines": 4,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 46,
+      "dr": 0,
+      "cr": 1302,
+      "ending": -1302,
+      "lines": 7,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 48,
+      "dr": 0,
+      "cr": 9625,
+      "ending": -9625,
+      "lines": 3,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 191,
+      "dr": 23420.76,
+      "cr": 13665,
+      "ending": 9755.76,
+      "lines": 26,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 37,
+      "dr": 206.43,
+      "cr": 552.57,
+      "ending": -346.14,
+      "lines": 29,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 90,
+      "dr": 100,
+      "cr": 4000,
+      "ending": -3900,
+      "lines": 4,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 163,
+      "dr": 28.57,
+      "cr": 1293,
+      "ending": -1264.43,
+      "lines": 7,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 111,
+      "dr": 1000,
+      "cr": 100,
+      "ending": 900,
+      "lines": 3,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 53,
+      "dr": 1000,
+      "cr": 0,
+      "ending": 1000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 31,
+      "dr": 0,
+      "cr": 1000,
+      "ending": -1000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 168,
+      "dr": 100800,
+      "cr": 100800,
+      "ending": 0,
+      "lines": 72,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 195,
+      "dr": 72000,
+      "cr": 0,
+      "ending": 72000,
+      "lines": 36,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 196,
+      "dr": 19650,
+      "cr": 0,
+      "ending": 19650,
+      "lines": 36,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 197,
+      "dr": 9150,
+      "cr": 0,
+      "ending": 9150,
+      "lines": 36,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 81,
+      "dr": 124790.7,
+      "cr": 118991.08,
+      "ending": 5799.62,
+      "lines": 54,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 236,
+      "dr": 0,
+      "cr": 85000,
+      "ending": -85000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 237,
+      "dr": 100,
+      "cr": 0,
+      "ending": 100,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 2,
+      "account": 169,
+      "dr": 4500,
+      "cr": 7000,
+      "ending": -2500,
+      "lines": 6,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 185,
+      "dr": 0,
+      "cr": 0,
+      "ending": 0,
+      "lines": 0,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 219,
+      "dr": 12000,
+      "cr": 2042.66,
+      "ending": 9957.34,
+      "lines": 5,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 53,
+      "dr": 1000,
+      "cr": 0,
+      "ending": 1000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 31,
+      "dr": 0,
+      "cr": 1000,
+      "ending": -1000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 169,
+      "dr": 5472.18,
+      "cr": 57000,
+      "ending": -51527.82,
+      "lines": 11,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 66,
+      "dr": 70.48,
+      "cr": 0,
+      "ending": 70.48,
+      "lines": 2,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 81,
+      "dr": 178130.7,
+      "cr": 122811.08,
+      "ending": 55319.62,
+      "lines": 75,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 236,
+      "dr": 0,
+      "cr": 85000,
+      "ending": -85000,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 237,
+      "dr": 100,
+      "cr": 0,
+      "ending": 100,
+      "lines": 1,
+      "delta": 0
+    },
+    {
+      "branch": 0,
+      "account": 111,
+      "dr": 1000,
+      "cr": 100,
+      "ending": 900,
+      "lines": 3,
+      "delta": 0
+    }
+  ],
+  "dates": [
+    {
+      "day": "2026-04-08",
+      "ending": 1000,
+      "operating": 0,
+      "financing": 0,
+      "gap": 0,
+      "warnings": 0,
+      "matched": true
+    },
+    {
+      "day": "2026-10-01",
+      "ending": 86000,
+      "operating": 0,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 0,
+      "matched": true
+    },
+    {
+      "day": "2026-10-22",
+      "ending": 161720.34,
+      "operating": 75720.34,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 0,
+      "matched": true
+    },
+    {
+      "day": "2026-10-31",
+      "ending": 129120.34,
+      "operating": 43120.34,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 0,
+      "matched": true
+    },
+    {
+      "day": "2026-11-30",
+      "ending": 133656.96,
+      "operating": 47656.96,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 3,
+      "matched": false
+    },
+    {
+      "day": "2026-12-20",
+      "ending": 99766.96,
+      "operating": 13766.96,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 3,
+      "matched": false
+    },
+    {
+      "day": "2026-12-23",
+      "ending": 99766.96,
+      "operating": 13766.96,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 3,
+      "matched": false
+    },
+    {
+      "day": "2026-12-31",
+      "ending": 66166.96,
+      "operating": -19833.04,
+      "financing": 85000,
+      "gap": 0,
+      "warnings": 3,
+      "matched": false
+    }
+  ],
+  "warnings": [
+    {
+      "journal": 82,
+      "amount": 2000,
+      "counterparts": [
+        [
+          37,
+          100,
+          0
+        ],
+        [
+          193,
+          0,
+          2100
+        ]
+      ],
+      "netDifference": 0
+    },
+    {
+      "journal": 248,
+      "amount": -2.02,
+      "counterparts": [
+        [
+          194,
+          0,
+          2.95
+        ],
+        [
+          229,
+          2.95,
+          0
+        ],
+        [
+          229,
+          2.02,
+          0
+        ]
+      ],
+      "netDifference": 0
+    },
+    {
+      "journal": 258,
+      "amount": -2.6,
+      "counterparts": [
+        [
+          194,
+          1.3,
+          0
+        ],
+        [
+          228,
+          0,
+          1.3
+        ],
+        [
+          230,
+          3.34,
+          0
+        ],
+        [
+          228,
+          0,
+          0.74
+        ]
+      ],
+      "netDifference": 0
+    }
+  ],
+  "openingBefore": [
+    {
+      "scope": "81-3",
+      "ending": 1100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "110-3",
+      "ending": 200,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-2",
+      "ending": -79200.38,
+      "minWithZeroOpening": -79200.38,
+      "negativeMovementDays": 11
+    },
+    {
+      "scope": "81-4",
+      "ending": 20000,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-20",
+      "ending": 30050,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "219-20",
+      "ending": -1042.66,
+      "minWithZeroOpening": -1042.66,
+      "negativeMovementDays": 1
+    },
+    {
+      "scope": "220-2",
+      "ending": 0,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "219-2",
+      "ending": 9000,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-20",
+      "ending": 150,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "110-60",
+      "ending": 240,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-60",
+      "ending": 370,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-60",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "173-60",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-2",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "235-2",
+      "ending": 0,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    }
+  ],
+  "after": [
+    {
+      "scope": "81-3",
+      "ending": 1100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "110-3",
+      "ending": 200,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-2",
+      "ending": 5799.62,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-4",
+      "ending": 20000,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-20",
+      "ending": 28050,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "219-20",
+      "ending": 957.34,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "220-2",
+      "ending": 0,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "219-2",
+      "ending": 9000,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-20",
+      "ending": 150,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "110-60",
+      "ending": 240,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "81-60",
+      "ending": 370,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-60",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "173-60",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "221-2",
+      "ending": 100,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    },
+    {
+      "scope": "235-2",
+      "ending": 0,
+      "minWithZeroOpening": 0,
+      "negativeMovementDays": 0
+    }
+  ],
+  "income": {
+    "totalRevenue": 25975.99,
+    "totalExpenses": 105172.49,
+    "profitLoss": -79196.5
+  },
+  "balanceDec23": {
+    "totalAssets": 132452.52,
+    "totalLiabilities": 56674.02,
+    "totalEquity": 75778.5
+  },
+  "stock": {
+    "beginningQuantity": 0,
+    "inQuantity": 15,
+    "outQuantity": 6,
+    "netQuantity": 9,
+    "endingQuantity": 9,
+    "stockValue": 900
+  },
+  "purchases": {
+    "distinctItems": 1,
+    "distinctSuppliers": 1,
+    "unknownCurrencyLines": 0
+  },
+  "grn": [
+    {
+      "receipt": 6,
+      "grnLine": 6,
+      "item": 4,
+      "qty": 5,
+      "net": 500,
+      "tax": 0,
+      "gross": 500,
+      "bill": 15,
+      "typ": 3,
+      "j": 302,
+      "appr": 0,
+      "voided": false,
+      "billed": 5,
+      "acct": 111,
+      "posted": 500
+    },
+    {
+      "receipt": 7,
+      "grnLine": 7,
+      "item": 4,
+      "qty": 5,
+      "net": 500,
+      "tax": 0,
+      "gross": 500,
+      "bill": 15,
+      "typ": 3,
+      "j": 302,
+      "appr": 0,
+      "voided": false,
+      "billed": 5,
+      "acct": 111,
+      "posted": 500
+    }
+  ],
+  "workshop": [
+    {
+      "typ": 0,
+      "account": 180
+    },
+    {
+      "typ": 1,
+      "account": 187
+    },
+    {
+      "typ": 2,
+      "account": 181
+    },
+    {
+      "typ": 3,
+      "account": 184
+    },
+    {
+      "typ": 4,
+      "account": 185
+    },
+    {
+      "typ": 5,
+      "account": 182
+    },
+    {
+      "typ": 6,
+      "account": 183
+    },
+    {
+      "typ": 7,
+      "account": 186
+    },
+    {
+      "typ": 8,
+      "account": 188
+    }
+  ],
+  "invoiceLinks": [
+    {
+      "inv": 165,
+      "br": 2,
+      "j": 2,
+      "amount": 1000.5,
+      "disputed": true,
+      "lagMs": 2982
+    },
+    {
+      "inv": 171,
+      "br": 2,
+      "j": 7,
+      "amount": 123.06,
+      "disputed": false,
+      "lagMs": 3803
+    },
+    {
+      "inv": 172,
+      "br": 2,
+      "j": 8,
+      "amount": 123.06,
+      "disputed": false,
+      "lagMs": 3287
+    },
+    {
+      "inv": 174,
+      "br": 2,
+      "j": 10,
+      "amount": 4502.25,
+      "disputed": false,
+      "lagMs": 3472
+    },
+    {
+      "inv": 175,
+      "br": 2,
+      "j": 11,
+      "amount": 4502.25,
+      "disputed": false,
+      "lagMs": 3473
+    }
+  ],
+  "apiInvoices": [
+    {
+      "id": 165
+    },
+    {
+      "id": 171
+    },
+    {
+      "id": 172
+    },
+    {
+      "id": 174
+    },
+    {
+      "id": 175
+    }
+  ],
+  "missing": [
+    {
+      "j": 1
+    },
+    {
+      "j": 3
+    },
+    {
+      "j": 4
+    },
+    {
+      "j": 5
+    },
+    {
+      "j": 6
+    },
+    {
+      "j": 9
+    }
+  ],
+  "settings": [
+    {
+      "key": "inventories",
+      "method": 2,
+      "activity": 1,
+      "accountIds": [
+        185,
+        111,
+        237
+      ]
+    },
+    {
+      "key": "cash-capital-contributions",
+      "method": 3,
+      "activity": 3,
+      "accountIds": [
+        236
+      ]
+    }
+  ],
+  "vehiclePL": {
+    "totalRevenue": "2645",
+    "totalExpense": "0",
+    "totalProfitLoss": "2645"
+  }
+}
