@@ -1,0 +1,8 @@
+Area,Report evidence,Ledger evidence,Result,Finding
+Inventory,15 in / 6 out / 9 ending / 900 value,No effective inventory account line found,Partial,GRN report and stock valuation are internally consistent but GL linkage is unproven
+Depreciation,Cost 36000 / current 1000 / book 35000,Accumulated credit 1000 and depreciation debit 2000,Gap,One additional older payment line of 1000 exists on depreciation expense
+Payroll,36 rows / 100800 earnings and net,Linked expense debit 33600,Gap,Report covers three periods while posted expense lines cover one cycle
+Workshop,11 labour rows / 85 actual minutes,Labour expense debit 0,Partial,Activity has no monetary amount and no matching expense line
+Transportation,Report endpoint returned 200,Transportation revenue credit 0,No activity,No transportation revenue in selected period
+Vehicle profit,78 rows / 2645 revenue / 0 expense,Ledger lines lack vehicle identity for reverse matching,Partial,Scope cannot be matched line by line
+Trial balance,Debit 191086.87 / credit 191086.87,Same totals,Pass,Balanced

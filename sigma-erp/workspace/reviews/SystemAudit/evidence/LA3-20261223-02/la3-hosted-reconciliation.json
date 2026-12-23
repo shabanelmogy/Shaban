@@ -1,0 +1,84 @@
+{
+  "status": "Implemented — source-only",
+  "ownerVerificationPending": "yes",
+  "checkedAt": "2026-12-23T16:04:02.6072151Z",
+  "backendSite": "http://hassannla-002-site74.ktempurl.com",
+  "frontendSite": "http://hassannla-002-site75.ktempurl.com",
+  "readOnly": true,
+  "apiChecks": {
+    "identity": 200,
+    "stockSummary": 200,
+    "detailedStock": 200,
+    "purchases": 200,
+    "labour": 200,
+    "payroll": 200,
+    "depreciation": 200,
+    "trialBalance": 200,
+    "ledger": 200,
+    "vehicleProfit": 200
+  },
+  "stock": {
+    "from": "2025-01-01",
+    "to": "2027-12-31",
+    "branch": 2,
+    "receiptQuantity": 15,
+    "issueQuantity": 6,
+    "endingQuantity": 9,
+    "endingStockValue": 900,
+    "purchaseReportQuantity": 10,
+    "purchaseReportAmount": 1000,
+    "result": "Partial",
+    "note": "Stock valuation is internally consistent. The purchase report contains GRN values, while no matching inventory GL account had an effective line in the selected hosted ledger."
+  },
+  "depreciation": {
+    "fiscalYear": 2026,
+    "assetRows": 1,
+    "assetCost": 36000,
+    "currentYearDepreciation": 1000,
+    "bookValue": 35000,
+    "accumulatedDepreciationCredit": 1000,
+    "vehicleDepreciationLedgerDebit": 2000,
+    "result": "Gap",
+    "note": "The ledger contains a valid depreciation journal for 1000 and an additional older Payment line for 1000 on the same expense account. The report covers one asset and does not explain the older line."
+  },
+  "payroll": {
+    "reportPeriods": "2026-10-01 through 2026-12-31",
+    "rows": 36,
+    "earnings": 100800,
+    "deductions": 0,
+    "netPay": 100800,
+    "linkedExpenseLedgerDebit": 33600,
+    "result": "Gap",
+    "note": "The report returns three monthly periods while the effective linked expense lines total one monthly cycle. The hosted data needs period and posting-state reconciliation."
+  },
+  "workshop": {
+    "labourRows": 11,
+    "actualMinutes": 85,
+    "labourExpenseLedgerDebit": 0,
+    "result": "Partial",
+    "note": "Workshop labour activity is present, but the report has no monetary amount and no matching Labour Expense ledger line in the selected period."
+  },
+  "transportation": {
+    "reportStatus": 200,
+    "revenueLedgerAccount": "47 - Revenue – Transportation",
+    "ledgerCredit": 0,
+    "result": "No activity",
+    "note": "No transportation revenue was present in the selected hosted ledger."
+  },
+  "vehicleProfit": {
+    "from": "2026-01-01",
+    "to": "2026-12-31",
+    "rows": 78,
+    "revenue": 2645,
+    "expense": 0,
+    "profit": 2645,
+    "result": "Partial",
+    "note": "The vehicle report is vehicle-scoped, while the ledger revenue lines in this demo do not expose a vehicle identifier for reverse matching. A direct monetary match is therefore not claimed."
+  },
+  "trialBalance": {
+    "debit": 191086.87,
+    "credit": 191086.87,
+    "difference": 0,
+    "result": "Pass"
+  }
+}
