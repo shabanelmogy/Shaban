@@ -1,0 +1,168 @@
+{
+  "tenant": 1007,
+  "demoOnly": true,
+  "assumption": "One unit for presentation. Quantity not recorded on invoice 194. No inventory issue inferred.",
+  "source": {
+    "invoice": 194,
+    "line": 15,
+    "chargeType": 41,
+    "journal": 63,
+    "amount": 1000,
+    "tax": 50,
+    "total": 1050
+  },
+  "job": {
+    "applied": true,
+    "undo": false,
+    "utc": "2026-12-23T19:08:19.8129083",
+    "beforeRow": {
+      "Id": 16,
+      "ItemsTotal": 0,
+      "TaxAmount": 0,
+      "TotalCharges": 0,
+      "line": 5,
+      "Qty": 2147483647,
+      "UnitPrice": 0,
+      "Price": 0
+    },
+    "afterRows": [
+      {
+        "Id": 16,
+        "ItemsTotal": 1000,
+        "TaxAmount": 50,
+        "TotalCharges": 1050,
+        "line": 5,
+        "Qty": 1,
+        "UnitPrice": 1000,
+        "Price": 1000
+      }
+    ]
+  },
+  "rollbackRehearsed": true,
+  "unchangedSnapshotFields": [
+    "headers",
+    "lines",
+    "links",
+    "cash",
+    "config",
+    "missing"
+  ],
+  "projectedHeaders": 215,
+  "projectedLines": 651,
+  "projectedLedgerBefore": "0f86bb32e09a1c3a7f98b1402dbfc726a2780ce3472bd3b819daa95a8c68b86b",
+  "projectedLedgerAfter": "0f86bb32e09a1c3a7f98b1402dbfc726a2780ce3472bd3b819daa95a8c68b86b",
+  "comparisons": [
+    {
+      "job": 23,
+      "items": 8,
+      "lab": 8,
+      "misc": 20,
+      "ext": 0,
+      "tax": 1.8,
+      "total": 37.8,
+      "invoice": 188,
+      "posted": true,
+      "vd": false,
+      "invItems": 8,
+      "invTotal": 37.8
+    },
+    {
+      "job": 22,
+      "items": 100,
+      "lab": 10,
+      "misc": 1,
+      "ext": 55,
+      "tax": 8.3,
+      "total": 174.3,
+      "invoice": 189,
+      "posted": true,
+      "vd": false,
+      "invItems": 100,
+      "invTotal": 174.3
+    },
+    {
+      "job": 21,
+      "items": 100,
+      "lab": 10,
+      "misc": 1,
+      "ext": 0,
+      "tax": 5.55,
+      "total": 116.55,
+      "invoice": 190,
+      "posted": true,
+      "vd": false,
+      "invItems": 100,
+      "invTotal": 116.55
+    },
+    {
+      "job": 19,
+      "items": 50,
+      "lab": 10,
+      "misc": 0,
+      "ext": 0,
+      "tax": 3,
+      "total": 63,
+      "invoice": 191,
+      "posted": true,
+      "vd": false,
+      "invItems": 50,
+      "invTotal": 63
+    },
+    {
+      "job": 24,
+      "items": 35,
+      "lab": 0,
+      "misc": 0,
+      "ext": 0,
+      "tax": 1.75,
+      "total": 36.75,
+      "invoice": 192,
+      "posted": true,
+      "vd": false,
+      "invItems": 35,
+      "invTotal": 36.75
+    },
+    {
+      "job": 16,
+      "items": 1000,
+      "lab": 0,
+      "misc": 0,
+      "ext": 0,
+      "tax": 50,
+      "total": 1050,
+      "invoice": 194,
+      "posted": true,
+      "vd": false,
+      "invItems": 1000,
+      "invTotal": 1050
+    },
+    {
+      "job": 1,
+      "items": 125,
+      "lab": 0,
+      "misc": 0,
+      "ext": 0,
+      "tax": 6.25,
+      "total": 131.25,
+      "invoice": 246,
+      "posted": true,
+      "vd": false,
+      "invItems": 125,
+      "invTotal": 131.25
+    },
+    {
+      "job": 27,
+      "items": 150,
+      "lab": 120,
+      "misc": 0,
+      "ext": 0,
+      "tax": 13.5,
+      "total": 283.5,
+      "invoice": 247,
+      "posted": true,
+      "vd": false,
+      "invItems": 150,
+      "invTotal": 283.5
+    }
+  ]
+}

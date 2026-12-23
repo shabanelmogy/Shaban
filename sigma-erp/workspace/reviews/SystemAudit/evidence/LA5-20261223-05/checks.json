@@ -1,0 +1,311 @@
+{
+  "site": 74,
+  "tenant": 1007,
+  "sqlUtc": "2026-12-23T18:50:18.4220963",
+  "apiUtc": "2026-12-23T18:50:34.240Z",
+  "apiReads": 102,
+  "apiErrors": 0,
+  "actions": [
+    {
+      "action": "job",
+      "status": 200,
+      "success": true,
+      "id": 27,
+      "at": "2026-12-23T18:47:56.187Z"
+    },
+    {
+      "action": "minutes",
+      "status": 200,
+      "success": true,
+      "id": 12,
+      "at": "2026-12-23T18:47:57.355Z"
+    },
+    {
+      "action": "issue",
+      "status": 200,
+      "success": true,
+      "id": 13,
+      "at": "2026-12-23T18:48:00.953Z"
+    },
+    {
+      "action": "issueApproval",
+      "status": 200,
+      "success": true,
+      "at": "2026-12-23T18:48:04.421Z"
+    },
+    {
+      "action": "return",
+      "status": 200,
+      "success": true,
+      "id": 7,
+      "at": "2026-12-23T18:48:08.358Z"
+    },
+    {
+      "action": "returnApproval",
+      "status": 200,
+      "success": true,
+      "at": "2026-12-23T18:48:09.192Z"
+    },
+    {
+      "action": "quality",
+      "status": 200,
+      "success": true,
+      "id": 9,
+      "at": "2026-12-23T18:48:12.160Z"
+    },
+    {
+      "action": "close",
+      "status": 200,
+      "success": true,
+      "id": 27,
+      "at": "2026-12-23T18:48:14.337Z"
+    },
+    {
+      "action": "repeat",
+      "status": 409,
+      "success": false,
+      "at": "2026-12-23T18:49:06.596Z"
+    },
+    {
+      "action": "approval",
+      "status": 200,
+      "success": true,
+      "at": "2026-12-23T18:49:11.636Z"
+    }
+  ],
+  "job": {
+    "id": 27,
+    "branchId": 2,
+    "vehicleId": 2,
+    "hasInvoice": true,
+    "status": 1,
+    "totalCharges": 283.5,
+    "itemsTotal": 150,
+    "taxAmount": 13.5
+  },
+  "gate": true,
+  "invoice": 247,
+  "invoiceJV": 308,
+  "labour": [
+    {
+      "Id": 12,
+      "minutes": 30,
+      "selling": 120,
+      "StaffDesignationId": 8,
+      "rate": 200
+    }
+  ],
+  "live": 165,
+  "lines": 535,
+  "unmodifiedPriorHeaders": 210,
+  "unmodifiedPriorLines": 639,
+  "entries": [
+    {
+      "id": 935,
+      "j": 306,
+      "br": 2,
+      "a": 237,
+      "cat": "Asset",
+      "dr": 200,
+      "cr": 0,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/I/19",
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 936,
+      "j": 306,
+      "br": 2,
+      "a": 111,
+      "cat": "Asset",
+      "dr": 0,
+      "cr": 200,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/I/19",
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 937,
+      "j": 307,
+      "br": 2,
+      "a": 111,
+      "cat": "Asset",
+      "dr": 100,
+      "cr": 0,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/R/14/19",
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 938,
+      "j": 307,
+      "br": 2,
+      "a": 237,
+      "cat": "Asset",
+      "dr": 0,
+      "cr": 100,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/R/14/19",
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 939,
+      "j": 308,
+      "br": 2,
+      "a": 193,
+      "cat": "Asset",
+      "dr": 283.5,
+      "cr": 0,
+      "missingAccount": 0,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 940,
+      "j": 308,
+      "br": 2,
+      "a": 163,
+      "cat": "Revenue",
+      "dr": 0,
+      "cr": 150,
+      "v": 2,
+      "missingAccount": 0,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 941,
+      "j": 308,
+      "br": 2,
+      "a": 164,
+      "cat": "Revenue",
+      "dr": 0,
+      "cr": 120,
+      "v": 2,
+      "missingAccount": 0,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 942,
+      "j": 308,
+      "br": 2,
+      "a": 37,
+      "cat": "Liability",
+      "dr": 0,
+      "cr": 13.5,
+      "missingAccount": 0,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 943,
+      "j": 309,
+      "br": 2,
+      "a": 59,
+      "cat": "Expense",
+      "dr": 100,
+      "cr": 0,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 944,
+      "j": 309,
+      "br": 2,
+      "a": 237,
+      "cat": "Asset",
+      "dr": 0,
+      "cr": 100,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 945,
+      "j": 310,
+      "br": 2,
+      "a": 59,
+      "cat": "Expense",
+      "dr": 100,
+      "cr": 0,
+      "v": 2,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/L/12",
+      "dt": "2026-12-23"
+    },
+    {
+      "id": 946,
+      "j": 310,
+      "br": 2,
+      "a": 70,
+      "cat": "Expense",
+      "dr": 0,
+      "cr": 100,
+      "missingAccount": 0,
+      "job": 27,
+      "source": "D26/L/12",
+      "dt": "2026-12-23"
+    }
+  ],
+  "trialScopes": 18,
+  "accounts": 325,
+  "ledgers": 44,
+  "stock": {
+    "beginningQuantity": 0,
+    "inQuantity": 16,
+    "outQuantity": 8,
+    "netQuantity": 8,
+    "endingQuantity": 8,
+    "stockValue": 800
+  },
+  "wip": 0,
+  "trial2026": 493582.57,
+  "cash": {
+    "fiscalYearId": 4,
+    "netIncome": -79001.5,
+    "netCashFromOperating": -19833.04,
+    "netCashFromInvesting": 0,
+    "netCashFromFinancing": 85000,
+    "netChangeInCash": 65166.96,
+    "beginningCash": 1000,
+    "endingCash": 66166.96,
+    "reconciliationDifference": 0,
+    "isReconciled": true,
+    "unresolvedAmount": 0,
+    "diagnostics": []
+  },
+  "balance": {
+    "totalAssets": 132667.27,
+    "totalLiabilities": 56693.77,
+    "totalEquity": 75973.5
+  },
+  "incomeBefore": {
+    "totalRevenue": 26100.99,
+    "totalExpenses": 105272.49,
+    "profitLoss": -79171.5
+  },
+  "income": {
+    "totalRevenue": 26370.99,
+    "totalExpenses": 105372.49,
+    "profitLoss": -79001.5
+  },
+  "vehicleBefore": {
+    "totalRevenue": "2770",
+    "totalExpense": "100",
+    "totalProfitLoss": "2670"
+  },
+  "vehicleAfter": {
+    "totalRevenue": "3040",
+    "totalExpense": "300",
+    "totalProfitLoss": "2740"
+  }
+}

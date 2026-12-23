@@ -1,0 +1,65 @@
+[
+  {
+    "step": "before",
+    "at": "2026-12-23T18:47:54.538Z",
+    "stock": {
+      "beginningQuantity": 0,
+      "inQuantity": 15,
+      "outQuantity": 6,
+      "netQuantity": 9,
+      "endingQuantity": 9,
+      "stockValue": 900
+    },
+    "ending": 66166.96,
+    "gap": 0,
+    "warnings": 0,
+    "balances": {
+      "59": 100,
+      "70": 0,
+      "111": 900,
+      "237": 0
+    }
+  },
+  {
+    "step": "issue",
+    "at": "2026-12-23T18:48:07.676Z",
+    "stock": {
+      "beginningQuantity": 0,
+      "inQuantity": 15,
+      "outQuantity": 8,
+      "netQuantity": 7,
+      "endingQuantity": 7,
+      "stockValue": 700
+    },
+    "ending": 66166.96,
+    "gap": 0,
+    "warnings": 0,
+    "balances": {
+      "59": 100,
+      "70": 0,
+      "111": 700,
+      "237": 200
+    }
+  },
+  {
+    "step": "return",
+    "at": "2026-12-23T18:48:11.688Z",
+    "stock": {
+      "beginningQuantity": 0,
+      "inQuantity": 16,
+      "outQuantity": 8,
+      "netQuantity": 8,
+      "endingQuantity": 8,
+      "stockValue": 800
+    },
+    "ending": 66166.96,
+    "gap": 0,
+    "warnings": 0,
+    "balances": {
+      "59": 100,
+      "70": 0,
+      "111": 800,
+      "237": 100
+    }
+  }
+]

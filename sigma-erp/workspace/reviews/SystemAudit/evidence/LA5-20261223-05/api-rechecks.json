@@ -1,0 +1,137 @@
+[
+  {
+    "pass": 1,
+    "name": "job",
+    "utc": "2026-12-23T19:00:57.627Z",
+    "status": 200,
+    "id": 27,
+    "hasInvoice": true,
+    "jobStatus": 1,
+    "ok": true,
+    "ms": 567
+  },
+  {
+    "pass": 1,
+    "name": "nov",
+    "utc": "2026-12-23T19:00:58.196Z",
+    "status": 200,
+    "debit": 24442.37,
+    "credit": 24442.37,
+    "ok": true,
+    "ms": 443
+  },
+  {
+    "pass": 1,
+    "name": "cash",
+    "utc": "2026-12-23T19:00:58.641Z",
+    "status": 200,
+    "ending": 66166.96,
+    "difference": 0,
+    "warnings": 0,
+    "matched": true,
+    "ok": true,
+    "ms": 1522
+  },
+  {
+    "pass": 2,
+    "name": "job",
+    "utc": "2026-12-23T19:01:03.666Z",
+    "status": 200,
+    "id": 27,
+    "hasInvoice": true,
+    "jobStatus": 1,
+    "ok": true,
+    "ms": 412
+  },
+  {
+    "pass": 2,
+    "name": "nov",
+    "utc": "2026-12-23T19:01:04.079Z",
+    "status": 200,
+    "debit": 24442.37,
+    "credit": 24442.37,
+    "ok": true,
+    "ms": 575
+  },
+  {
+    "pass": 2,
+    "name": "cash",
+    "utc": "2026-12-23T19:01:04.677Z",
+    "status": 200,
+    "ending": 66166.96,
+    "difference": 0,
+    "warnings": 0,
+    "matched": true,
+    "ok": true,
+    "ms": 617
+  },
+  {
+    "pass": 3,
+    "name": "job",
+    "utc": "2026-12-23T19:01:08.806Z",
+    "status": 200,
+    "id": 27,
+    "hasInvoice": true,
+    "jobStatus": 1,
+    "ok": true,
+    "ms": 534
+  },
+  {
+    "pass": 3,
+    "name": "nov",
+    "utc": "2026-12-23T19:01:09.343Z",
+    "status": 200,
+    "debit": 24442.37,
+    "credit": 24442.37,
+    "ok": true,
+    "ms": 670
+  },
+  {
+    "pass": 3,
+    "name": "cash",
+    "utc": "2026-12-23T19:01:10.015Z",
+    "status": 200,
+    "ending": 66166.96,
+    "difference": 0,
+    "warnings": 0,
+    "matched": true,
+    "ok": true,
+    "ms": 917
+  },
+  {
+    "pass": 1,
+    "name": "job",
+    "utc": "2026-12-23T19:10:21.115Z",
+    "status": 200,
+    "id": 16,
+    "hasInvoice": true,
+    "jobStatus": 1,
+    "items": 1000,
+    "tax": 50,
+    "total": 1050,
+    "ok": true,
+    "ms": 491
+  },
+  {
+    "pass": 1,
+    "name": "nov",
+    "utc": "2026-12-23T19:10:21.607Z",
+    "status": 200,
+    "debit": 24442.37,
+    "credit": 24442.37,
+    "ok": true,
+    "ms": 313
+  },
+  {
+    "pass": 1,
+    "name": "cash",
+    "utc": "2026-12-23T19:10:21.921Z",
+    "status": 200,
+    "ending": 66166.96,
+    "difference": 0,
+    "warnings": 0,
+    "matched": true,
+    "ok": true,
+    "ms": 376
+  }
+]
