@@ -1,0 +1,238 @@
+{
+  "tenant": 1007,
+  "branch": 20,
+  "trace": {
+    "at": "2026-12-24T18:28:09.322Z",
+    "admin": 24,
+    "temporary": 26,
+    "events": [
+      {
+        "check": "created",
+        "id": 26,
+        "linked": true
+      },
+      {
+        "check": "secondSession",
+        "id": 26,
+        "admin": false,
+        "loginHttp": 200,
+        "permissions": [
+          "MiscellaneousInvoice.ManageApproval",
+          "MiscellaneousInvoice.View"
+        ]
+      },
+      {
+        "check": "baseline",
+        "tb": [
+          499547.1,
+          499547.1
+        ],
+        "policy": false,
+        "count": 0
+      },
+      {
+        "check": "draft",
+        "id": 258
+      },
+      {
+        "check": "policy",
+        "level1": 26,
+        "level2": 24
+      },
+      {
+        "check": "step1",
+        "adminCan": false,
+        "tempCan": true,
+        "stages": []
+      },
+      {
+        "check": "adminDenied1",
+        "http": 403,
+        "ok": false
+      },
+      {
+        "check": "userApproved1",
+        "http": 200,
+        "ok": true
+      },
+      {
+        "check": "step2",
+        "adminCan": true,
+        "tempCan": false,
+        "stages": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "check": "middle",
+        "visible": false,
+        "tb": [
+          499547.1,
+          499547.1
+        ]
+      },
+      {
+        "check": "userDenied2",
+        "http": 403,
+        "ok": false
+      },
+      {
+        "check": "adminApproved2",
+        "http": 200,
+        "ok": true
+      },
+      {
+        "check": "step3",
+        "adminCan": false,
+        "tempCan": false,
+        "stages": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "check": "repeat",
+        "http": 409,
+        "ok": false
+      },
+      {
+        "check": "final",
+        "tb": [
+          499599.6,
+          499599.6
+        ],
+        "due": 52.5,
+        "posted": 258
+      },
+      {
+        "check": "policyRestored",
+        "count": 0,
+        "enabled": false
+      },
+      {
+        "check": "cleared",
+        "direct": 0,
+        "roles": 0
+      },
+      {
+        "check": "revoked",
+        "http": 200,
+        "ok": true
+      }
+    ]
+  },
+  "decisions": [
+    {
+      "run": 30,
+      "Generation": 1,
+      "RecordId": 258,
+      "Status": 0,
+      "step": 1,
+      "stageStatus": 0,
+      "Decision": 0,
+      "decisionId": 34,
+      "actor": "erp:26"
+    },
+    {
+      "run": 30,
+      "Generation": 1,
+      "RecordId": 258,
+      "Status": 0,
+      "step": 2,
+      "stageStatus": 0,
+      "Decision": 0,
+      "decisionId": 35,
+      "actor": "erp:24"
+    }
+  ],
+  "journal": [
+    {
+      "invoice": 258,
+      "TotalAmount": 52.5,
+      "journal": 337,
+      "IsPosted": true,
+      "IsVoided": false,
+      "branch": 20,
+      "line": 1024,
+      "account": 192,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0.0
+    },
+    {
+      "invoice": 258,
+      "TotalAmount": 52.5,
+      "journal": 337,
+      "IsPosted": true,
+      "IsVoided": false,
+      "branch": 20,
+      "line": 1025,
+      "account": 240,
+      "vehicle": 340,
+      "dr": 0.0,
+      "cr": 50.0
+    },
+    {
+      "invoice": 258,
+      "TotalAmount": 52.5,
+      "journal": 337,
+      "IsPosted": true,
+      "IsVoided": false,
+      "branch": 20,
+      "line": 1026,
+      "account": 37,
+      "vehicle": null,
+      "dr": 0.0,
+      "cr": 2.5
+    }
+  ],
+  "reports": {
+    "at": "2026-12-24T18:33:28.056Z",
+    "ledger": [
+      {
+        "account": 192,
+        "line": 1024,
+        "annualDr": 9751.35,
+        "annualCr": 3275.6
+      },
+      {
+        "account": 240,
+        "line": 1025,
+        "annualDr": 55,
+        "annualCr": 250
+      },
+      {
+        "account": 37,
+        "line": 1026,
+        "annualDr": 209.18,
+        "annualCr": 831.42
+      }
+    ],
+    "due": 52.5,
+    "balance": [
+      499599.6,
+      499599.6
+    ],
+    "tax": "2.50",
+    "profit": 7706.43,
+    "vehicleRow": [
+      1025,
+      340,
+      50,
+      0
+    ]
+  }
+}

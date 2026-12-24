@@ -1,0 +1,30 @@
+{
+  "user": 26,
+  "revokeHttp": 200,
+  "genericUpdateHttp": 400,
+  "genericUpdateReason": "Required credential field missing",
+  "dedicatedAction": "User/handleActivate",
+  "verified": {
+    "id": 26,
+    "disabled": {
+      "http": 200,
+      "ok": true
+    },
+    "active": false,
+    "grants": 0,
+    "roles": 0,
+    "policy": false,
+    "count": 0
+  },
+  "database": [
+    {
+      "id": 26,
+      "Active": false,
+      "IsActive": false,
+      "CurrentBranchId": 20,
+      "grants": 0,
+      "roles": 0
+    }
+  ],
+  "loginRetriedAfterDisable": false
+}

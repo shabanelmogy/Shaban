@@ -1,0 +1,67 @@
+{
+  "buildAndRemoteHashes": {
+    "timeUtc": "2026-12-24T18:27:52.4177542Z",
+    "commit": "fb7be5f256f9e13e4a799132a9e527508389cadd",
+    "site": 75,
+    "index": 200,
+    "warnings": 7,
+    "assets": [
+      {
+        "sha256": "3A3E514525174F60FF5491878138B74F59C98AC8664D491C59F2AEC2E002AA02",
+        "file": "main-Y3UQE4VF.js"
+      },
+      {
+        "sha256": "4CC70181845DFA9EE596FB3C6F071CDB5698E7DB5A3D6B83AEFBEC6F29499625",
+        "file": "chunk-BI7DGKDF.js"
+      }
+    ]
+  },
+  "deployChanges": 1158,
+  "deployWarnings": 0,
+  "browserEnglish": [
+    {
+      "route": "UserGuide/invoice?topic=receipts.title",
+      "loaded": true,
+      "found": true,
+      "language": "en"
+    },
+    {
+      "route": "UserGuide/reports?topic=taxCollection.title",
+      "loaded": true,
+      "found": true,
+      "language": "en"
+    },
+    {
+      "route": "UserGuide/vouchers-cash?topic=receipts.title",
+      "loaded": true,
+      "found": true,
+      "language": "en"
+    }
+  ],
+  "browserArabic": [
+    {
+      "route": "UserGuide/invoice?topic=receipts.title",
+      "loaded": true,
+      "found": true,
+      "arabicText": true,
+      "direction": "rtl",
+      "language": "ar"
+    },
+    {
+      "route": "UserGuide/reports?topic=taxCollection.title",
+      "loaded": true,
+      "found": true,
+      "arabicText": true,
+      "direction": "rtl",
+      "language": "ar"
+    },
+    {
+      "route": "UserGuide/vouchers-cash?topic=receipts.title",
+      "loaded": true,
+      "found": true,
+      "arabicText": true,
+      "direction": "rtl",
+      "language": "ar"
+    }
+  ]
+}
