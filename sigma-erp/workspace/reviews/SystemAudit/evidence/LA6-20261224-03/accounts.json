@@ -1,0 +1,47 @@
+[
+  {
+    "id": 114,
+    "accountcode": "4-01-007",
+    "name": "Revenue – Roof Insurance (Rental)",
+    "category": "Revenue",
+    "subgroup": "OperatingRevenue",
+    "ParentId": 16,
+    "IsActive": true,
+    "AllowChildren": false,
+    "linkId": 70,
+    "module": 1,
+    "charge": 23,
+    "uses": 2,
+    "net": 38.00
+  },
+  {
+    "id": 148,
+    "accountcode": "4-01-041",
+    "name": "Roof Insurance Charges – Miscellaneous",
+    "category": "Revenue",
+    "subgroup": "OperatingRevenue",
+    "ParentId": 16,
+    "IsActive": true,
+    "AllowChildren": false,
+    "linkId": 202,
+    "module": 8,
+    "charge": 6,
+    "uses": 0,
+    "net": null
+  },
+  {
+    "id": 240,
+    "accountcode": "4-01-064",
+    "name": "Additional Driver – Miscellaneous",
+    "category": "Revenue",
+    "subgroup": "OperatingRevenue",
+    "ParentId": 16,
+    "IsActive": true,
+    "AllowChildren": false,
+    "linkId": 222,
+    "module": 8,
+    "charge": 31,
+    "uses": 0,
+    "net": null
+  }
+]

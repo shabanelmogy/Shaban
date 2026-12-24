@@ -1,0 +1,20 @@
+[
+  {
+    "booking": 19,
+    "bookingDiscount": 10.00,
+    "bookingTotal": 491.40,
+    "agreement": 123,
+    "discount": 52.00,
+    "closed": true,
+    "settlement": 3,
+    "invoice": 253,
+    "roof": 18.00,
+    "net": 468.00,
+    "tax": 23.40,
+    "gross": 491.40,
+    "sale": 321,
+    "receipt": 112,
+    "payment": 322,
+    "allocated": 491.40
+  }
+]

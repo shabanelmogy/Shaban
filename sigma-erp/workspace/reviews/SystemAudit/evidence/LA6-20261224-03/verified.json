@@ -1,0 +1,67 @@
+{
+  "previousLines": 552,
+  "postedLines": 558,
+  "annual": 499127.1,
+  "matchedLedgers": 15,
+  "trialBalances": 4,
+  "vehicleLines": 35,
+  "profit": 7511.43,
+  "endingCash": 68157.23,
+  "cashWarnings": 0,
+  "newLines": [
+    {
+      "line": 976,
+      "journal": 321,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 491.4,
+      "cr": 0
+    },
+    {
+      "line": 977,
+      "journal": 321,
+      "branch": 20,
+      "acct": 45,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "line": 978,
+      "journal": 321,
+      "branch": 20,
+      "acct": 114,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 18
+    },
+    {
+      "line": 979,
+      "journal": 321,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 23.4
+    },
+    {
+      "line": 980,
+      "journal": 322,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 491.4
+    },
+    {
+      "line": 981,
+      "journal": 322,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 491.4,
+      "cr": 0
+    }
+  ]
+}

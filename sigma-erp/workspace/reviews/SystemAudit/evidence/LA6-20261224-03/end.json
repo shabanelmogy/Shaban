@@ -1,0 +1,43 @@
+{
+  "bookings": [
+    {
+      "id": 17,
+      "discount": 0,
+      "totalCharges": 546,
+      "status": 4,
+      "hasJournal": false
+    },
+    {
+      "id": 18,
+      "discount": 0,
+      "totalCharges": 546,
+      "status": 4,
+      "hasJournal": false
+    },
+    {
+      "id": 19,
+      "discount": 10,
+      "totalCharges": 491.4,
+      "status": 4,
+      "hasJournal": false
+    }
+  ],
+  "invoiceApproval": {
+    "recordId": 253,
+    "status": 0,
+    "canApprove": false
+  },
+  "receiptApproval": {
+    "canApprove": false,
+    "approvalStatus": 0
+  },
+  "eligiblePeriods": 0,
+  "receivables": 0,
+  "settlement": {
+    "status": 3,
+    "differenceCustomer": 0,
+    "resolutionInvoiceId": null,
+    "earnedTotal": 491.4,
+    "earnedDiscount": 52
+  }
+}

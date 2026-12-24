@@ -1,0 +1,168 @@
+[
+  {
+    "op": "booking display",
+    "at": "2026-12-24T15:50:50.474Z",
+    "tag": "customer115",
+    "rate": "10",
+    "tax": "25.88",
+    "width": 1280,
+    "overflow": false
+  },
+  {
+    "op": "booking display",
+    "at": "2026-12-24T15:51:06.664Z",
+    "tag": "customer612",
+    "rate": "0",
+    "tax": "28.75",
+    "width": 1280,
+    "overflow": false
+  },
+  {
+    "op": "booking display",
+    "at": "2026-12-24T15:51:58.751Z",
+    "tag": "desktop",
+    "rate": "10",
+    "tax": "23.40",
+    "expectedTotal": true,
+    "width": 1280,
+    "overflow": false
+  },
+  {
+    "op": "booking display",
+    "at": "2026-12-24T15:52:05.19Z",
+    "tag": "mobile",
+    "rate": "10",
+    "tax": "23.40",
+    "expectedTotal": true,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "op": "booking display",
+    "at": "2026-12-24T15:52:10.112Z",
+    "tag": "before save",
+    "rate": "10",
+    "tax": "23.40",
+    "expectedTotal": true,
+    "width": 390,
+    "overflow": false
+  },
+  {
+    "op": "save mobile",
+    "at": "2026-12-24T15:52:13.55Z",
+    "id": 19,
+    "status": 200,
+    "ok": true
+  },
+  {
+    "op": "saved terms",
+    "at": "2026-12-24T15:52:31.328Z",
+    "id": 19,
+    "discount": 10,
+    "totalCharges": 491.4,
+    "taxPercent": 5,
+    "pickUp": "2026-12-24T10:00:00",
+    "dropOff": "2026-12-24T16:00:00",
+    "vehicleId": 340,
+    "customerId": 115
+  },
+  {
+    "op": "confirm 19",
+    "at": "2026-12-24T15:52:31.795Z",
+    "status": 200,
+    "ok": true,
+    "id": 19,
+    "msg": "Booking confirmed.",
+    "ms": 465
+  },
+  {
+    "op": "confirmed",
+    "at": "2026-12-24T15:52:32.123Z",
+    "id": 19,
+    "discount": 10,
+    "totalCharges": 491.4,
+    "hasJournal": false
+  },
+  {
+    "op": "handover",
+    "at": "2026-12-24T15:52:34.364Z",
+    "id": 123,
+    "status": 200,
+    "ok": true,
+    "message": "Added Successfully"
+  },
+  {
+    "op": "contract",
+    "at": "2026-12-24T15:52:34.87Z",
+    "id": 123,
+    "totalCharges": 491.4,
+    "discount": 52,
+    "canClose": true,
+    "kMs": "7530"
+  },
+  {
+    "op": "generate 123",
+    "at": "2026-12-24T15:52:44.057Z",
+    "status": 200,
+    "ok": true,
+    "id": [
+      253
+    ],
+    "msg": "Added Successfully",
+    "ms": 2863
+  },
+  {
+    "op": "approve Invoice 253",
+    "at": "2026-12-24T15:52:47.525Z",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 1622
+  },
+  {
+    "op": "collect 976",
+    "at": "2026-12-24T15:52:56.565Z",
+    "status": 200,
+    "ok": true,
+    "id": 112,
+    "msg": "Added Successfully",
+    "ms": 1386
+  },
+  {
+    "op": "approve receipt 112",
+    "at": "2026-12-24T15:52:58.916Z",
+    "status": 200,
+    "ok": true,
+    "id": 112,
+    "msg": "The approval decision was saved.",
+    "ms": 1134
+  },
+  {
+    "op": "return 123",
+    "at": "2026-12-24T15:53:01.89Z",
+    "status": 200,
+    "ok": true,
+    "id": 123,
+    "msg": "The rental agreement was closed and is waiting for settlement review.",
+    "ms": 2207
+  },
+  {
+    "op": "settle 123",
+    "at": "2026-12-24T15:53:03.703Z",
+    "status": 200,
+    "ok": true,
+    "id": 123,
+    "msg": "The rental settlement was approved and resolved.",
+    "ms": 693
+  },
+  {
+    "op": "final",
+    "at": "2026-12-24T15:53:04.049Z",
+    "rentalAgreementId": 123,
+    "due": 0,
+    "invoicingStatus": "Fully",
+    "invoicedTotal": 491.4,
+    "draftInvoicedTotal": 0,
+    "pendingChargeAmount": 0
+  }
+]
