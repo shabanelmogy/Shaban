@@ -1,0 +1,47 @@
+[
+  {
+    "invoice": 254,
+    "item": 24,
+    "ChargeType": 31,
+    "selected": 340,
+    "Amount": 25.00,
+    "journal": 323,
+    "IsPosted": true,
+    "IsVoided": false,
+    "line": 982,
+    "AccountId": 192,
+    "postedVehicle": null,
+    "Debit": 26.25,
+    "Credit": 0.00
+  },
+  {
+    "invoice": 254,
+    "item": 24,
+    "ChargeType": 31,
+    "selected": 340,
+    "Amount": 25.00,
+    "journal": 323,
+    "IsPosted": true,
+    "IsVoided": false,
+    "line": 983,
+    "AccountId": 240,
+    "postedVehicle": null,
+    "Debit": 0.00,
+    "Credit": 25.00
+  },
+  {
+    "invoice": 254,
+    "item": 24,
+    "ChargeType": 31,
+    "selected": 340,
+    "Amount": 25.00,
+    "journal": 323,
+    "IsPosted": true,
+    "IsVoided": false,
+    "line": 984,
+    "AccountId": 37,
+    "postedVehicle": null,
+    "Debit": 0.00,
+    "Credit": 1.25
+  }
+]
