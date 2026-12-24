@@ -1,0 +1,490 @@
+{
+  "period": "2026",
+  "legend": "tb and branch 20 = debit, credit. gl by account = debit, credit, new line ids. pl = fleet total, recent [line,vehicle,revenue,expense].",
+  "draft": {
+    "contract": 125,
+    "total": 491.4,
+    "due": 0,
+    "bookingHeld": 0,
+    "held": 0,
+    "remainingDeposit": 250,
+    "status": 2,
+    "invoices": [
+      {
+        "invoiceId": 260,
+        "invoiceNo": "INV-71",
+        "amount": 468,
+        "tax": 23.4,
+        "isApproved": false,
+        "openReceivable": null
+      }
+    ]
+  },
+  "invoiced": {
+    "contract": 125,
+    "total": 491.4,
+    "due": 491.4,
+    "bookingHeld": 0,
+    "held": 0,
+    "remainingDeposit": 250,
+    "status": 3,
+    "invoices": [
+      {
+        "invoiceId": 260,
+        "invoiceNo": "INV-71",
+        "amount": 468,
+        "tax": 23.4,
+        "isApproved": true,
+        "openReceivable": 491.4
+      }
+    ]
+  },
+  "pendingReceipt": {
+    "contract": 125,
+    "total": 491.4,
+    "due": 491.4,
+    "bookingHeld": 0,
+    "held": 0,
+    "remainingDeposit": 250,
+    "status": 3,
+    "invoices": [
+      {
+        "invoiceId": 260,
+        "invoiceNo": "INV-71",
+        "amount": 468,
+        "tax": 23.4,
+        "isApproved": true,
+        "openReceivable": 491.4
+      }
+    ]
+  },
+  "paid": {
+    "contract": 125,
+    "total": 491.4,
+    "due": 0,
+    "bookingHeld": 0,
+    "held": 0,
+    "remainingDeposit": 250,
+    "status": 3,
+    "invoices": [
+      {
+        "invoiceId": 260,
+        "invoiceNo": "INV-71",
+        "amount": 468,
+        "tax": 23.4,
+        "isApproved": true,
+        "openReceivable": 0
+      }
+    ]
+  },
+  "beforeApproval": [
+    {
+      "targetJournalVoucherDetailId": 1042,
+      "due": "491.4",
+      "alreadyAllocated": "0",
+      "matching": true
+    },
+    {
+      "targetJournalVoucherDetailId": 1024,
+      "due": "52.5",
+      "alreadyAllocated": "0",
+      "matching": false
+    }
+  ],
+  "afterApproval": [
+    {
+      "targetJournalVoucherDetailId": 1024,
+      "due": "52.5",
+      "alreadyAllocated": "0",
+      "matching": false
+    }
+  ],
+  "allocation": [
+    {
+      "id": 119,
+      "No": "-0071",
+      "BranchId": 20,
+      "CustomerId": 115,
+      "AgreementId": 125,
+      "ApprovalStatus": 0,
+      "IsVoided": false,
+      "Amount": 491.4,
+      "JournalVoucherId": 344,
+      "TargetJournalVoucherDetailId": 1042,
+      "AllocatedNow": 491.4,
+      "Due": 0.0
+    }
+  ],
+  "entries": [
+    {
+      "journal": 343,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1042,
+      "branch": 20,
+      "AccountId": 192,
+      "PartnerId": 115,
+      "VehicleId": null,
+      "Debit": 491.4,
+      "Credit": 0.0
+    },
+    {
+      "journal": 343,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1043,
+      "branch": 20,
+      "AccountId": 45,
+      "PartnerId": null,
+      "VehicleId": 340,
+      "Debit": 0.0,
+      "Credit": 450.0
+    },
+    {
+      "journal": 343,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1044,
+      "branch": 20,
+      "AccountId": 114,
+      "PartnerId": null,
+      "VehicleId": 340,
+      "Debit": 0.0,
+      "Credit": 18.0
+    },
+    {
+      "journal": 343,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1045,
+      "branch": 20,
+      "AccountId": 37,
+      "PartnerId": null,
+      "VehicleId": null,
+      "Debit": 0.0,
+      "Credit": 23.4
+    },
+    {
+      "journal": 344,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1046,
+      "branch": 20,
+      "AccountId": 192,
+      "PartnerId": 115,
+      "VehicleId": null,
+      "Debit": 0.0,
+      "Credit": 491.4
+    },
+    {
+      "journal": 344,
+      "IsPosted": true,
+      "IsVoided": false,
+      "line": 1047,
+      "branch": 20,
+      "AccountId": 81,
+      "PartnerId": 115,
+      "VehicleId": null,
+      "Debit": 491.4,
+      "Credit": 0.0
+    }
+  ],
+  "before": {
+    "at": "2026-12-24T20:12:54.027Z",
+    "tb": [
+      500582.4,
+      500582.4
+    ],
+    "branch": [
+      44339.49,
+      44339.49
+    ],
+    "pl": [
+      8174.43,
+      [
+        [
+          1006,
+          340,
+          -25,
+          0
+        ],
+        [
+          1016,
+          340,
+          -30,
+          0
+        ],
+        [
+          1037,
+          340,
+          450,
+          0
+        ],
+        [
+          1038,
+          340,
+          18,
+          0
+        ],
+        [
+          993,
+          340,
+          100,
+          0
+        ],
+        [
+          1012,
+          340,
+          50,
+          0
+        ],
+        [
+          1025,
+          340,
+          50,
+          0
+        ]
+      ]
+    ],
+    "gl": {
+      "37": [
+        209.18,
+        854.82,
+        []
+      ],
+      "45": [
+        0,
+        12001,
+        []
+      ],
+      "81": [
+        181285.95,
+        122811.08,
+        []
+      ],
+      "114": [
+        0,
+        74,
+        []
+      ],
+      "192": [
+        10242.75,
+        3767,
+        []
+      ]
+    }
+  },
+  "posted": {
+    "at": "2026-12-24T20:16:34.959Z",
+    "tb": [
+      501073.8,
+      501073.8
+    ],
+    "branch": [
+      44830.89,
+      44830.89
+    ],
+    "pl": [
+      8642.43,
+      [
+        [
+          1006,
+          340,
+          -25,
+          0
+        ],
+        [
+          1016,
+          340,
+          -30,
+          0
+        ],
+        [
+          1037,
+          340,
+          450,
+          0
+        ],
+        [
+          1038,
+          340,
+          18,
+          0
+        ],
+        [
+          1043,
+          340,
+          450,
+          0
+        ],
+        [
+          1044,
+          340,
+          18,
+          0
+        ],
+        [
+          993,
+          340,
+          100,
+          0
+        ],
+        [
+          1012,
+          340,
+          50,
+          0
+        ],
+        [
+          1025,
+          340,
+          50,
+          0
+        ]
+      ]
+    ],
+    "gl": {
+      "37": [
+        209.18,
+        878.22,
+        [
+          1045
+        ]
+      ],
+      "45": [
+        0,
+        12451,
+        [
+          1043
+        ]
+      ],
+      "81": [
+        181285.95,
+        122811.08,
+        []
+      ],
+      "114": [
+        0,
+        92,
+        [
+          1044
+        ]
+      ],
+      "192": [
+        10734.15,
+        3767,
+        [
+          1042
+        ]
+      ]
+    }
+  },
+  "collected": {
+    "at": "2026-12-24T20:17:58.015Z",
+    "tb": [
+      501565.2,
+      501565.2
+    ],
+    "branch": [
+      45322.29,
+      45322.29
+    ],
+    "pl": [
+      8642.43,
+      [
+        [
+          1006,
+          340,
+          -25,
+          0
+        ],
+        [
+          1016,
+          340,
+          -30,
+          0
+        ],
+        [
+          1037,
+          340,
+          450,
+          0
+        ],
+        [
+          1038,
+          340,
+          18,
+          0
+        ],
+        [
+          1043,
+          340,
+          450,
+          0
+        ],
+        [
+          1044,
+          340,
+          18,
+          0
+        ],
+        [
+          993,
+          340,
+          100,
+          0
+        ],
+        [
+          1012,
+          340,
+          50,
+          0
+        ],
+        [
+          1025,
+          340,
+          50,
+          0
+        ]
+      ]
+    ],
+    "gl": {
+      "37": [
+        209.18,
+        878.22,
+        [
+          1045
+        ]
+      ],
+      "45": [
+        0,
+        12451,
+        [
+          1043
+        ]
+      ],
+      "81": [
+        181777.35,
+        122811.08,
+        [
+          1047
+        ]
+      ],
+      "114": [
+        0,
+        92,
+        [
+          1044
+        ]
+      ],
+      "192": [
+        10734.15,
+        4258.4,
+        [
+          1042,
+          1046
+        ]
+      ]
+    }
+  }
+}

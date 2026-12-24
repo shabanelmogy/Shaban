@@ -1,0 +1,382 @@
+{
+  "site": 75,
+  "commit": "729307980fe26352cd5e58c65084f1f42e577e19",
+  "booking": "DBN-0014",
+  "ui": {
+    "checks": [
+      {
+        "n": "booking-deposit",
+        "width": 1366,
+        "height": 495,
+        "overflow": 0,
+        "pageOverflow": 0
+      },
+      {
+        "n": "booking-deposit",
+        "width": 390,
+        "height": 563,
+        "overflow": 0,
+        "pageOverflow": 0
+      },
+      {
+        "n": "collection",
+        "width": 1366,
+        "height": 503,
+        "overflow": 0,
+        "pageOverflow": 0
+      },
+      {
+        "n": "collection",
+        "width": 390,
+        "height": 572,
+        "overflow": 0,
+        "pageOverflow": 0
+      },
+      {
+        "width": 390,
+        "path": "/Receipt/create?rentalAgreementId=125&returnUrl=%2FRentalAgreement",
+        "locked": [
+          true,
+          true,
+          true
+        ],
+        "customer": true,
+        "branch": true,
+        "agreement": true,
+        "overflow": 0
+      }
+    ],
+    "prefill": {
+      "values": [
+        {
+          "id": "agreementAdvance",
+          "amount": "100",
+          "invalid": null,
+          "required": null
+        },
+        {
+          "id": "agreementDeposit",
+          "amount": "250",
+          "invalid": null,
+          "required": null
+        }
+      ],
+      "enabled": true,
+      "summary": "Booking Deposit: 250.00 — Held on Booking: 0.00 — Remaining to Collect: 250.00"
+    },
+    "zero": {
+      "values": [
+        {
+          "id": "agreementAdvance",
+          "amount": "0",
+          "invalid": null,
+          "required": null
+        },
+        {
+          "id": "agreementDeposit",
+          "amount": "0",
+          "invalid": null,
+          "required": null
+        }
+      ],
+      "enabled": true,
+      "summary": "Booking Deposit: 250.00 — Held on Booking: 0.00 — Remaining to Collect: 250.00"
+    },
+    "restored": {
+      "values": [
+        {
+          "id": "agreementAdvance",
+          "amount": "100",
+          "invalid": null,
+          "required": null
+        },
+        {
+          "id": "agreementDeposit",
+          "amount": "250",
+          "invalid": null,
+          "required": null
+        }
+      ],
+      "enabled": true,
+      "summary": "Booking Deposit: 250.00 — Held on Booking: 0.00 — Remaining to Collect: 250.00"
+    },
+    "pending": {
+      "status": "Pending Review",
+      "approve": 1,
+      "collect": 0,
+      "invoice": [],
+      "at": "2026-12-24T20:15:58.806Z"
+    },
+    "afterClick": {
+      "status": "Approved",
+      "approve": 0,
+      "collect": 0,
+      "invoice": [
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:16:06.927Z"
+    },
+    "approvedDesktop": {
+      "status": "Resolved",
+      "approve": 0,
+      "collect": 1,
+      "invoice": [
+        " Add Receipt ",
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:16:49.529Z"
+    },
+    "approvedPhone": {
+      "status": "Resolved",
+      "approve": 0,
+      "collect": 1,
+      "invoice": [
+        " Add Receipt ",
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:16:50.193Z"
+    },
+    "savedReturn": "/RentalAgreement",
+    "pendingReceipt": {
+      "status": "Resolved",
+      "approve": 0,
+      "collect": 1,
+      "invoice": [
+        " Add Receipt ",
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:17:37.587Z"
+    },
+    "paidDesktop": {
+      "status": "Resolved",
+      "approve": 0,
+      "collect": 0,
+      "invoice": [
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:18:11.047Z"
+    },
+    "paidPhone": {
+      "status": "Resolved",
+      "approve": 0,
+      "collect": 0,
+      "invoice": [
+        " Open Invoice INV-71 "
+      ],
+      "at": "2026-12-24T20:18:11.666Z"
+    },
+    "reports": {
+      "tax": [
+        {
+          "key": "Invoice:260:5.000000",
+          "date": "2026-12-24T00:00:00",
+          "type": "Invoice",
+          "voucherNo": "INV-71",
+          "rate": 5,
+          "tax": "23.40",
+          "currencyCode": "AED",
+          "decimalPlaces": 2,
+          "issue": null
+        }
+      ],
+      "cash": {
+        "period": 4,
+        "reconciled": true,
+        "difference": 0,
+        "unresolved": 0,
+        "diagnostics": 0
+      }
+    },
+    "bundle": "main-S2PELT5C.js",
+    "labelAfterClose": true,
+    "restore": 2,
+    "errors": 0,
+    "required": {
+      "label": "Mandatory Fields\nAdditional Fields\nMandatory Fields\nMandatory Fields\nAdvance Payment Individual Customer\nReturn Date",
+      "fields": [
+        {
+          "id": "agr_advancePaymentIndividualCustomerMandatory",
+          "value": true
+        },
+        {
+          "id": "agr_returnDateMandatory",
+          "value": true
+        },
+        {
+          "id": "agr_depositIndividualCustomer",
+          "value": true
+        },
+        {
+          "id": "agr_securityDepositDefaultExpiryDays",
+          "value": "0"
+        },
+        {
+          "id": "agr_isClosed",
+          "value": true
+        }
+      ]
+    },
+    "extra": {
+      "label": "Mandatory Fields\nAdditional Fields\nAdditional Fields\nAdditional Fields\nDeposit (Individual Customer)\nInsurance Company And Claim No\nExpected End Date\nSecurity Deposit Default Expiry Days\nIs Closed",
+      "fields": [
+        {
+          "id": "agr_advancePaymentIndividualCustomerMandatory",
+          "value": true
+        },
+        {
+          "id": "agr_returnDateMandatory",
+          "value": true
+        },
+        {
+          "id": "agr_depositIndividualCustomer",
+          "value": true
+        },
+        {
+          "id": "agr_securityDepositDefaultExpiryDays",
+          "value": "0"
+        },
+        {
+          "id": "agr_isClosed",
+          "value": true
+        }
+      ]
+    }
+  },
+  "settings": [
+    {
+      "Id": 1,
+      "IsActive": true,
+      "IsClosed": true,
+      "AdvancePaymentIndividualCustomerMandatory": true,
+      "DepositIndividualCustomer": true,
+      "ReturnDateMandatory": true,
+      "SecurityDepositDefaultExpiryDays": 0
+    }
+  ],
+  "atHandover": [
+    {
+      "agreement": 125,
+      "SourceBookingId": 21,
+      "bookingAdvance": 100.0,
+      "bookingDeposit": 250.0,
+      "Advance": 100.0,
+      "Deposit": 250.0,
+      "TotalCharges": 491.4,
+      "BranchId": 20,
+      "VehicleId": 340,
+      "CustomerId": 115,
+      "ActualKMs": null,
+      "ActualReturnDateAndTime": null,
+      "SettlementStatus": 0,
+      "documents": 2,
+      "receipts": 0
+    }
+  ],
+  "closed": [
+    {
+      "agreement": 125,
+      "SourceBookingId": 21,
+      "bookingAdvance": 100.0,
+      "bookingDeposit": 250.0,
+      "Advance": 100.0,
+      "Deposit": 250.0,
+      "TotalCharges": 491.4,
+      "BranchId": 20,
+      "VehicleId": 340,
+      "CustomerId": 115,
+      "ActualKMs": "7642",
+      "ActualReturnDateAndTime": "2026-12-24T20:10:00",
+      "SettlementStatus": 3,
+      "documents": 2,
+      "receipts": 1
+    }
+  ],
+  "operations": [
+    {
+      "route": "/Booking",
+      "status": 200,
+      "at": "2026-12-24T20:13:03.858Z"
+    },
+    {
+      "route": "/Booking/21/confirm",
+      "status": 200,
+      "at": "2026-12-24T20:13:34.726Z"
+    },
+    {
+      "route": "/RentalAgreement/handover",
+      "status": 200,
+      "at": "2026-12-24T20:14:31.111Z"
+    },
+    {
+      "route": "/RentalAgreement/125/close",
+      "status": 200,
+      "at": "2026-12-24T20:15:46.131Z"
+    },
+    {
+      "route": "/RentalAgreement/125/settlement/approve",
+      "status": 200,
+      "at": "2026-12-24T20:16:06.185Z"
+    },
+    {
+      "route": "/DocumentApproval/documents/Invoice/260/decision",
+      "status": 200,
+      "at": "2026-12-24T20:16:33.217Z"
+    },
+    {
+      "route": "/Receipt",
+      "status": 200,
+      "at": "2026-12-24T20:17:24.505Z"
+    },
+    {
+      "route": "/Receipt/119/approval",
+      "status": 200,
+      "at": "2026-12-24T20:17:55.509Z"
+    }
+  ],
+  "settlementRequests": [
+    {
+      "route": "/RentalAgreement/125/billing-history",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:15:52.117Z"
+    },
+    {
+      "route": "/RentalAgreement/125/settlement/approve",
+      "method": "POST",
+      "status": 200,
+      "at": "2026-12-24T20:16:06.185Z"
+    },
+    {
+      "route": "/RentalAgreement/125/billing-history",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:16:06.684Z"
+    },
+    {
+      "route": "/RentalAgreement/125/billing-history",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:16:48.921Z"
+    },
+    {
+      "route": "/RentalAgreement/125/billing-history",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:17:36.961Z"
+    },
+    {
+      "route": "/RentalAgreement/125/billing-history",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:18:10.532Z"
+    }
+  ],
+  "settingsRequests": [
+    {
+      "route": "/FieldsSettings",
+      "method": "GET",
+      "status": 200,
+      "at": "2026-12-24T20:19:30.514Z"
+    }
+  ]
+}
