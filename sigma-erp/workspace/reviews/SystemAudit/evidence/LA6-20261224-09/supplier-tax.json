@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-24",
+  "subscription": 1007,
+  "branch": 2,
+  "supplier": 426,
+  "currency": "AED",
+  "preview": {
+    "sub": 200,
+    "tax": 10,
+    "total": 210,
+    "currency": 1,
+    "rate": 5
+  },
+  "http": {
+    "bill9": 200,
+    "approve9": 200,
+    "note9": 200,
+    "ok9": 200,
+    "voidNote9": 200,
+    "voidBill9": 200
+  },
+  "before": {
+    "63": [
+      121.13,
+      37.5,
+      [
+        63,
+        67,
+        71,
+        73,
+        694,
+        722
+      ]
+    ],
+    "78": [
+      2411.37,
+      0,
+      [
+        693,
+        721
+      ]
+    ],
+    "tb": [
+      499599.6,
+      499599.6
+    ]
+  },
+  "ledgerFields": [
+    "annualDebit",
+    "annualCredit",
+    "detailIds"
+  ],
+  "during": {
+    "63": [
+      131.13,
+      40,
+      [
+        63,
+        67,
+        71,
+        73,
+        694,
+        722,
+        1032,
+        1034
+      ]
+    ],
+    "78": [
+      2611.37,
+      50,
+      [
+        693,
+        721,
+        1031,
+        1033
+      ]
+    ],
+    "tb": [
+      499862.1,
+      499862.1
+    ]
+  },
+  "openAfterAllocation": 157.5,
+  "postedJournalRows": [
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": false,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1030,
+      "account": 194,
+      "dr": 0.0,
+      "cr": 210.0
+    },
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": false,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1031,
+      "account": 78,
+      "dr": 200.0,
+      "cr": 0.0
+    },
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": false,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1032,
+      "account": 63,
+      "dr": 10.0,
+      "cr": 0.0
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": false,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1033,
+      "account": 78,
+      "dr": 0.0,
+      "cr": 50.0
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": false,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1034,
+      "account": 63,
+      "dr": 0.0,
+      "cr": 2.5
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": false,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": false,
+      "line": 1035,
+      "account": 194,
+      "dr": 52.5,
+      "cr": 0.0
+    }
+  ],
+  "outputs": [
+    {
+      "view": "okendebit",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "debitNotesOnly": "true"
+      },
+      "visibleRows": 1,
+      "printedRows": 1,
+      "excelRows": 1,
+      "pages": 1,
+      "vatAED": "2.50",
+      "pdfSha256": "6ecab3d049711aa68f4fd1162771d6fc004902d640193a5047f9d56f69c9096b",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okardebit",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "debitNotesOnly": "true"
+      },
+      "visibleRows": 1,
+      "printedRows": 1,
+      "excelRows": 1,
+      "pages": 1,
+      "vatAED": "2.50",
+      "pdfSha256": "a716c166e0eedf3be91094e17e289cc5886a4e25f5fea566b5ae296e9dbbadee",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    }
+  ],
+  "openAfterNoteVoid": 210,
+  "after": {
+    "63": [
+      121.13,
+      37.5,
+      [
+        63,
+        67,
+        71,
+        73,
+        694,
+        722
+      ]
+    ],
+    "78": [
+      2411.37,
+      0,
+      [
+        693,
+        721
+      ]
+    ],
+    "tb": [
+      499599.6,
+      499599.6
+    ]
+  },
+  "voidedJournalRows": [
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": true,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1030,
+      "account": 194,
+      "dr": 0.0,
+      "cr": 210.0
+    },
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": true,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1031,
+      "account": 78,
+      "dr": 200.0,
+      "cr": 0.0
+    },
+    {
+      "kind": "Bill",
+      "doc": 16,
+      "docVoided": true,
+      "journal": 339,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1032,
+      "account": 63,
+      "dr": 10.0,
+      "cr": 0.0
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": true,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1033,
+      "account": 78,
+      "dr": 0.0,
+      "cr": 50.0
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": true,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1034,
+      "account": 63,
+      "dr": 0.0,
+      "cr": 2.5
+    },
+    {
+      "kind": "DebitNote",
+      "doc": 37,
+      "docVoided": true,
+      "journal": 340,
+      "posted": true,
+      "journalVoided": true,
+      "line": 1035,
+      "account": 194,
+      "dr": 52.5,
+      "cr": 0.0
+    }
+  ],
+  "afterBillVoid": {
+    "visible": false,
+    "reportRows": 0,
+    "matched": true
+  }
+}
