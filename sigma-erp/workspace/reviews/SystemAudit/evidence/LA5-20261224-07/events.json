@@ -1,0 +1,1 @@
+[{"Id":112,"ExecutionTime":"2026-12-23T20:19:19.4817155","ExecutionDuration":4545,"ServiceName":"JournalVoucher","MethodName":"GetByIdWithNavigations","category":"JsonCycle"},{"Id":111,"ExecutionTime":"2026-12-23T16:11:30.4190177","ExecutionDuration":3469,"ServiceName":"JournalVoucher","MethodName":"GetByIdWithNavigations","category":"JsonCycle"}]

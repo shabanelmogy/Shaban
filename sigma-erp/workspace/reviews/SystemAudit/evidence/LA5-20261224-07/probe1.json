@@ -1,0 +1,15 @@
+{
+  "site": 74,
+  "job": 27,
+  "at": "2026-12-24T02:40:43.034Z",
+  "checks": [
+    {
+      "lang": "ar",
+      "variant": "invoice",
+      "status": 500,
+      "ms": 634,
+      "expectedMessage": false,
+      "hasErrorReference": true
+    }
+  ]
+}

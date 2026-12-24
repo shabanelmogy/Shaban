@@ -1,0 +1,40 @@
+{
+  "site": 74,
+  "job": 27,
+  "at": "2026-12-24T02:46:09.553Z",
+  "checks": [
+    {
+      "lang": "en",
+      "variant": "invoice",
+      "status": 409,
+      "ms": 388,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "variant": "replacement",
+      "status": 409,
+      "ms": 567,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "ar",
+      "variant": "invoice",
+      "status": 409,
+      "ms": 392,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "ar",
+      "variant": "replacement",
+      "status": 409,
+      "ms": 430,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    }
+  ],
+  "unchanged": true
+}

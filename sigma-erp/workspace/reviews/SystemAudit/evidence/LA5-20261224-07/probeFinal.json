@@ -1,0 +1,84 @@
+{
+  "site": 74,
+  "job": 27,
+  "at": "2026-12-24T02:52:28.342Z",
+  "checks": [
+    {
+      "lang": "ar",
+      "variant": "invoice",
+      "status": 409,
+      "ms": 486,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "ar",
+      "variant": "replacement",
+      "status": 409,
+      "ms": 435,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "variant": "invoice",
+      "status": 409,
+      "ms": 334,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "variant": "replacement",
+      "status": 409,
+      "ms": 380,
+      "expectedMessage": true,
+      "hasErrorReference": false
+    }
+  ],
+  "boundaries": [
+    {
+      "lang": "ar",
+      "amount": 0.01,
+      "status": 409,
+      "amountField": false,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "ar",
+      "amount": 0.009,
+      "status": 400,
+      "amountField": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "ar",
+      "amount": 0,
+      "status": 400,
+      "amountField": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "amount": 0.01,
+      "status": 409,
+      "amountField": false,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "amount": 0.009,
+      "status": 400,
+      "amountField": true,
+      "hasErrorReference": false
+    },
+    {
+      "lang": "en",
+      "amount": 0,
+      "status": 400,
+      "amountField": true,
+      "hasErrorReference": false
+    }
+  ],
+  "unchanged": true
+}

@@ -1,0 +1,234 @@
+{
+  "tenant": 1007,
+  "site": 74,
+  "at": "2026-12-24T02:40:09.382Z",
+  "requests": [
+    {
+      "name": "GetById311",
+      "status": 200,
+      "ms": 2769,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId311",
+      "status": 200,
+      "ms": 421,
+      "ok": true
+    },
+    {
+      "name": "GetById310",
+      "status": 200,
+      "ms": 358,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId310",
+      "status": 200,
+      "ms": 324,
+      "ok": true
+    },
+    {
+      "name": "GetById309",
+      "status": 200,
+      "ms": 334,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId309",
+      "status": 200,
+      "ms": 342,
+      "ok": true
+    },
+    {
+      "name": "GetById308",
+      "status": 200,
+      "ms": 342,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId308",
+      "status": 200,
+      "ms": 346,
+      "ok": true
+    },
+    {
+      "name": "GetById307",
+      "status": 200,
+      "ms": 324,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId307",
+      "status": 200,
+      "ms": 331,
+      "ok": true
+    },
+    {
+      "name": "GetById306",
+      "status": 200,
+      "ms": 330,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId306",
+      "status": 200,
+      "ms": 335,
+      "ok": true
+    },
+    {
+      "name": "GetById305",
+      "status": 200,
+      "ms": 410,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId305",
+      "status": 200,
+      "ms": 351,
+      "ok": true
+    },
+    {
+      "name": "GetById304",
+      "status": 200,
+      "ms": 361,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId304",
+      "status": 200,
+      "ms": 360,
+      "ok": true
+    },
+    {
+      "name": "GetById303",
+      "status": 200,
+      "ms": 1146,
+      "ok": true
+    },
+    {
+      "name": "GetByWithNavigationsId303",
+      "status": 200,
+      "ms": 373,
+      "ok": true
+    },
+    {
+      "name": "cash",
+      "status": 200,
+      "ms": 1169,
+      "ok": true
+    },
+    {
+      "name": "trial",
+      "status": 200,
+      "ms": 466,
+      "ok": true
+    },
+    {
+      "name": "job",
+      "status": 200,
+      "ms": 1932,
+      "ok": true
+    }
+  ],
+  "journals": [
+    {
+      "id": 311,
+      "lines": 4,
+      "posted": true,
+      "voided": false,
+      "dr": 283.5,
+      "cr": 283.5,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 310,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 100,
+      "cr": 100,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 309,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 100,
+      "cr": 100,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 308,
+      "lines": 4,
+      "posted": true,
+      "voided": true,
+      "dr": 283.5,
+      "cr": 283.5,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 307,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 100,
+      "cr": 100,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 306,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 200,
+      "cr": 200,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 305,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 100,
+      "cr": 100,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 304,
+      "lines": 3,
+      "posted": true,
+      "voided": false,
+      "dr": 131.25,
+      "cr": 131.25,
+      "match": true,
+      "same": true
+    },
+    {
+      "id": 303,
+      "lines": 2,
+      "posted": true,
+      "voided": false,
+      "dr": 100,
+      "cr": 100,
+      "match": true,
+      "same": true
+    }
+  ],
+  "reports": {
+    "cash": 66166.96,
+    "warnings": 0,
+    "gap": 0,
+    "dr": 493582.57,
+    "cr": 493582.57,
+    "posted": true,
+    "replacement": false
+  }
+}

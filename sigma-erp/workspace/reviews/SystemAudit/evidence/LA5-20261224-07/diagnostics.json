@@ -1,0 +1,16 @@
+[
+  {
+    "run": "20261223T201047Z",
+    "writeError": "BranchAccessDeniedException",
+    "originalError": "unrecorded",
+    "action": "unrecorded"
+  },
+  {
+    "run": "20261224T023944Z",
+    "writeError": "BranchAccessDeniedException",
+    "originalError": "ArgumentException",
+    "action": "Job.InvoiceCustomer",
+    "status": 500,
+    "ms": 162
+  }
+]
