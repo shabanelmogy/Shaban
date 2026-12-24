@@ -1,0 +1,1338 @@
+[
+  {
+    "server": true,
+    "seq": 1,
+    "rows": [
+      {
+        "key": "auth",
+        "pass": 1,
+        "at": "2026-12-24T03:21:39.349Z",
+        "ok": true,
+        "status": 200,
+        "ms": 12415
+      },
+      {
+        "key": "job",
+        "pass": 1,
+        "at": "2026-12-24T03:21:51.765Z",
+        "ok": true,
+        "status": 200,
+        "ms": 6516
+      },
+      {
+        "key": "closing",
+        "pass": 1,
+        "at": "2026-12-24T03:21:58.281Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4590
+      },
+      {
+        "key": "journal",
+        "pass": 1,
+        "at": "2026-12-24T03:22:02.871Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4442
+      },
+      {
+        "key": "nov",
+        "pass": 1,
+        "at": "2026-12-24T03:22:07.313Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2730
+      },
+      {
+        "key": "cash",
+        "pass": 1,
+        "at": "2026-12-24T03:22:10.044Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4830
+      },
+      {
+        "key": "vehicles",
+        "pass": 1,
+        "at": "2026-12-24T03:22:14.875Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2425
+      },
+      {
+        "key": "gl45",
+        "pass": 1,
+        "at": "2026-12-24T03:22:17.301Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2605
+      },
+      {
+        "key": "gl46",
+        "pass": 1,
+        "at": "2026-12-24T03:22:19.907Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2632
+      },
+      {
+        "key": "gl162",
+        "pass": 1,
+        "at": "2026-12-24T03:22:22.540Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2803
+      },
+      {
+        "key": "gl163",
+        "pass": 1,
+        "at": "2026-12-24T03:22:25.344Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2759
+      },
+      {
+        "key": "gl164",
+        "pass": 1,
+        "at": "2026-12-24T03:22:28.105Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3110
+      },
+      {
+        "key": "gl165",
+        "pass": 1,
+        "at": "2026-12-24T03:22:31.216Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2878
+      },
+      {
+        "key": "auth",
+        "pass": 2,
+        "at": "2026-12-24T03:22:34.584Z",
+        "ok": true,
+        "status": 200,
+        "ms": 637
+      },
+      {
+        "key": "job",
+        "pass": 2,
+        "at": "2026-12-24T03:22:35.222Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3824
+      },
+      {
+        "key": "closing",
+        "pass": 2,
+        "at": "2026-12-24T03:22:39.048Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4326
+      },
+      {
+        "key": "journal",
+        "pass": 2,
+        "at": "2026-12-24T03:22:43.375Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3543
+      },
+      {
+        "key": "nov",
+        "pass": 2,
+        "at": "2026-12-24T03:22:46.919Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2570
+      },
+      {
+        "key": "cash",
+        "pass": 2,
+        "at": "2026-12-24T03:22:49.490Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4507
+      },
+      {
+        "key": "vehicles",
+        "pass": 2,
+        "at": "2026-12-24T03:22:53.999Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2165
+      },
+      {
+        "key": "gl45",
+        "pass": 2,
+        "at": "2026-12-24T03:22:56.165Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2651
+      },
+      {
+        "key": "gl46",
+        "pass": 2,
+        "at": "2026-12-24T03:22:58.818Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2824
+      },
+      {
+        "key": "gl162",
+        "pass": 2,
+        "at": "2026-12-24T03:23:01.643Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2557
+      },
+      {
+        "key": "gl163",
+        "pass": 2,
+        "at": "2026-12-24T03:23:04.200Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2610
+      },
+      {
+        "key": "gl164",
+        "pass": 2,
+        "at": "2026-12-24T03:23:06.813Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2984
+      },
+      {
+        "key": "gl165",
+        "pass": 2,
+        "at": "2026-12-24T03:23:09.798Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3380
+      },
+      {
+        "key": "auth",
+        "pass": 3,
+        "at": "2026-12-24T03:23:13.549Z",
+        "ok": true,
+        "status": 200,
+        "ms": 635
+      },
+      {
+        "key": "job",
+        "pass": 3,
+        "at": "2026-12-24T03:23:14.185Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4177
+      },
+      {
+        "key": "closing",
+        "pass": 3,
+        "at": "2026-12-24T03:23:18.363Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4552
+      },
+      {
+        "key": "journal",
+        "pass": 3,
+        "at": "2026-12-24T03:23:22.916Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3920
+      },
+      {
+        "key": "nov",
+        "pass": 3,
+        "at": "2026-12-24T03:23:26.837Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3092
+      },
+      {
+        "key": "cash",
+        "pass": 3,
+        "at": "2026-12-24T03:23:29.930Z",
+        "ok": true,
+        "status": 200,
+        "ms": 5359
+      },
+      {
+        "key": "vehicles",
+        "pass": 3,
+        "at": "2026-12-24T03:23:35.290Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3089
+      },
+      {
+        "key": "gl45",
+        "pass": 3,
+        "at": "2026-12-24T03:23:38.380Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3182
+      },
+      {
+        "key": "gl46",
+        "pass": 3,
+        "at": "2026-12-24T03:23:41.563Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3052
+      },
+      {
+        "key": "gl162",
+        "pass": 3,
+        "at": "2026-12-24T03:23:44.616Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2873
+      },
+      {
+        "key": "gl163",
+        "pass": 3,
+        "at": "2026-12-24T03:23:47.490Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2571
+      },
+      {
+        "key": "gl164",
+        "pass": 3,
+        "at": "2026-12-24T03:23:50.062Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2402
+      },
+      {
+        "key": "gl165",
+        "pass": 3,
+        "at": "2026-12-24T03:23:52.465Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2282
+      }
+    ],
+    "samples": [
+      {
+        "privateMiB": 374,
+        "peakWorkingMiB": 542
+      },
+      {
+        "privateMiB": 420,
+        "peakWorkingMiB": 592
+      },
+      {
+        "privateMiB": 423,
+        "peakWorkingMiB": 602
+      }
+    ],
+    "serverActual": true,
+    "readyMs": 12669
+  },
+  {
+    "server": false,
+    "seq": 2,
+    "rows": [
+      {
+        "key": "auth",
+        "pass": 1,
+        "at": "2026-12-24T03:25:56.482Z",
+        "ok": true,
+        "status": 200,
+        "ms": 11605
+      },
+      {
+        "key": "job",
+        "pass": 1,
+        "at": "2026-12-24T03:26:08.088Z",
+        "ok": true,
+        "status": 200,
+        "ms": 6637
+      },
+      {
+        "key": "closing",
+        "pass": 1,
+        "at": "2026-12-24T03:26:14.726Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4599
+      },
+      {
+        "key": "journal",
+        "pass": 1,
+        "at": "2026-12-24T03:26:19.326Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4068
+      },
+      {
+        "key": "nov",
+        "pass": 1,
+        "at": "2026-12-24T03:26:23.396Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2643
+      },
+      {
+        "key": "cash",
+        "pass": 1,
+        "at": "2026-12-24T03:26:26.040Z",
+        "ok": true,
+        "status": 200,
+        "ms": 5316
+      },
+      {
+        "key": "vehicles",
+        "pass": 1,
+        "at": "2026-12-24T03:26:31.357Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2495
+      },
+      {
+        "key": "gl45",
+        "pass": 1,
+        "at": "2026-12-24T03:26:33.853Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2647
+      },
+      {
+        "key": "gl46",
+        "pass": 1,
+        "at": "2026-12-24T03:26:36.500Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2797
+      },
+      {
+        "key": "gl162",
+        "pass": 1,
+        "at": "2026-12-24T03:26:39.298Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2571
+      },
+      {
+        "key": "gl163",
+        "pass": 1,
+        "at": "2026-12-24T03:26:41.870Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2813
+      },
+      {
+        "key": "gl164",
+        "pass": 1,
+        "at": "2026-12-24T03:26:44.684Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2743
+      },
+      {
+        "key": "gl165",
+        "pass": 1,
+        "at": "2026-12-24T03:26:47.428Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2991
+      },
+      {
+        "key": "auth",
+        "pass": 2,
+        "at": "2026-12-24T03:26:50.981Z",
+        "ok": true,
+        "status": 200,
+        "ms": 622
+      },
+      {
+        "key": "job",
+        "pass": 2,
+        "at": "2026-12-24T03:26:51.604Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4248
+      },
+      {
+        "key": "closing",
+        "pass": 2,
+        "at": "2026-12-24T03:26:55.852Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4709
+      },
+      {
+        "key": "journal",
+        "pass": 2,
+        "at": "2026-12-24T03:27:00.563Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3960
+      },
+      {
+        "key": "nov",
+        "pass": 2,
+        "at": "2026-12-24T03:27:04.525Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2931
+      },
+      {
+        "key": "cash",
+        "pass": 2,
+        "at": "2026-12-24T03:27:07.457Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4526
+      },
+      {
+        "key": "vehicles",
+        "pass": 2,
+        "at": "2026-12-24T03:27:11.986Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2211
+      },
+      {
+        "key": "gl45",
+        "pass": 2,
+        "at": "2026-12-24T03:27:14.198Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2319
+      },
+      {
+        "key": "gl46",
+        "pass": 2,
+        "at": "2026-12-24T03:27:16.518Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2241
+      },
+      {
+        "key": "gl162",
+        "pass": 2,
+        "at": "2026-12-24T03:27:18.760Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2370
+      },
+      {
+        "key": "gl163",
+        "pass": 2,
+        "at": "2026-12-24T03:27:21.131Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2226
+      },
+      {
+        "key": "gl164",
+        "pass": 2,
+        "at": "2026-12-24T03:27:23.359Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2198
+      },
+      {
+        "key": "gl165",
+        "pass": 2,
+        "at": "2026-12-24T03:27:25.562Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2467
+      },
+      {
+        "key": "auth",
+        "pass": 3,
+        "at": "2026-12-24T03:27:28.312Z",
+        "ok": true,
+        "status": 200,
+        "ms": 643
+      },
+      {
+        "key": "job",
+        "pass": 3,
+        "at": "2026-12-24T03:27:28.956Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3153
+      },
+      {
+        "key": "closing",
+        "pass": 3,
+        "at": "2026-12-24T03:27:32.109Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4003
+      },
+      {
+        "key": "journal",
+        "pass": 3,
+        "at": "2026-12-24T03:27:36.113Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3290
+      },
+      {
+        "key": "nov",
+        "pass": 3,
+        "at": "2026-12-24T03:27:39.404Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2553
+      },
+      {
+        "key": "cash",
+        "pass": 3,
+        "at": "2026-12-24T03:27:41.958Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4849
+      },
+      {
+        "key": "vehicles",
+        "pass": 3,
+        "at": "2026-12-24T03:27:46.808Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2598
+      },
+      {
+        "key": "gl45",
+        "pass": 3,
+        "at": "2026-12-24T03:27:49.407Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2621
+      },
+      {
+        "key": "gl46",
+        "pass": 3,
+        "at": "2026-12-24T03:27:52.029Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2524
+      },
+      {
+        "key": "gl162",
+        "pass": 3,
+        "at": "2026-12-24T03:27:54.554Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2545
+      },
+      {
+        "key": "gl163",
+        "pass": 3,
+        "at": "2026-12-24T03:27:57.100Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2479
+      },
+      {
+        "key": "gl164",
+        "pass": 3,
+        "at": "2026-12-24T03:27:59.580Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2681
+      },
+      {
+        "key": "gl165",
+        "pass": 3,
+        "at": "2026-12-24T03:28:02.262Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2505
+      }
+    ],
+    "samples": [
+      {
+        "privateMiB": 228,
+        "peakWorkingMiB": 426
+      },
+      {
+        "privateMiB": 234,
+        "peakWorkingMiB": 430
+      },
+      {
+        "privateMiB": 240,
+        "peakWorkingMiB": 442
+      }
+    ],
+    "serverActual": false,
+    "readyMs": 5748
+  },
+  {
+    "server": false,
+    "seq": 3,
+    "rows": [
+      {
+        "key": "auth",
+        "pass": 1,
+        "at": "2026-12-24T03:28:21.399Z",
+        "ok": true,
+        "status": 200,
+        "ms": 23554
+      },
+      {
+        "key": "job",
+        "pass": 1,
+        "at": "2026-12-24T03:28:44.955Z",
+        "ok": true,
+        "status": 200,
+        "ms": 20718
+      },
+      {
+        "key": "closing",
+        "pass": 1,
+        "at": "2026-12-24T03:29:05.675Z",
+        "ok": true,
+        "status": 200,
+        "ms": 10290
+      },
+      {
+        "key": "journal",
+        "pass": 1,
+        "at": "2026-12-24T03:29:15.966Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4284
+      },
+      {
+        "key": "nov",
+        "pass": 1,
+        "at": "2026-12-24T03:29:20.251Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3399
+      },
+      {
+        "key": "cash",
+        "pass": 1,
+        "at": "2026-12-24T03:29:23.651Z",
+        "ok": true,
+        "status": 200,
+        "ms": 10306
+      },
+      {
+        "key": "vehicles",
+        "pass": 1,
+        "at": "2026-12-24T03:29:33.958Z",
+        "ok": true,
+        "status": 200,
+        "ms": 10606
+      },
+      {
+        "key": "gl45",
+        "pass": 1,
+        "at": "2026-12-24T03:29:44.565Z",
+        "ok": true,
+        "status": 200,
+        "ms": 5094
+      },
+      {
+        "key": "gl46",
+        "pass": 1,
+        "at": "2026-12-24T03:29:49.660Z",
+        "ok": true,
+        "status": 200,
+        "ms": 5380
+      },
+      {
+        "key": "gl162",
+        "pass": 1,
+        "at": "2026-12-24T03:29:55.041Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4544
+      },
+      {
+        "key": "gl163",
+        "pass": 1,
+        "at": "2026-12-24T03:29:59.586Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3473
+      },
+      {
+        "key": "gl164",
+        "pass": 1,
+        "at": "2026-12-24T03:30:03.060Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3884
+      },
+      {
+        "key": "gl165",
+        "pass": 1,
+        "at": "2026-12-24T03:30:06.945Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3435
+      },
+      {
+        "key": "auth",
+        "pass": 2,
+        "at": "2026-12-24T03:30:10.875Z",
+        "ok": true,
+        "status": 200,
+        "ms": 639
+      },
+      {
+        "key": "job",
+        "pass": 2,
+        "at": "2026-12-24T03:30:11.515Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4173
+      },
+      {
+        "key": "closing",
+        "pass": 2,
+        "at": "2026-12-24T03:30:15.689Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4588
+      },
+      {
+        "key": "journal",
+        "pass": 2,
+        "at": "2026-12-24T03:30:20.278Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4314
+      },
+      {
+        "key": "nov",
+        "pass": 2,
+        "at": "2026-12-24T03:30:24.593Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3372
+      },
+      {
+        "key": "cash",
+        "pass": 2,
+        "at": "2026-12-24T03:30:27.966Z",
+        "ok": true,
+        "status": 200,
+        "ms": 5970
+      },
+      {
+        "key": "vehicles",
+        "pass": 2,
+        "at": "2026-12-24T03:30:33.937Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3166
+      },
+      {
+        "key": "gl45",
+        "pass": 2,
+        "at": "2026-12-24T03:30:37.104Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3026
+      },
+      {
+        "key": "gl46",
+        "pass": 2,
+        "at": "2026-12-24T03:30:40.131Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3043
+      },
+      {
+        "key": "gl162",
+        "pass": 2,
+        "at": "2026-12-24T03:30:43.175Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3240
+      },
+      {
+        "key": "gl163",
+        "pass": 2,
+        "at": "2026-12-24T03:30:46.416Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3199
+      },
+      {
+        "key": "gl164",
+        "pass": 2,
+        "at": "2026-12-24T03:30:49.616Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3080
+      },
+      {
+        "key": "gl165",
+        "pass": 2,
+        "at": "2026-12-24T03:30:52.697Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3278
+      },
+      {
+        "key": "auth",
+        "pass": 3,
+        "at": "2026-12-24T03:30:56.349Z",
+        "ok": true,
+        "status": 200,
+        "ms": 636
+      },
+      {
+        "key": "job",
+        "pass": 3,
+        "at": "2026-12-24T03:30:56.986Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4194
+      },
+      {
+        "key": "closing",
+        "pass": 3,
+        "at": "2026-12-24T03:31:01.182Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4618
+      },
+      {
+        "key": "journal",
+        "pass": 3,
+        "at": "2026-12-24T03:31:05.801Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3935
+      },
+      {
+        "key": "nov",
+        "pass": 3,
+        "at": "2026-12-24T03:31:09.737Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3280
+      },
+      {
+        "key": "cash",
+        "pass": 3,
+        "at": "2026-12-24T03:31:13.018Z",
+        "ok": true,
+        "status": 200,
+        "ms": 6137
+      },
+      {
+        "key": "vehicles",
+        "pass": 3,
+        "at": "2026-12-24T03:31:19.156Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3381
+      },
+      {
+        "key": "gl45",
+        "pass": 3,
+        "at": "2026-12-24T03:31:22.538Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3132
+      },
+      {
+        "key": "gl46",
+        "pass": 3,
+        "at": "2026-12-24T03:31:25.671Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2855
+      },
+      {
+        "key": "gl162",
+        "pass": 3,
+        "at": "2026-12-24T03:31:28.538Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2854
+      },
+      {
+        "key": "gl163",
+        "pass": 3,
+        "at": "2026-12-24T03:31:31.393Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2748
+      },
+      {
+        "key": "gl164",
+        "pass": 3,
+        "at": "2026-12-24T03:31:34.144Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2638
+      },
+      {
+        "key": "gl165",
+        "pass": 3,
+        "at": "2026-12-24T03:31:36.785Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2574
+      }
+    ],
+    "samples": [
+      {
+        "privateMiB": 231,
+        "peakWorkingMiB": 428
+      },
+      {
+        "privateMiB": 239,
+        "peakWorkingMiB": 432
+      },
+      {
+        "privateMiB": 245,
+        "peakWorkingMiB": 446
+      }
+    ],
+    "serverActual": false,
+    "readyMs": 13904
+  },
+  {
+    "server": true,
+    "seq": 4,
+    "rows": [
+      {
+        "key": "auth",
+        "pass": 1,
+        "at": "2026-12-24T03:31:44.122Z",
+        "ok": true,
+        "status": 200,
+        "ms": 11847
+      },
+      {
+        "key": "job",
+        "pass": 1,
+        "at": "2026-12-24T03:31:55.970Z",
+        "ok": true,
+        "status": 200,
+        "ms": 6215
+      },
+      {
+        "key": "closing",
+        "pass": 1,
+        "at": "2026-12-24T03:32:02.186Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4525
+      },
+      {
+        "key": "journal",
+        "pass": 1,
+        "at": "2026-12-24T03:32:06.712Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3904
+      },
+      {
+        "key": "nov",
+        "pass": 1,
+        "at": "2026-12-24T03:32:10.617Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2706
+      },
+      {
+        "key": "cash",
+        "pass": 1,
+        "at": "2026-12-24T03:32:13.324Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4913
+      },
+      {
+        "key": "vehicles",
+        "pass": 1,
+        "at": "2026-12-24T03:32:18.238Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2793
+      },
+      {
+        "key": "gl45",
+        "pass": 1,
+        "at": "2026-12-24T03:32:21.032Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2344
+      },
+      {
+        "key": "gl46",
+        "pass": 1,
+        "at": "2026-12-24T03:32:23.377Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2234
+      },
+      {
+        "key": "gl162",
+        "pass": 1,
+        "at": "2026-12-24T03:32:25.615Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2341
+      },
+      {
+        "key": "gl163",
+        "pass": 1,
+        "at": "2026-12-24T03:32:27.957Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2548
+      },
+      {
+        "key": "gl164",
+        "pass": 1,
+        "at": "2026-12-24T03:32:30.506Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2481
+      },
+      {
+        "key": "gl165",
+        "pass": 1,
+        "at": "2026-12-24T03:32:32.988Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2729
+      },
+      {
+        "key": "auth",
+        "pass": 2,
+        "at": "2026-12-24T03:32:36.064Z",
+        "ok": true,
+        "status": 200,
+        "ms": 646
+      },
+      {
+        "key": "job",
+        "pass": 2,
+        "at": "2026-12-24T03:32:36.711Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3578
+      },
+      {
+        "key": "closing",
+        "pass": 2,
+        "at": "2026-12-24T03:32:40.291Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4154
+      },
+      {
+        "key": "journal",
+        "pass": 2,
+        "at": "2026-12-24T03:32:44.446Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3546
+      },
+      {
+        "key": "nov",
+        "pass": 2,
+        "at": "2026-12-24T03:32:47.994Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2603
+      },
+      {
+        "key": "cash",
+        "pass": 2,
+        "at": "2026-12-24T03:32:50.598Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4470
+      },
+      {
+        "key": "vehicles",
+        "pass": 2,
+        "at": "2026-12-24T03:32:55.069Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2201
+      },
+      {
+        "key": "gl45",
+        "pass": 2,
+        "at": "2026-12-24T03:32:57.271Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2407
+      },
+      {
+        "key": "gl46",
+        "pass": 2,
+        "at": "2026-12-24T03:32:59.679Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2600
+      },
+      {
+        "key": "gl162",
+        "pass": 2,
+        "at": "2026-12-24T03:33:02.280Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2535
+      },
+      {
+        "key": "gl163",
+        "pass": 2,
+        "at": "2026-12-24T03:33:04.817Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2734
+      },
+      {
+        "key": "gl164",
+        "pass": 2,
+        "at": "2026-12-24T03:33:07.553Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2984
+      },
+      {
+        "key": "gl165",
+        "pass": 2,
+        "at": "2026-12-24T03:33:10.614Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3332
+      },
+      {
+        "key": "auth",
+        "pass": 3,
+        "at": "2026-12-24T03:33:14.446Z",
+        "ok": true,
+        "status": 200,
+        "ms": 625
+      },
+      {
+        "key": "job",
+        "pass": 3,
+        "at": "2026-12-24T03:33:15.073Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4093
+      },
+      {
+        "key": "closing",
+        "pass": 3,
+        "at": "2026-12-24T03:33:19.167Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4565
+      },
+      {
+        "key": "journal",
+        "pass": 3,
+        "at": "2026-12-24T03:33:23.732Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3610
+      },
+      {
+        "key": "nov",
+        "pass": 3,
+        "at": "2026-12-24T03:33:27.345Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2624
+      },
+      {
+        "key": "cash",
+        "pass": 3,
+        "at": "2026-12-24T03:33:30.037Z",
+        "ok": true,
+        "status": 200,
+        "ms": 4448
+      },
+      {
+        "key": "vehicles",
+        "pass": 3,
+        "at": "2026-12-24T03:33:34.486Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2393
+      },
+      {
+        "key": "gl45",
+        "pass": 3,
+        "at": "2026-12-24T03:33:36.880Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2677
+      },
+      {
+        "key": "gl46",
+        "pass": 3,
+        "at": "2026-12-24T03:33:39.557Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2567
+      },
+      {
+        "key": "gl162",
+        "pass": 3,
+        "at": "2026-12-24T03:33:42.127Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2563
+      },
+      {
+        "key": "gl163",
+        "pass": 3,
+        "at": "2026-12-24T03:33:44.693Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2706
+      },
+      {
+        "key": "gl164",
+        "pass": 3,
+        "at": "2026-12-24T03:33:47.403Z",
+        "ok": true,
+        "status": 200,
+        "ms": 2979
+      },
+      {
+        "key": "gl165",
+        "pass": 3,
+        "at": "2026-12-24T03:33:50.383Z",
+        "ok": true,
+        "status": 200,
+        "ms": 3412
+      }
+    ],
+    "samples": [
+      {
+        "privateMiB": 419,
+        "peakWorkingMiB": 596
+      },
+      {
+        "privateMiB": 419,
+        "peakWorkingMiB": 597
+      },
+      {
+        "privateMiB": 441,
+        "peakWorkingMiB": 615
+      }
+    ],
+    "serverActual": true,
+    "readyMs": 4388
+  }
+]

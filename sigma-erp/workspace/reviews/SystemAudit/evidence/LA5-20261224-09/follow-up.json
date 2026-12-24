@@ -1,0 +1,1095 @@
+{
+  "samples": [
+    {
+      "batch": "return1",
+      "gapSeconds": 794.73,
+      "reads": [
+        {
+          "name": "vehicle0",
+          "utc": "2026-12-24T03:51:24.057Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 460,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle2",
+          "utc": "2026-12-24T03:51:24.523Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 431,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle3",
+          "utc": "2026-12-24T03:51:24.957Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 315,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle4",
+          "utc": "2026-12-24T03:51:25.275Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 341,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle13",
+          "utc": "2026-12-24T03:51:25.617Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 304,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle282",
+          "utc": "2026-12-24T03:51:25.923Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 379,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle341",
+          "utc": "2026-12-24T03:51:26.303Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 369,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL45",
+          "utc": "2026-12-24T03:51:26.674Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 310,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL46",
+          "utc": "2026-12-24T03:51:26.985Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 382,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL162",
+          "utc": "2026-12-24T03:51:27.369Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 321,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL163",
+          "utc": "2026-12-24T03:51:27.692Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 300,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL164",
+          "utc": "2026-12-24T03:51:27.993Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 350,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL165",
+          "utc": "2026-12-24T03:51:28.345Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 304,
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "batch": "return2",
+      "gapSeconds": 0.0,
+      "reads": [
+        {
+          "name": "vehicle0",
+          "utc": "2026-12-24T03:51:28.652Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 411,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle2",
+          "utc": "2026-12-24T03:51:29.065Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 401,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle3",
+          "utc": "2026-12-24T03:51:29.469Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 306,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle4",
+          "utc": "2026-12-24T03:51:29.780Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 444,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle13",
+          "utc": "2026-12-24T03:51:30.227Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 393,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle282",
+          "utc": "2026-12-24T03:51:30.623Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 417,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle341",
+          "utc": "2026-12-24T03:51:31.041Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 501,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL45",
+          "utc": "2026-12-24T03:51:31.546Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 348,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL46",
+          "utc": "2026-12-24T03:51:31.897Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL162",
+          "utc": "2026-12-24T03:51:32.217Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 350,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL163",
+          "utc": "2026-12-24T03:51:32.570Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 321,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL164",
+          "utc": "2026-12-24T03:51:32.895Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 359,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL165",
+          "utc": "2026-12-24T03:51:33.258Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 369,
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "batch": "return3",
+      "gapSeconds": 0.0,
+      "reads": [
+        {
+          "name": "vehicle0",
+          "utc": "2026-12-24T03:51:33.628Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 313,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle2",
+          "utc": "2026-12-24T03:51:33.944Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 357,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle3",
+          "utc": "2026-12-24T03:51:34.304Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 300,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle4",
+          "utc": "2026-12-24T03:51:34.608Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 348,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle13",
+          "utc": "2026-12-24T03:51:34.957Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 311,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle282",
+          "utc": "2026-12-24T03:51:35.270Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 308,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle341",
+          "utc": "2026-12-24T03:51:35.579Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 300,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL45",
+          "utc": "2026-12-24T03:51:35.881Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 428,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL46",
+          "utc": "2026-12-24T03:51:36.310Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 325,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL162",
+          "utc": "2026-12-24T03:51:36.639Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 298,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL163",
+          "utc": "2026-12-24T03:51:36.939Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL164",
+          "utc": "2026-12-24T03:51:37.258Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL165",
+          "utc": "2026-12-24T03:51:37.576Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 340,
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "batch": "wake1",
+      "gapSeconds": 1897.07,
+      "reads": [
+        {
+          "name": "vehicle0",
+          "utc": "2026-12-24T04:23:14.984Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 329,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle2",
+          "utc": "2026-12-24T04:23:15.314Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 296,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle3",
+          "utc": "2026-12-24T04:23:15.612Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 314,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle4",
+          "utc": "2026-12-24T04:23:15.928Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 329,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle13",
+          "utc": "2026-12-24T04:23:16.258Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 338,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle282",
+          "utc": "2026-12-24T04:23:16.597Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle341",
+          "utc": "2026-12-24T04:23:16.915Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 306,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL45",
+          "utc": "2026-12-24T04:23:17.222Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 310,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL46",
+          "utc": "2026-12-24T04:23:17.533Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 329,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL162",
+          "utc": "2026-12-24T04:23:17.864Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 315,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL163",
+          "utc": "2026-12-24T04:23:18.181Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 324,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL164",
+          "utc": "2026-12-24T04:23:18.506Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL165",
+          "utc": "2026-12-24T04:23:18.823Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 294,
+          "status": 200,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "batch": "wake2",
+      "gapSeconds": 0.0,
+      "reads": [
+        {
+          "name": "vehicle0",
+          "utc": "2026-12-24T04:23:19.119Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 325,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle2",
+          "utc": "2026-12-24T04:23:19.446Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 314,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle3",
+          "utc": "2026-12-24T04:23:19.761Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 294,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle4",
+          "utc": "2026-12-24T04:23:20.057Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 299,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle13",
+          "utc": "2026-12-24T04:23:20.358Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 336,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle282",
+          "utc": "2026-12-24T04:23:20.696Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 307,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "vehicle341",
+          "utc": "2026-12-24T04:23:21.005Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 311,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL45",
+          "utc": "2026-12-24T04:23:21.318Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 322,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL46",
+          "utc": "2026-12-24T04:23:21.641Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 346,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL162",
+          "utc": "2026-12-24T04:23:21.989Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 316,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL163",
+          "utc": "2026-12-24T04:23:22.308Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 302,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL164",
+          "utc": "2026-12-24T04:23:22.612Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 314,
+          "status": 200,
+          "ok": true
+        },
+        {
+          "name": "GL165",
+          "utc": "2026-12-24T04:23:22.927Z",
+          "server": "Kestrel",
+          "retry": null,
+          "hasRef": false,
+          "ms": 298,
+          "status": 200,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "identicalReports": {
+    "vehicle0": {
+      "revenue": 5419.43,
+      "cost": 300,
+      "profit": 5119.43,
+      "lines": [
+        [
+          133,
+          3,
+          8,
+          0
+        ],
+        [
+          134,
+          3,
+          8,
+          0
+        ],
+        [
+          135,
+          3,
+          20,
+          0
+        ],
+        [
+          138,
+          2,
+          100,
+          0
+        ],
+        [
+          139,
+          2,
+          10,
+          0
+        ],
+        [
+          140,
+          2,
+          1,
+          0
+        ],
+        [
+          141,
+          2,
+          55,
+          0
+        ],
+        [
+          144,
+          2,
+          100,
+          0
+        ],
+        [
+          145,
+          2,
+          10,
+          0
+        ],
+        [
+          146,
+          2,
+          1,
+          0
+        ],
+        [
+          149,
+          2,
+          50,
+          0
+        ],
+        [
+          150,
+          2,
+          10,
+          0
+        ],
+        [
+          153,
+          4,
+          35,
+          0
+        ],
+        [
+          173,
+          2,
+          1000,
+          0
+        ],
+        [
+          237,
+          4,
+          -28.57,
+          0
+        ],
+        [
+          266,
+          282,
+          500,
+          0
+        ],
+        [
+          269,
+          282,
+          500,
+          0
+        ],
+        [
+          272,
+          282,
+          500,
+          0
+        ],
+        [
+          275,
+          13,
+          1000,
+          0
+        ],
+        [
+          762,
+          3,
+          625,
+          0
+        ],
+        [
+          765,
+          341,
+          520,
+          0
+        ],
+        [
+          931,
+          2,
+          125,
+          0
+        ],
+        [
+          933,
+          2,
+          0,
+          100
+        ],
+        [
+          943,
+          2,
+          0,
+          100
+        ],
+        [
+          945,
+          2,
+          0,
+          100
+        ],
+        [
+          948,
+          2,
+          150,
+          0
+        ],
+        [
+          949,
+          2,
+          120,
+          0
+        ]
+      ]
+    },
+    "vehicle2": {
+      "revenue": 1732,
+      "cost": 300,
+      "profit": 1432,
+      "lines": [
+        [
+          138,
+          2,
+          100,
+          0
+        ],
+        [
+          139,
+          2,
+          10,
+          0
+        ],
+        [
+          140,
+          2,
+          1,
+          0
+        ],
+        [
+          141,
+          2,
+          55,
+          0
+        ],
+        [
+          144,
+          2,
+          100,
+          0
+        ],
+        [
+          145,
+          2,
+          10,
+          0
+        ],
+        [
+          146,
+          2,
+          1,
+          0
+        ],
+        [
+          149,
+          2,
+          50,
+          0
+        ],
+        [
+          150,
+          2,
+          10,
+          0
+        ],
+        [
+          173,
+          2,
+          1000,
+          0
+        ],
+        [
+          931,
+          2,
+          125,
+          0
+        ],
+        [
+          933,
+          2,
+          0,
+          100
+        ],
+        [
+          943,
+          2,
+          0,
+          100
+        ],
+        [
+          945,
+          2,
+          0,
+          100
+        ],
+        [
+          948,
+          2,
+          150,
+          0
+        ],
+        [
+          949,
+          2,
+          120,
+          0
+        ]
+      ]
+    },
+    "vehicle3": {
+      "revenue": 661,
+      "cost": 0,
+      "profit": 661,
+      "lines": [
+        [
+          133,
+          3,
+          8,
+          0
+        ],
+        [
+          134,
+          3,
+          8,
+          0
+        ],
+        [
+          135,
+          3,
+          20,
+          0
+        ],
+        [
+          762,
+          3,
+          625,
+          0
+        ]
+      ]
+    },
+    "vehicle4": {
+      "revenue": 6.43,
+      "cost": 0,
+      "profit": 6.43,
+      "lines": [
+        [
+          153,
+          4,
+          35,
+          0
+        ],
+        [
+          237,
+          4,
+          -28.57,
+          0
+        ]
+      ]
+    },
+    "vehicle13": {
+      "revenue": 1000,
+      "cost": 0,
+      "profit": 1000,
+      "lines": [
+        [
+          275,
+          13,
+          1000,
+          0
+        ]
+      ]
+    },
+    "vehicle282": {
+      "revenue": 1500,
+      "cost": 0,
+      "profit": 1500,
+      "lines": [
+        [
+          266,
+          282,
+          500,
+          0
+        ],
+        [
+          269,
+          282,
+          500,
+          0
+        ],
+        [
+          272,
+          282,
+          500,
+          0
+        ]
+      ]
+    },
+    "vehicle341": {
+      "revenue": 520,
+      "cost": 0,
+      "profit": 520,
+      "lines": [
+        [
+          765,
+          341,
+          520,
+          0
+        ]
+      ]
+    },
+    "GL45": {
+      "debit": 0,
+      "credit": 7195,
+      "ending": -7195,
+      "lines": 4
+    },
+    "GL46": {
+      "debit": 0,
+      "credit": 1302,
+      "ending": -1302,
+      "lines": 7
+    },
+    "GL162": {
+      "debit": 0,
+      "credit": 55,
+      "ending": -55,
+      "lines": 1
+    },
+    "GL163": {
+      "debit": 28.57,
+      "credit": 1568,
+      "ending": -1539.43,
+      "lines": 9
+    },
+    "GL164": {
+      "debit": 0,
+      "credit": 158,
+      "ending": -158,
+      "lines": 5
+    },
+    "GL165": {
+      "debit": 0,
+      "credit": 22,
+      "ending": -22,
+      "lines": 3
+    }
+  }
+}

@@ -1,0 +1,4 @@
+"environment","config","serverGC"
+"HostedDevelopment","Release","true"
+"Production","Release","true"
+"Development","Debug","true"

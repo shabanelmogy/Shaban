@@ -1,0 +1,4 @@
+"journal","journalStatus","posted","voided","debitNote","noteStatus","noteType","detail","vehicle","charge","net","tax","explicitAccount","postedAccount","postedLine","postedVehicle","category"
+"22","1","True","False","19","1","0","12","","2","200.000000","10.000000","","45","62","","Revenue"
+"25","1","True","False","22","1","1","15","3","2","500.000000","25.000000","","45","70","","Revenue"
+"25","1","True","False","22","1","1","16","","6","50.000000","2.500000","","54","72","","Expense"

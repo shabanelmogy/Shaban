@@ -1,0 +1,6 @@
+"testName","outcome","duration"
+"SiGma.BranchAccess.Tests.LimousinePricingRegressionTests.Sql_booking_through_finish_and_final_approval_posts_once","Passed","00:00:08.9557303"
+"SiGma.BranchAccess.Tests.LimousinePricingRegressionTests.Sql_booking_through_no_show_and_final_approval_posts_once","Passed","00:00:07.4141110"
+"SiGma.BranchAccess.Tests.LimousinePricingRegressionTests.Sql_finished_trip_creates_one_balanced_draft_and_replays_once","Passed","00:00:06.8345571"
+"SiGma.BranchAccess.Tests.RentalSettlementPhasesTests.Hourly_booking_keeps_its_signed_rate_in_agreement_and_invoice_source","Passed","00:00:17.2757187"
+"SiGma.BranchAccess.Tests.TransportationPeriodBillingTests.Sql_concurrent_monthly_requests_share_one_draft","Passed","00:00:24.7040991"

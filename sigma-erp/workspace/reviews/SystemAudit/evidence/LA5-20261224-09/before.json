@@ -1,0 +1,219 @@
+{
+  "journals": [
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "50",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "5",
+      "dr": "37.80",
+      "cr": "37.80"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "51",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "6",
+      "dr": "174.30",
+      "cr": "174.30"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "52",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "5",
+      "dr": "116.55",
+      "cr": "116.55"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "53",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "4",
+      "dr": "63.00",
+      "cr": "63.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "54",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "3",
+      "dr": "36.75",
+      "cr": "36.75"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "63",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "3",
+      "dr": "1050.00",
+      "cr": "1050.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "81",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "3",
+      "dr": "30.00",
+      "cr": "30.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "93",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "3",
+      "dr": "1050.00",
+      "cr": "1050.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "304",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "3",
+      "dr": "131.25",
+      "cr": "131.25"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "305",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "2",
+      "dr": "100.00",
+      "cr": "100.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "306",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "2",
+      "dr": "200.00",
+      "cr": "200.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "307",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "2",
+      "dr": "100.00",
+      "cr": "100.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "308",
+      "posted": "True",
+      "voided": "True",
+      "approval": "0",
+      "lines": "4",
+      "dr": "283.50",
+      "cr": "283.50"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "309",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "2",
+      "dr": "100.00",
+      "cr": "100.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "310",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "2",
+      "dr": "100.00",
+      "cr": "100.00"
+    },
+    {
+      "utcTime": "2026-12-24T03:29:21.9889838",
+      "journal": "311",
+      "posted": "True",
+      "voided": "False",
+      "approval": "0",
+      "lines": "4",
+      "dr": "283.50",
+      "cr": "283.50"
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle": "2",
+      "lines": "16",
+      "revenue": "1732.00",
+      "expense": "300.00"
+    },
+    {
+      "vehicle": "3",
+      "lines": "4",
+      "revenue": "661.00",
+      "expense": "0.00"
+    },
+    {
+      "vehicle": "4",
+      "lines": "2",
+      "revenue": "6.43",
+      "expense": "0.00"
+    },
+    {
+      "vehicle": "13",
+      "lines": "1",
+      "revenue": "1000.00",
+      "expense": "0.00"
+    },
+    {
+      "vehicle": "282",
+      "lines": "3",
+      "revenue": "1500.00",
+      "expense": "0.00"
+    },
+    {
+      "vehicle": "341",
+      "lines": "1",
+      "revenue": "520.00",
+      "expense": "0.00"
+    }
+  ],
+  "archive": [
+    {
+      "archivedMatched": "6"
+    }
+  ],
+  "job27": [
+    {
+      "activePostedInvoices": "1"
+    }
+  ],
+  "year": [
+    {
+      "live": "527",
+      "dr": "493582.57",
+      "cr": "493582.57"
+    }
+  ]
+}
