@@ -1,0 +1,275 @@
+{
+  "site": 74,
+  "tenant": 1007,
+  "readAttempts": 102,
+  "ok": 101,
+  "failed": [
+    {
+      "name": "GL165",
+      "ms": 203,
+      "status": 503,
+      "ok": false
+    }
+  ],
+  "workerMetrics": [
+    {
+      "utcFile": "20261223180923",
+      "stage": "started",
+      "uptimeMs": 2459,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 129,
+      "peakWorkingMiB": 193,
+      "managedMiB": 60,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223180923",
+      "stage": "stopping",
+      "uptimeMs": 305557,
+      "requests": 94,
+      "completed": 94,
+      "app503": 0,
+      "privateMiB": 446,
+      "peakWorkingMiB": 629,
+      "managedMiB": 309,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223181433",
+      "stage": "started",
+      "uptimeMs": 2540,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 125,
+      "peakWorkingMiB": 202,
+      "managedMiB": 56,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223181433",
+      "stage": "stopping",
+      "uptimeMs": 259073,
+      "requests": 86,
+      "completed": 86,
+      "app503": 0,
+      "privateMiB": 518,
+      "peakWorkingMiB": 682,
+      "managedMiB": 234,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223183611",
+      "stage": "started",
+      "uptimeMs": 2343,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 124,
+      "peakWorkingMiB": 186,
+      "managedMiB": 59,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223183611",
+      "stage": "stopping",
+      "uptimeMs": 516229,
+      "requests": 23,
+      "completed": 23,
+      "app503": 0,
+      "privateMiB": 363,
+      "peakWorkingMiB": 527,
+      "managedMiB": 255,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223184516",
+      "stage": "started",
+      "uptimeMs": 2234,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 117,
+      "peakWorkingMiB": 190,
+      "managedMiB": 60,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223184516",
+      "stage": "stopping",
+      "uptimeMs": 175675,
+      "requests": 84,
+      "completed": 84,
+      "app503": 0,
+      "privateMiB": 530,
+      "peakWorkingMiB": 687,
+      "managedMiB": 381,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223184831",
+      "stage": "started",
+      "uptimeMs": 2353,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 124,
+      "peakWorkingMiB": 186,
+      "managedMiB": 58,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261223184831",
+      "stage": "stopping",
+      "uptimeMs": 4343184,
+      "requests": 205,
+      "completed": 205,
+      "app503": 0,
+      "privateMiB": 526,
+      "peakWorkingMiB": 758,
+      "managedMiB": 174,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261224023944",
+      "stage": "started",
+      "uptimeMs": 2321,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 124,
+      "peakWorkingMiB": 189,
+      "managedMiB": 58,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261224023944",
+      "stage": "stopping",
+      "uptimeMs": 719004,
+      "requests": 64,
+      "completed": 64,
+      "app503": 0,
+      "privateMiB": 472,
+      "peakWorkingMiB": 619,
+      "managedMiB": 350,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261224025207",
+      "stage": "started",
+      "uptimeMs": 2414,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 118,
+      "peakWorkingMiB": 193,
+      "managedMiB": 71,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261224025207",
+      "stage": "stopping",
+      "uptimeMs": 947282,
+      "requests": 230,
+      "completed": 230,
+      "app503": 0,
+      "privateMiB": 591,
+      "peakWorkingMiB": 739,
+      "managedMiB": 394,
+      "serverGC": "True"
+    },
+    {
+      "utcFile": "20261224030825",
+      "stage": "started",
+      "uptimeMs": 2215,
+      "requests": 0,
+      "completed": 0,
+      "app503": 0,
+      "privateMiB": 124,
+      "peakWorkingMiB": 188,
+      "managedMiB": 58,
+      "serverGC": "True"
+    }
+  ],
+  "stdout": [
+    {
+      "utcFile": "20261223180923",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 9
+    },
+    {
+      "utcFile": "20261223181433",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 20
+    },
+    {
+      "utcFile": "20261223183611",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 4
+    },
+    {
+      "utcFile": "20261223184516",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 10
+    },
+    {
+      "utcFile": "20261223184831",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 20
+    },
+    {
+      "utcFile": "20261224023944",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 8
+    },
+    {
+      "utcFile": "20261224025207",
+      "started": true,
+      "stopping": true,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 10
+    },
+    {
+      "utcFile": "20261224030825",
+      "started": true,
+      "stopping": false,
+      "fail": 0,
+      "fatal": false,
+      "reported503": false,
+      "warnings": 7
+    }
+  ],
+  "firstFailedSequenceUtc": "2026-12-24T03:07:51.502Z",
+  "failedFileSavedUtc": "2026-12-24T03:07:55.5796533Z",
+  "rerunUtc": "2026-12-24T03:08:45.896Z",
+  "previousDuplicateClose503Utc": "2026-12-23T18:48:14.775Z",
+  "appPoolRead": "DeploymentException"
+}

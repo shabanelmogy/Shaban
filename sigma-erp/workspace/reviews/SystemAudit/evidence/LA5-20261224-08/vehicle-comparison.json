@@ -1,0 +1,47 @@
+[
+  {
+    "vehicle": "all",
+    "before": 2740,
+    "attributed": 2379.43,
+    "revenue": 5419.43,
+    "expense": 300,
+    "profit": 5119.43,
+    "matched": 27
+  },
+  {
+    "vehicle": 2,
+    "before": 95,
+    "attributed": 1337.0,
+    "revenue": 1732,
+    "expense": 300,
+    "profit": 1432,
+    "matched": 16
+  },
+  {
+    "vehicle": 3,
+    "before": 625,
+    "attributed": 36.0,
+    "revenue": 661,
+    "expense": 0,
+    "profit": 661,
+    "matched": 4
+  },
+  {
+    "vehicle": 4,
+    "before": 0,
+    "attributed": 6.43,
+    "revenue": 6.43,
+    "expense": 0,
+    "profit": 6.43,
+    "matched": 2
+  },
+  {
+    "vehicle": 13,
+    "before": 0,
+    "attributed": 1000.0,
+    "revenue": 1000,
+    "expense": 0,
+    "profit": 1000,
+    "matched": 1
+  }
+]

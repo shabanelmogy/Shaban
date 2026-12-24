@@ -1,0 +1,250 @@
+{
+  "utc": "2026-12-24T03:06:31.788Z",
+  "requests": [
+    {
+      "name": "vehicle0",
+      "ms": 797,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "vehicle2",
+      "ms": 552,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "vehicle3",
+      "ms": 300,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "vehicle4",
+      "ms": 297,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "vehicle13",
+      "ms": 295,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL45",
+      "ms": 304,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL46",
+      "ms": 308,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL162",
+      "ms": 346,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL163",
+      "ms": 306,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL164",
+      "ms": 299,
+      "status": 200,
+      "ok": true
+    },
+    {
+      "name": "GL165",
+      "ms": 334,
+      "status": 200,
+      "ok": true
+    }
+  ],
+  "reports": {
+    "vehicle0": {
+      "revenue": 3040,
+      "cost": 300,
+      "profit": 2740,
+      "lines": [
+        [
+          266,
+          282,
+          500,
+          0
+        ],
+        [
+          269,
+          282,
+          500,
+          0
+        ],
+        [
+          272,
+          282,
+          500,
+          0
+        ],
+        [
+          762,
+          3,
+          625,
+          0
+        ],
+        [
+          765,
+          341,
+          520,
+          0
+        ],
+        [
+          931,
+          2,
+          125,
+          0
+        ],
+        [
+          933,
+          2,
+          0,
+          100
+        ],
+        [
+          943,
+          2,
+          0,
+          100
+        ],
+        [
+          945,
+          2,
+          0,
+          100
+        ],
+        [
+          948,
+          2,
+          150,
+          0
+        ],
+        [
+          949,
+          2,
+          120,
+          0
+        ]
+      ]
+    },
+    "vehicle2": {
+      "revenue": 395,
+      "cost": 300,
+      "profit": 95,
+      "lines": [
+        [
+          931,
+          2,
+          125,
+          0
+        ],
+        [
+          933,
+          2,
+          0,
+          100
+        ],
+        [
+          943,
+          2,
+          0,
+          100
+        ],
+        [
+          945,
+          2,
+          0,
+          100
+        ],
+        [
+          948,
+          2,
+          150,
+          0
+        ],
+        [
+          949,
+          2,
+          120,
+          0
+        ]
+      ]
+    },
+    "vehicle3": {
+      "revenue": 625,
+      "cost": 0,
+      "profit": 625,
+      "lines": [
+        [
+          762,
+          3,
+          625,
+          0
+        ]
+      ]
+    },
+    "vehicle4": {
+      "revenue": 0,
+      "cost": 0,
+      "profit": 0,
+      "lines": []
+    },
+    "vehicle13": {
+      "revenue": 0,
+      "cost": 0,
+      "profit": 0,
+      "lines": []
+    },
+    "GL45": {
+      "debit": 0,
+      "credit": 7195,
+      "ending": -7195,
+      "lines": 4
+    },
+    "GL46": {
+      "debit": 0,
+      "credit": 1302,
+      "ending": -1302,
+      "lines": 7
+    },
+    "GL162": {
+      "debit": 0,
+      "credit": 55,
+      "ending": -55,
+      "lines": 1
+    },
+    "GL163": {
+      "debit": 28.57,
+      "credit": 1568,
+      "ending": -1539.43,
+      "lines": 9
+    },
+    "GL164": {
+      "debit": 0,
+      "credit": 158,
+      "ending": -158,
+      "lines": 5
+    },
+    "GL165": {
+      "debit": 0,
+      "credit": 22,
+      "ending": -22,
+      "lines": 3
+    }
+  }
+}
