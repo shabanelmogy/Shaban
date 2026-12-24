@@ -1,0 +1,202 @@
+{
+  "trialSites": {
+    "changed": [
+      {
+        "sha256": "FDDAB9638B374E941E3DB7AD241FD3E3447D148DCD41C076E84F872FE416B9F1",
+        "name": "src/app/modules/Administration/Settings/components/fields/fields.component.ts"
+      },
+      {
+        "sha256": "C63077ED2337B69188352192B53B2653D430C29D82816178DCC81B3037341B73",
+        "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.spec.ts"
+      },
+      {
+        "sha256": "9A7C9BE1E0AEAB6E1910B0FA0344C0B4CE5FECE9CC581E25068642DD8038A2B0",
+        "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.ts"
+      },
+      {
+        "sha256": "9F73EE55CBD00DB8A4D6F9BC4D58BA74EB9EBACBEEA6EFAF1962FF7CA124798D",
+        "name": "src/app/modules/Rental/Agreement/components/details/details.component.html"
+      },
+      {
+        "sha256": "52762A21876295A5B6547178475F741293E32EA90321B80C38301F36AA2D350D",
+        "name": "src/app/modules/Rental/Agreement/components/details/details.component.ts"
+      },
+      {
+        "sha256": "87321E2A991D6DD4D5A7E654293CA77550DD0DFDA1341A796D1DCFE6850CF58D",
+        "name": "src/app/modules/Rental/Agreement/components/details/master-agreement-source-access.spec.ts"
+      },
+      {
+        "sha256": "D99BEECE76745832B6FA64321F6E7191867795A4768F604C941ECEDCED065F9F",
+        "name": "src/app/modules/Rental/Agreement/models/billing-history.ts"
+      },
+      {
+        "sha256": "7E64AFAE803493FE36CB1838FC44C0FDF2E3D9F85BDD47219A85FF4FB73A4F7D",
+        "name": "src/app/modules/UserGuide/content/rental-guide.ts"
+      },
+      {
+        "sha256": "FCD9CB72DC609D958FBADC873CCACF40B19BCCD28AB032DCB5058F98E194EFE7",
+        "name": "src/app/modules/i18n/vocabs/ar.ts"
+      },
+      {
+        "sha256": "93CCD26F97F853F8981A577E84BFDE559F9C7512E35A29802BC1180EC185F0D2",
+        "name": "src/app/modules/i18n/vocabs/en.ts"
+      },
+      {
+        "sha256": "4280B04D35232F431B7CFFAEC726029B8FB31E6C4C0EC90CF096000D7320BFF0",
+        "name": "src/app/modules/shared/components/agreement-handover/agreement-handover.component.spec.ts"
+      },
+      {
+        "sha256": "90F5F52C4AAF23CD7F391E10127E4A110E7DFF3D77277C5986E4284FBCED1D88",
+        "name": "src/app/modules/shared/components/agreement-handover/agreement-handover.component.ts"
+      },
+      {
+        "sha256": "0E2E052DE2C44A07D159AD2822CC6C59CF1322D70EDD70DCF547A5E7F3EE03CC",
+        "name": "src/app/modules/shared/models/dropdown-select.ts"
+      },
+      {
+        "sha256": "45C93C6824F1F100186AB35A2E13C4A11402869683229EFD22354B4A8EF2E2DB",
+        "name": "SiGma.Business/Services/Rental/Agreements/RentalAgreementService.cs"
+      },
+      {
+        "sha256": "D25C431E268542EEBB720BFC93C85B2B044F3752B6420100D5F97AB057613B67",
+        "name": "SiGma.Business/Services/Customers/Shared/CustomerService.cs"
+      },
+      {
+        "sha256": "BA7B2D49472572ED62678E34FF3A7EC118A541DF1644F2BD28DFDA34219EBE0B",
+        "name": "SiGma.ServerAPI/Controller/RentalAgreementController.cs"
+      },
+      {
+        "sha256": "305476049BFD50107A68DC199967E59EC5355B215ACEF4B46C6DAAE3F83B7806",
+        "name": "SiGma.Business/Services/Shared/Agreements/AgreementHandoverPolicy.cs"
+      },
+      {
+        "sha256": "77093EBB9960CFE06B13315D0B81463C62EDD0218FC9573CF68A7EAC3557B748",
+        "name": "SiGma.Helpers/Dtos/DropdownDto.cs"
+      },
+      {
+        "sha256": "170F9E230FB286B2EC8E6EFBCA2BCDFCB8D204A67EFAC5F43E9FFFCB321C6368",
+        "name": "SiGma.ViewModels/ViewModels/RentalAgreement/RentalAgreementBillingHistoryVm.cs"
+      },
+      {
+        "sha256": "7030C0F9BA41088A6438BA86C039B1C4A42A1B6964B234280FA08F7CF8A45085",
+        "name": "SiGma.Helpers/Localization/Shared/GeneralMessage.resx"
+      },
+      {
+        "sha256": "2684AEC3FD01A858C9C8C60534D46B5D14DD2CD1AA9A471267CCED00BADF96EE",
+        "name": "SiGma.Helpers/Localization/Shared/GeneralMessage.ar-SA.resx"
+      },
+      {
+        "sha256": "B459B039793357AA171B7985345896150E8696B0CE8574A3C1170868B2A5BDCB",
+        "name": "tests/SiGma.BranchAccess.Tests/RentalWave2AuditTests.cs"
+      }
+    ],
+    "stagedServerAssemblies": {
+      "SiGma.Business.dll": "4958A9B637CC73E5E176555F3CFC96EA6F4CFBCFA80BEC81AF371CA08C0283EF",
+      "SiGma.ServerAPI.dll": "E610DBA7EC6695A1C1B0894B8989B4EC886FCCB689F80EA3608C7B1E4E258400",
+      "SiGma.Helpers.dll": "BB6DAE1183793794DC3CACA54A2592E4478B4E87FA96B3E387027C1BB6C3FB29",
+      "SiGma.Repos.dll": "1A46847695535DC78C4537B4EFFCC3D3AD4A3763FF5AFFF4C76B2CF9583CB044",
+      "SiGma.ViewModels.dll": "3F2366520FB12ABF733842AD301E5965A092F8ECCFB2D01CFCD07DE5348D7D83",
+      "SiGma.DataAccess.dll": "E8FC03ABB81A353D91583A3D728A0DEBB58024A25F4B8A239FCF6955F3C4A143"
+    },
+    "verifiedUi": {
+      "index.html": "4DB15B91AD17C9F58442CB11FE24A4B8AE4EBE2FCAFC9328B1956AB32E7486E3",
+      "chunk-A6SA74FG.js": "C229A0F51088E128E1D31ED28905F05C900D18AA795287220F463DEB135B6396",
+      "chunk-RTOBM57M.js": "08C072656ADF7C2048FB665E12C4FDEB1D46388ED6A9F51C7E71739DE88E0D2C",
+      "chunk-TZRFB56Q.js": "B722D684BD19340B23C4092D4309A03CC4AD86A25502D0C223580B0DDAD1504A",
+      "chunk-WMZR7YDJ.js": "907655CC654274B53267084BCFA8C07880A16196CB98AC35398ADE4798F63ADB",
+      "chunk-WORWDHFJ.js": "DC69389573FACF58BF48547990D41FBF54B095D108D8A8CD9A01B399D27A7AA6",
+      "main-D4BUDALM.js": "72D27E26A2F5469F7155EA1A82567BFA88F2C54611279FDB0DE4937FEC2E87F3"
+    },
+    "timeUtc": "2026-12-24T20:38:59.2736810Z",
+    "testsBE": "Passed!  - Failed:     0, Passed:    29, Skipped:     0, Total:    29, Duration: 2 m 19 s - SiGma.BranchAccess.Tests.dll (net10.0)",
+    "lintExit": 0,
+    "testsUI": "\u001b[32mTOTAL: 36 SUCCESS\u001b[39m",
+    "backendBase": "008b01e26cb075fba9f78edade21f1dc41dbedf9",
+    "server": "Published hassannla-002-site74 - changes 72, warnings 0",
+    "frontendBase": "729307980fe26352cd5e58c65084f1f42e577e19",
+    "ui": "Published hassannla-002-site75 - changes 1158, warnings 0",
+    "buildWarnings": 7
+  },
+  "uiFollowUp": {
+    "lintExit": 0,
+    "ui": "Published hassannla-002-site75 - changes 1158, warnings 0",
+    "frontendBase": "729307980fe26352cd5e58c65084f1f42e577e19",
+    "testsUI": "\u001b[32mTOTAL: 37 SUCCESS\u001b[39m",
+    "timeUtc": "2026-12-24T20:51:43.3689762Z",
+    "verifiedUi": {
+      "index.html": "C5E1AA8C4F6931C41319125F2944EE7570BA72830859CDD30238FBA6408BE18D",
+      "chunk-A6SA74FG.js": "C229A0F51088E128E1D31ED28905F05C900D18AA795287220F463DEB135B6396",
+      "chunk-BUZSUFB3.js": "E5BB76EC8128EE979D20C6F57884D068D0015366C56E91FF23C10C46C0ECB1D6",
+      "chunk-DFETY5PD.js": "7CD8BD04742F1E5A33A83A3A60551B43025BBCF443B38CCB832908105A530A3E",
+      "chunk-HMMSEWEH.js": "97EDCE2609C3F0955649C571C96877C548CD99D38E3F65D062F9119762C5DB9B",
+      "chunk-RTOBM57M.js": "08C072656ADF7C2048FB665E12C4FDEB1D46388ED6A9F51C7E71739DE88E0D2C",
+      "main-K7BMGU3E.js": "C2ADABCD101FF7A42B61BDDA68B4206C647F1B9F98BA8933E9664501699D8AE4"
+    },
+    "buildWarnings": 7,
+    "changed": [
+      {
+        "name": "src/app/modules/Administration/Settings/components/fields/fields.component.html",
+        "sha256": "9E0A953665BD2A459E47D4734D45845DEEF54925B5035F41B8D5FF79E6EBE35A"
+      },
+      {
+        "name": "src/app/modules/Administration/Settings/components/fields/fields.component.spec.ts",
+        "sha256": "C4EBB0BD5D40D025B823C092EE0B8CD2632A719A34D4577B95C5F6AE6C55BB65"
+      },
+      {
+        "name": "src/app/modules/Administration/Settings/components/fields/fields.component.ts",
+        "sha256": "FDDAB9638B374E941E3DB7AD241FD3E3447D148DCD41C076E84F872FE416B9F1"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.spec.ts",
+        "sha256": "C63077ED2337B69188352192B53B2653D430C29D82816178DCC81B3037341B73"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.ts",
+        "sha256": "9A7C9BE1E0AEAB6E1910B0FA0344C0B4CE5FECE9CC581E25068642DD8038A2B0"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/components/details/details.component.html",
+        "sha256": "9F73EE55CBD00DB8A4D6F9BC4D58BA74EB9EBACBEEA6EFAF1962FF7CA124798D"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/components/details/details.component.ts",
+        "sha256": "7D0E5E6827D2C5AC592B8BB1F87D12E3E8E54C6CA75CF69A15502091C45D63EA"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/components/details/master-agreement-source-access.spec.ts",
+        "sha256": "87321E2A991D6DD4D5A7E654293CA77550DD0DFDA1341A796D1DCFE6850CF58D"
+      },
+      {
+        "name": "src/app/modules/Rental/Agreement/models/billing-history.ts",
+        "sha256": "D99BEECE76745832B6FA64321F6E7191867795A4768F604C941ECEDCED065F9F"
+      },
+      {
+        "name": "src/app/modules/UserGuide/content/rental-guide.ts",
+        "sha256": "7E64AFAE803493FE36CB1838FC44C0FDF2E3D9F85BDD47219A85FF4FB73A4F7D"
+      },
+      {
+        "name": "src/app/modules/i18n/vocabs/ar.ts",
+        "sha256": "83A130CE9AC6360DA32721FF783BCEA835A1865071D5C8ED7760A600107374F3"
+      },
+      {
+        "name": "src/app/modules/i18n/vocabs/en.ts",
+        "sha256": "55333E20A22087B298E307BD94FCA8FA86D9E52A1D69B39CF3400B09598867CD"
+      },
+      {
+        "name": "src/app/modules/shared/components/agreement-handover/agreement-handover.component.spec.ts",
+        "sha256": "4280B04D35232F431B7CFFAEC726029B8FB31E6C4C0EC90CF096000D7320BFF0"
+      },
+      {
+        "name": "src/app/modules/shared/components/agreement-handover/agreement-handover.component.ts",
+        "sha256": "90F5F52C4AAF23CD7F391E10127E4A110E7DFF3D77277C5986E4284FBCED1D88"
+      },
+      {
+        "name": "src/app/modules/shared/models/dropdown-select.ts",
+        "sha256": "0E2E052DE2C44A07D159AD2822CC6C59CF1322D70EDD70DCF547A5E7F3EE03CC"
+      }
+    ]
+  },
+  "checklistSwagger": 200,
+  "anonymousChecklist": 401,
+  "scope": "Site 74 staged DLLs and served site 75 bundle hashes. No settings writes. Focused tests only."
+}

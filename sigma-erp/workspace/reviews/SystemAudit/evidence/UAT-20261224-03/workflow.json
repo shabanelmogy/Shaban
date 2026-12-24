@@ -1,0 +1,454 @@
+{
+  "booking": "DBN-0015",
+  "initial": {
+    "bundle": "main-D4BUDALM.js",
+    "summary": [
+      {
+        "name": "125",
+        "width": 1366,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "125",
+        "width": 390,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "126-open",
+        "width": 1366,
+        "ref": false,
+        "remaining": true,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "126-open",
+        "width": 390,
+        "ref": false,
+        "remaining": true,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "126-closed",
+        "width": 1366,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "126-closed",
+        "width": 390,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      }
+    ],
+    "amounts": [
+      {
+        "tag": "prefill",
+        "width": 1366,
+        "advance": "0",
+        "deposit": "0",
+        "required": [
+          true,
+          true
+        ],
+        "advanceError": false,
+        "depositError": false,
+        "posted": 0,
+        "overflow": 0
+      },
+      {
+        "tag": "bothZero",
+        "width": 1366,
+        "advance": "0",
+        "deposit": "0",
+        "required": [
+          true,
+          true
+        ],
+        "advanceError": true,
+        "depositError": true,
+        "posted": 0,
+        "overflow": 0
+      },
+      {
+        "tag": "missingAdvance",
+        "width": 1366,
+        "advance": "0",
+        "deposit": "250",
+        "required": [
+          true,
+          true
+        ],
+        "advanceError": true,
+        "depositError": false,
+        "posted": 0,
+        "overflow": 0
+      },
+      {
+        "tag": "missingDeposit",
+        "width": 390,
+        "advance": "100",
+        "deposit": "0",
+        "required": [
+          true,
+          true
+        ],
+        "advanceError": false,
+        "depositError": true,
+        "posted": 0,
+        "overflow": 0
+      },
+      {
+        "tag": "valid",
+        "width": 390,
+        "advance": "100",
+        "deposit": "250",
+        "required": [
+          true,
+          true
+        ],
+        "advanceError": false,
+        "depositError": true,
+        "posted": 0,
+        "overflow": 0
+      }
+    ],
+    "settings": "Mandatory Fields\nAdditional Fields\nMandatory Fields\nMandatory Fields\nAdvance Payment Individual Customer\nReturn Date\nDeposit (Individual Customer)",
+    "switches": [
+      [
+        "agr_advancePaymentIndividualCustomerMandatory",
+        true
+      ],
+      [
+        "agr_depositIndividualCustomer",
+        true
+      ]
+    ],
+    "draft": true,
+    "reports": {
+      "tax": [
+        {
+          "key": "Invoice:261:5.000000",
+          "date": "2026-12-24T00:00:00",
+          "type": "Invoice",
+          "voucherNo": "INV-72",
+          "rate": 5,
+          "tax": "22.50",
+          "currencyCode": "AED",
+          "decimalPlaces": 2,
+          "issue": null
+        }
+      ],
+      "cash": {
+        "reconciled": true,
+        "difference": 0,
+        "unresolved": 0
+      },
+      "remaining": [
+        {
+          "targetJournalVoucherDetailId": 1024,
+          "due": "52.5"
+        }
+      ]
+    }
+  },
+  "finalCheck": {
+    "bundle": "main-K7BMGU3E.js",
+    "settings": "Mandatory Fields\nAdditional Fields\nMandatory Fields\nMandatory Fields\n\nFor individual rentals, each enabled advance or refundable deposit option requires a positive expected amount at handover. You can save a draft first. Record payments with separate receipts.\n\nAdvance Payment Individual Customer\nReturn Date\nDeposit (Individual Customer)",
+    "checked": [
+      [
+        "agr_advancePaymentIndividualCustomerMandatory",
+        true
+      ],
+      [
+        "agr_depositIndividualCustomer",
+        true
+      ]
+    ],
+    "sizes": [
+      {
+        "width": 1366,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      },
+      {
+        "width": 390,
+        "ref": true,
+        "remaining": false,
+        "amount": true,
+        "collect": 0,
+        "overflow": [
+          0,
+          0
+        ]
+      }
+    ],
+    "initial": {
+      "tag": "initial",
+      "width": 1366,
+      "required": [
+        true,
+        true
+      ],
+      "values": [
+        "0",
+        "0"
+      ],
+      "advanceError": true,
+      "depositError": true,
+      "postCount": 0
+    },
+    "correctedAdvance": {
+      "tag": "correctedAdvance",
+      "width": 1366,
+      "required": [
+        true,
+        true
+      ],
+      "values": [
+        "100",
+        "0"
+      ],
+      "advanceError": false,
+      "depositError": true,
+      "postCount": 0
+    },
+    "correctedBoth": {
+      "tag": "correctedBoth",
+      "width": 390,
+      "required": [
+        true,
+        true
+      ],
+      "values": [
+        "100",
+        "250"
+      ],
+      "advanceError": false,
+      "depositError": false,
+      "postCount": 0
+    },
+    "company": {
+      "tag": "company",
+      "width": 1366,
+      "required": [
+        false,
+        false
+      ],
+      "values": [
+        "0",
+        "0"
+      ],
+      "advanceError": false,
+      "depositError": false,
+      "postCount": 0
+    },
+    "restore": 2,
+    "errors": 0,
+    "writes": [
+      [
+        "/CurrentBranch/Mine",
+        200
+      ]
+    ]
+  },
+  "posts": [
+    {
+      "route": "/Booking",
+      "status": 200,
+      "at": "2026-12-24T20:40:34.771Z"
+    },
+    {
+      "route": "/Booking/22/confirm",
+      "status": 200,
+      "at": "2026-12-24T20:40:43.311Z"
+    },
+    {
+      "route": "/RentalAgreement/handover",
+      "status": 200,
+      "at": "2026-12-24T20:41:24.316Z"
+    },
+    {
+      "route": "/RentalAgreement/126/close",
+      "status": 200,
+      "at": "2026-12-24T20:42:59.354Z"
+    },
+    {
+      "route": "/RentalAgreement/126/settlement/approve",
+      "status": 200,
+      "at": "2026-12-24T20:43:20.186Z"
+    },
+    {
+      "route": "/DocumentApproval/documents/Invoice/261/decision",
+      "status": 200,
+      "at": "2026-12-24T20:43:44.134Z"
+    },
+    {
+      "route": "/Receipt",
+      "status": 200,
+      "at": "2026-12-24T20:44:23.573Z"
+    },
+    {
+      "route": "/Receipt/120/approval",
+      "status": 200,
+      "at": "2026-12-24T20:44:36.750Z"
+    }
+  ],
+  "atHandover": [
+    {
+      "agreement": 126,
+      "SourceBookingId": 22,
+      "bookingAdvance": 0.0,
+      "bookingDeposit": 0.0,
+      "Advance": 100.0,
+      "Deposit": 250.0,
+      "TotalCharges": 472.5,
+      "BranchId": 20,
+      "VehicleId": 340,
+      "CustomerId": 115,
+      "ActualKMs": null,
+      "ActualReturnDateAndTime": null,
+      "SettlementStatus": 0,
+      "documents": 2,
+      "receipts": 0
+    }
+  ],
+  "afterClose": [
+    {
+      "agreement": 126,
+      "SourceBookingId": 22,
+      "bookingAdvance": 0.0,
+      "bookingDeposit": 0.0,
+      "Advance": 100.0,
+      "Deposit": 250.0,
+      "TotalCharges": 472.5,
+      "BranchId": 20,
+      "VehicleId": 340,
+      "CustomerId": 115,
+      "ActualKMs": "7650",
+      "ActualReturnDateAndTime": "2026-12-24T20:27:00",
+      "SettlementStatus": 3,
+      "documents": 2,
+      "receipts": 1
+    }
+  ],
+  "opened": {
+    "tag": "opened",
+    "id": 126,
+    "isClosed": false,
+    "total": 472.5,
+    "due": 0,
+    "held": 0,
+    "heldOnBooking": 0,
+    "expected": 250,
+    "remaining": 250,
+    "invoices": []
+  },
+  "draft": {
+    "tag": "draft",
+    "id": 126,
+    "isClosed": true,
+    "total": 472.5,
+    "due": 0,
+    "held": 0,
+    "heldOnBooking": 0,
+    "expected": 250,
+    "remaining": 250,
+    "status": 2,
+    "invoices": [
+      {
+        "invoiceId": 261,
+        "invoiceNo": "INV-72",
+        "isApproved": false,
+        "amount": 450,
+        "tax": 22.5,
+        "openReceivable": null
+      }
+    ]
+  },
+  "invoiced": {
+    "tag": "postedBill",
+    "id": 126,
+    "isClosed": true,
+    "total": 472.5,
+    "due": 472.5,
+    "held": 0,
+    "heldOnBooking": 0,
+    "expected": 250,
+    "remaining": 250,
+    "status": 3,
+    "invoices": [
+      {
+        "invoiceId": 261,
+        "invoiceNo": "INV-72",
+        "isApproved": true,
+        "amount": 450,
+        "tax": 22.5,
+        "openReceivable": 472.5
+      }
+    ]
+  },
+  "paid": {
+    "tag": "paid",
+    "id": 126,
+    "isClosed": true,
+    "total": 472.5,
+    "due": 0,
+    "held": 0,
+    "heldOnBooking": 0,
+    "expected": 250,
+    "remaining": 250,
+    "status": 3,
+    "invoices": [
+      {
+        "invoiceId": 261,
+        "invoiceNo": "INV-72",
+        "isApproved": true,
+        "amount": 450,
+        "tax": 22.5,
+        "openReceivable": 0
+      }
+    ]
+  }
+}
