@@ -1,0 +1,52 @@
+{
+  "hostDesktop": {
+    "width": 1280,
+    "height": 720,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  },
+  "hostPhone": {
+    "width": 390,
+    "height": 844,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  },
+  "postedPhone": {
+    "width": 390,
+    "height": 844,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  },
+  "postedDesktop": {
+    "width": 1366,
+    "height": 768,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  },
+  "confirmDesktop": {
+    "width": 1366,
+    "height": 768,
+    "hit": true,
+    "gap": 312.5,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "bill": 10,
+  "plan": 6,
+  "installment": 87,
+  "date": "2026-12-24",
+  "amount": 521.33,
+  "attempts": [
+    {
+      "utc": "2026-12-24T04:36:05.360Z",
+      "sameId": true,
+      "status": 200,
+      "ok": true,
+      "paymentId": 79,
+      "lostResponse": true,
+      "msg": "The installment was paid successfully."
+    },
+    {
+      "utc": "2026-12-24T04:36:36.875Z",
+      "sameId": true,
+      "status": 200,
+      "ok": true,
+      "paymentId": 79,
+      "lostResponse": false,
+      "msg": "The installment was paid successfully."
+    }
+  ],
+  "mismatch": {
+    "status": 409,
+    "ok": false,
+    "id": null,
+    "msg": "The installment payment or request has changed. Refresh the bill before continuing.",
+    "ms": 575
+  },
+  "rows": [
+    {
+      "id": 85,
+      "canPay": false,
+      "paymentId": 21,
+      "status": 0
+    },
+    {
+      "id": 86,
+      "canPay": false,
+      "paymentId": 22,
+      "status": 0
+    },
+    {
+      "id": 87,
+      "canPay": false,
+      "paymentId": 79,
+      "status": 0
+    },
+    {
+      "id": 88,
+      "canPay": true,
+      "paymentId": null,
+      "status": 1
+    }
+  ]
+}

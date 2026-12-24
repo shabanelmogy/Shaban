@@ -1,0 +1,87 @@
+[
+  {
+    "name": "hostDesktop",
+    "at": "2026-12-24T04:44:30.324Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/GetById/249",
+        200
+      ],
+      [
+        "GET",
+        "/EquipmentRentalInvoice/249/finance",
+        200
+      ]
+    ]
+  },
+  {
+    "name": "hostPhone",
+    "at": "2026-12-24T04:44:36.184Z",
+    "requests": []
+  },
+  {
+    "name": "approval",
+    "at": "2026-12-24T04:44:46.678Z",
+    "requests": [
+      [
+        "GET",
+        "/DocumentApproval/documents/EquipmentRentalInvoice/249",
+        200
+      ]
+    ]
+  },
+  {
+    "name": "postedPhone",
+    "at": "2026-12-24T04:45:25.530Z",
+    "requests": [
+      [
+        "POST",
+        "/DocumentApproval/documents/EquipmentRentalInvoice/249/decision",
+        200
+      ],
+      [
+        "GET",
+        "/EquipmentRentalInvoice/249/finance",
+        200
+      ]
+    ]
+  },
+  {
+    "name": "postedDesktop",
+    "at": "2026-12-24T04:45:46.491Z",
+    "requests": []
+  },
+  {
+    "name": "confirmDesktop",
+    "at": "2026-12-24T04:45:47.880Z",
+    "requests": []
+  },
+  {
+    "name": "afterVoid",
+    "at": "2026-12-24T04:45:53.923Z",
+    "requests": [
+      [
+        "POST",
+        "/EquipmentRentalInvoice/249/void",
+        200
+      ],
+      [
+        "GET",
+        "/EquipmentRentalInvoice/249/finance",
+        200
+      ]
+    ]
+  },
+  {
+    "name": "reeligible",
+    "at": "2026-12-24T04:46:07.900Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/due",
+        200
+      ]
+    ]
+  }
+]

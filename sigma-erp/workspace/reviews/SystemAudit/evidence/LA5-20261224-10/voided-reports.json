@@ -1,0 +1,100 @@
+{
+  "label": "voided",
+  "ledgers": [
+    {
+      "acct": 193,
+      "branch": 2,
+      "date": "2026-12-22",
+      "debit": "0",
+      "credit": "0",
+      "matched": []
+    },
+    {
+      "acct": 45,
+      "branch": 2,
+      "date": "2026-12-22",
+      "debit": "0",
+      "credit": "0",
+      "matched": []
+    },
+    {
+      "acct": 37,
+      "branch": 2,
+      "date": "2026-12-22",
+      "debit": "0",
+      "credit": "31.25",
+      "matched": []
+    },
+    {
+      "acct": 169,
+      "branch": 20,
+      "date": "2026-12-24",
+      "debit": "486.09",
+      "credit": "0",
+      "matched": [
+        [
+          312,
+          951,
+          "486.09",
+          "0"
+        ]
+      ]
+    },
+    {
+      "acct": 66,
+      "branch": 20,
+      "date": "2026-12-24",
+      "debit": "35.24",
+      "credit": "0",
+      "matched": [
+        [
+          312,
+          952,
+          "35.24",
+          "0"
+        ]
+      ]
+    },
+    {
+      "acct": 219,
+      "branch": 20,
+      "date": "2026-12-24",
+      "debit": "0",
+      "credit": "521.33",
+      "matched": [
+        [
+          312,
+          953,
+          "0",
+          "521.33"
+        ]
+      ]
+    }
+  ],
+  "balances": [
+    {
+      "branch": 2,
+      "date": "2026-12-22",
+      "dr": 656.25,
+      "cr": 656.25
+    },
+    {
+      "branch": 20,
+      "date": "2026-12-24",
+      "dr": 521.33,
+      "cr": 521.33
+    }
+  ],
+  "cash": {
+    "balanced": true,
+    "end": 65645.63,
+    "warnings": 0
+  },
+  "finance": {
+    "id": 249,
+    "status": "Voided",
+    "jv": 313,
+    "canVoid": false,
+    "canReceive": false
+  }
+}

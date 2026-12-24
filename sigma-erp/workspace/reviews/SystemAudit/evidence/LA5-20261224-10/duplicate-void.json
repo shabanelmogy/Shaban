@@ -1,0 +1,9 @@
+{
+  "status": 400,
+  "ok": false,
+  "id": null,
+  "msg": "The invoice state no longer allows this action. Reload the list and review it.",
+  "ms": 549,
+  "state": "Voided",
+  "journal": 313
+}

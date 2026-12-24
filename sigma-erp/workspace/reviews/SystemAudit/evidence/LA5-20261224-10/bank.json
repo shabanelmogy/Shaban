@@ -1,0 +1,208 @@
+[
+  {
+    "op": "october start",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 638,
+    "ledger": 957.34,
+    "last": 0,
+    "can": true,
+    "diff": 957.34,
+    "lines": [
+      [
+        923,
+        2000,
+        0
+      ],
+      [
+        185,
+        0,
+        521.33
+      ],
+      [
+        188,
+        0,
+        521.33
+      ]
+    ]
+  },
+  {
+    "op": "one cent mismatch",
+    "status": 400,
+    "ok": false,
+    "id": null,
+    "msg": "The previously matched balance plus the selected debit minus credit must equal the bank statement closing balance.",
+    "ms": 528
+  },
+  {
+    "op": "october",
+    "status": 200,
+    "ok": true,
+    "id": 1,
+    "msg": "Bank reconciliation completed successfully.",
+    "ms": 1184
+  },
+  {
+    "op": "after october",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 1744,
+    "ledger": 9436.01,
+    "last": 957.34,
+    "can": true,
+    "diff": 8478.67,
+    "lines": [
+      [
+        292,
+        10000,
+        0
+      ],
+      [
+        677,
+        0,
+        1000
+      ],
+      [
+        953,
+        0,
+        521.33
+      ]
+    ]
+  },
+  {
+    "op": "dec A",
+    "status": 200,
+    "ok": true,
+    "id": 2,
+    "msg": "Bank reconciliation completed successfully.",
+    "ms": 734
+  },
+  {
+    "op": "dec B",
+    "status": 400,
+    "ok": false,
+    "id": null,
+    "msg": "One or more selected transactions have already been reconciled. Refresh the session and review the selection.",
+    "ms": 766
+  },
+  {
+    "op": "after concurrent matching",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 358,
+    "ledger": 9436.01,
+    "last": 9436.01,
+    "can": true,
+    "diff": 0,
+    "lines": []
+  },
+  {
+    "op": "void 1",
+    "status": 400,
+    "ok": false,
+    "id": null,
+    "msg": "Void the latest active reconciliation for this GL account first.",
+    "ms": 742
+  },
+  {
+    "op": "void 2",
+    "status": 200,
+    "ok": true,
+    "id": 2,
+    "msg": "Reconciliation voided. Its transactions are available for matching again; the original journal entries are unchanged.",
+    "ms": 399
+  },
+  {
+    "op": "released",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 339,
+    "ledger": 9436.01,
+    "last": 957.34,
+    "can": true,
+    "diff": 8478.67,
+    "lines": [
+      [
+        292,
+        10000,
+        0
+      ],
+      [
+        677,
+        0,
+        1000
+      ],
+      [
+        953,
+        0,
+        521.33
+      ]
+    ]
+  },
+  {
+    "op": "replacement",
+    "status": 200,
+    "ok": true,
+    "id": 3,
+    "msg": "Bank reconciliation completed successfully.",
+    "ms": 348
+  },
+  {
+    "op": "final",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 452,
+    "ledger": 9436.01,
+    "last": 9436.01,
+    "can": true,
+    "diff": 0,
+    "lines": []
+  },
+  {
+    "op": "report",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 609,
+    "rows": [
+      {
+        "id": 3,
+        "date": "2026-12-24T00:00:00",
+        "reconciledBalance": 9436.01,
+        "pendingEntriesBalance": 0,
+        "ledgerBalance": 9436.01,
+        "isReconciled": true,
+        "isVoided": false,
+        "canVoid": true,
+        "hasBalanceSnapshot": true
+      },
+      {
+        "id": 2,
+        "date": "2026-12-24T00:00:00",
+        "reconciledBalance": 9436.01,
+        "pendingEntriesBalance": 0,
+        "ledgerBalance": 9436.01,
+        "isReconciled": true,
+        "isVoided": true,
+        "canVoid": false,
+        "hasBalanceSnapshot": true
+      },
+      {
+        "id": 1,
+        "date": "2026-10-22T00:00:00",
+        "reconciledBalance": 957.34,
+        "pendingEntriesBalance": 0,
+        "ledgerBalance": 957.34,
+        "isReconciled": true,
+        "isVoided": false,
+        "canVoid": false,
+        "hasBalanceSnapshot": true
+      }
+    ]
+  }
+]

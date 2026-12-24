@@ -1,0 +1,21 @@
+{
+  "site": 75,
+  "sourceBase": "6634ca1e812c9da5cb42142b3f59435ed2580812",
+  "changes": 1158,
+  "deployWarnings": 0,
+  "verified": [
+    {
+      "name": "index.html",
+      "sha256": "1F64F4CEFC6FEEF547C29AA9902611D97698D5350B0FB98EA49653CACBBCC298",
+      "matched": true
+    },
+    {
+      "name": "main-25IFXWMW.js",
+      "sha256": "03ACD7575773749D9E0E5E27DC3EE4119BC56F7B7ED73409D3B05B8F2361B3A1",
+      "matched": true
+    }
+  ],
+  "angularTests": "TOTAL: 15 SUCCESS",
+  "buildWarnings": 7,
+  "lintExit": 0
+}

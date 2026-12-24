@@ -1,0 +1,139 @@
+[
+  {
+    "op": "agreement",
+    "status": 200,
+    "ok": true,
+    "id": 4,
+    "msg": "Master agreement created successfully.",
+    "ms": 1492
+  },
+  {
+    "op": "approve agreement",
+    "status": 200,
+    "ok": true,
+    "id": 4,
+    "msg": "Master agreement approved successfully.",
+    "ms": 853
+  },
+  {
+    "op": "delivery",
+    "status": 200,
+    "ok": true,
+    "id": 2,
+    "msg": "Added Successfully",
+    "ms": 891
+  },
+  {
+    "op": "hours",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "msg": "The daily time sheets were saved successfully.",
+    "ms": 835
+  },
+  {
+    "op": "time approval",
+    "status": 200,
+    "ok": true,
+    "id": 1,
+    "msg": "Updated Successfully",
+    "ms": 840
+  },
+  {
+    "op": "due",
+    "at": "2026-12-24T04:32:32.080Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/due",
+        200
+      ],
+      [
+        "GET",
+        "/EquipmentRentalInvoice/due",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "generated",
+    "at": "2026-12-24T04:32:39.716Z",
+    "requests": [
+      [
+        "POST",
+        "/EquipmentRentalInvoice/generate-due",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "inv249",
+    "at": "2026-12-24T04:32:47.323Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/GetById/249",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "draft249",
+    "at": "2026-12-24T04:32:57.324Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/249/finance",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "lost",
+    "at": "2026-12-24T04:36:16.846Z",
+    "requests": [
+      [
+        "GET",
+        "/Bill/10/loan-payment-plan",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "recovered",
+    "at": "2026-12-24T04:36:45.933Z",
+    "requests": [
+      [
+        "POST",
+        "/Bill/10/installments/87/pay",
+        200
+      ],
+      [
+        "GET",
+        "/Bill/10/loan-payment-plan",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "localDesktop",
+    "at": "2026-12-24T04:39:22.922Z",
+    "requests": [
+      [
+        "GET",
+        "/EquipmentRentalInvoice/GetById/249",
+        200
+      ],
+      [
+        "GET",
+        "/EquipmentRentalInvoice/249/finance",
+        200
+      ]
+    ]
+  },
+  {
+    "op": "localPhone",
+    "at": "2026-12-24T04:39:31.035Z",
+    "requests": []
+  }
+]

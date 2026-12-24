@@ -1,0 +1,22 @@
+{
+  "localDesktop": {
+    "width": 1280,
+    "height": 720,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  },
+  "localPhone": {
+    "width": 390,
+    "height": 844,
+    "hit": true,
+    "gap": 10,
+    "overflow": 0,
+    "dateKey": false,
+    "dateLabel": true,
+    "bundle": "/main-25IFXWMW.js"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "loans": {
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 557,
+    "rows": [
+      {
+        "id": 6,
+        "billId": 10,
+        "emi": "521.33",
+        "loan": "17499.5",
+        "loanPaid": "1458.27",
+        "loanDue": "16041.23",
+        "interest": "1268.71",
+        "interestPaid": "105.72",
+        "interestDue": "1162.99",
+        "status": "3/36",
+        "currencyCode": "AED"
+      }
+    ]
+  },
+  "details": {
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 333,
+    "rows": [
+      {
+        "id": 6,
+        "billId": 10,
+        "emi": "521.33",
+        "loan": "17499.5",
+        "loanPaid": "1458.27",
+        "loanDue": "16041.23",
+        "interest": "1268.71",
+        "interestPaid": "105.72",
+        "interestDue": "1162.99",
+        "status": "3/36",
+        "currencyCode": "AED"
+      }
+    ]
+  },
+  "emis": {
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 399,
+    "rows": [
+      {
+        "id": 85,
+        "billId": 10,
+        "interest": "35.24",
+        "principal": "486.09",
+        "status": 0,
+        "currencyCode": "AED"
+      },
+      {
+        "id": 86,
+        "billId": 10,
+        "interest": "35.24",
+        "principal": "486.09",
+        "status": 0,
+        "currencyCode": "AED"
+      },
+      {
+        "id": 87,
+        "billId": 10,
+        "interest": "35.24",
+        "principal": "486.09",
+        "status": 0,
+        "currencyCode": "AED"
+      },
+      {
+        "id": 88,
+        "billId": 10,
+        "interest": "35.24",
+        "principal": "486.09",
+        "status": 1,
+        "currencyCode": "AED"
+      }
+    ]
+  }
+}
