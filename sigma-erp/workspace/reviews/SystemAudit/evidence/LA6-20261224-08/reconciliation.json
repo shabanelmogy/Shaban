@@ -1,0 +1,374 @@
+{
+  "subscription": 1007,
+  "vatAccount": 37,
+  "year": 2026,
+  "vatLines": [
+    {
+      "kind": "CreditNote",
+      "doc": 58,
+      "journal": 19,
+      "line": 52,
+      "signedVat": -5.0
+    },
+    {
+      "kind": "CreditNote",
+      "doc": 64,
+      "journal": 74,
+      "line": 208,
+      "signedVat": -100.0,
+      "matchedReports": [
+        "notes"
+      ]
+    },
+    {
+      "kind": "CreditNote",
+      "doc": 71,
+      "journal": 81,
+      "line": 238,
+      "signedVat": -1.43,
+      "matchedReports": [
+        "notes"
+      ]
+    },
+    {
+      "kind": "CreditNote",
+      "doc": 72,
+      "journal": 82,
+      "line": 241,
+      "signedVat": -100.0,
+      "matchedReports": [
+        "notes"
+      ]
+    },
+    {
+      "kind": "CreditNote",
+      "doc": 78,
+      "journal": 330,
+      "line": 1007,
+      "signedVat": -1.25,
+      "matchedReports": [
+        "monthly",
+        "notes"
+      ]
+    },
+    {
+      "kind": "CreditNote",
+      "doc": 79,
+      "journal": 335,
+      "line": 1017,
+      "signedVat": -1.5,
+      "matchedReports": [
+        "monthly",
+        "notes"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 195,
+      "journal": 90,
+      "line": 267,
+      "signedVat": 25.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 196,
+      "journal": 91,
+      "line": 270,
+      "signedVat": 25.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 197,
+      "journal": 92,
+      "line": 273,
+      "signedVat": 25.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 199,
+      "journal": 93,
+      "line": 276,
+      "signedVat": 50.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 200,
+      "journal": 94,
+      "line": 279,
+      "signedVat": 50.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 201,
+      "journal": 95,
+      "line": 282,
+      "signedVat": 100.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 241,
+      "journal": 269,
+      "line": 760,
+      "signedVat": 23.4,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 242,
+      "journal": 270,
+      "line": 763,
+      "signedVat": 31.25,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 243,
+      "journal": 271,
+      "line": 768,
+      "signedVat": 27.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 246,
+      "journal": 304,
+      "line": 932,
+      "signedVat": 6.25,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 248,
+      "journal": 311,
+      "line": 950,
+      "signedVat": 13.5,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 250,
+      "journal": 315,
+      "line": 961,
+      "signedVat": 23.4,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 251,
+      "journal": 317,
+      "line": 967,
+      "signedVat": 23.4,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 252,
+      "journal": 319,
+      "line": 973,
+      "signedVat": 26.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 253,
+      "journal": 321,
+      "line": 979,
+      "signedVat": 23.4,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 254,
+      "journal": 323,
+      "line": 984,
+      "signedVat": 1.25,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 255,
+      "journal": 325,
+      "line": 989,
+      "signedVat": 1.25,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 256,
+      "journal": 327,
+      "line": 994,
+      "signedVat": 5.0,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 257,
+      "journal": 333,
+      "line": 1013,
+      "signedVat": 2.5,
+      "matchedReports": [
+        "monthly"
+      ]
+    },
+    {
+      "kind": "Invoice",
+      "doc": 258,
+      "journal": 337,
+      "line": 1026,
+      "signedVat": 2.5,
+      "matchedReports": [
+        "monthly"
+      ]
+    }
+  ],
+  "ledgerTotalsAndIdsUnchanged": true,
+  "unapprovedException": {
+    "journal": 19,
+    "journalStatus": 1,
+    "posted": true,
+    "generated": false,
+    "note": 58,
+    "noteStatus": 1,
+    "branch": 2,
+    "vatLine": 52,
+    "vat": 5.0
+  },
+  "supplier": {
+    "branch": 2,
+    "bill": 15,
+    "submitted": 125,
+    "mid": {
+      "id": 36,
+      "remaining": 875,
+      "tb": [
+        499724.6,
+        499724.6
+      ]
+    },
+    "activeLines": [
+      {
+        "note": 36,
+        "noteVoided": false,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": false,
+        "line": 1027,
+        "account": 111,
+        "dr": 0.0,
+        "cr": 62.5
+      },
+      {
+        "note": 36,
+        "noteVoided": false,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": false,
+        "line": 1028,
+        "account": 111,
+        "dr": 0.0,
+        "cr": 62.5
+      },
+      {
+        "note": 36,
+        "noteVoided": false,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": false,
+        "line": 1029,
+        "account": 169,
+        "dr": 125.0,
+        "cr": 0.0
+      }
+    ],
+    "cancelledLines": [
+      {
+        "note": 36,
+        "noteVoided": true,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": true,
+        "line": 1027,
+        "account": 111,
+        "dr": 0.0,
+        "cr": 62.5
+      },
+      {
+        "note": 36,
+        "noteVoided": true,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": true,
+        "line": 1028,
+        "account": 111,
+        "dr": 0.0,
+        "cr": 62.5
+      },
+      {
+        "note": 36,
+        "noteVoided": true,
+        "journal": 338,
+        "posted": true,
+        "journalVoided": true,
+        "line": 1029,
+        "account": 169,
+        "dr": 125.0,
+        "cr": 0.0
+      }
+    ],
+    "afterVoid": {
+      "id": 36,
+      "remaining": 1000,
+      "tb": [
+        499599.6,
+        499599.6
+      ],
+      "annualRows": 0
+    },
+    "finalLedgerExcludesLines": [
+      1027,
+      1029
+    ]
+  }
+}

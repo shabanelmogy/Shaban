@@ -1,0 +1,22 @@
+{
+  "hosted": {
+    "result": "Published hassannla-002-site75 - changes 1158, warnings 0",
+    "site": 75,
+    "files": {
+      "index.html": "E0F1737F1F2DDFEEC8875D9433E52460139B9E848BB1DC76D326694BEF201CC0",
+      "main-C2LN7L6X.js": "F4BCD8654EB596F1ED04F97F647AC9D937AB91A1C1860E22FE26B3B7E66E3BDF",
+      "chunk-DLQJHEAW.js": "AF034802E6C293DDE69032CDD8DBE0F30A3ABB7D410BCAC1B6E85A1B11143D5E",
+      "chunk-ALCRKVFU.js": "4D8F1F36BBECF2134C632C95377EFF5EE2E84AFC0BC5B5F90EEF8C7CA94DD58F"
+    },
+    "timeUtc": "2026-12-24T18:50:05.2987907Z",
+    "buildWarnings": 7,
+    "commit": "52ce9ff3ae4dcb9e161284344e373b00ebd17784"
+  },
+  "scope": "site 75 only",
+  "tests": "ng test --watch=false --browsers=ChromeHeadless --include=src/app/modules/Reports/TaxCollection/tax-collection.component.spec.ts",
+  "before": "3 failed, 4 passed",
+  "after": "7 passed",
+  "lint": "ESLint on the three changed files passed",
+  "build": "npm run build:hosted",
+  "buildExit": 0
+}

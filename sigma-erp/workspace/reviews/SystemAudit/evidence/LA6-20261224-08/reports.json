@@ -1,0 +1,204 @@
+{
+  "testedAt": "2026-12-24",
+  "route": "Reports/TaxCollection",
+  "en": [
+    1366,
+    768
+  ],
+  "ar": [
+    390,
+    844
+  ],
+  "listNavigation": [
+    {
+      "mod": "CreditNote",
+      "shown": "01/11/2026 - 30/11/2026",
+      "fromDate": "2026-11-01",
+      "toDate": "2026-11-30",
+      "status": 200,
+      "rows": 3,
+      "amounts": [
+        "-100.000000",
+        "-1.43",
+        "-100.000000"
+      ]
+    },
+    {
+      "mod": "DebitNote",
+      "shown": "01/11/2026 - 30/11/2026",
+      "fromDate": "2026-11-01",
+      "toDate": "2026-11-30",
+      "status": 200,
+      "rows": 0,
+      "amounts": []
+    }
+  ],
+  "before": [
+    {
+      "view": "ennotes",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 2,
+      "printedRows": 2,
+      "excelRows": 2,
+      "pages": 1,
+      "vatAED": "-2.75",
+      "pdfSha256": "9804d25ea55ddd16766ffdbe465e7a56c614a959fd53a56d82c205006b3dbb5a",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "enmonthly",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 15,
+      "printedRows": 22,
+      "excelRows": 22,
+      "pages": 2,
+      "vatAED": "482.35",
+      "pdfSha256": "ab3850cd5ce3e0a9b3aa0eba85ce61dfb58a3c300cb75802708616252070868a",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "arnotes",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 2,
+      "printedRows": 2,
+      "excelRows": 2,
+      "pages": 1,
+      "vatAED": "-2.75",
+      "pdfSha256": "c963be8f2562fc9bdc868603d9ce25462d5fe8418bbe59a24772cffa37fb48e6",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "armonthly",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 15,
+      "printedRows": 22,
+      "excelRows": 22,
+      "pages": 2,
+      "vatAED": "482.35",
+      "pdfSha256": "5c4b1bf42446ade75e25b3e760aafe971b35b833863240a4f18d20a9c510f07b",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    }
+  ],
+  "after": [
+    {
+      "view": "okennotes",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "creditNotesOnly": "true"
+      },
+      "visibleRows": 5,
+      "printedRows": 5,
+      "excelRows": 5,
+      "pages": 1,
+      "vatAED": "-204.18",
+      "pdfSha256": "75f15e7febf7d0328ff5b757c99ddffc45eac09d13958c31e0397b039314dffd",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okenmonthly",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 15,
+      "printedRows": 22,
+      "excelRows": 22,
+      "pages": 2,
+      "vatAED": "482.35",
+      "pdfSha256": "63f024ef1b586a3062ea06f2fc14a72ae8cd8a1be13fc58f4d127db8f3358c35",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okendebit",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "debitNotesOnly": "true"
+      },
+      "visibleRows": 1,
+      "printedRows": 1,
+      "excelRows": 1,
+      "pages": 1,
+      "vatAED": "0.00",
+      "pdfSha256": "4d56161f1efe94f193e2332f3e942924d7466d7997d17acf12da1a5bb28db415",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okarnotes",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "creditNotesOnly": "true"
+      },
+      "visibleRows": 5,
+      "printedRows": 5,
+      "excelRows": 5,
+      "pages": 1,
+      "vatAED": "-204.18",
+      "pdfSha256": "c58c1451d78e51278f4985e25546488916039c21120d1344e9effe10d3b85021",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okarmonthly",
+      "dates": {
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-31"
+      },
+      "visibleRows": 15,
+      "printedRows": 22,
+      "excelRows": 22,
+      "pages": 2,
+      "vatAED": "482.35",
+      "pdfSha256": "86716713a3d2b98082014c06b514979af58ab4fccbefd0b14e7a509803dd6a8e",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    },
+    {
+      "view": "okardebit",
+      "dates": {
+        "fromDate": "2026-01-01",
+        "toDate": "2026-12-31",
+        "debitNotesOnly": "true"
+      },
+      "visibleRows": 1,
+      "printedRows": 1,
+      "excelRows": 1,
+      "pages": 1,
+      "vatAED": "0.00",
+      "pdfSha256": "7b45e6d26b4e508cac23f03e14947cf8162aa7ce74163ea7759b2bebe6e1340d",
+      "voucherAndAmountsMatch": true,
+      "printModeRestored": true,
+      "pageOverflowPx": 0
+    }
+  ]
+}
