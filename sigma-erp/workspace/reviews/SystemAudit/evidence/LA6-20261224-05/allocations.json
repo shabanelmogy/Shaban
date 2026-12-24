@@ -1,0 +1,42 @@
+[
+  {
+    "link": 51,
+    "target": 992,
+    "sourceLine": 1004,
+    "receipt": 115,
+    "creditNote": null,
+    "amount": 63.00
+  },
+  {
+    "link": 52,
+    "target": 992,
+    "sourceLine": 1008,
+    "receipt": null,
+    "creditNote": 78,
+    "amount": 26.25
+  },
+  {
+    "link": 53,
+    "target": 992,
+    "sourceLine": 1009,
+    "receipt": 116,
+    "creditNote": null,
+    "amount": 15.75
+  },
+  {
+    "link": 54,
+    "target": 1011,
+    "sourceLine": 1018,
+    "receipt": null,
+    "creditNote": 79,
+    "amount": 31.50
+  },
+  {
+    "link": 55,
+    "target": 1011,
+    "sourceLine": 1019,
+    "receipt": 117,
+    "creditNote": null,
+    "amount": 21.00
+  }
+]

@@ -1,0 +1,531 @@
+{
+  "cases": {
+    "level1": {
+      "overlapMs": 655,
+      "requests": [
+        {
+          "start": 1798128556319,
+          "ms": 655,
+          "http": 200,
+          "ok": true
+        },
+        {
+          "start": 1798128556319,
+          "ms": 697,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "level2": {
+      "overlapMs": 462,
+      "requests": [
+        {
+          "start": 1798128558543,
+          "ms": 463,
+          "http": 200,
+          "ok": true
+        },
+        {
+          "start": 1798128558544,
+          "ms": 478,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "cn2": {
+      "overlapMs": 1506,
+      "requests": [
+        {
+          "start": 1798128697246,
+          "ms": 1506,
+          "http": 200,
+          "ok": true,
+          "id": 77
+        },
+        {
+          "start": 1798128697246,
+          "ms": 1515,
+          "http": 400,
+          "ok": false
+        }
+      ]
+    },
+    "dn2": {
+      "overlapMs": 1685,
+      "requests": [
+        {
+          "start": 1798128698765,
+          "ms": 1686,
+          "http": 200,
+          "ok": true,
+          "id": 34
+        },
+        {
+          "start": 1798128698766,
+          "ms": 1723,
+          "http": 400,
+          "ok": false
+        }
+      ]
+    },
+    "cnapprove": {
+      "overlapMs": 972,
+      "requests": [
+        {
+          "start": 1798128733023,
+          "ms": 972,
+          "http": 200,
+          "ok": true,
+          "id": 77
+        },
+        {
+          "start": 1798128733023,
+          "ms": 1140,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "dnapprove": {
+      "overlapMs": 953,
+      "requests": [
+        {
+          "start": 1798128735522,
+          "ms": 953,
+          "http": 200,
+          "ok": true,
+          "id": 34
+        },
+        {
+          "start": 1798128735522,
+          "ms": 1004,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "cnreverse": {
+      "overlapMs": 420,
+      "requests": [
+        {
+          "start": 1798128823366,
+          "ms": 421,
+          "http": 200,
+          "ok": true,
+          "id": 77
+        },
+        {
+          "start": 1798128823367,
+          "ms": 823,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "dnreverse": {
+      "overlapMs": 397,
+      "requests": [
+        {
+          "start": 1798128824550,
+          "ms": 415,
+          "http": 409,
+          "ok": false
+        },
+        {
+          "start": 1798128824550,
+          "ms": 397,
+          "http": 200,
+          "ok": true,
+          "id": 34
+        }
+      ]
+    },
+    "cnvoid": {
+      "overlapMs": 485,
+      "requests": [
+        {
+          "start": 1798128830405,
+          "ms": 485,
+          "http": 409,
+          "ok": false
+        },
+        {
+          "start": 1798128830405,
+          "ms": 485,
+          "http": 200,
+          "ok": true,
+          "id": 77
+        }
+      ]
+    },
+    "dnvoid": {
+      "overlapMs": 571,
+      "requests": [
+        {
+          "start": 1798128829257,
+          "ms": 571,
+          "http": 200,
+          "ok": true,
+          "id": 34
+        },
+        {
+          "start": 1798128829257,
+          "ms": 571,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "finalPaid": {
+      "overlapMs": 3156,
+      "requests": [
+        {
+          "start": 1798129316836,
+          "ms": 3156,
+          "http": 200,
+          "ok": true,
+          "id": 116
+        },
+        {
+          "start": 1798129316836,
+          "ms": 3591,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    },
+    "lastCredit": {
+      "overlapMs": 1319,
+      "requests": [
+        {
+          "start": 1798129323216,
+          "ms": 1320,
+          "http": 200,
+          "ok": true,
+          "id": 78
+        },
+        {
+          "start": 1798129323217,
+          "ms": 1508,
+          "http": 409,
+          "ok": false
+        }
+      ]
+    }
+  },
+  "singles": {
+    "skip": {
+      "start": 1798128555630,
+      "ms": 336,
+      "http": 409,
+      "ok": false
+    },
+    "stale": {
+      "start": 1798128558224,
+      "ms": 315,
+      "http": 409,
+      "ok": false
+    },
+    "cnover": {
+      "start": 1798128732035,
+      "ms": 350,
+      "http": 400,
+      "ok": false
+    },
+    "dnover": {
+      "start": 1798128734639,
+      "ms": 354,
+      "http": 400,
+      "ok": false
+    },
+    "cnrepost": {
+      "start": 1798128826604,
+      "ms": 478,
+      "http": 200,
+      "ok": true,
+      "id": 77
+    },
+    "dnrepost": {
+      "start": 1798128827085,
+      "ms": 535,
+      "http": 200,
+      "ok": true,
+      "id": 34
+    },
+    "mixedCn": {
+      "start": 1798128862432,
+      "ms": 523,
+      "http": 200,
+      "ok": true,
+      "id": 78
+    },
+    "mixedReceipt": {
+      "start": 1798128862434,
+      "ms": 738,
+      "http": 200,
+      "ok": true,
+      "id": 115
+    },
+    "mixedCNapprove": {
+      "start": 1798128909833,
+      "ms": 420,
+      "http": 200,
+      "ok": true,
+      "id": 78
+    },
+    "mixedReceiptApprove": {
+      "start": 1798128909834,
+      "ms": 721,
+      "http": 409,
+      "ok": false
+    },
+    "reverse78": {
+      "start": 1798128936920,
+      "ms": 401,
+      "http": 200,
+      "ok": true,
+      "id": 78
+    },
+    "receiptFirst": {
+      "start": 1798128938061,
+      "ms": 570,
+      "http": 200,
+      "ok": true,
+      "id": 115
+    },
+    "tryCnAfter": {
+      "start": 1798128940758,
+      "ms": 355,
+      "http": 400,
+      "ok": false
+    },
+    "update78": {
+      "start": 1798129115459,
+      "ms": 1155,
+      "http": 200,
+      "ok": true,
+      "id": 78
+    },
+    "priorAmount": {
+      "start": 1798129309135,
+      "ms": 3207,
+      "http": 409,
+      "ok": false
+    },
+    "oneCent": {
+      "start": 1798129312349,
+      "ms": 852,
+      "http": 409,
+      "ok": false
+    },
+    "finalReceipt": {
+      "start": 1798129313203,
+      "ms": 3630,
+      "http": 200,
+      "ok": true,
+      "id": 116
+    },
+    "startA": {
+      "start": 1798129409151,
+      "ms": 696,
+      "http": 200,
+      "ok": true
+    },
+    "emptyReject": {
+      "start": 1798129410207,
+      "ms": 350,
+      "http": 400,
+      "ok": false
+    },
+    "rejectB": {
+      "start": 1798129410559,
+      "ms": 359,
+      "http": 200,
+      "ok": true
+    },
+    "expiredB": {
+      "start": 1798129411947,
+      "ms": 309,
+      "http": 409,
+      "ok": false
+    },
+    "newA": {
+      "start": 1798129412258,
+      "ms": 333,
+      "http": 200,
+      "ok": true
+    },
+    "newB": {
+      "start": 1798129412932,
+      "ms": 623,
+      "http": 200,
+      "ok": true
+    },
+    "earlyReceipt": {
+      "start": 1798129446591,
+      "ms": 500,
+      "http": 200,
+      "ok": true,
+      "id": 117
+    },
+    "lateNote": {
+      "start": 1798129447103,
+      "ms": 949,
+      "http": 200,
+      "ok": true,
+      "id": 79
+    },
+    "earlyApproval": {
+      "start": 1798129448754,
+      "ms": 632,
+      "http": 409,
+      "ok": false
+    },
+    "revised117": {
+      "start": 1798129472036,
+      "ms": 2950,
+      "http": 200,
+      "ok": true,
+      "id": 117
+    },
+    "confirm117": {
+      "start": 1798129474988,
+      "ms": 672,
+      "http": 200,
+      "ok": true,
+      "id": 117
+    },
+    "confirm79": {
+      "start": 1798129474989,
+      "ms": 1016,
+      "http": 200,
+      "ok": true,
+      "id": 79
+    }
+  },
+  "steps": [
+    {
+      "run": 27,
+      "Status": 0,
+      "Generation": 1,
+      "RecordId": 256,
+      "step": 1,
+      "stageStatus": 0,
+      "decision": 0,
+      "decisionId": 28
+    },
+    {
+      "run": 27,
+      "Status": 0,
+      "Generation": 1,
+      "RecordId": 256,
+      "step": 2,
+      "stageStatus": 0,
+      "decision": 0,
+      "decisionId": 29
+    },
+    {
+      "run": 28,
+      "Status": 2,
+      "Generation": 1,
+      "RecordId": 257,
+      "step": 1,
+      "stageStatus": 0,
+      "decision": 0,
+      "decisionId": 30
+    },
+    {
+      "run": 28,
+      "Status": 2,
+      "Generation": 1,
+      "RecordId": 257,
+      "step": 2,
+      "stageStatus": 2,
+      "decision": 2,
+      "decisionId": 31
+    },
+    {
+      "run": 29,
+      "Status": 0,
+      "Generation": 2,
+      "RecordId": 257,
+      "step": 1,
+      "stageStatus": 0,
+      "decision": 0,
+      "decisionId": 32
+    },
+    {
+      "run": 29,
+      "Status": 0,
+      "Generation": 2,
+      "RecordId": 257,
+      "step": 2,
+      "stageStatus": 0,
+      "decision": 0,
+      "decisionId": 33
+    }
+  ],
+  "approval": {
+    "first": {
+      "approve": true,
+      "blocked": null,
+      "reject": true,
+      "direct": false,
+      "steps": [],
+      "configured": 2
+    },
+    "middle": {
+      "approve": true,
+      "blocked": null,
+      "reject": true,
+      "direct": false,
+      "steps": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "configured": 0
+    },
+    "pre0": [
+      499232.1,
+      499232.1
+    ],
+    "pre1": [
+      499232.1,
+      499232.1
+    ],
+    "visible": false
+  },
+  "after": {
+    "approve": false,
+    "blocked": null,
+    "reject": false,
+    "direct": false,
+    "steps": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "configured": 0
+  },
+  "policy": {
+    "enabled": false,
+    "count": 0
+  },
+  "policySecond": {
+    "enabled": false,
+    "count": 0
+  }
+}

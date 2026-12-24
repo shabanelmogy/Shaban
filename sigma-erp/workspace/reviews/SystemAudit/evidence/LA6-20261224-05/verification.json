@@ -1,0 +1,73 @@
+{
+  "base": "73694f83bf979c6e1f3e465ec08142ddccc113e0",
+  "files": [
+    {
+      "file": "SiGma.Business/Extensions/Vouchers/JournalsAndAdjustments/Journals/JournalVoucherAllocationQueryExtensions.cs",
+      "sha256": "A4EB6777D1F64AE60CE6655714394F2928E5B4B4B1FEC0B337D1AF4C745560CA"
+    },
+    {
+      "file": "SiGma.Business/Services/Vouchers/ReceiptsAndPayments/Receipts/ReceiptService.Read.cs",
+      "sha256": "FA0249D3D0BFA6104D2D2CCC3DBE6A0D35F82016AA86F00088234369C0617A85"
+    },
+    {
+      "file": "tests/SiGma.BranchAccess.Tests/SalesInvoiceDownstreamConsumerTests.cs",
+      "sha256": "A874DED4010C380C90C5C20A870FD62E35BAF5A15382C10C26ABCE7255F0EA18"
+    },
+    {
+      "file": "tests/SiGma.BranchAccess.Tests/DebitNotePartyAccountTests.cs",
+      "sha256": "6B95423D3B84EF975831DFE5954B89B903E986D47E6BE21E1FCB3026481A9FE6"
+    }
+  ],
+  "passed": 105,
+  "failed": 0,
+  "total": 105,
+  "classes": [
+    {
+      "Name": "CreditNoteAllocationOwnershipTests",
+      "Count": 1
+    },
+    {
+      "Name": "CreditNoteJournalBuildTests",
+      "Count": 12
+    },
+    {
+      "Name": "CreditNoteSettlementTests",
+      "Count": 8
+    },
+    {
+      "Name": "CreditNoteTaxCollectionTests",
+      "Count": 1
+    },
+    {
+      "Name": "DebitNotePartyAccountTests",
+      "Count": 11
+    },
+    {
+      "Name": "DocumentApprovalInlineDecisionTests",
+      "Count": 31
+    },
+    {
+      "Name": "DocumentApprovalNativeReversalTests",
+      "Count": 7
+    },
+    {
+      "Name": "DocumentApprovalUnapproveTests",
+      "Count": 7
+    },
+    {
+      "Name": "SalesInvoiceDownstreamConsumerTests",
+      "Count": 27
+    }
+  ],
+  "guideLint": 0,
+  "site": 74,
+  "release": {
+    "SiGma.Business.dll": "091F748EAC626A5AF514B57823587E6997DE454CEB81C623C5D813663E38579F",
+    "SiGma.DataAccess.dll": "50B44526296D78682D7AA05B47ACD7695DE18071C7B3EC2470742151346C2955",
+    "SiGma.Helpers.dll": "85A344D6F400614CF8EE89C69D721A8E83B8F1C92E8BE42CCF14244A40DBE9C1",
+    "SiGma.Repos.dll": "29A066C038E6D1D45B57F4940D9052E01D347F17923DA0A071630CE2BC6CEB5B",
+    "SiGma.ServerAPI.dll": "6806B9ADD1D65D5F74D1636C02837A324D939E7AD0090E41757A2AAF8AC0A5B0",
+    "SiGma.ViewModels.dll": "D42C2E41E20ED1F828965AE9056DA5B4DE873C163447271DF35202DEFC87A2B0"
+  },
+  "deploy": "Published hassannla-002-site74 - changes 7, warnings 0"
+}

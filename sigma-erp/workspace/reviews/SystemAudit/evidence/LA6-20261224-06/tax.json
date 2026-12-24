@@ -1,0 +1,245 @@
+{
+  "currency": "AED",
+  "originalJournals": [
+    {
+      "note": 71,
+      "journal": 81,
+      "invoice": 192,
+      "originalTax": 1.75,
+      "originalGross": 36.75,
+      "gross": 30,
+      "taxLine": 238,
+      "account": 37,
+      "reversedTax": 1.43,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "note": 78,
+      "journal": 330,
+      "invoice": 256,
+      "originalTax": 5,
+      "originalGross": 105,
+      "gross": 26.25,
+      "taxLine": 1007,
+      "account": 37,
+      "reversedTax": 1.25,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "note": 79,
+      "journal": 335,
+      "invoice": 257,
+      "originalTax": 2.5,
+      "originalGross": 52.5,
+      "gross": 31.5,
+      "taxLine": 1017,
+      "account": 37,
+      "reversedTax": 1.5,
+      "posted": true,
+      "voided": false
+    }
+  ],
+  "credit2026": {
+    "before": [
+      {
+        "key": "CreditNote:64:5.00",
+        "tax": -100,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:71:",
+        "tax": null,
+        "rate": null,
+        "issue": "taxUnavailable",
+        "ccy": null
+      },
+      {
+        "key": "CreditNote:72:5.00",
+        "tax": -100,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:78:",
+        "tax": null,
+        "rate": null,
+        "issue": "taxUnavailable",
+        "ccy": null
+      },
+      {
+        "key": "CreditNote:79:",
+        "tax": null,
+        "rate": null,
+        "issue": "taxUnavailable",
+        "ccy": null
+      }
+    ],
+    "after": [
+      {
+        "key": "CreditNote:64:5.00",
+        "tax": -100,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:71:5.00",
+        "tax": -1.43,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:72:5.00",
+        "tax": -100,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:78:5.00",
+        "tax": -1.25,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      },
+      {
+        "key": "CreditNote:79:5.00",
+        "tax": -1.5,
+        "rate": 5,
+        "issue": null,
+        "ccy": "AED"
+      }
+    ],
+    "matchedPrintAndExport": true,
+    "partialReversed": 4.18,
+    "signedTotal": -204.18
+  },
+  "combinedDecember24": [
+    {
+      "key": "CreditNote:78:5.00",
+      "tax": -1.25,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "CreditNote:79:5.00",
+      "tax": -1.5,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:250:5.000000",
+      "tax": 23.4,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:251:5.00",
+      "tax": 23.4,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:252:5.000000",
+      "tax": 26,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:253:5.00",
+      "tax": 23.4,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:254:5.00",
+      "tax": 1.25,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:255:5.00",
+      "tax": 1.25,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:256:5.00",
+      "tax": 5,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    },
+    {
+      "key": "Invoice:257:5.00",
+      "tax": 2.5,
+      "rate": 5,
+      "issue": null,
+      "ccy": "AED"
+    }
+  ],
+  "supplier": {
+    "id": 35,
+    "bill": 15,
+    "allocated": 125,
+    "approved": {
+      "id": 35,
+      "reports": {
+        "TaxCollection": [
+          {
+            "key": "DebitNote:35:",
+            "tax": 0,
+            "rate": null,
+            "issue": null,
+            "ccy": "AED"
+          }
+        ],
+        "TaxCollectionPrint": [
+          {
+            "key": "DebitNote:35:",
+            "tax": 0,
+            "rate": null,
+            "issue": null,
+            "ccy": "AED"
+          }
+        ],
+        "TaxCollectionExport": [
+          {
+            "key": "DebitNote:35:",
+            "tax": 0,
+            "rate": null,
+            "issue": null,
+            "ccy": "AED"
+          }
+        ]
+      },
+      "remaining": 875,
+      "tb": [
+        499672.1,
+        499672.1
+      ]
+    },
+    "afterVoid": {
+      "remaining": 1000,
+      "tb": [
+        499547.1,
+        499547.1
+      ],
+      "rows": []
+    }
+  }
+}

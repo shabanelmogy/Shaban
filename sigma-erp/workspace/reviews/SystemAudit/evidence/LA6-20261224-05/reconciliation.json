@@ -1,0 +1,735 @@
+{
+  "originalPosted": 568,
+  "finalPosted": 586,
+  "lines": [
+    {
+      "line": 992,
+      "journal": 327,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 105,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 993,
+      "journal": 327,
+      "branch": 20,
+      "acct": 240,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 100,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 994,
+      "journal": 327,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 5,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 995,
+      "journal": 328,
+      "branch": 20,
+      "acct": 240,
+      "vehicle": 340,
+      "dr": 60,
+      "cr": 0,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 996,
+      "journal": 328,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 3,
+      "cr": 0,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 997,
+      "journal": 328,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 63,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 998,
+      "journal": 329,
+      "branch": 2,
+      "acct": 111,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 300,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 999,
+      "journal": 329,
+      "branch": 2,
+      "acct": 111,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 300,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 1000,
+      "journal": 329,
+      "branch": 2,
+      "acct": 169,
+      "vehicle": null,
+      "dr": 600,
+      "cr": 0,
+      "posted": true,
+      "voided": true
+    },
+    {
+      "line": 1004,
+      "journal": 331,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 63,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1005,
+      "journal": 331,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 63,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1006,
+      "journal": 330,
+      "branch": 20,
+      "acct": 240,
+      "vehicle": 340,
+      "dr": 25,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1007,
+      "journal": 330,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 1.25,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1008,
+      "journal": 330,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 26.25,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1009,
+      "journal": 332,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 15.75,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1010,
+      "journal": 332,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 15.75,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1011,
+      "journal": 333,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1012,
+      "journal": 333,
+      "branch": 20,
+      "acct": 240,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 50,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1013,
+      "journal": 333,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 2.5,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1016,
+      "journal": 335,
+      "branch": 20,
+      "acct": 240,
+      "vehicle": 340,
+      "dr": 30,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1017,
+      "journal": 335,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 1.5,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1018,
+      "journal": 335,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 31.5,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1019,
+      "journal": 334,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 21,
+      "posted": true,
+      "voided": false
+    },
+    {
+      "line": 1020,
+      "journal": 334,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 21,
+      "cr": 0,
+      "posted": true,
+      "voided": false
+    }
+  ],
+  "reports": {
+    "posted": {
+      "ledger": [
+        {
+          "account": 37,
+          "debit": 209.43,
+          "credit": 826.42,
+          "count": 45,
+          "newLines": [
+            994,
+            996
+          ]
+        },
+        {
+          "account": 81,
+          "debit": 180694.8,
+          "credit": 122811.08,
+          "count": 82,
+          "newLines": []
+        },
+        {
+          "account": 111,
+          "debit": 1100,
+          "credit": 900,
+          "count": 7,
+          "newLines": [
+            998,
+            999
+          ]
+        },
+        {
+          "account": 114,
+          "debit": 0,
+          "credit": 56,
+          "count": 3,
+          "newLines": []
+        },
+        {
+          "account": 169,
+          "debit": 6558.27,
+          "credit": 57000,
+          "count": 13,
+          "newLines": [
+            1000
+          ]
+        },
+        {
+          "account": 192,
+          "debit": 9646.35,
+          "credit": 3181.1,
+          "count": 24,
+          "newLines": [
+            992,
+            997
+          ]
+        },
+        {
+          "account": 240,
+          "debit": 60,
+          "credit": 150,
+          "count": 4,
+          "newLines": [
+            993,
+            995
+          ]
+        }
+      ],
+      "tb": {
+        "0": [
+          500000.1,
+          500000.1
+        ],
+        "2": [
+          426677.91,
+          426677.91
+        ],
+        "20": [
+          43157.19,
+          43157.19
+        ]
+      },
+      "tax": [
+        [
+          [
+            "CreditNote:77:",
+            null,
+            "taxUnavailable"
+          ]
+        ],
+        [
+          [
+            "DebitNote:34:",
+            null,
+            "taxUnavailable"
+          ]
+        ]
+      ],
+      "vehicle": [
+        7601.43,
+        [
+          [
+            993,
+            340,
+            100,
+            0
+          ],
+          [
+            995,
+            340,
+            -60,
+            0
+          ]
+        ]
+      ],
+      "cash": [
+        68209.73,
+        true,
+        0
+      ]
+    },
+    "restoredBalances": {
+      "ledger": [
+        {
+          "account": 37,
+          "debit": 206.43,
+          "credit": 826.42,
+          "count": 44,
+          "newLines": [
+            994
+          ]
+        },
+        {
+          "account": 81,
+          "debit": 180694.8,
+          "credit": 122811.08,
+          "count": 82,
+          "newLines": []
+        },
+        {
+          "account": 111,
+          "debit": 1100,
+          "credit": 300,
+          "count": 5,
+          "newLines": []
+        },
+        {
+          "account": 114,
+          "debit": 0,
+          "credit": 56,
+          "count": 3,
+          "newLines": []
+        },
+        {
+          "account": 169,
+          "debit": 5958.27,
+          "credit": 57000,
+          "count": 12,
+          "newLines": []
+        },
+        {
+          "account": 192,
+          "debit": 9646.35,
+          "credit": 3118.1,
+          "count": 23,
+          "newLines": [
+            992
+          ]
+        },
+        {
+          "account": 240,
+          "debit": 0,
+          "credit": 150,
+          "count": 3,
+          "newLines": [
+            993
+          ]
+        }
+      ],
+      "tb": {
+        "0": [
+          499337.1,
+          499337.1
+        ],
+        "2": [
+          426077.91,
+          426077.91
+        ],
+        "20": [
+          43094.19,
+          43094.19
+        ]
+      },
+      "tax": [
+        [],
+        []
+      ],
+      "vehicle": [
+        7661.43,
+        [
+          [
+            993,
+            340,
+            100,
+            0
+          ]
+        ]
+      ],
+      "cash": [
+        68209.73,
+        true,
+        0
+      ]
+    },
+    "finalReports": {
+      "ledger": [
+        {
+          "account": 37,
+          "debit": 207.68,
+          "credit": 826.42,
+          "count": 45,
+          "newLines": [
+            994,
+            1007
+          ]
+        },
+        {
+          "account": 81,
+          "debit": 180773.55,
+          "credit": 122811.08,
+          "count": 84,
+          "newLines": [
+            1005,
+            1010
+          ]
+        },
+        {
+          "account": 111,
+          "debit": 1100,
+          "credit": 300,
+          "count": 5,
+          "newLines": []
+        },
+        {
+          "account": 114,
+          "debit": 0,
+          "credit": 56,
+          "count": 3,
+          "newLines": []
+        },
+        {
+          "account": 169,
+          "debit": 5958.27,
+          "credit": 57000,
+          "count": 12,
+          "newLines": []
+        },
+        {
+          "account": 192,
+          "debit": 9646.35,
+          "credit": 3223.1,
+          "count": 26,
+          "newLines": [
+            992,
+            1004,
+            1008,
+            1009
+          ]
+        },
+        {
+          "account": 240,
+          "debit": 25,
+          "credit": 150,
+          "count": 4,
+          "newLines": [
+            993,
+            1006
+          ]
+        }
+      ],
+      "tb": {
+        "0": [
+          499442.1,
+          499442.1
+        ],
+        "2": [
+          426077.91,
+          426077.91
+        ],
+        "20": [
+          43199.19,
+          43199.19
+        ]
+      },
+      "tax": [
+        [
+          [
+            "CreditNote:78:",
+            null,
+            "taxUnavailable"
+          ]
+        ],
+        []
+      ],
+      "vehicle": [
+        7636.43,
+        [
+          [
+            993,
+            340,
+            100,
+            0
+          ],
+          [
+            1006,
+            340,
+            -25,
+            0
+          ]
+        ]
+      ],
+      "cash": [
+        68288.48,
+        true,
+        0
+      ]
+    },
+    "after257": {
+      "ledger": [
+        {
+          "account": 37,
+          "debit": 209.18,
+          "credit": 828.92,
+          "count": 47,
+          "newLines": [
+            994,
+            1007,
+            1013,
+            1017
+          ]
+        },
+        {
+          "account": 81,
+          "debit": 180794.55,
+          "credit": 122811.08,
+          "count": 85,
+          "newLines": [
+            1005,
+            1010,
+            1020
+          ]
+        },
+        {
+          "account": 111,
+          "debit": 1100,
+          "credit": 300,
+          "count": 5,
+          "newLines": []
+        },
+        {
+          "account": 114,
+          "debit": 0,
+          "credit": 56,
+          "count": 3,
+          "newLines": []
+        },
+        {
+          "account": 169,
+          "debit": 5958.27,
+          "credit": 57000,
+          "count": 12,
+          "newLines": []
+        },
+        {
+          "account": 192,
+          "debit": 9698.85,
+          "credit": 3275.6,
+          "count": 29,
+          "newLines": [
+            992,
+            1004,
+            1008,
+            1009,
+            1011,
+            1018,
+            1019
+          ]
+        },
+        {
+          "account": 240,
+          "debit": 55,
+          "credit": 200,
+          "count": 6,
+          "newLines": [
+            993,
+            1006,
+            1012,
+            1016
+          ]
+        }
+      ],
+      "tb": {
+        "0": [
+          499547.1,
+          499547.1
+        ],
+        "2": [
+          426077.91,
+          426077.91
+        ],
+        "20": [
+          43304.19,
+          43304.19
+        ]
+      },
+      "tax": [
+        [
+          [
+            "CreditNote:78:",
+            null,
+            "taxUnavailable"
+          ],
+          [
+            "CreditNote:79:",
+            null,
+            "taxUnavailable"
+          ]
+        ],
+        []
+      ],
+      "vehicle": [
+        7656.43,
+        [
+          [
+            993,
+            340,
+            100,
+            0
+          ],
+          [
+            1006,
+            340,
+            -25,
+            0
+          ],
+          [
+            1012,
+            340,
+            50,
+            0
+          ],
+          [
+            1016,
+            340,
+            -30,
+            0
+          ]
+        ]
+      ],
+      "cash": [
+        68309.48,
+        true,
+        0
+      ]
+    }
+  }
+}

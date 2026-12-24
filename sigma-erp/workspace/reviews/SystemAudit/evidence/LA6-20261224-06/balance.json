@@ -1,0 +1,67 @@
+{
+  "matchesPreRelease": true,
+  "ledger": [
+    {
+      "account": 37,
+      "debit": 209.18,
+      "credit": 828.92,
+      "lines": 47
+    },
+    {
+      "account": 81,
+      "debit": 180794.55,
+      "credit": 122811.08,
+      "lines": 85
+    },
+    {
+      "account": 111,
+      "debit": 1100,
+      "credit": 300,
+      "lines": 5
+    },
+    {
+      "account": 114,
+      "debit": 0,
+      "credit": 56,
+      "lines": 3
+    },
+    {
+      "account": 169,
+      "debit": 5958.27,
+      "credit": 57000,
+      "lines": 12
+    },
+    {
+      "account": 192,
+      "debit": 9698.85,
+      "credit": 3275.6,
+      "lines": 29
+    },
+    {
+      "account": 240,
+      "debit": 55,
+      "credit": 200,
+      "lines": 6
+    }
+  ],
+  "trialBalances": {
+    "0": [
+      499547.1,
+      499547.1
+    ],
+    "2": [
+      426077.91,
+      426077.91
+    ],
+    "20": [
+      43304.19,
+      43304.19
+    ]
+  },
+  "vehicleProfit": 7656.43,
+  "cash": [
+    68309.48,
+    true,
+    0
+  ]
+}

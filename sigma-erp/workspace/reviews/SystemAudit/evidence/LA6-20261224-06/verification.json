@@ -1,0 +1,79 @@
+{
+  "backend": "008b01e26cb075fba9f78edade21f1dc41dbedf9",
+  "guide": "fb7be5f256f9e13e4a799132a9e527508389cadd",
+  "serverBuild": "Release win-x64 HostedDevelopment",
+  "site": 74,
+  "publish": "Published hassannla-002-site74 - changes 7, warnings 0",
+  "sha256": {
+    "SiGma.Business.dll": "CE204117A4560010FB61AA39912897D10876F81852F069A6BBE9A6A04A4EB5ED",
+    "SiGma.DataAccess.dll": "50B44526296D78682D7AA05B47ACD7695DE18071C7B3EC2470742151346C2955",
+    "SiGma.Helpers.dll": "85A344D6F400614CF8EE89C69D721A8E83B8F1C92E8BE42CCF14244A40DBE9C1",
+    "SiGma.Repos.dll": "29A066C038E6D1D45B57F4940D9052E01D347F17923DA0A071630CE2BC6CEB5B",
+    "SiGma.ServerAPI.dll": "5287F991831B56FA62C687B9E02EE0BCCB509D1FA53339BE57A3C9AF0D990E61",
+    "SiGma.ViewModels.dll": "D42C2E41E20ED1F828965AE9056DA5B4DE873C163447271DF35202DEFC87A2B0"
+  },
+  "ngcNoEmit": 0,
+  "eslintGuides": 0,
+  "tests": {
+    "passed": 124,
+    "total": 124,
+    "failed": 0,
+    "scope": [
+      {
+        "Name": "CreditNoteAllocationOwnershipTests",
+        "Count": 1
+      },
+      {
+        "Name": "CreditNoteJournalBuildTests",
+        "Count": 12
+      },
+      {
+        "Name": "CreditNoteSettlementTests",
+        "Count": 8
+      },
+      {
+        "Name": "CreditNoteTaxCollectionTests",
+        "Count": 11
+      },
+      {
+        "Name": "DebitNotePartyAccountTests",
+        "Count": 11
+      },
+      {
+        "Name": "DocumentApprovalInlineDecisionTests",
+        "Count": 32
+      },
+      {
+        "Name": "DocumentApprovalNativeReversalTests",
+        "Count": 7
+      },
+      {
+        "Name": "DocumentApprovalUnapproveTests",
+        "Count": 7
+      },
+      {
+        "Name": "InvoiceSaleReportTests",
+        "Count": 8
+      },
+      {
+        "Name": "SalesInvoiceDownstreamConsumerTests",
+        "Count": 27
+      }
+    ],
+    "sql": {
+      "test": "SiGma.BranchAccess.Tests.DocumentApprovalInlineDecisionTests.Different_assignees_can_only_decide_their_own_step_on_sql",
+      "outcome": "Passed",
+      "database": "SQL Express tempdb",
+      "source": "Payment fixture",
+      "denied": [
+        403,
+        403
+      ],
+      "orderedActors": [
+        24,
+        25
+      ],
+      "hostedLogins": false
+    }
+  }
+}
