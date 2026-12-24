@@ -1,0 +1,38 @@
+[
+  {
+    "booking": 17,
+    "agreement": 121,
+    "customer": 115,
+    "vehicle": 340,
+    "closed": true,
+    "discount": 52.00,
+    "settlement": 3,
+    "returned": "2026-12-24T09:00:00",
+    "invoice": 251,
+    "net": 468.00,
+    "tax": 23.40,
+    "RoofInsuranceAmount": 18.00,
+    "sale": 317,
+    "receipt": 110,
+    "payment": 318,
+    "allocated": 491.40
+  },
+  {
+    "booking": 18,
+    "agreement": 122,
+    "customer": 612,
+    "vehicle": 341,
+    "closed": true,
+    "discount": 0.00,
+    "settlement": 3,
+    "returned": "2026-12-24T15:30:00",
+    "invoice": 252,
+    "net": 520.00,
+    "tax": 26.00,
+    "RoofInsuranceAmount": 20.00,
+    "sale": 319,
+    "receipt": 111,
+    "payment": 320,
+    "allocated": 546.00
+  }
+]

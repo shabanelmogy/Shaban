@@ -1,0 +1,192 @@
+[
+  {
+    "op": "booking",
+    "at": "2026-12-24T14:14:03.905Z",
+    "status": 200,
+    "ok": true,
+    "id": 17,
+    "msg": "Booking created successfully.",
+    "ms": 3301
+  },
+  {
+    "op": "confirm 17",
+    "at": "2026-12-24T14:14:06.273Z",
+    "status": 200,
+    "ok": true,
+    "id": 17,
+    "msg": "Booking confirmed.",
+    "ms": 493
+  },
+  {
+    "op": "confirmed",
+    "at": "2026-12-24T14:14:06.611Z",
+    "id": 17,
+    "status": 1,
+    "hasJournal": false,
+    "totalCharges": 546,
+    "vehicleId": 340
+  },
+  {
+    "op": "handover",
+    "at": "2026-12-24T14:14:12.811Z",
+    "id": 121,
+    "status": 200,
+    "ok": true,
+    "message": "Added Successfully"
+  },
+  {
+    "op": "generate 121",
+    "at": "2026-12-24T14:14:25.170Z",
+    "status": 200,
+    "ok": true,
+    "id": [
+      251
+    ],
+    "msg": "Added Successfully",
+    "ms": 2896
+  },
+  {
+    "op": "approve Invoice 251",
+    "at": "2026-12-24T14:14:29.669Z",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 1730
+  },
+  {
+    "op": "collect 964",
+    "at": "2026-12-24T14:14:39.842Z",
+    "status": 200,
+    "ok": true,
+    "id": 110,
+    "msg": "Added Successfully",
+    "ms": 1642
+  },
+  {
+    "op": "approve receipt 110",
+    "at": "2026-12-24T14:14:42.528Z",
+    "status": 200,
+    "ok": true,
+    "id": 110,
+    "msg": "The approval decision was saved.",
+    "ms": 1503
+  },
+  {
+    "op": "future 121",
+    "at": "2026-12-24T14:14:43.285Z",
+    "status": 400,
+    "ok": false,
+    "id": null,
+    "msg": "The actual return date and time cannot be in the future.",
+    "ms": 403
+  },
+  {
+    "op": "return 121",
+    "at": "2026-12-24T14:14:46.268Z",
+    "status": 200,
+    "ok": true,
+    "id": 121,
+    "msg": "The rental agreement was closed and is waiting for settlement review.",
+    "ms": 2124
+  },
+  {
+    "op": "settle 121",
+    "at": "2026-12-24T14:14:48.214Z",
+    "status": 200,
+    "ok": true,
+    "id": 121,
+    "msg": "The rental settlement was approved and resolved.",
+    "ms": 887
+  },
+  {
+    "op": "booking",
+    "at": "2026-12-24T14:14:58.377Z",
+    "status": 200,
+    "ok": true,
+    "id": 18,
+    "msg": "Booking created successfully.",
+    "ms": 428
+  },
+  {
+    "op": "confirm 18",
+    "at": "2026-12-24T14:14:59.118Z",
+    "status": 200,
+    "ok": true,
+    "id": 18,
+    "msg": "Booking confirmed.",
+    "ms": 341
+  },
+  {
+    "op": "confirmed",
+    "at": "2026-12-24T14:14:59.482Z",
+    "id": 18,
+    "status": 1,
+    "hasJournal": false,
+    "totalCharges": 546,
+    "vehicleId": 341
+  },
+  {
+    "op": "handover",
+    "at": "2026-12-24T14:15:06.983Z",
+    "id": 122,
+    "status": 200,
+    "ok": true,
+    "message": "Added Successfully"
+  },
+  {
+    "op": "return 122",
+    "at": "2026-12-24T14:15:16.444Z",
+    "status": 200,
+    "ok": true,
+    "id": 122,
+    "msg": "The rental agreement was closed and is waiting for settlement review.",
+    "ms": 973
+  },
+  {
+    "op": "review 122",
+    "at": "2026-12-24T14:15:17.049Z",
+    "earnedTotal": 546,
+    "earnedTax": 26,
+    "earnedRent": 500,
+    "earnedExtras": 20,
+    "earnedDiscount": 0,
+    "canApprove": true,
+    "differenceCustomer": 546,
+    "netInvoicedCustomer": 0
+  },
+  {
+    "op": "settle 122",
+    "at": "2026-12-24T14:15:17.763Z",
+    "status": 200,
+    "ok": true,
+    "id": 122,
+    "msg": "The rental settlement was approved and resolved.",
+    "ms": 713
+  },
+  {
+    "op": "approve Invoice 252",
+    "at": "2026-12-24T14:15:20.333Z",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 635
+  },
+  {
+    "op": "collect 970",
+    "at": "2026-12-24T14:15:26.994Z",
+    "status": 200,
+    "ok": true,
+    "id": 111,
+    "msg": "Added Successfully",
+    "ms": 512
+  },
+  {
+    "op": "approve receipt 111",
+    "at": "2026-12-24T14:15:29.729Z",
+    "status": 200,
+    "ok": true,
+    "id": 111,
+    "msg": "The approval decision was saved.",
+    "ms": 656
+  }
+]

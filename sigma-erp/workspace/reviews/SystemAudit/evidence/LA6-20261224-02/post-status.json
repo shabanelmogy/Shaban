@@ -1,0 +1,34 @@
+[
+  {
+    "journal": 317,
+    "posted": true,
+    "voided": false,
+    "approval": 0,
+    "dr": 491.40,
+    "cr": 491.40
+  },
+  {
+    "journal": 318,
+    "posted": true,
+    "voided": false,
+    "approval": 0,
+    "dr": 491.40,
+    "cr": 491.40
+  },
+  {
+    "journal": 319,
+    "posted": true,
+    "voided": false,
+    "approval": 0,
+    "dr": 546.00,
+    "cr": 546.00
+  },
+  {
+    "journal": 320,
+    "posted": true,
+    "voided": false,
+    "approval": 0,
+    "dr": 546.00,
+    "cr": 546.00
+  }
+]

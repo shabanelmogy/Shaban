@@ -1,0 +1,129 @@
+{
+  "base": "e0a1b6f80bfa1f1bda14c9e00f4cff7d4ddcfd2b",
+  "files": [
+    {
+      "sha256": "3AEEC328E2E41C30CFAB8BF35AD1F850FF15AFFF73EBA886B0DCDC39752B1FD2",
+      "path": "SiGma.Business/Services/RentalRoofInsurance.cs"
+    },
+    {
+      "sha256": "FB81DF45DDBDA84B6AB1B97D266DFF950CA5ED5EE53C141CED436158B2CA7E1A",
+      "path": "SiGma.Business/Services/TenantBusinessClock.cs"
+    },
+    {
+      "sha256": "7200E5FE31DBE73FF42FBE0C6DD0D04973BD7101F93A93EFA43F414C1486DA4D",
+      "path": "SiGma.DataAccess/Migrations/20261224140239_LA6RentalRoofInsurance.Designer.cs"
+    },
+    {
+      "sha256": "78D9B480A645A1A04BBC0AF264CD4F4164DA925235DB09E84D7B37F6E4924670",
+      "path": "SiGma.DataAccess/Migrations/20261224140239_LA6RentalRoofInsurance.cs"
+    },
+    {
+      "sha256": "72646C9F84A3039CA88FB5D5D2448D00F97C07A89A4C9F3F56E239757DCCC938",
+      "path": "tests/SiGma.BranchAccess.Tests/RentalRoofInsuranceTests.cs"
+    },
+    {
+      "sha256": "3F2113228B3F150608449F2FE5E089E0BBF1C8251AE9290FA64105F0976D6FF1",
+      "path": "SiGma.Business/Services/EquipmentRental/EquipmentBusinessDate.cs"
+    },
+    {
+      "sha256": "1354A39A8722CAB4C608CB7A89B62E4B3336D2A094D0C2F07049E422442DE258",
+      "path": "SiGma.Business/Services/Rental/Agreements/RentalAgreementService.cs"
+    },
+    {
+      "sha256": "CC27F675BCA6E19FC9576B52E5D3FEEB93D1E05E5751277B9B2D0A0539CA8864",
+      "path": "SiGma.Business/Services/Rental/Agreements/RentalSettlementCalculator.cs"
+    },
+    {
+      "sha256": "02A805FC421F0AF91F19F5323211E05F5F07C933AE0FB3400B73AB3EFD832256",
+      "path": "SiGma.Business/Services/Rental/Agreements/RentalSettlementEvaluator.cs"
+    },
+    {
+      "sha256": "8776DFF42648D4DC1ED6709449E4B817640D4E988DDE2A0706D409705CBFD2CF",
+      "path": "SiGma.Business/Services/Rental/Agreements/RentalSettlementService.cs"
+    },
+    {
+      "sha256": "F0FF33110101FD30C99DAD2C0D77C65F5408FB536B771D6FC3E5B991A87B85CC",
+      "path": "SiGma.Business/Services/Reports/SalesRevenue/MonthlyInvoicingReportService.cs"
+    },
+    {
+      "sha256": "2FD7DED0868D27035F0246A62E2A899D06688E8049F3A27AE190672BF6A092F5",
+      "path": "SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/RentalInvoiceGenerationService.cs"
+    },
+    {
+      "sha256": "DA79842EB00AD5248792442AA733D4D2AA4754E70B5F52A6EBFF0F64449207DA",
+      "path": "SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/RentalInvoicePostingPolicy.cs"
+    },
+    {
+      "sha256": "DCD3688CDFD295F8ADFF78C13FCB15DEF90618F36C03981A4CB82EA8553BA1D8",
+      "path": "SiGma.Business/Services/Vouchers/InvoicesAndNotes/Invoices/RentalInvoiceSourceService.cs"
+    },
+    {
+      "sha256": "747A7460667DDE4130197FAF560E6658F6E6C8FB2DEA4019A67BF66D73F41BF7",
+      "path": "SiGma.DataAccess/Configuration/RentalInvoiceItemConfig.cs"
+    },
+    {
+      "sha256": "479E1E238966D7F9CC3D2E698A3CA0ABB900718666E51FE804F4E2A4586A0B2C",
+      "path": "SiGma.DataAccess/Migrations/SiGmaDbContextModelSnapshot.cs"
+    },
+    {
+      "sha256": "110135CD83F35E6B1B4148CEC56DBD5782F29F872997F818DB92F634ABDAB78D",
+      "path": "SiGma.Helpers/Models/Vouchers/RentalInvoiceItem.cs"
+    },
+    {
+      "sha256": "405C31CD4E72439DA0C1B26F0E9B14EA93524536FF1AE4395FD7762979BEF5EC",
+      "path": "SiGma.ViewModels/ViewModels/Invoice/RentalInvoiceCandidateVM.cs"
+    }
+  ],
+  "debugBuildErrors": 0,
+  "buildWarnings": 8,
+  "passed": 105,
+  "failed": 0,
+  "skipped": 0,
+  "groups": [
+    {
+      "Name": "EquipmentRentalCloseCorrectionTests",
+      "Count": 5
+    },
+    {
+      "Name": "MonthlyInvoicingReportTests",
+      "Count": 11
+    },
+    {
+      "Name": "RentalRoofInsuranceTests",
+      "Count": 10
+    },
+    {
+      "Name": "RentalSettlementPhasesTests",
+      "Count": 49
+    },
+    {
+      "Name": "RentalWave2AuditTests",
+      "Count": 24
+    },
+    {
+      "Name": "RentalWave3AuditTests",
+      "Count": 6
+    }
+  ],
+  "release": {
+    "SiGma.Business.dll": "C45BAC6C5415CE22FE047E16B6F41C8DE49A124211D14B1C773E1E8E618D84B9",
+    "SiGma.ServerAPI.dll": "53FE2064AE3065305172B9B1A2137C3871591B02C01500293475208C3C5F3BDF",
+    "SiGma.Helpers.dll": "85A344D6F400614CF8EE89C69D721A8E83B8F1C92E8BE42CCF14244A40DBE9C1",
+    "SiGma.Repos.dll": "29A066C038E6D1D45B57F4940D9052E01D347F17923DA0A071630CE2BC6CEB5B",
+    "SiGma.DataAccess.dll": "50B44526296D78682D7AA05B47ACD7695DE18071C7B3EC2470742151346C2955",
+    "SiGma.ViewModels.dll": "41CB558028E0CA8182A865A0B585345B3166D8957A40FEEF96D1A769CA13911E"
+  },
+  "migration": "20261224140239_LA6RentalRoofInsurance",
+  "column": "RentalInvoiceItem.RoofInsuranceAmount decimal(18,2) NULL",
+  "tenant": 1007,
+  "settingsId": 23,
+  "previousOffset": -12,
+  "newOffset": 4,
+  "oldLines": 9,
+  "historicalSplitValues": 0,
+  "rollbackTrial": true,
+  "site": 74,
+  "changes": 73,
+  "deploymentWarnings": 0,
+  "startup": 204
+}

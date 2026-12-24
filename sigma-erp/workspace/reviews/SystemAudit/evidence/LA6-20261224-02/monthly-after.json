@@ -1,0 +1,37 @@
+{
+  "totals": {
+    "customerId": null,
+    "beginningBalance": "0",
+    "rentalLease": "2406",
+    "tolls": "20",
+    "fines": "150",
+    "other": "1111.2",
+    "creditNote": "0",
+    "receipts": "3020.2",
+    "endingBalance": "667"
+  },
+  "rows": [
+    {
+      "customerId": 115,
+      "beginningBalance": "0",
+      "rentalLease": "1386",
+      "tolls": "0",
+      "fines": "0",
+      "other": "88.2",
+      "creditNote": "0",
+      "receipts": "1474.2",
+      "endingBalance": "0"
+    },
+    {
+      "customerId": 612,
+      "beginningBalance": "0",
+      "rentalLease": "500",
+      "tolls": "0",
+      "fines": "0",
+      "other": "46",
+      "creditNote": "0",
+      "receipts": "546",
+      "endingBalance": "0"
+    }
+  ]
+}

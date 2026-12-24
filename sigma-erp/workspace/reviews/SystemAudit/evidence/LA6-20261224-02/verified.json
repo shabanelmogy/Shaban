@@ -1,0 +1,128 @@
+{
+  "previousLines": 540,
+  "unchangedRentalRows": 9,
+  "postedLines": 552,
+  "annual": 498144.3,
+  "matchedLedgers": 15,
+  "matchedTrialBalances": 4,
+  "vehicleLines": 33,
+  "profit": 7043.43,
+  "endingCash": 67665.83,
+  "cashWarnings": 0,
+  "invoiceReportDelta": {
+    "rentalLease": 950,
+    "other": 87.4,
+    "receipts": 1037.4,
+    "endingBalance": 0
+  },
+  "newLines": [
+    {
+      "line": 964,
+      "journal": 317,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 491.4,
+      "cr": 0
+    },
+    {
+      "line": 965,
+      "journal": 317,
+      "branch": 20,
+      "acct": 45,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "line": 966,
+      "journal": 317,
+      "branch": 20,
+      "acct": 114,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 18
+    },
+    {
+      "line": 967,
+      "journal": 317,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 23.4
+    },
+    {
+      "line": 968,
+      "journal": 318,
+      "branch": 20,
+      "acct": 192,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 491.4
+    },
+    {
+      "line": 969,
+      "journal": 318,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 491.4,
+      "cr": 0
+    },
+    {
+      "line": 970,
+      "journal": 319,
+      "branch": 20,
+      "acct": 193,
+      "vehicle": null,
+      "dr": 546,
+      "cr": 0
+    },
+    {
+      "line": 971,
+      "journal": 319,
+      "branch": 20,
+      "acct": 45,
+      "vehicle": 341,
+      "dr": 0,
+      "cr": 500
+    },
+    {
+      "line": 972,
+      "journal": 319,
+      "branch": 20,
+      "acct": 114,
+      "vehicle": 341,
+      "dr": 0,
+      "cr": 20
+    },
+    {
+      "line": 973,
+      "journal": 319,
+      "branch": 20,
+      "acct": 37,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 26
+    },
+    {
+      "line": 974,
+      "journal": 320,
+      "branch": 20,
+      "acct": 193,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 546
+    },
+    {
+      "line": 975,
+      "journal": 320,
+      "branch": 20,
+      "acct": 81,
+      "vehicle": null,
+      "dr": 546,
+      "cr": 0
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "agreement": 121,
+    "vehicle": 340,
+    "km": 7530,
+    "openReceivables": 0,
+    "closed": true
+  },
+  {
+    "agreement": 122,
+    "vehicle": 341,
+    "km": 5370,
+    "openReceivables": 0,
+    "closed": true
+  }
+]
