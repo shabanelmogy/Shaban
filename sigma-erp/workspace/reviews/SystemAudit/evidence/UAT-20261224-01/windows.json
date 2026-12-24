@@ -1,0 +1,368 @@
+{
+  "returnBefore": [
+    {
+      "width": 1366,
+      "height": 768,
+      "formHeight": 0,
+      "contents": 319,
+      "fullyVisible": true,
+      "over": 0,
+      "horizontal": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "formHeight": 0,
+      "contents": 310,
+      "fullyVisible": true,
+      "over": 0,
+      "horizontal": 0
+    }
+  ],
+  "afterLayoutFix": [
+    {
+      "name": "Agreement Documents",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 418,
+      "contentHeight": 418,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Agreement Documents",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 446,
+      "contentHeight": 446,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Agreement Discounts",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 362,
+      "contentHeight": 362,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Agreement Discounts",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 366,
+      "contentHeight": 366,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Log",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 441,
+      "contentHeight": 441,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Log",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 486,
+      "contentHeight": 486,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Billing History",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 503,
+      "contentHeight": 503,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Billing History",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 572,
+      "contentHeight": 572,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Close Agreement",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 352,
+      "contentHeight": 352,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Close Agreement",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 356,
+      "contentHeight": 356,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Settlement",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 503,
+      "contentHeight": 570,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Settlement",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 572,
+      "contentHeight": 735,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Resolved",
+      "width": 1366,
+      "windowHeight": 768,
+      "height": 503,
+      "contentHeight": 503,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "name": "Resolved",
+      "width": 390,
+      "windowHeight": 844,
+      "height": 572,
+      "contentHeight": 665,
+      "overflow": 0,
+      "inside": true
+    }
+  ],
+  "latest": {
+    "bundle": "main-S2PELT5C.js",
+    "dialogs": [
+      {
+        "name": "paid",
+        "width": 1366,
+        "height": 503,
+        "overflow": 0,
+        "pageOverflow": 0,
+        "hasAddReceipt": false,
+        "zeroBalance": true,
+        "resolved": true
+      },
+      {
+        "name": "paid",
+        "width": 390,
+        "height": 572,
+        "overflow": 0,
+        "pageOverflow": 0,
+        "hasAddReceipt": false,
+        "zeroBalance": true,
+        "resolved": true
+      },
+      {
+        "name": "Booking History",
+        "width": 1366,
+        "height": 441,
+        "overflow": 0,
+        "pageOverflow": 0
+      },
+      {
+        "name": "Booking History",
+        "width": 390,
+        "height": 486,
+        "overflow": 511,
+        "pageOverflow": 0
+      }
+    ],
+    "receipt": [
+      {
+        "width": 390,
+        "customerMatchesNormalized": true,
+        "agreementMatches": true,
+        "heading": true,
+        "locked": [
+          true,
+          true,
+          true
+        ],
+        "overflow": 0
+      },
+      {
+        "width": 1366,
+        "customerMatchesNormalized": true,
+        "agreementMatches": true,
+        "heading": true,
+        "locked": [
+          true,
+          true,
+          true
+        ],
+        "overflow": 0
+      }
+    ],
+    "returnedTo": "/RentalAgreement",
+    "reports": {
+      "tax": [
+        {
+          "key": "Invoice:259:5.000000",
+          "date": "2026-12-24T00:00:00",
+          "type": "Invoice",
+          "voucherNo": "INV-70",
+          "rate": 5,
+          "tax": "23.40",
+          "currencyCode": "AED",
+          "decimalPlaces": 2,
+          "issue": null
+        }
+      ],
+      "cash": {
+        "period": 4,
+        "reconciled": true,
+        "difference": 0,
+        "unresolved": 0,
+        "diagnostics": 0
+      },
+      "vehicle340": {
+        "count": 14,
+        "total": 2067,
+        "newLines": [
+          [
+            1037,
+            450
+          ],
+          [
+            1038,
+            18
+          ]
+        ]
+      }
+    },
+    "historyTable": {
+      "cols": 6,
+      "scrollLeft": 511,
+      "lastWithin": true,
+      "footerVisible": true
+    },
+    "paidChecks": [
+      "124",
+      "123",
+      "122",
+      "121",
+      "120",
+      "118"
+    ],
+    "errors": 0,
+    "restore": {
+      "branchId": 2,
+      "response": 200
+    },
+    "extraBusinessWrites": []
+  },
+  "postReleaseBalances": {
+    "at": "2026-12-24T20:06:31.647Z",
+    "tb": [
+      500582.4,
+      500582.4
+    ],
+    "branch": [
+      44339.49,
+      44339.49
+    ],
+    "pl": [
+      8174.43,
+      [
+        [
+          1006,
+          340,
+          -25,
+          0
+        ],
+        [
+          1016,
+          340,
+          -30,
+          0
+        ],
+        [
+          1037,
+          340,
+          450,
+          0
+        ],
+        [
+          1038,
+          340,
+          18,
+          0
+        ],
+        [
+          993,
+          340,
+          100,
+          0
+        ],
+        [
+          1012,
+          340,
+          50,
+          0
+        ],
+        [
+          1025,
+          340,
+          50,
+          0
+        ]
+      ]
+    ],
+    "gl": {
+      "37": [
+        209.18,
+        854.82,
+        [
+          1039
+        ]
+      ],
+      "45": [
+        0,
+        12001,
+        [
+          1037
+        ]
+      ],
+      "81": [
+        181285.95,
+        122811.08,
+        [
+          1041
+        ]
+      ],
+      "114": [
+        0,
+        74,
+        [
+          1038
+        ]
+      ],
+      "192": [
+        10242.75,
+        3767,
+        [
+          1036,
+          1040
+        ]
+      ]
+    }
+  }
+}

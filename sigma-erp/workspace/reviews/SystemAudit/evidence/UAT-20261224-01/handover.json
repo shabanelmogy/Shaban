@@ -1,0 +1,108 @@
+{
+  "bookingUI": {
+    "route": "/RentalBooking/create",
+    "totals": "\n520.00\nDiscount Amount\n52.00\nTax Amount\n23.40\nTotal Charges\n491.40\nCancel\nSAVE\n"
+  },
+  "confirmed": [
+    {
+      "booking": 20,
+      "no": "DBN-0013",
+      "VehicleId": 340,
+      "DriverId": 77,
+      "customerId": 115,
+      "branch": 20,
+      "TotalDays": 1,
+      "Hours": 2,
+      "TaxPercent": 5.0,
+      "TotalCharges": 491.4,
+      "discount": 10.0,
+      "status": 1,
+      "chargetype": 0,
+      "rate": 500.0,
+      "TotalCharge": 500.0,
+      "contracts": 0
+    },
+    {
+      "booking": 20,
+      "no": "DBN-0013",
+      "VehicleId": 340,
+      "DriverId": 77,
+      "customerId": 115,
+      "branch": 20,
+      "TotalDays": 1,
+      "Hours": 2,
+      "TaxPercent": 5.0,
+      "TotalCharges": 491.4,
+      "discount": 10.0,
+      "status": 1,
+      "chargetype": 6,
+      "rate": 20.0,
+      "TotalCharge": 20.0,
+      "contracts": 0
+    }
+  ],
+  "posted": [
+    {
+      "agreement": 124,
+      "no": "RENTALAGREEMENT-639337089899101960",
+      "branchid": 20,
+      "vehicleId": 340,
+      "customerId": 115,
+      "TotalCharges": 491.4,
+      "DateAndTime": "2026-12-24T16:30:00",
+      "SourceBookingId": 20,
+      "ActualKMs": null,
+      "ActualReturnDateAndTime": null,
+      "SettlementStatus": 0,
+      "docs": 2
+    }
+  ],
+  "configuration": [
+    {
+      "ReturnDateMandatory": true,
+      "advanceRequired": true,
+      "deposit": true,
+      "expiry": 0,
+      "doc": 1,
+      "Name": "test",
+      "IsRequired": true,
+      "PrintWithInvoice": true
+    },
+    {
+      "ReturnDateMandatory": true,
+      "advanceRequired": true,
+      "deposit": true,
+      "expiry": 0,
+      "doc": 4,
+      "Name": "شسي",
+      "IsRequired": true,
+      "PrintWithInvoice": false
+    }
+  ],
+  "requests": [
+    {
+      "route": "/Booking",
+      "method": "POST",
+      "status": 200,
+      "at": "2026-12-24T19:23:48.572Z"
+    },
+    {
+      "route": "/Booking/20/confirm",
+      "method": "POST",
+      "status": 200,
+      "at": "2026-12-24T19:25:26.110Z"
+    },
+    {
+      "route": "/RentalAgreement/handover",
+      "method": "POST",
+      "status": 400,
+      "at": "2026-12-24T19:26:39.973Z"
+    },
+    {
+      "route": "/RentalAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "at": "2026-12-24T19:36:30.816Z"
+    }
+  ]
+}

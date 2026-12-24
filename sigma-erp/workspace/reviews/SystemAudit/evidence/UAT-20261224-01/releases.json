@@ -1,0 +1,230 @@
+{
+  "trial75": [
+    {
+      "before": "TOTAL: 1 FAILED, 15 SUCCESS",
+      "base": "52ce9ff3ae4dcb9e161284344e373b00ebd17784",
+      "buildWarnings": 7,
+      "after": "TOTAL: 22 SUCCESS",
+      "changed": [
+        {
+          "name": "./src/app/modules/Rental/Agreement/components/details/details.component.ts",
+          "sha256": "6920CB0E8FA43EF0CBE3C1A82C2D657DDDA095E13BABE76B624E17AA3CAD4A76"
+        },
+        {
+          "name": "./src/app/modules/Rental/Agreement/components/details/master-agreement-source-access.spec.ts",
+          "sha256": "270819EBB210C020E2412087ADB775EE9769DFF333BD579DCEB4C09B0664BB56"
+        },
+        {
+          "name": "./src/app/modules/Rental/Booking/components/details/details.component.ts",
+          "sha256": "A41B6B49319D656D70ED7D961292C6C4F89AD2FBBCB714EC1614E2CCBEA5A255"
+        },
+        {
+          "name": "./src/app/modules/Rental/Booking/components/details/details.component.spec.ts",
+          "sha256": "912AE5FCFF7F962180CA808E39DAC03B4DF64B0F95D8A41520745B346A7BBADE"
+        },
+        {
+          "name": "./src/app/modules/UserGuide/content/rental-guide.ts",
+          "sha256": "5812AB9DEAEB966FA103B4C485C14FE60843E43EF1EE3A904FF8C07ECBD80A17"
+        }
+      ],
+      "lintExit": 0,
+      "result": "Published hassannla-002-site75 - changes 1158, warnings 0",
+      "site": 75,
+      "timeUtc": "2026-12-24T19:36:13.9672954Z",
+      "files": {
+        "index.html": "73711B699C62563E44DFACE7311D500B4EB7C49B104FAAEED9C386D316D1327D",
+        "chunk-72LRH4TL.js": "9FAA9246AE3FA73D315ADA5CB7D7582E8D85AD9FD407BB3F2A3DC0E3A521069F",
+        "chunk-O2KKDQEX.js": "F6D4DF4ECC2B14E350B0744F128CF0A93B415A5AD9B901B4846E544D4B5CE2E1",
+        "chunk-RANWXO6Y.js": "0C30DA4260C726A653C9FCBBE8D1C1730C060D5D3E47E1FC7CBC5D51604FB3AE",
+        "main-2WMZ6ZEW.js": "2864DFCFBD65E4AC30F7AE405DE989690377E321785801D0EDB72C0EEB85229E"
+      }
+    },
+    {
+      "timeUtc": "2026-12-24T19:42:37.2932182Z",
+      "result": "Published hassannla-002-site75 - changes 1158, warnings 0",
+      "files": {
+        "index.html": "E5E6CC52FE07366743B55BA4F629B49F74DDACCAF6F6B03D482C14A25F26E83C",
+        "chunk-IMAQYLE6.js": "BDB15F8C3450E3F3AC44012E2F39CE1A99072EB61034D687D4575AA68FA8F65C",
+        "chunk-LAYYLMNE.js": "DDDA2A9DF90077E05DC4C572A7AE7E4240EEFE4318323DED859AD8005B74D199",
+        "chunk-O2KKDQEX.js": "F6D4DF4ECC2B14E350B0744F128CF0A93B415A5AD9B901B4846E544D4B5CE2E1",
+        "chunk-RANWXO6Y.js": "0C30DA4260C726A653C9FCBBE8D1C1730C060D5D3E47E1FC7CBC5D51604FB3AE",
+        "main-Q243UQMK.js": "BE859F0B4236D3D87A77BBF064002483F4747F1DB473E7DBEA94CB180EBE0603"
+      },
+      "before": "TOTAL: 1 FAILED, 15 SUCCESS",
+      "lintExit": 0,
+      "buildWarnings": 7,
+      "changed": [
+        {
+          "sha256": "6920CB0E8FA43EF0CBE3C1A82C2D657DDDA095E13BABE76B624E17AA3CAD4A76",
+          "name": "./src/app/modules/Rental/Agreement/components/details/details.component.ts"
+        },
+        {
+          "sha256": "270819EBB210C020E2412087ADB775EE9769DFF333BD579DCEB4C09B0664BB56",
+          "name": "./src/app/modules/Rental/Agreement/components/details/master-agreement-source-access.spec.ts"
+        },
+        {
+          "sha256": "A41B6B49319D656D70ED7D961292C6C4F89AD2FBBCB714EC1614E2CCBEA5A255",
+          "name": "./src/app/modules/Rental/Booking/components/details/details.component.ts"
+        },
+        {
+          "sha256": "912AE5FCFF7F962180CA808E39DAC03B4DF64B0F95D8A41520745B346A7BBADE",
+          "name": "./src/app/modules/Rental/Booking/components/details/details.component.spec.ts"
+        },
+        {
+          "sha256": "5812AB9DEAEB966FA103B4C485C14FE60843E43EF1EE3A904FF8C07ECBD80A17",
+          "name": "./src/app/modules/UserGuide/content/rental-guide.ts"
+        },
+        {
+          "sha256": "A91775BC138D45D178423D7151022D1FD2E7C71FB8FFD9523FBA949F285F9A21",
+          "name": "./src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.html"
+        },
+        {
+          "sha256": "4410062D63BF757D5FA628DCEB6D674CA8F488D424B0CC51D9C3D3CF8FDF7480",
+          "name": "./src/app/modules/Rental/Agreement/components/close/close.component.html"
+        },
+        {
+          "sha256": "E5CBC744CAE1F2CD4B77E94C299DB384C4BA79A854238D8471A99995FB250612",
+          "name": "./src/app/modules/Rental/Agreement/components/documents/documents.component.html"
+        },
+        {
+          "sha256": "927B17265D9C16C1826E63A93E5FD1A2600B8436F3723B374A10B92CE720D0C7",
+          "name": "./src/app/modules/Rental/Agreement/components/discounts/discounts.component.html"
+        },
+        {
+          "sha256": "4941670C474D58152241D2231F8CDB018F263BD22DC83DCF0DCE603F521BA10D",
+          "name": "./src/app/modules/Rental/Agreement/components/logs-dialog/logs-dialog.component.html"
+        },
+        {
+          "sha256": "FAF8AD2EECE13CB36EF4842B213E18CA89A2EBB19364F206717A1602E98CBE3D",
+          "name": "./src/app/modules/Rental/Agreement/components/sales-person/sales-person.component.html"
+        },
+        {
+          "sha256": "84F1CA23FB3F4FA1EB9AD469071313AACD64773B75FCE68D83D5FE8F47879BBA",
+          "name": "./src/app/modules/Rental/Agreement/components/void/void.component.html"
+        },
+        {
+          "sha256": "409F895E08016490F897D5AAA696B5A150D8C062E0DB62D3AA9BE81E24742763",
+          "name": "./src/app/modules/Rental/Booking/components/deposit/deposit.component.html"
+        },
+        {
+          "sha256": "88B4A9C83DA9E6AC15FD303D0EBA52456D66FE7E840243957991405D480A3C62",
+          "name": "./src/app/modules/Rental/Booking/components/history/history.component.html"
+        },
+        {
+          "sha256": "1C271357657FE0CED55A388BAF8A9302FE00D8549918A390CC09BE6DE843A643",
+          "name": "./src/app/modules/Rental/Booking/components/journal/journal.component.html"
+        }
+      ],
+      "base": "52ce9ff3ae4dcb9e161284344e373b00ebd17784",
+      "after": "TOTAL: 34 SUCCESS",
+      "site": 75
+    },
+    {
+      "result": "Published hassannla-002-site75 - changes 1158, warnings 0",
+      "before": "TOTAL: 2 FAILED, 92 SUCCESS",
+      "lintExit": 0,
+      "site": 75,
+      "after": "TOTAL: 96 SUCCESS",
+      "timeUtc": "2026-12-24T20:02:09.6163213Z",
+      "files": {
+        "index.html": "566EC1382D575B9FEB1B124FC6DE809E57B04CB5642508EA294512006DA099F3",
+        "chunk-453AH6CO.js": "4955798D1ABAFE618120C2708C4211A7715B041EC0E3BA4D3CABA2C8407FDE8F",
+        "chunk-H63EPQVN.js": "EBFF46699A92CB21C862E652F0338CA85D0AF854ADE0D5E67BE508BBFA00DF4F",
+        "chunk-IMAQYLE6.js": "BDB15F8C3450E3F3AC44012E2F39CE1A99072EB61034D687D4575AA68FA8F65C",
+        "chunk-LCXT4KWQ.js": "40597D927BC376394B76B595E0BB6A3EA488258D8FF26830E011F9A380E38EA4",
+        "chunk-O2KKDQEX.js": "F6D4DF4ECC2B14E350B0744F128CF0A93B415A5AD9B901B4846E544D4B5CE2E1",
+        "chunk-XOIWQCDW.js": "AFDD0FBC848CEC6003E11E6F080911725A2E5543AD4DB7A478A2DF207A957096",
+        "main-S2PELT5C.js": "2F0C21D24C03FAB73C0E3E69BD6FD562278B8C8B3DFE888ECCAD06FB334EF15B"
+      },
+      "changed": [
+        {
+          "sha256": "7A41D922AA34B348EB3EF0D8CC5A454566C99523EF09C6C1F928581FB20611D4",
+          "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.spec.ts"
+        },
+        {
+          "sha256": "C1A491E1F8934DE2517FEFEBA960EF825A0C8424E2425DA498AF542722A2C85F",
+          "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.html"
+        },
+        {
+          "sha256": "E4CFB8DD336E9CB69D59C05D91180723E1DBE987385C51DB9268D9684A94E307",
+          "name": "src/app/modules/Rental/Agreement/components/billing-history/billing-history.component.ts"
+        },
+        {
+          "sha256": "4410062D63BF757D5FA628DCEB6D674CA8F488D424B0CC51D9C3D3CF8FDF7480",
+          "name": "src/app/modules/Rental/Agreement/components/close/close.component.html"
+        },
+        {
+          "sha256": "6920CB0E8FA43EF0CBE3C1A82C2D657DDDA095E13BABE76B624E17AA3CAD4A76",
+          "name": "src/app/modules/Rental/Agreement/components/details/details.component.ts"
+        },
+        {
+          "sha256": "270819EBB210C020E2412087ADB775EE9769DFF333BD579DCEB4C09B0664BB56",
+          "name": "src/app/modules/Rental/Agreement/components/details/master-agreement-source-access.spec.ts"
+        },
+        {
+          "sha256": "927B17265D9C16C1826E63A93E5FD1A2600B8436F3723B374A10B92CE720D0C7",
+          "name": "src/app/modules/Rental/Agreement/components/discounts/discounts.component.html"
+        },
+        {
+          "sha256": "E5CBC744CAE1F2CD4B77E94C299DB384C4BA79A854238D8471A99995FB250612",
+          "name": "src/app/modules/Rental/Agreement/components/documents/documents.component.html"
+        },
+        {
+          "sha256": "E2D73D169DF40342857463184A236FDCF801795352FD9A5DA686F93B8B57C0E1",
+          "name": "src/app/modules/Rental/Agreement/components/list/list.component.html"
+        },
+        {
+          "sha256": "BD120798FD7A0B81D03B2653D65A5E2E01702F97481BD780C56F192630CE390A",
+          "name": "src/app/modules/Rental/Agreement/components/list/list.component.ts"
+        },
+        {
+          "sha256": "4941670C474D58152241D2231F8CDB018F263BD22DC83DCF0DCE603F521BA10D",
+          "name": "src/app/modules/Rental/Agreement/components/logs-dialog/logs-dialog.component.html"
+        },
+        {
+          "sha256": "FAF8AD2EECE13CB36EF4842B213E18CA89A2EBB19364F206717A1602E98CBE3D",
+          "name": "src/app/modules/Rental/Agreement/components/sales-person/sales-person.component.html"
+        },
+        {
+          "sha256": "84F1CA23FB3F4FA1EB9AD469071313AACD64773B75FCE68D83D5FE8F47879BBA",
+          "name": "src/app/modules/Rental/Agreement/components/void/void.component.html"
+        },
+        {
+          "sha256": "409F895E08016490F897D5AAA696B5A150D8C062E0DB62D3AA9BE81E24742763",
+          "name": "src/app/modules/Rental/Booking/components/deposit/deposit.component.html"
+        },
+        {
+          "sha256": "912AE5FCFF7F962180CA808E39DAC03B4DF64B0F95D8A41520745B346A7BBADE",
+          "name": "src/app/modules/Rental/Booking/components/details/details.component.spec.ts"
+        },
+        {
+          "sha256": "A41B6B49319D656D70ED7D961292C6C4F89AD2FBBCB714EC1614E2CCBEA5A255",
+          "name": "src/app/modules/Rental/Booking/components/details/details.component.ts"
+        },
+        {
+          "sha256": "88B4A9C83DA9E6AC15FD303D0EBA52456D66FE7E840243957991405D480A3C62",
+          "name": "src/app/modules/Rental/Booking/components/history/history.component.html"
+        },
+        {
+          "sha256": "1C271357657FE0CED55A388BAF8A9302FE00D8549918A390CC09BE6DE843A643",
+          "name": "src/app/modules/Rental/Booking/components/journal/journal.component.html"
+        },
+        {
+          "sha256": "7BA4550E9975ACE763F5E3717136EABB1A307D0CDC2A6D383FC801820844D940",
+          "name": "src/app/modules/UserGuide/content/rental-guide.ts"
+        },
+        {
+          "sha256": "F0AFF42BEFBD61C573F9E177F27A2C2A551F11DB1DA795028581C61DAFB46BBE",
+          "name": "src/app/modules/Vouchers/Receipts/Receipt/components/details/details.component.ts"
+        },
+        {
+          "sha256": "5D1EC23BD38E3BC21F65A75FDDD5537FE6E6A5A426F5B833F4E1FA64283D1903",
+          "name": "src/app/modules/Vouchers/Receipts/Receipt/components/details/details.context-reads.spec.ts"
+        }
+      ],
+      "buildWarnings": 7,
+      "base": "52ce9ff3ae4dcb9e161284344e373b00ebd17784"
+    }
+  ],
+  "scope": "Angular hosted-development. SHA256 of checked served files and local changes against base. Focused tests, not the full suite."
+}

@@ -1,0 +1,84 @@
+{
+  "run": {
+    "time": "2026-12-24T19:21:37.410Z",
+    "source": 18,
+    "role": 12,
+    "branch": 2,
+    "canView": true,
+    "canTransact": false,
+    "canTransfer": false,
+    "temporary": 27,
+    "secondSession": {
+      "id": 27,
+      "admin": false,
+      "loginHttp": 200,
+      "permissions": [
+        "IndividualPartner.Create",
+        "IndividualPartner.View"
+      ]
+    },
+    "landing": {
+      "page": "/auth/login",
+      "denied": false,
+      "over": 0,
+      "noPayrollRows": true
+    },
+    "payroll": {
+      "page": "/access",
+      "denied": true,
+      "over": 0,
+      "noPayrollRows": true
+    },
+    "rental": {
+      "page": "/access",
+      "denied": true,
+      "over": 0,
+      "noPayrollRows": true
+    },
+    "person": {
+      "page": "/IndividualPartner",
+      "denied": false,
+      "over": 0,
+      "noPayrollRows": true
+    },
+    "protectedCalls": [],
+    "clear": true,
+    "revoke": 200,
+    "disabled": 200,
+    "cleanup": {
+      "active": false,
+      "roleCount": 0,
+      "permissions": 0,
+      "sourceUnchanged": true,
+      "failures": []
+    },
+    "formerSession": {
+      "status": 403,
+      "ok": false
+    }
+  },
+  "usersAfter": [
+    {
+      "Id": 18,
+      "Active": true,
+      "IsActive": true,
+      "currentBranchId": 2,
+      "branchid": 2,
+      "canview": true,
+      "cantransact": false,
+      "cantransfer": false,
+      "roles": 1
+    },
+    {
+      "Id": 27,
+      "Active": false,
+      "IsActive": false,
+      "currentBranchId": 2,
+      "branchid": 2,
+      "canview": true,
+      "cantransact": false,
+      "cantransfer": false,
+      "roles": 0
+    }
+  ]
+}
