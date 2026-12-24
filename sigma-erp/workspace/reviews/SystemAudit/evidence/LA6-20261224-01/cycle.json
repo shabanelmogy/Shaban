@@ -1,0 +1,154 @@
+[
+  {
+    "op": "approve Invoice 241",
+    "at": "2026-12-24T13:33:48.715Z",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 3578
+  },
+  {
+    "op": "collect 758",
+    "at": "2026-12-24T13:34:32.347Z",
+    "status": 400,
+    "ok": false,
+    "ms": 318
+  },
+  {
+    "op": "collect 758",
+    "at": "2026-12-24T13:34:53.383Z",
+    "status": 200,
+    "ok": true,
+    "id": 108,
+    "msg": "Added Successfully",
+    "ms": 2936
+  },
+  {
+    "op": "approve receipt 108",
+    "at": "2026-12-24T13:35:04.315Z",
+    "status": 200,
+    "ok": true,
+    "id": 108,
+    "msg": "The approval decision was saved.",
+    "ms": 2687
+  },
+  {
+    "op": "return 118",
+    "at": "2026-12-24T13:35:15.408Z",
+    "status": 200,
+    "ok": true,
+    "id": 118,
+    "msg": "The rental agreement was closed and is waiting for settlement review.",
+    "ms": 3294
+  },
+  {
+    "op": "settle 118",
+    "at": "2026-12-24T13:35:24.460Z",
+    "status": 200,
+    "ok": true,
+    "id": 118,
+    "msg": "The rental settlement was approved and resolved.",
+    "ms": 1058
+  },
+  {
+    "op": "booking",
+    "at": "2026-12-24T13:35:34.817Z",
+    "status": 200,
+    "ok": true,
+    "id": 16,
+    "msg": "Booking created successfully.",
+    "ms": 1515
+  },
+  {
+    "op": "confirm 16",
+    "at": "2026-12-24T13:35:41.422Z",
+    "status": 200,
+    "ok": true,
+    "id": 16,
+    "msg": "Booking confirmed.",
+    "ms": 457
+  },
+  {
+    "op": "confirmed 16",
+    "at": "2026-12-24T13:35:41.767Z",
+    "id": 16,
+    "status": 1,
+    "hasJournal": false,
+    "totalCharges": 546,
+    "vehicleId": 341
+  },
+  {
+    "op": "handover",
+    "at": "2026-12-24T13:36:05.208Z",
+    "id": 120,
+    "status": 200,
+    "ok": true,
+    "message": "Added Successfully"
+  },
+  {
+    "op": "before return",
+    "at": "2026-12-24T13:36:11.271Z",
+    "id": 120,
+    "dateAndTime": "2026-12-23T09:00:00",
+    "returnDateAndTime": "2026-12-24T09:00:00",
+    "branchId": 20,
+    "status": "Open",
+    "totalCharges": 491.4,
+    "discount": 52,
+    "kMs": "5290",
+    "canClose": true
+  },
+  {
+    "op": "return 120",
+    "at": "2026-12-24T13:36:11.968Z",
+    "status": 400,
+    "ok": false,
+    "id": null,
+    "msg": "The actual return date and time cannot be in the future.",
+    "ms": 361
+  },
+  {
+    "op": "early return 120",
+    "at": "2026-12-24T13:36:26.548Z",
+    "status": 200,
+    "ok": true,
+    "id": 120,
+    "msg": "The rental agreement was closed and is waiting for settlement review.",
+    "ms": 913
+  },
+  {
+    "op": "settlement 120",
+    "at": "2026-12-24T13:36:36.640Z",
+    "status": 200,
+    "ok": true,
+    "id": 120,
+    "msg": "The rental settlement was approved and resolved.",
+    "ms": 1736
+  },
+  {
+    "op": "approve Invoice 250",
+    "at": "2026-12-24T13:36:43.343Z",
+    "status": 200,
+    "ok": true,
+    "id": null,
+    "ms": 608
+  },
+  {
+    "op": "collect 959",
+    "at": "2026-12-24T13:36:52.932Z",
+    "status": 200,
+    "ok": true,
+    "id": 109,
+    "msg": "Added Successfully",
+    "ms": 485
+  },
+  {
+    "op": "approve receipt 109",
+    "at": "2026-12-24T13:36:53.881Z",
+    "status": 200,
+    "ok": true,
+    "id": 109,
+    "msg": "The approval decision was saved.",
+    "ms": 552
+  }
+]

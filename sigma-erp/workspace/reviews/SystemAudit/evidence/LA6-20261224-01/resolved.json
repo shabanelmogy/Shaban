@@ -1,0 +1,73 @@
+{
+  "cases": [
+    {
+      "agreement": {
+        "id": 118,
+        "vehicleId": 340,
+        "isClosed": true,
+        "status": "Closed",
+        "totalCharges": 491.4,
+        "discount": 52,
+        "branchId": 20
+      },
+      "approval": {
+        "status": 0,
+        "canApprove": false
+      },
+      "billing": {
+        "due": 0,
+        "invoicingStatus": "Fully",
+        "invoicedTotal": 491.4,
+        "draftInvoicedTotal": 0,
+        "pendingChargeAmount": 0
+      },
+      "settlement": {
+        "settlementCaseId": 2,
+        "status": 3,
+        "earnedRent": 500,
+        "earnedExtras": 20,
+        "earnedDiscount": 52,
+        "earnedTax": 23.4,
+        "earnedTotal": 491.4,
+        "differenceCustomer": 0,
+        "resolutionInvoiceId": null,
+        "canApprove": false
+      }
+    },
+    {
+      "agreement": {
+        "id": 120,
+        "vehicleId": 341,
+        "isClosed": true,
+        "status": "Closed",
+        "totalCharges": 491.4,
+        "discount": 52,
+        "branchId": 20
+      },
+      "approval": {
+        "status": 0,
+        "canApprove": false
+      },
+      "billing": {
+        "due": 0,
+        "invoicingStatus": "Fully",
+        "invoicedTotal": 491.4,
+        "draftInvoicedTotal": 0,
+        "pendingChargeAmount": 0
+      },
+      "settlement": {
+        "settlementCaseId": 3,
+        "status": 3,
+        "earnedRent": 500,
+        "earnedExtras": 20,
+        "earnedDiscount": 52,
+        "earnedTax": 23.4,
+        "earnedTotal": 491.4,
+        "differenceCustomer": 491.4,
+        "resolutionInvoiceId": 250,
+        "canApprove": false
+      }
+    }
+  ],
+  "receivableCount": 0
+}

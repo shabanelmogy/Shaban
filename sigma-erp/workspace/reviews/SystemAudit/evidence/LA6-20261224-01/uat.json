@@ -1,0 +1,43 @@
+{
+  "approval": {
+    "documentType": "Invoice",
+    "recordId": 241,
+    "sourceStatus": "Draft",
+    "status": null,
+    "authorizationEnforced": true,
+    "policyEnabled": false,
+    "policyConfigured": true,
+    "reviewOnly": false,
+    "canStart": false,
+    "directApproval": true,
+    "canApprove": true,
+    "canReject": false,
+    "blockedReason": null
+  },
+  "invoice": {
+    "id": 241,
+    "amount": 468,
+    "tax": 23.4,
+    "totalAmount": 491.4,
+    "branchId": 20,
+    "customerId": 115
+  },
+  "rental": {
+    "id": 118,
+    "vehicleId": 340,
+    "status": "Open",
+    "customerId": 115,
+    "branchId": 20,
+    "isClosed": false,
+    "canClose": true,
+    "totalCharges": 491.4
+  },
+  "booking": {
+    "id": 15,
+    "status": 4,
+    "customerId": 115,
+    "totalCharges": 546,
+    "discount": 0,
+    "advance": 0
+  }
+}

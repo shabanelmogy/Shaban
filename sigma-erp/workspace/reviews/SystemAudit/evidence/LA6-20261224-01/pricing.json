@@ -1,0 +1,98 @@
+{
+  "charges": [
+    {
+      "id": 3617,
+      "BookingId": 15,
+      "AgreementId": null,
+      "ChargeType": 0,
+      "IsSelected": true,
+      "Rate": 500,
+      "TotalCharge": 500
+    },
+    {
+      "id": 3618,
+      "BookingId": 15,
+      "AgreementId": null,
+      "ChargeType": 6,
+      "IsSelected": true,
+      "Rate": 20,
+      "TotalCharge": 20
+    },
+    {
+      "id": 3619,
+      "BookingId": null,
+      "AgreementId": 118,
+      "ChargeType": 0,
+      "IsSelected": true,
+      "Rate": 500,
+      "TotalCharge": 500
+    },
+    {
+      "id": 3620,
+      "BookingId": null,
+      "AgreementId": 118,
+      "ChargeType": 6,
+      "IsSelected": true,
+      "Rate": 20,
+      "TotalCharge": 20
+    },
+    {
+      "id": 3630,
+      "BookingId": 16,
+      "AgreementId": null,
+      "ChargeType": 0,
+      "IsSelected": true,
+      "Rate": 500,
+      "TotalCharge": 500
+    },
+    {
+      "id": 3631,
+      "BookingId": 16,
+      "AgreementId": null,
+      "ChargeType": 6,
+      "IsSelected": true,
+      "Rate": 20,
+      "TotalCharge": 20
+    },
+    {
+      "id": 3632,
+      "BookingId": null,
+      "AgreementId": 120,
+      "ChargeType": 0,
+      "IsSelected": true,
+      "Rate": 500,
+      "TotalCharge": 500
+    },
+    {
+      "id": 3633,
+      "BookingId": null,
+      "AgreementId": 120,
+      "ChargeType": 6,
+      "IsSelected": true,
+      "Rate": 20,
+      "TotalCharge": 20
+    }
+  ],
+  "items": [
+    {
+      "id": 4,
+      "InvoiceId": 241,
+      "RentalAgreementId": 118,
+      "ChargeKind": null,
+      "Amount": 468,
+      "Tax": 23.4,
+      "BaseChargeAmount": null,
+      "SurchargeAmount": null
+    },
+    {
+      "id": 9,
+      "InvoiceId": 250,
+      "RentalAgreementId": 120,
+      "ChargeKind": null,
+      "Amount": 468,
+      "Tax": 23.4,
+      "BaseChargeAmount": null,
+      "SurchargeAmount": null
+    }
+  ]
+}

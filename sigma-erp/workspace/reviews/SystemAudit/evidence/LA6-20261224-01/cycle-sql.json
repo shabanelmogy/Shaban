@@ -1,0 +1,194 @@
+{
+  "sources": [
+    {
+      "booking": "15",
+      "bookingStatus": "4",
+      "booked": "546.00",
+      "vehicle": "340",
+      "agreement": "118",
+      "branch": "20",
+      "discount": "52.00",
+      "total": "491.40",
+      "closed": "True",
+      "settlement": "3",
+      "returned": "2026-12-22T09:00:00"
+    },
+    {
+      "booking": "16",
+      "bookingStatus": "4",
+      "booked": "546.00",
+      "vehicle": "341",
+      "agreement": "120",
+      "branch": "20",
+      "discount": "52.00",
+      "total": "491.40",
+      "closed": "True",
+      "settlement": "3",
+      "returned": "2026-12-23T19:00:00"
+    }
+  ],
+  "invoices": [
+    {
+      "invoice": "241",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "269",
+      "posted": "True",
+      "voided": "False",
+      "line": "758",
+      "acct": "192",
+      "partner": "115",
+      "vehicle": "",
+      "dr": "491.40",
+      "cr": "0.00"
+    },
+    {
+      "invoice": "241",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "269",
+      "posted": "True",
+      "voided": "False",
+      "line": "759",
+      "acct": "45",
+      "partner": "",
+      "vehicle": "340",
+      "dr": "0.00",
+      "cr": "468.00"
+    },
+    {
+      "invoice": "241",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "269",
+      "posted": "True",
+      "voided": "False",
+      "line": "760",
+      "acct": "37",
+      "partner": "",
+      "vehicle": "",
+      "dr": "0.00",
+      "cr": "23.40"
+    },
+    {
+      "invoice": "250",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "315",
+      "posted": "True",
+      "voided": "False",
+      "line": "959",
+      "acct": "192",
+      "partner": "115",
+      "vehicle": "",
+      "dr": "491.40",
+      "cr": "0.00"
+    },
+    {
+      "invoice": "250",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "315",
+      "posted": "True",
+      "voided": "False",
+      "line": "960",
+      "acct": "45",
+      "partner": "",
+      "vehicle": "341",
+      "dr": "0.00",
+      "cr": "468.00"
+    },
+    {
+      "invoice": "250",
+      "net": "468.00",
+      "tax": "23.40",
+      "gross": "491.40",
+      "journal": "315",
+      "posted": "True",
+      "voided": "False",
+      "line": "961",
+      "acct": "37",
+      "partner": "",
+      "vehicle": "",
+      "dr": "0.00",
+      "cr": "23.40"
+    }
+  ],
+  "receipts": [
+    {
+      "receipt": "108",
+      "amount": "491.400000",
+      "journal": "314",
+      "apr": "0",
+      "posted": "True",
+      "voided": "False",
+      "line": "957",
+      "acct": "192",
+      "partner": "115",
+      "dr": "0.00",
+      "cr": "491.40"
+    },
+    {
+      "receipt": "108",
+      "amount": "491.400000",
+      "journal": "314",
+      "apr": "0",
+      "posted": "True",
+      "voided": "False",
+      "line": "958",
+      "acct": "81",
+      "partner": "115",
+      "dr": "491.40",
+      "cr": "0.00"
+    },
+    {
+      "receipt": "109",
+      "amount": "491.400000",
+      "journal": "316",
+      "apr": "0",
+      "posted": "True",
+      "voided": "False",
+      "line": "962",
+      "acct": "192",
+      "partner": "115",
+      "dr": "0.00",
+      "cr": "491.40"
+    },
+    {
+      "receipt": "109",
+      "amount": "491.400000",
+      "journal": "316",
+      "apr": "0",
+      "posted": "True",
+      "voided": "False",
+      "line": "963",
+      "acct": "81",
+      "partner": "115",
+      "dr": "491.40",
+      "cr": "0.00"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "41",
+      "journalvoucherid": "269",
+      "receiptid": "108",
+      "allocatedjournalvoucherid": "314",
+      "allocatedamount": "491.40",
+      "allocatedjournalvoucherdetailid": "957"
+    },
+    {
+      "id": "42",
+      "journalvoucherid": "315",
+      "receiptid": "109",
+      "allocatedjournalvoucherid": "316",
+      "allocatedamount": "491.40",
+      "allocatedjournalvoucherdetailid": "962"
+    }
+  ]
+}

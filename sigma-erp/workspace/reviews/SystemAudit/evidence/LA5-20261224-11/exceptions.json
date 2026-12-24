@@ -1,0 +1,470 @@
+{
+  "approval": [
+    {
+      "journal": "1",
+      "VoucherType": "6",
+      "dt": "2026-11-05",
+      "dr": "4997.50",
+      "cr": "4997.50",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "2",
+      "VoucherType": "12",
+      "dt": "2026-05-24",
+      "dr": "1000.50",
+      "cr": "1000.50",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "3",
+      "VoucherType": "7",
+      "dt": "2026-12-17",
+      "dr": "14.01",
+      "cr": "14.01",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "4",
+      "VoucherType": "7",
+      "dt": "2026-12-17",
+      "dr": "14.01",
+      "cr": "14.01",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "5",
+      "VoucherType": "7",
+      "dt": "2026-12-17",
+      "dr": "14.01",
+      "cr": "14.01",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "6",
+      "VoucherType": "7",
+      "dt": "2026-12-17",
+      "dr": "14.01",
+      "cr": "14.01",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "7",
+      "VoucherType": "7",
+      "dt": "2026-05-26",
+      "dr": "123.06",
+      "cr": "123.06",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "8",
+      "VoucherType": "7",
+      "dt": "2026-05-26",
+      "dr": "123.06",
+      "cr": "123.06",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "9",
+      "VoucherType": "6",
+      "dt": "2026-05-01",
+      "dr": "1500.75",
+      "cr": "1500.75",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "10",
+      "VoucherType": "6",
+      "dt": "2026-05-01",
+      "dr": "4502.25",
+      "cr": "4502.25",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "11",
+      "VoucherType": "6",
+      "dt": "2026-05-01",
+      "dr": "4502.25",
+      "cr": "4502.25",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "14",
+      "VoucherType": "3",
+      "dt": "2026-05-30",
+      "dr": "200.00",
+      "cr": "200.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "15",
+      "VoucherType": "3",
+      "dt": "2026-05-30",
+      "dr": "300.00",
+      "cr": "300.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "16",
+      "VoucherType": "2",
+      "dt": "2026-05-31",
+      "dr": "100.00",
+      "cr": "100.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "17",
+      "VoucherType": "12",
+      "dt": "2026-05-24",
+      "dr": "1500.75",
+      "cr": "1500.75",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "18",
+      "VoucherType": "3",
+      "dt": "2026-05-31",
+      "dr": "200.00",
+      "cr": "200.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "19",
+      "VoucherType": "3",
+      "dt": "2026-05-31",
+      "dr": "105.00",
+      "cr": "105.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "21",
+      "VoucherType": "3",
+      "dt": "2026-05-31",
+      "dr": "200.00",
+      "cr": "200.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "22",
+      "VoucherType": "4",
+      "dt": "2026-06-01",
+      "dr": "210.00",
+      "cr": "210.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "23",
+      "VoucherType": "13",
+      "dt": "2026-06-01",
+      "dr": "1110.56",
+      "cr": "1110.56",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "24",
+      "VoucherType": "4",
+      "dt": "2026-06-01",
+      "dr": "500.00",
+      "cr": "500.00",
+      "logs": "0",
+      "audit": "0"
+    },
+    {
+      "journal": "25",
+      "VoucherType": "4",
+      "dt": "2026-06-01",
+      "dr": "577.50",
+      "cr": "577.50",
+      "logs": "0",
+      "audit": "0"
+    }
+  ],
+  "vehicles": [
+    {
+      "journal": "1",
+      "line": "2",
+      "acct": "45",
+      "amount": "4995.00",
+      "vehicle": "",
+      "invoice": "163",
+      "archived": "True"
+    },
+    {
+      "journal": "3",
+      "line": "8",
+      "acct": "46",
+      "amount": "14.00",
+      "vehicle": "",
+      "invoice": "166",
+      "archived": "True"
+    },
+    {
+      "journal": "4",
+      "line": "11",
+      "acct": "46",
+      "amount": "14.00",
+      "vehicle": "",
+      "invoice": "167",
+      "archived": "True"
+    },
+    {
+      "journal": "5",
+      "line": "14",
+      "acct": "46",
+      "amount": "14.00",
+      "vehicle": "",
+      "invoice": "168",
+      "archived": "True"
+    },
+    {
+      "journal": "6",
+      "line": "17",
+      "acct": "46",
+      "amount": "14.00",
+      "vehicle": "",
+      "invoice": "169",
+      "archived": "True"
+    },
+    {
+      "journal": "7",
+      "line": "20",
+      "acct": "46",
+      "amount": "123.00",
+      "vehicle": "",
+      "invoice": "171",
+      "archived": "False"
+    },
+    {
+      "journal": "8",
+      "line": "23",
+      "acct": "46",
+      "amount": "123.00",
+      "vehicle": "",
+      "invoice": "172",
+      "archived": "False"
+    },
+    {
+      "journal": "9",
+      "line": "26",
+      "acct": "45",
+      "amount": "1500.00",
+      "vehicle": "",
+      "invoice": "173",
+      "archived": "True"
+    },
+    {
+      "journal": "10",
+      "line": "29",
+      "acct": "48",
+      "amount": "4500.00",
+      "vehicle": "",
+      "invoice": "174",
+      "archived": "False"
+    },
+    {
+      "journal": "11",
+      "line": "32",
+      "acct": "48",
+      "amount": "4500.00",
+      "vehicle": "",
+      "invoice": "175",
+      "archived": "False"
+    },
+    {
+      "journal": "22",
+      "line": "62",
+      "acct": "45",
+      "amount": "200.00",
+      "vehicle": "",
+      "invoice": "",
+      "archived": ""
+    },
+    {
+      "journal": "25",
+      "line": "70",
+      "acct": "45",
+      "amount": "500.00",
+      "vehicle": "",
+      "invoice": "",
+      "archived": ""
+    }
+  ],
+  "payments": [
+    {
+      "payment": "5",
+      "journal": "",
+      "approval": "",
+      "hasFile": "1",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "9",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "0",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "13",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "0",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "14",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "15",
+      "journal": "",
+      "approval": "",
+      "hasFile": "1",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "16",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "17",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "18",
+      "journal": "",
+      "approval": "",
+      "hasFile": "1",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "19",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    },
+    {
+      "payment": "20",
+      "journal": "",
+      "approval": "",
+      "hasFile": "0",
+      "hasRef": "1",
+      "details": "0",
+      "posting": "0"
+    }
+  ],
+  "jobs": [
+    {
+      "job": "16",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": ""
+    },
+    {
+      "job": "19",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": ""
+    },
+    {
+      "job": "21",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": ""
+    },
+    {
+      "job": "22",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": ""
+    },
+    {
+      "job": "23",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": "85"
+    },
+    {
+      "job": "24",
+      "status": "1",
+      "issues": "0",
+      "received": "0",
+      "requisitions": "0",
+      "minutes": ""
+    }
+  ],
+  "opening": [
+    {
+      "journal": "49",
+      "dt": "2026-01-01",
+      "branch": "3",
+      "currency": "",
+      "monthStatus": "Closed"
+    },
+    {
+      "journal": "204",
+      "dt": "2026-01-01",
+      "branch": "",
+      "currency": "1",
+      "monthStatus": "Closed"
+    }
+  ]
+}
