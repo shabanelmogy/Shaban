@@ -1,0 +1,679 @@
+{
+  "agreement": 130,
+  "checks": [
+    {
+      "key": "bill50",
+      "path": "LeaseAgreement/50/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "c50",
+      "path": "LeaseAgreement/50/close-context",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "details50",
+      "path": "LeaseAgreement/GetByWithNavigationsId/50",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "docs",
+      "path": "LeaseAgreement/handover-documents",
+      "method": "GET",
+      "status": 200,
+      "ok": true
+    },
+    {
+      "key": "cand50",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "handover",
+      "path": "LeaseAgreement/handover",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "id": null
+    },
+    {
+      "key": "open",
+      "path": "LeaseAgreement/handover",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "id": null
+    },
+    {
+      "key": "tariff",
+      "path": "LeaseTariff/GetByWithNavigationsId/1",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "rate",
+      "path": "LeaseTariff",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 5
+    },
+    {
+      "key": "open319",
+      "path": "LeaseAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 130
+    },
+    {
+      "key": "start",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "closeInfo",
+      "path": "LeaseAgreement/130/close-context",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "candidates",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "novList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "novPre",
+      "path": "Invoice/PreviewLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "dep",
+      "path": "LeaseAgreement/130/deposit",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 52
+    },
+    {
+      "key": "depStart",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "approve138",
+      "path": "Receipt/138/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 138
+    },
+    {
+      "key": "novGen",
+      "path": "Invoice/GenerateLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": [
+        266
+      ]
+    },
+    {
+      "key": "novBill",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "workflow266",
+      "path": "DocumentApproval/documents/Invoice/266",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decision266",
+      "path": "DocumentApproval/documents/Invoice/266/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "posted266",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "partial",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 139
+    },
+    {
+      "key": "partialDraft",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "approve139",
+      "path": "Receipt/139/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 139
+    },
+    {
+      "key": "partialPosted",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "repeatNov",
+      "path": "Invoice/GenerateLease",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "id": null
+    },
+    {
+      "key": "noReason",
+      "path": "LeaseAgreement/130/close",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "id": null
+    },
+    {
+      "key": "early",
+      "path": "LeaseAgreement/130/close",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 130
+    },
+    {
+      "key": "closed",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decPre",
+      "path": "Invoice/PreviewLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decGen",
+      "path": "Invoice/GenerateLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": [
+        267
+      ]
+    },
+    {
+      "key": "decBill",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "remainingList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "workflow267",
+      "path": "DocumentApproval/documents/Invoice/267",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decision267",
+      "path": "DocumentApproval/documents/Invoice/267/decision",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "id": null
+    },
+    {
+      "key": "posted267",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "remainingPostedList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "fixedDraft",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "workflow267",
+      "path": "DocumentApproval/documents/Invoice/267",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "decision267",
+      "path": "DocumentApproval/documents/Invoice/267/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "posted267",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "afterClosingList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "finalReceipt",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 140
+    },
+    {
+      "key": "finalDraft",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "approve140",
+      "path": "Receipt/140/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 140
+    },
+    {
+      "key": "settled",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "refund52",
+      "path": "CustomerDeposit/Refund/52",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 52
+    },
+    {
+      "key": "refunded",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null
+    },
+    {
+      "key": "refundRepeat",
+      "path": "CustomerDeposit/Refund/52",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "id": null
+    }
+  ],
+  "states": {
+    "start": {
+      "totalInvoiced": 0,
+      "draft": 0,
+      "received": 0,
+      "held": 0,
+      "due": 0,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "depStart": {
+      "totalInvoiced": 0,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "novBill": {
+      "totalInvoiced": 0,
+      "draft": 3109.69,
+      "received": 0,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "posted266": {
+      "totalInvoiced": 3109.69,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 3109.69,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "partialDraft": {
+      "totalInvoiced": 3109.69,
+      "draft": 0,
+      "received": 1000,
+      "held": 300,
+      "due": 3109.69,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "partialPosted": {
+      "totalInvoiced": 3109.69,
+      "draft": 0,
+      "received": 1000,
+      "held": 300,
+      "due": 2109.69,
+      "pending": 0,
+      "closed": false,
+      "supplements": []
+    },
+    "closed": {
+      "totalInvoiced": 3109.69,
+      "draft": 0,
+      "received": 1000,
+      "held": 300,
+      "due": 2109.69,
+      "pending": 150,
+      "closed": true,
+      "supplements": []
+    },
+    "decBill": {
+      "totalInvoiced": 3109.69,
+      "draft": 1732.5,
+      "received": 1000,
+      "held": 300,
+      "due": 2109.69,
+      "pending": 150,
+      "closed": true,
+      "supplements": [
+        267
+      ]
+    },
+    "fixedDraft": {
+      "totalInvoiced": 3109.69,
+      "draft": 1732.5,
+      "received": 1000,
+      "held": 300,
+      "due": 2109.69,
+      "pending": 0,
+      "closed": true,
+      "supplements": []
+    },
+    "posted267": {
+      "totalInvoiced": 4842.19,
+      "draft": 0,
+      "received": 1000,
+      "held": 300,
+      "due": 3842.19,
+      "pending": 0,
+      "closed": true,
+      "supplements": []
+    },
+    "finalDraft": {
+      "totalInvoiced": 4842.19,
+      "draft": 0,
+      "received": 1000,
+      "held": 300,
+      "due": 3842.19,
+      "pending": 0,
+      "closed": true,
+      "supplements": []
+    },
+    "settled": {
+      "totalInvoiced": 4842.19,
+      "draft": 0,
+      "received": 4842.19,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": true,
+      "supplements": []
+    },
+    "refunded": {
+      "totalInvoiced": 4842.19,
+      "draft": 0,
+      "received": 4842.19,
+      "held": 0,
+      "due": 0,
+      "pending": 0,
+      "closed": true,
+      "supplements": []
+    }
+  },
+  "partialPending": [
+    {
+      "id": 138,
+      "amount": 300,
+      "approvalstatus": 0,
+      "journalvoucherid": 372,
+      "isposted": true
+    },
+    {
+      "id": 139,
+      "amount": 1000,
+      "approvalstatus": 1,
+      "journalvoucherid": 374,
+      "isposted": false
+    }
+  ],
+  "invoices": [
+    {
+      "invoiceId": 266,
+      "invoiceNo": "INV-76",
+      "invoiceDate": "2026-12-01T00:00:00",
+      "fromDate": "2026-11-01T09:00:00",
+      "toDate": "2026-12-01T00:00:00",
+      "amount": 2961.61,
+      "tax": 148.08,
+      "totalAmount": 3109.69,
+      "isApproved": true,
+      "isSupplemental": false,
+      "originalInvoiceNo": null
+    },
+    {
+      "invoiceId": 267,
+      "invoiceNo": "INV-77",
+      "invoiceDate": "2026-12-25T00:00:00",
+      "fromDate": "2026-12-01T00:00:00",
+      "toDate": "2026-12-16T12:00:00",
+      "amount": 1650,
+      "tax": 82.5,
+      "totalAmount": 1732.5,
+      "isApproved": true,
+      "isSupplemental": false,
+      "originalInvoiceNo": null
+    }
+  ],
+  "items": [
+    {
+      "id": 6,
+      "invoiceid": 266,
+      "chargetype": 0,
+      "amount": 2961.61,
+      "tax": 148.08,
+      "additionalchargeid": null,
+      "generatedatclose": null,
+      "originalinvoiceitemid": null
+    },
+    {
+      "id": 7,
+      "invoiceid": 267,
+      "chargetype": 0,
+      "amount": 1500,
+      "tax": 75,
+      "additionalchargeid": null,
+      "generatedatclose": null,
+      "originalinvoiceitemid": null
+    },
+    {
+      "id": 8,
+      "invoiceid": 267,
+      "chargetype": 10,
+      "amount": 150,
+      "tax": 7.5,
+      "additionalchargeid": 5,
+      "generatedatclose": true,
+      "originalinvoiceitemid": null
+    }
+  ],
+  "returnProof": [
+    {
+      "id": 130,
+      "branchid": 2,
+      "vehicleid": 319,
+      "customerid": 99,
+      "dateandtime": "2026-11-01T09:00:00",
+      "enddate": "2027-02-01T09:00:00",
+      "actualreturndateandtime": "2026-12-16T12:00:00",
+      "isclosed": true,
+      "invoiced": true,
+      "taxpercent": 5,
+      "totalcharges": 9607.5,
+      "deposit": 300,
+      "kms": "18200",
+      "isvoided": false,
+      "depositId": 52,
+      "UsedAmount": 300,
+      "refundJournal": 377,
+      "refundAmount": 300
+    }
+  ],
+  "final": {
+    "asOf": "2026-12-25",
+    "candidateCount": 34,
+    "contractCandidates": 0,
+    "received": 4842.19,
+    "due": 0,
+    "depositsHeld": 0,
+    "active": false,
+    "charges": [
+      [
+        130,
+        1500,
+        75,
+        false
+      ],
+      [
+        130,
+        150,
+        7.5,
+        false
+      ]
+    ]
+  }
+}
