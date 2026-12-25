@@ -1,0 +1,588 @@
+{
+  "rental": {
+    "delivery": {
+      "held": 0,
+      "booking": 250,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": false,
+      "expected": 250,
+      "invoices": []
+    },
+    "transferred": {
+      "held": 250,
+      "booking": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": false,
+      "expected": 250,
+      "invoices": []
+    },
+    "returned": {
+      "held": 250,
+      "booking": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 1,
+      "version": 1,
+      "invoices": []
+    },
+    "invoiced": {
+      "held": 250,
+      "booking": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 2,
+      "version": 1,
+      "invoices": [
+        [
+          265,
+          450,
+          22.5,
+          false,
+          null
+        ]
+      ]
+    },
+    "afterAllocation": {
+      "held": 250,
+      "booking": 0,
+      "due": 372.5,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          265,
+          450,
+          22.5,
+          true,
+          372.5
+        ]
+      ]
+    },
+    "paid": {
+      "held": 250,
+      "booking": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          265,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    },
+    "depositReturned": {
+      "held": 0,
+      "booking": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          265,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    }
+  },
+  "booking": {
+    "old26": {
+      "id": 26,
+      "status": 4,
+      "expected": 100,
+      "paid": 100,
+      "available": 0,
+      "canCancel": false,
+      "canCollect": false
+    },
+    "fixed26": {
+      "id": 26,
+      "status": 4,
+      "expected": 100,
+      "paid": 100,
+      "available": 0,
+      "canCancel": false,
+      "canCollect": false
+    },
+    "old27": {
+      "id": 27,
+      "status": 1,
+      "expected": 100,
+      "paid": 100,
+      "available": 0,
+      "canCancel": false,
+      "canCollect": false
+    },
+    "fixed27": {
+      "id": 27,
+      "status": 1,
+      "expected": 100,
+      "paid": 0,
+      "available": 100,
+      "canCancel": true,
+      "canCollect": true
+    },
+    "end27": {
+      "id": 27,
+      "status": 2,
+      "expected": 100,
+      "paid": 0,
+      "available": 0,
+      "canCancel": false,
+      "canCollect": false
+    },
+    "bookingFlags": [
+      [
+        27,
+        2,
+        false,
+        false,
+        false
+      ],
+      [
+        26,
+        4,
+        false,
+        false,
+        false
+      ]
+    ]
+  },
+  "postedReceipts": [
+    {
+      "booking": 26,
+      "status": 4,
+      "receipt": 134,
+      "Amount": 100,
+      "jv": 365,
+      "voided": false,
+      "approval": 0
+    },
+    {
+      "booking": 27,
+      "status": 2,
+      "receipt": 137,
+      "Amount": 100,
+      "jv": 370,
+      "voided": false,
+      "approval": 0
+    }
+  ],
+  "races": [
+    {
+      "prefix": "apply",
+      "statuses": [
+        200,
+        409
+      ]
+    },
+    {
+      "prefix": "balApprove",
+      "statuses": [
+        200,
+        409
+      ]
+    },
+    {
+      "prefix": "refundDep",
+      "statuses": [
+        200,
+        400
+      ]
+    },
+    {
+      "prefix": "concurrentCreate",
+      "statuses": [
+        200,
+        409
+      ]
+    },
+    {
+      "prefix": "raceApprove",
+      "statuses": [
+        200,
+        409
+      ]
+    },
+    {
+      "prefix": "refundMatch",
+      "statuses": [
+        200,
+        400
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "key": "src26",
+      "path": "Booking/source-booking-deposit",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798197731908,
+      "end": 1798197732707
+    },
+    {
+      "key": "docs26",
+      "path": "RentalAgreement/handover-documents",
+      "method": "GET",
+      "status": 200,
+      "start": 1798197732709,
+      "end": 1798197733049
+    },
+    {
+      "key": "d26",
+      "path": "Booking/26/deposit",
+      "method": "POST",
+      "status": 200,
+      "id": 51,
+      "start": 1798197749719,
+      "end": 1798197753154
+    },
+    {
+      "key": "approve135",
+      "path": "Receipt/135/approval",
+      "method": "POST",
+      "status": 200,
+      "id": 135,
+      "start": 1798197776016,
+      "end": 1798197777852
+    },
+    {
+      "key": "hand26",
+      "path": "RentalAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "id": 129,
+      "start": 1798197783955,
+      "end": 1798197786651
+    },
+    {
+      "key": "transfer",
+      "path": "CustomerDeposit/Transfer/51",
+      "method": "POST",
+      "status": 200,
+      "id": 51,
+      "start": 1798197795149,
+      "end": 1798197797027
+    },
+    {
+      "key": "closed",
+      "path": "RentalAgreement/129/close",
+      "method": "POST",
+      "status": 200,
+      "id": 129,
+      "start": 1798197797359,
+      "end": 1798197799685
+    },
+    {
+      "key": "settle",
+      "path": "RentalAgreement/129/settlement/approve",
+      "method": "POST",
+      "status": 200,
+      "id": 129,
+      "start": 1798197809158,
+      "end": 1798197811308
+    },
+    {
+      "key": "invoiceApproval",
+      "path": "DocumentApproval/documents/Invoice/265/decision",
+      "method": "POST",
+      "status": 200,
+      "id": null,
+      "start": 1798197812922,
+      "end": 1798197814483
+    },
+    {
+      "key": "apply1",
+      "path": "Receipt/134/remaining-allocation",
+      "method": "POST",
+      "status": 200,
+      "id": 134,
+      "start": 1798197821274,
+      "end": 1798197823520
+    },
+    {
+      "key": "apply2",
+      "path": "Receipt/134/remaining-allocation",
+      "method": "POST",
+      "status": 409,
+      "id": null,
+      "start": 1798197821274,
+      "end": 1798197823558
+    },
+    {
+      "key": "balance",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "id": 136,
+      "start": 1798197833121,
+      "end": 1798197834102
+    },
+    {
+      "key": "balApprove1",
+      "path": "Receipt/136/approval",
+      "method": "POST",
+      "status": 200,
+      "id": 136,
+      "start": 1798197834104,
+      "end": 1798197836887
+    },
+    {
+      "key": "balApprove2",
+      "path": "Receipt/136/approval",
+      "method": "POST",
+      "status": 409,
+      "id": null,
+      "start": 1798197834104,
+      "end": 1798197836927
+    },
+    {
+      "key": "refundDep2",
+      "path": "CustomerDeposit/Refund/51",
+      "method": "POST",
+      "status": 200,
+      "id": 51,
+      "start": 1798197846832,
+      "end": 1798197847843
+    },
+    {
+      "key": "refundDep1",
+      "path": "CustomerDeposit/Refund/51",
+      "method": "POST",
+      "status": 400,
+      "id": null,
+      "start": 1798197846832,
+      "end": 1798197847844
+    },
+    {
+      "key": "cancelBooking",
+      "path": "Booking",
+      "method": "POST",
+      "status": 200,
+      "id": 27,
+      "start": 1798197848198,
+      "end": 1798197848947
+    },
+    {
+      "key": "confirm",
+      "path": "Booking/27/confirm",
+      "method": "POST",
+      "status": 200,
+      "id": 27,
+      "start": 1798197848949,
+      "end": 1798197849328
+    },
+    {
+      "key": "concurrentCreate1",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "id": 137,
+      "start": 1798197849330,
+      "end": 1798197849762
+    },
+    {
+      "key": "concurrentCreate2",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 409,
+      "id": null,
+      "start": 1798197849331,
+      "end": 1798197849770
+    },
+    {
+      "key": "raceApprove2",
+      "path": "Receipt/137/approval",
+      "method": "POST",
+      "status": 200,
+      "id": 137,
+      "start": 1798197857045,
+      "end": 1798197857751
+    },
+    {
+      "key": "raceApprove1",
+      "path": "Receipt/137/approval",
+      "method": "POST",
+      "status": 409,
+      "id": null,
+      "start": 1798197857045,
+      "end": 1798197857935
+    },
+    {
+      "key": "beforeRefund",
+      "path": "Booking/27/cancel",
+      "method": "POST",
+      "status": 400,
+      "id": null,
+      "start": 1798197857937,
+      "end": 1798197858374
+    },
+    {
+      "key": "cashBack",
+      "path": "Payment",
+      "method": "POST",
+      "status": 200,
+      "id": 80,
+      "start": 1798197866373,
+      "end": 1798197867671
+    },
+    {
+      "key": "approve80",
+      "path": "Payment/80/approval",
+      "method": "POST",
+      "status": 200,
+      "id": 80,
+      "start": 1798197873375,
+      "end": 1798197874397
+    },
+    {
+      "key": "sources",
+      "path": "JournalVoucher/371/allocation-sources/1107",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798197881054,
+      "end": 1798197882656
+    },
+    {
+      "key": "refundMatch1",
+      "path": "JournalVoucher/Allocate",
+      "method": "POST",
+      "status": 200,
+      "id": null,
+      "start": 1798197887327,
+      "end": 1798197888338
+    },
+    {
+      "key": "refundMatch2",
+      "path": "JournalVoucher/Allocate",
+      "method": "POST",
+      "status": 400,
+      "id": null,
+      "start": 1798197887327,
+      "end": 1798197888390
+    },
+    {
+      "key": "afterRefund",
+      "path": "Booking/27/cancel",
+      "method": "POST",
+      "status": 400,
+      "id": null,
+      "start": 1798197894856,
+      "end": 1798197895421
+    },
+    {
+      "key": "old26",
+      "path": "Booking/GetByWithNavigationsId/26",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198138307,
+      "end": 1798198139568
+    },
+    {
+      "key": "old27",
+      "path": "Booking/GetByWithNavigationsId/27",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198139569,
+      "end": 1798198140177
+    },
+    {
+      "key": "fixed26",
+      "path": "Booking/GetByWithNavigationsId/26",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198355873,
+      "end": 1798198373225
+    },
+    {
+      "key": "fixed27",
+      "path": "Booking/GetByWithNavigationsId/27",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198373227,
+      "end": 1798198373649
+    },
+    {
+      "key": "done27",
+      "path": "Booking/27/cancel",
+      "method": "POST",
+      "status": 200,
+      "id": 27,
+      "start": 1798198383890,
+      "end": 1798198385666
+    },
+    {
+      "key": "final27",
+      "path": "Booking/GetByWithNavigationsId/27",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198385667,
+      "end": 1798198386027
+    },
+    {
+      "key": "again27",
+      "path": "Booking/27/cancel",
+      "method": "POST",
+      "status": 400,
+      "id": null,
+      "start": 1798198386029,
+      "end": 1798198386363
+    },
+    {
+      "key": "prevent27",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 409,
+      "id": null,
+      "start": 1798198386364,
+      "end": 1798198386881
+    },
+    {
+      "key": "end27",
+      "path": "Booking/GetByWithNavigationsId/27",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198386882,
+      "end": 1798198387228
+    },
+    {
+      "key": "bookingList",
+      "path": "Booking",
+      "method": "GET",
+      "status": 200,
+      "id": null,
+      "start": 1798198459906,
+      "end": 1798198461084
+    }
+  ]
+}
