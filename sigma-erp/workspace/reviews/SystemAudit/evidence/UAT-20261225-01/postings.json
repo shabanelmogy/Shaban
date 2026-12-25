@@ -1,0 +1,713 @@
+{
+  "journals": [
+    {
+      "jv": 348,
+      "posted": 1,
+      "voided": 0,
+      "line": 1055,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 348,
+      "posted": 1,
+      "voided": 0,
+      "line": 1056,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 100,
+      "cr": 0
+    },
+    {
+      "jv": 347,
+      "posted": 1,
+      "voided": 0,
+      "line": 1057,
+      "branch": 20,
+      "acct": 39,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 347,
+      "posted": 1,
+      "voided": 0,
+      "line": 1058,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 349,
+      "posted": 1,
+      "voided": 0,
+      "line": 1059,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 472.5,
+      "cr": 0
+    },
+    {
+      "jv": 349,
+      "posted": 1,
+      "voided": 0,
+      "line": 1060,
+      "branch": 20,
+      "acct": 45,
+      "partner": null,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "jv": 349,
+      "posted": 1,
+      "voided": 0,
+      "line": 1061,
+      "branch": 20,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 22.5
+    },
+    {
+      "jv": 350,
+      "posted": 1,
+      "voided": 0,
+      "line": 1062,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 372.5
+    },
+    {
+      "jv": 350,
+      "posted": 1,
+      "voided": 0,
+      "line": 1063,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 372.5,
+      "cr": 0
+    },
+    {
+      "jv": 351,
+      "posted": 1,
+      "voided": 0,
+      "line": 1064,
+      "branch": 20,
+      "acct": 39,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 351,
+      "posted": 1,
+      "voided": 0,
+      "line": 1065,
+      "branch": 20,
+      "acct": 81,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 352,
+      "posted": 1,
+      "voided": 1,
+      "line": 1066,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 352,
+      "posted": 1,
+      "voided": 1,
+      "line": 1067,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 100,
+      "cr": 0
+    },
+    {
+      "jv": 353,
+      "posted": 1,
+      "voided": 0,
+      "line": 1068,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 353,
+      "posted": 1,
+      "voided": 0,
+      "line": 1069,
+      "branch": 20,
+      "acct": 39,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 354,
+      "posted": 1,
+      "voided": 0,
+      "line": 1070,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 354,
+      "posted": 1,
+      "voided": 0,
+      "line": 1071,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 100,
+      "cr": 0
+    },
+    {
+      "jv": 355,
+      "posted": 1,
+      "voided": 0,
+      "line": 1072,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 472.5,
+      "cr": 0
+    },
+    {
+      "jv": 355,
+      "posted": 1,
+      "voided": 0,
+      "line": 1073,
+      "branch": 20,
+      "acct": 45,
+      "partner": null,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "jv": 355,
+      "posted": 1,
+      "voided": 0,
+      "line": 1074,
+      "branch": 20,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 22.5
+    },
+    {
+      "jv": 356,
+      "posted": 1,
+      "voided": 0,
+      "line": 1075,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 372.5
+    },
+    {
+      "jv": 356,
+      "posted": 1,
+      "voided": 0,
+      "line": 1076,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 372.5,
+      "cr": 0
+    },
+    {
+      "jv": 357,
+      "posted": 1,
+      "voided": 0,
+      "line": 1077,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 84,
+      "cr": 0
+    },
+    {
+      "jv": 357,
+      "posted": 1,
+      "voided": 0,
+      "line": 1078,
+      "branch": 20,
+      "acct": 121,
+      "partner": null,
+      "vehicle": 340,
+      "dr": 0,
+      "cr": 80
+    },
+    {
+      "jv": 357,
+      "posted": 1,
+      "voided": 0,
+      "line": 1079,
+      "branch": 20,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 4
+    },
+    {
+      "jv": 358,
+      "posted": 1,
+      "voided": 0,
+      "line": 1080,
+      "branch": 20,
+      "acct": 39,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 84,
+      "cr": 0
+    },
+    {
+      "jv": 358,
+      "posted": 1,
+      "voided": 0,
+      "line": 1081,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 84
+    },
+    {
+      "jv": 359,
+      "posted": 1,
+      "voided": 0,
+      "line": 1082,
+      "branch": 20,
+      "acct": 39,
+      "partner": 115,
+      "vehicle": null,
+      "dr": 166,
+      "cr": 0
+    },
+    {
+      "jv": 359,
+      "posted": 1,
+      "voided": 0,
+      "line": 1083,
+      "branch": 20,
+      "acct": 81,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 166
+    }
+  ],
+  "ledger": [
+    {
+      "jv": 348,
+      "line": 1055,
+      "acct": 192,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 348,
+      "line": 1056,
+      "acct": 81,
+      "dr": 100,
+      "cr": 0
+    },
+    {
+      "jv": 347,
+      "line": 1057,
+      "acct": 39,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 347,
+      "line": 1058,
+      "acct": 81,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 349,
+      "line": 1059,
+      "acct": 192,
+      "dr": 472.5,
+      "cr": 0
+    },
+    {
+      "jv": 349,
+      "line": 1060,
+      "acct": 45,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "jv": 349,
+      "line": 1061,
+      "acct": 37,
+      "dr": 0,
+      "cr": 22.5
+    },
+    {
+      "jv": 350,
+      "line": 1062,
+      "acct": 192,
+      "dr": 0,
+      "cr": 372.5
+    },
+    {
+      "jv": 350,
+      "line": 1063,
+      "acct": 81,
+      "dr": 372.5,
+      "cr": 0
+    },
+    {
+      "jv": 351,
+      "line": 1064,
+      "acct": 39,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 351,
+      "line": 1065,
+      "acct": 81,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 353,
+      "line": 1068,
+      "acct": 81,
+      "dr": 250,
+      "cr": 0
+    },
+    {
+      "jv": 353,
+      "line": 1069,
+      "acct": 39,
+      "dr": 0,
+      "cr": 250
+    },
+    {
+      "jv": 354,
+      "line": 1070,
+      "acct": 192,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 354,
+      "line": 1071,
+      "acct": 81,
+      "dr": 100,
+      "cr": 0
+    },
+    {
+      "jv": 355,
+      "line": 1072,
+      "acct": 192,
+      "dr": 472.5,
+      "cr": 0
+    },
+    {
+      "jv": 355,
+      "line": 1073,
+      "acct": 45,
+      "dr": 0,
+      "cr": 450
+    },
+    {
+      "jv": 355,
+      "line": 1074,
+      "acct": 37,
+      "dr": 0,
+      "cr": 22.5
+    },
+    {
+      "jv": 356,
+      "line": 1075,
+      "acct": 192,
+      "dr": 0,
+      "cr": 372.5
+    },
+    {
+      "jv": 356,
+      "line": 1076,
+      "acct": 81,
+      "dr": 372.5,
+      "cr": 0
+    },
+    {
+      "jv": 357,
+      "line": 1077,
+      "acct": 192,
+      "dr": 84,
+      "cr": 0
+    },
+    {
+      "jv": 357,
+      "line": 1078,
+      "acct": 121,
+      "dr": 0,
+      "cr": 80
+    },
+    {
+      "jv": 357,
+      "line": 1079,
+      "acct": 37,
+      "dr": 0,
+      "cr": 4
+    },
+    {
+      "jv": 358,
+      "line": 1080,
+      "acct": 39,
+      "dr": 84,
+      "cr": 0
+    },
+    {
+      "jv": 358,
+      "line": 1081,
+      "acct": 192,
+      "dr": 0,
+      "cr": 84
+    },
+    {
+      "jv": 359,
+      "line": 1082,
+      "acct": 39,
+      "dr": 166,
+      "cr": 0
+    },
+    {
+      "jv": 359,
+      "line": 1083,
+      "acct": 81,
+      "dr": 0,
+      "cr": 166
+    }
+  ],
+  "allocations": [
+    {
+      "target": 349,
+      "targetLine": 1059,
+      "source": 348,
+      "sourceLine": 1055,
+      "amount": 100,
+      "receipt": 122
+    },
+    {
+      "target": 349,
+      "targetLine": 1059,
+      "source": 350,
+      "sourceLine": 1062,
+      "amount": 372.5,
+      "receipt": 123
+    },
+    {
+      "target": 355,
+      "targetLine": 1072,
+      "source": 354,
+      "sourceLine": 1070,
+      "amount": 100,
+      "receipt": 126
+    },
+    {
+      "target": 355,
+      "targetLine": 1072,
+      "source": 356,
+      "sourceLine": 1075,
+      "amount": 372.5,
+      "receipt": 127
+    },
+    {
+      "target": 357,
+      "targetLine": 1077,
+      "source": 358,
+      "sourceLine": 1081,
+      "amount": 84,
+      "receipt": 128
+    }
+  ],
+  "receipts": [
+    {
+      "id": 121,
+      "agreementid": 127,
+      "receiptType": 6,
+      "amount": 250,
+      "journalvoucherid": 347,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 122,
+      "agreementid": null,
+      "receiptType": 3,
+      "amount": 100,
+      "journalvoucherid": 348,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 123,
+      "agreementid": 127,
+      "receiptType": 0,
+      "amount": 372.5,
+      "journalvoucherid": 350,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 124,
+      "agreementid": null,
+      "receiptType": 3,
+      "amount": 100,
+      "journalvoucherid": 352,
+      "approvalstatus": 0,
+      "voided": 1
+    },
+    {
+      "id": 125,
+      "agreementid": 128,
+      "receiptType": 6,
+      "amount": 250,
+      "journalvoucherid": 353,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 126,
+      "agreementid": null,
+      "receiptType": 3,
+      "amount": 100,
+      "journalvoucherid": 354,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 127,
+      "agreementid": 128,
+      "receiptType": 0,
+      "amount": 372.5,
+      "journalvoucherid": 356,
+      "approvalstatus": 0,
+      "voided": 0
+    },
+    {
+      "id": 128,
+      "agreementid": null,
+      "receiptType": 0,
+      "amount": 84,
+      "journalvoucherid": 358,
+      "approvalstatus": 0,
+      "voided": 0
+    }
+  ],
+  "deposits": [
+    {
+      "Id": 46,
+      "BookingId": 23,
+      "BalanceAgreementId": null,
+      "status": 2,
+      "UsedAmount": 250,
+      "receipt": 121,
+      "receiptType": 6,
+      "amount": 250,
+      "journalvoucherid": 347,
+      "isvoided": false
+    },
+    {
+      "Id": 47,
+      "BookingId": 24,
+      "BalanceAgreementId": null,
+      "status": 2,
+      "UsedAmount": 250,
+      "receipt": 125,
+      "receiptType": 6,
+      "amount": 250,
+      "journalvoucherid": 353,
+      "isvoided": false
+    }
+  ],
+  "refunds": [
+    {
+      "CustomerDepositId": 46,
+      "Amount": 250,
+      "JournalVoucherId": 351,
+      "PaymentMethodId": 14
+    },
+    {
+      "CustomerDepositId": 47,
+      "Amount": 166,
+      "JournalVoucherId": 359,
+      "PaymentMethodId": 14
+    }
+  ],
+  "draftCancellation": [
+    {
+      "booking": 25,
+      "status": 2,
+      "no": "DBN-0018",
+      "deposit": 48,
+      "removed": 1,
+      "receipt": 129,
+      "receiptRemoved": 1,
+      "jv": 360,
+      "jvRemoved": 1,
+      "posted": 0
+    }
+  ]
+}

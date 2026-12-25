@@ -1,0 +1,885 @@
+{
+  "backendBase": "1b0fac83",
+  "site": 74,
+  "assemblies": {
+    "SiGma.ViewModels.dll": "DA32397F4B0D393FC65AA9ADD0DCAE5D645AC1B84BCE7F9B84852C0188C502ED",
+    "SiGma.Repos.dll": "B4908CA84A07544EE755E06D76228D8F176807EC49523CFEB9465FDEC15E3418",
+    "SiGma.DataAccess.dll": "915752C6BABC5ADA3B669DB7C00FCC82CA21F773635F36C27C8CFCEAD0B6B72E",
+    "SiGma.Helpers.dll": "296EB62C1595123249610629630921A02ABC04C3BAF22F2480DAF72DD9E76E57",
+    "SiGma.Business.dll": "6D3254A53F3B5E09F77416A2422B5CC67A3A38C1DD50E191570BB8D19C96AB85",
+    "SiGma.ServerAPI.dll": "C70B40E8D2805A2F3D44CD444962411083B08744941599C17C20C7636D998A99"
+  },
+  "scopedTests": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  "snapshots": {
+    "open127": {
+      "held": 0,
+      "booking": 250,
+      "remaining": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": false,
+      "expected": 250,
+      "invoices": []
+    },
+    "afterTransfer127": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": false,
+      "expected": 250,
+      "invoices": []
+    },
+    "afterAdv127": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 372.5,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          262,
+          450,
+          22.5,
+          true,
+          372.5
+        ]
+      ]
+    },
+    "paid127": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          262,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    },
+    "refund127": {
+      "held": 0,
+      "booking": 0,
+      "remaining": 250,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          262,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    },
+    "closed2": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 1,
+      "version": 1,
+      "invoices": []
+    },
+    "applied2": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 372.5,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          263,
+          450,
+          22.5,
+          true,
+          372.5
+        ]
+      ]
+    },
+    "paid128": {
+      "held": 250,
+      "booking": 0,
+      "remaining": 0,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          263,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    },
+    "partial128": {
+      "held": 166,
+      "booking": 0,
+      "remaining": 84,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          263,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    },
+    "final128": {
+      "held": 0,
+      "booking": 0,
+      "remaining": 250,
+      "due": 0,
+      "total": 472.5,
+      "isClosed": true,
+      "expected": 250,
+      "status": 3,
+      "version": 1,
+      "invoices": [
+        [
+          263,
+          450,
+          22.5,
+          true,
+          0
+        ]
+      ]
+    }
+  },
+  "api": [
+    {
+      "tag": "req",
+      "path": "RentalAgreement/handover-documents",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:28:53.347Z"
+    },
+    {
+      "tag": "full",
+      "path": "Booking",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:29:18.405Z",
+      "id": 23
+    },
+    {
+      "tag": "confirm23",
+      "path": "Booking/23/confirm",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:29:27.322Z",
+      "id": 23
+    },
+    {
+      "tag": "dep1",
+      "path": "Booking/23/deposit",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:29:30.515Z",
+      "id": 46
+    },
+    {
+      "tag": "b1",
+      "path": "Booking/23",
+      "method": "GET",
+      "status": 404,
+      "ok": false,
+      "at": "2026-12-25T09:29:30.911Z"
+    },
+    {
+      "tag": "approve121",
+      "path": "Receipt/121/approval",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:29:54.997Z",
+      "id": null
+    },
+    {
+      "tag": "adv1",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:29:55.381Z"
+    },
+    {
+      "tag": "src",
+      "path": "Booking/source-booking-deposit",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:29:55.968Z"
+    },
+    {
+      "tag": "adv1",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:30:03.974Z",
+      "id": 122
+    },
+    {
+      "tag": "approve122",
+      "path": "Receipt/122/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:30:12.601Z",
+      "id": 122
+    },
+    {
+      "tag": "over1",
+      "path": "Booking/23/deposit",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:30:12.948Z",
+      "id": null
+    },
+    {
+      "tag": "ed1",
+      "path": "CustomerDeposit/ReceiptEditContext/46",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:31:01.948Z"
+    },
+    {
+      "tag": "act1",
+      "path": "CustomerDeposit/ActionContext/46",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:31:03.199Z",
+      "id": 46
+    },
+    {
+      "tag": "rebuild46",
+      "path": "CustomerDeposit",
+      "method": "PUT",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:31:13.285Z"
+    },
+    {
+      "tag": "rebuild46",
+      "path": "CustomerDeposit",
+      "method": "PUT",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:31:24.141Z",
+      "id": null
+    },
+    {
+      "tag": "rebuild46",
+      "path": "CustomerDeposit",
+      "method": "PUT",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:31:32.631Z",
+      "id": 46
+    },
+    {
+      "tag": "afterEdit",
+      "path": "Receipt/121/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:31:33.094Z",
+      "id": 121
+    },
+    {
+      "tag": "hand23",
+      "path": "RentalAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:31:55.423Z",
+      "id": 127
+    },
+    {
+      "tag": "ac",
+      "path": "CustomerDeposit/ActionContext/46",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:05.187Z",
+      "id": 46
+    },
+    {
+      "tag": "transfer46",
+      "path": "CustomerDeposit/Transfer/46",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:13.136Z",
+      "id": 46
+    },
+    {
+      "tag": "close127",
+      "path": "RentalAgreement/127/close",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:22.532Z",
+      "id": 127
+    },
+    {
+      "tag": "settle127",
+      "path": "RentalAgreement/127/settlement/approve",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:32.363Z"
+    },
+    {
+      "tag": "approved262",
+      "path": "DocumentApproval/documents/Invoice/262/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:45.484Z"
+    },
+    {
+      "tag": "av1",
+      "path": "Receipt/122/remaining-allocation",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:32:48.052Z"
+    },
+    {
+      "tag": "apply1",
+      "path": "Receipt/122/remaining-allocation",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:33:35.313Z",
+      "id": 122
+    },
+    {
+      "tag": "repeatApply1",
+      "path": "Receipt/122/remaining-allocation",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:33:43.924Z",
+      "id": null
+    },
+    {
+      "tag": "bal1",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:33:44.663Z",
+      "id": 123
+    },
+    {
+      "tag": "approve123",
+      "path": "Receipt/123/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:34:00.471Z",
+      "id": 123
+    },
+    {
+      "tag": "ar1",
+      "path": "CustomerDeposit/ActionContext/46",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:34:01.166Z",
+      "id": 46
+    },
+    {
+      "tag": "fullRefund",
+      "path": "CustomerDeposit/Refund/46",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:34:09.042Z"
+    },
+    {
+      "tag": "fullRefundCash",
+      "path": "CustomerDeposit/Refund/46",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:34:17.312Z"
+    },
+    {
+      "tag": "duplicateRefund",
+      "path": "CustomerDeposit/Refund/46",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:34:17.611Z",
+      "id": null
+    },
+    {
+      "tag": "voidRefunded",
+      "path": "Receipt/121/void",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:34:34.374Z",
+      "id": null
+    },
+    {
+      "tag": "voidApplied",
+      "path": "Receipt/122/void",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:34:34.776Z",
+      "id": null
+    },
+    {
+      "tag": "cancelAdv",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:36:32.100Z",
+      "id": 124
+    },
+    {
+      "tag": "approve124",
+      "path": "Receipt/124/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:36:32.642Z",
+      "id": 124
+    },
+    {
+      "tag": "cancelUnapplied",
+      "path": "Receipt/124/void",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:36:33.084Z",
+      "id": 124
+    },
+    {
+      "tag": "duplicateVoid",
+      "path": "Receipt/124/void",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:36:42.802Z",
+      "id": null
+    },
+    {
+      "tag": "retryVoided",
+      "path": "Receipt/124/approval",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:36:43.180Z",
+      "id": null
+    },
+    {
+      "tag": "damage",
+      "path": "Booking",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:36:53.457Z",
+      "id": 24
+    },
+    {
+      "tag": "confirm24",
+      "path": "Booking/24/confirm",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:36:53.850Z",
+      "id": 24
+    },
+    {
+      "tag": "src2",
+      "path": "Booking/source-booking-deposit",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:21.354Z"
+    },
+    {
+      "tag": "dep2",
+      "path": "Booking/24/deposit",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:25.940Z",
+      "id": 47
+    },
+    {
+      "tag": "ed2",
+      "path": "CustomerDeposit/ReceiptEditContext/47",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:26.826Z"
+    },
+    {
+      "tag": "refundDraft",
+      "path": "CustomerDeposit/Refund/47",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:38:43.785Z",
+      "id": null
+    },
+    {
+      "tag": "approve125",
+      "path": "Receipt/125/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:45.646Z",
+      "id": 125
+    },
+    {
+      "tag": "doubleApprove",
+      "path": "Receipt/125/approval",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:38:46.174Z",
+      "id": null
+    },
+    {
+      "tag": "extraDep",
+      "path": "Booking/24/deposit",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:38:46.523Z",
+      "id": null
+    },
+    {
+      "tag": "adv2",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:47.354Z",
+      "id": 126
+    },
+    {
+      "tag": "approve126",
+      "path": "Receipt/126/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:47.872Z",
+      "id": 126
+    },
+    {
+      "tag": "hand24",
+      "path": "RentalAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:55.693Z",
+      "id": 128
+    },
+    {
+      "tag": "transfer47",
+      "path": "CustomerDeposit/Transfer/47",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:56.242Z",
+      "id": 47
+    },
+    {
+      "tag": "close128",
+      "path": "RentalAgreement/128/close",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:38:58.288Z",
+      "id": 128
+    },
+    {
+      "tag": "settle128",
+      "path": "RentalAgreement/128/settlement/approve",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:00.477Z"
+    },
+    {
+      "tag": "approved263",
+      "path": "DocumentApproval/documents/Invoice/263/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:09.867Z"
+    },
+    {
+      "tag": "apply2",
+      "path": "Receipt/126/remaining-allocation",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:11.643Z",
+      "id": 126
+    },
+    {
+      "tag": "bal2",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:21.093Z",
+      "id": 127
+    },
+    {
+      "tag": "approve127",
+      "path": "Receipt/127/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:21.762Z",
+      "id": 127
+    },
+    {
+      "tag": "damInv",
+      "path": "MiscellaneousInvoice",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:39:29.361Z",
+      "id": null
+    },
+    {
+      "tag": "actualDamage",
+      "path": "MiscellaneousInvoice",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:58.029Z",
+      "id": 264
+    },
+    {
+      "tag": "approvedDamage",
+      "path": "DocumentApproval/documents/MiscellaneousInvoice/264/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:39:59.168Z"
+    },
+    {
+      "tag": "use1",
+      "path": "CustomerDeposit/UseContext/47",
+      "method": "GET",
+      "status": 503,
+      "ok": false,
+      "at": "2026-12-25T09:40:05.409Z"
+    },
+    {
+      "tag": "use2",
+      "path": "CustomerDeposit/UseContext/47",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:40:36.654Z",
+      "id": 47
+    },
+    {
+      "tag": "overDamage",
+      "path": "CustomerDeposit/Use/47",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:40:45.876Z",
+      "id": null
+    },
+    {
+      "tag": "damageUse",
+      "path": "CustomerDeposit/Use/47",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:40:51.555Z",
+      "id": 47
+    },
+    {
+      "tag": "afterUse",
+      "path": "CustomerDeposit/UseContext/47",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:40:56.880Z",
+      "id": 47
+    },
+    {
+      "tag": "repeatDamage",
+      "path": "CustomerDeposit/Use/47",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:40:58.788Z",
+      "id": null
+    },
+    {
+      "tag": "overRefund",
+      "path": "CustomerDeposit/Refund/47",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:40:59.226Z",
+      "id": null
+    },
+    {
+      "tag": "netRefund",
+      "path": "CustomerDeposit/Refund/47",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:41:04.407Z"
+    },
+    {
+      "tag": "netAgain",
+      "path": "CustomerDeposit/Refund/47",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:41:04.717Z",
+      "id": null
+    },
+    {
+      "tag": "repeatBalance",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 409,
+      "ok": false,
+      "at": "2026-12-25T09:41:45.417Z",
+      "id": null
+    },
+    {
+      "tag": "draftCancel",
+      "path": "Booking",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:30.028Z",
+      "id": 25
+    },
+    {
+      "tag": "confirm25",
+      "path": "Booking/25/confirm",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:30.426Z",
+      "id": 25
+    },
+    {
+      "tag": "draftDep",
+      "path": "Booking/25/deposit",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:31.130Z",
+      "id": 48
+    },
+    {
+      "tag": "cancelWhileReserved",
+      "path": "Booking/25/cancel",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:42:31.454Z",
+      "id": null
+    },
+    {
+      "tag": "ed3",
+      "path": "CustomerDeposit/ReceiptEditContext/48",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:39.990Z"
+    },
+    {
+      "tag": "removeDraft",
+      "path": "CustomerDeposit",
+      "method": "DELETE",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:41.346Z",
+      "id": null
+    },
+    {
+      "tag": "cancelAfterRelease",
+      "path": "Booking/25/cancel",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "at": "2026-12-25T09:42:41.664Z",
+      "id": 25
+    },
+    {
+      "tag": "depositOnCancelled",
+      "path": "Booking/25/deposit",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "at": "2026-12-25T09:42:41.969Z",
+      "id": null
+    }
+  ]
+}

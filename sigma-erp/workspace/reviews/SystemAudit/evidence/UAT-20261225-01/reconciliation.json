@@ -1,0 +1,420 @@
+{
+  "before": {
+    "at": "2026-12-25T09:28:52.967Z",
+    "trial": [
+      502510.2,
+      502510.2
+    ],
+    "branch": [
+      46267.29,
+      46267.29
+    ],
+    "profit": 9092.43,
+    "lines": [],
+    "cash": [
+      true,
+      0,
+      0,
+      0
+    ],
+    "taxRows": 0
+  },
+  "afterFirst": {
+    "at": "2026-12-25T09:34:37.314Z",
+    "trial": [
+      503955.2,
+      503955.2
+    ],
+    "branch": [
+      47712.29,
+      47712.29
+    ],
+    "profit": 9542.43,
+    "lines": [
+      [
+        1060,
+        340,
+        450,
+        0
+      ]
+    ],
+    "cash": [
+      true,
+      0,
+      0,
+      0
+    ],
+    "taxRows": 1
+  },
+  "afterAdvanceVoid": {
+    "at": "2026-12-25T09:36:45.071Z",
+    "trial": [
+      503955.2,
+      503955.2
+    ],
+    "branch": [
+      47712.29,
+      47712.29
+    ],
+    "profit": 9542.43,
+    "lines": [
+      [
+        1060,
+        340,
+        450,
+        0
+      ]
+    ],
+    "cash": [
+      true,
+      0,
+      0,
+      0
+    ],
+    "taxRows": 1
+  },
+  "after": {
+    "at": "2026-12-25T09:42:49.088Z",
+    "trial": [
+      505484.2,
+      505484.2
+    ],
+    "branch": [
+      49241.29,
+      49241.29
+    ],
+    "profit": 10072.43,
+    "lines": [
+      [
+        1060,
+        340,
+        450,
+        0
+      ],
+      [
+        1073,
+        340,
+        450,
+        0
+      ],
+      [
+        1078,
+        340,
+        80,
+        0
+      ]
+    ],
+    "cash": [
+      true,
+      0,
+      0,
+      0
+    ],
+    "taxRows": 3
+  },
+  "byAccount": {
+    "37": [
+      0,
+      49
+    ],
+    "39": [
+      500,
+      500
+    ],
+    "45": [
+      0,
+      900
+    ],
+    "81": [
+      1445,
+      416
+    ],
+    "121": [
+      0,
+      80
+    ],
+    "192": [
+      1029,
+      1029
+    ]
+  },
+  "delta": [
+    2974,
+    2974
+  ],
+  "ids": [
+    347,
+    348,
+    349,
+    350,
+    351,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359
+  ],
+  "matchingLines": 27,
+  "links": [
+    {
+      "Type": 1,
+      "Value": 3,
+      "AccountId": 81,
+      "LinkSection": 0,
+      "SubType": null
+    },
+    {
+      "Type": 1,
+      "Value": 6,
+      "AccountId": 37,
+      "LinkSection": 0,
+      "SubType": null
+    },
+    {
+      "Type": 1,
+      "Value": 9,
+      "AccountId": 39,
+      "LinkSection": 0,
+      "SubType": null
+    },
+    {
+      "Type": 1,
+      "Value": 11,
+      "AccountId": 39,
+      "LinkSection": 0,
+      "SubType": null
+    },
+    {
+      "Type": 1,
+      "Value": 14,
+      "AccountId": 90,
+      "LinkSection": 0,
+      "SubType": null
+    },
+    {
+      "Type": 2,
+      "Value": 1,
+      "AccountId": 45,
+      "LinkSection": 0,
+      "SubType": 1
+    },
+    {
+      "Type": 2,
+      "Value": 17,
+      "AccountId": 121,
+      "LinkSection": 0,
+      "SubType": 8
+    },
+    {
+      "Type": 3,
+      "Value": 4,
+      "AccountId": 192,
+      "LinkSection": 0,
+      "SubType": 2
+    },
+    {
+      "Type": 4,
+      "Value": 14,
+      "AccountId": 81,
+      "LinkSection": 0,
+      "SubType": null
+    }
+  ],
+  "taxColumns": [
+    "voucher",
+    "type",
+    "rate",
+    "tax",
+    "issue"
+  ],
+  "tax": [
+    [
+      "INV-73",
+      "Invoice",
+      5,
+      22.5,
+      null
+    ],
+    [
+      "INV-74",
+      "Invoice",
+      5,
+      22.5,
+      null
+    ],
+    [
+      "MISCELLANEOUSINVOICE-639337595973690625",
+      "Invoice",
+      5,
+      4,
+      null
+    ]
+  ],
+  "customerColumns": [
+    "opening",
+    "debit",
+    "credit",
+    "closing"
+  ],
+  "customerLineColumns": [
+    "line",
+    "debit",
+    "credit",
+    "ledgerNet"
+  ],
+  "collectionColumns": [
+    "gross",
+    "refund",
+    "net"
+  ],
+  "detailColumns": [
+    "voucher",
+    "type",
+    "rent",
+    "deposit",
+    "other",
+    "amount",
+    "cash"
+  ],
+  "customer": [
+    5808.75,
+    1029,
+    1029,
+    5808.75
+  ],
+  "customerLines": [
+    [
+      1055,
+      0,
+      100,
+      -100
+    ],
+    [
+      1059,
+      472.5,
+      0,
+      472.5
+    ],
+    [
+      1062,
+      0,
+      372.5,
+      -372.5
+    ],
+    [
+      1070,
+      0,
+      100,
+      -100
+    ],
+    [
+      1072,
+      472.5,
+      0,
+      472.5
+    ],
+    [
+      1075,
+      0,
+      372.5,
+      -372.5
+    ],
+    [
+      1081,
+      0,
+      84,
+      -84
+    ],
+    [
+      1077,
+      84,
+      0,
+      84
+    ]
+  ],
+  "collection": [
+    "1445",
+    "416",
+    "1029"
+  ],
+  "detail": [
+    [
+      "-0073",
+      "DepositReceipt",
+      "0",
+      "250",
+      "0",
+      "250",
+      "250"
+    ],
+    [
+      "-0074",
+      "AdvanceReceipt",
+      "100",
+      "0",
+      "0",
+      "100",
+      "100"
+    ],
+    [
+      "-0075",
+      "ContactReceipt",
+      "372.5",
+      "0",
+      "0",
+      "372.5",
+      "372.5"
+    ],
+    [
+      "-0077",
+      "DepositReceipt",
+      "0",
+      "250",
+      "0",
+      "250",
+      "250"
+    ],
+    [
+      "-0078",
+      "AdvanceReceipt",
+      "100",
+      "0",
+      "0",
+      "100",
+      "100"
+    ],
+    [
+      "-0079",
+      "ContactReceipt",
+      "372.5",
+      "0",
+      "0",
+      "372.5",
+      "372.5"
+    ],
+    [
+      "JV639238827340374592",
+      "DepositRefund",
+      "0",
+      "-250",
+      "0",
+      "-250",
+      "-250"
+    ],
+    [
+      "JV639238827340374600",
+      "DepositRefund",
+      "0",
+      "-166",
+      "0",
+      "-166",
+      "-166"
+    ]
+  ],
+  "open": {
+    "current": [],
+    "overall": 5808.75
+  }
+}
