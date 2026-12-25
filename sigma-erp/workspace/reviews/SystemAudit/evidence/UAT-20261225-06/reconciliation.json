@@ -1,0 +1,720 @@
+{
+  "linkedAccounts": [
+    {
+      "type": 1,
+      "value": 6,
+      "subtype": null,
+      "accountid": 37,
+      "dr": 82.5,
+      "cr": 335
+    },
+    {
+      "type": 2,
+      "value": 1,
+      "subtype": 2,
+      "accountid": 48,
+      "dr": 1650,
+      "cr": 6400
+    },
+    {
+      "type": 2,
+      "value": 11,
+      "subtype": 2,
+      "accountid": 137,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "type": 2,
+      "value": 13,
+      "subtype": 2,
+      "accountid": 241,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "type": 3,
+      "value": 9,
+      "subtype": 2,
+      "accountid": 193,
+      "dr": 7035,
+      "cr": 7035
+    },
+    {
+      "type": 4,
+      "value": 14,
+      "subtype": null,
+      "accountid": 81,
+      "dr": 5302.5,
+      "cr": 0
+    }
+  ],
+  "journals": [
+    {
+      "jv": 383,
+      "posted": 0,
+      "voided": 1,
+      "line": 1135,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 3255,
+      "cr": 0
+    },
+    {
+      "jv": 383,
+      "posted": 0,
+      "voided": 1,
+      "line": 1136,
+      "branch": 2,
+      "acct": 48,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 3100
+    },
+    {
+      "jv": 383,
+      "posted": 0,
+      "voided": 1,
+      "line": 1137,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 155
+    },
+    {
+      "jv": 384,
+      "posted": 1,
+      "voided": 0,
+      "line": 1138,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 3255,
+      "cr": 0
+    },
+    {
+      "jv": 384,
+      "posted": 1,
+      "voided": 0,
+      "line": 1139,
+      "branch": 2,
+      "acct": 48,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 3100
+    },
+    {
+      "jv": 384,
+      "posted": 1,
+      "voided": 0,
+      "line": 1140,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 155
+    },
+    {
+      "jv": 385,
+      "posted": 1,
+      "voided": 0,
+      "line": 1141,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 3465,
+      "cr": 0
+    },
+    {
+      "jv": 385,
+      "posted": 1,
+      "voided": 0,
+      "line": 1142,
+      "branch": 2,
+      "acct": 48,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 3300
+    },
+    {
+      "jv": 385,
+      "posted": 1,
+      "voided": 0,
+      "line": 1143,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 165
+    },
+    {
+      "jv": 386,
+      "posted": 1,
+      "voided": 0,
+      "line": 1144,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 262.5,
+      "cr": 0
+    },
+    {
+      "jv": 386,
+      "posted": 1,
+      "voided": 0,
+      "line": 1145,
+      "branch": 2,
+      "acct": 137,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 386,
+      "posted": 1,
+      "voided": 0,
+      "line": 1146,
+      "branch": 2,
+      "acct": 241,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "jv": 386,
+      "posted": 1,
+      "voided": 0,
+      "line": 1147,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 12.5
+    },
+    {
+      "jv": 387,
+      "posted": 1,
+      "voided": 0,
+      "line": 1148,
+      "branch": 2,
+      "acct": 48,
+      "partner": 99,
+      "vehicle": 331,
+      "dr": 1650,
+      "cr": 0
+    },
+    {
+      "jv": 387,
+      "posted": 1,
+      "voided": 0,
+      "line": 1149,
+      "branch": 2,
+      "acct": 37,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 82.5,
+      "cr": 0
+    },
+    {
+      "jv": 387,
+      "posted": 1,
+      "voided": 0,
+      "line": 1150,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 1732.5
+    },
+    {
+      "jv": 389,
+      "posted": 1,
+      "voided": 0,
+      "line": 1154,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 5250
+    },
+    {
+      "jv": 389,
+      "posted": 1,
+      "voided": 0,
+      "line": 1155,
+      "branch": 2,
+      "acct": 81,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 5250,
+      "cr": 0
+    },
+    {
+      "jv": 388,
+      "posted": 1,
+      "voided": 0,
+      "line": 1156,
+      "branch": 2,
+      "acct": 137,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 50
+    },
+    {
+      "jv": 388,
+      "posted": 1,
+      "voided": 0,
+      "line": 1157,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 2.5
+    },
+    {
+      "jv": 388,
+      "posted": 1,
+      "voided": 0,
+      "line": 1158,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0
+    },
+    {
+      "jv": 390,
+      "posted": 1,
+      "voided": 0,
+      "line": 1159,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 52.5
+    },
+    {
+      "jv": 390,
+      "posted": 1,
+      "voided": 0,
+      "line": 1160,
+      "branch": 2,
+      "acct": 81,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0
+    }
+  ],
+  "allocations": [
+    {
+      "id": 75,
+      "journalvoucherid": 385,
+      "journalvoucherdetailid": 1141,
+      "allocatedjournalvoucherid": null,
+      "allocatedjournalvoucherdetailid": 1150,
+      "receiptid": null,
+      "creditnoteid": 80,
+      "debitnoteid": null,
+      "allocatedamount": 1732.5
+    },
+    {
+      "id": 76,
+      "journalvoucherid": 384,
+      "journalvoucherdetailid": 1138,
+      "allocatedjournalvoucherid": 389,
+      "allocatedjournalvoucherdetailid": 1154,
+      "receiptid": 144,
+      "creditnoteid": null,
+      "debitnoteid": null,
+      "allocatedamount": 3255
+    },
+    {
+      "id": 77,
+      "journalvoucherid": 385,
+      "journalvoucherdetailid": 1141,
+      "allocatedjournalvoucherid": 389,
+      "allocatedjournalvoucherdetailid": 1154,
+      "receiptid": 144,
+      "creditnoteid": null,
+      "debitnoteid": null,
+      "allocatedamount": 1732.5
+    },
+    {
+      "id": 78,
+      "journalvoucherid": 386,
+      "journalvoucherdetailid": 1144,
+      "allocatedjournalvoucherid": 389,
+      "allocatedjournalvoucherdetailid": 1154,
+      "receiptid": 144,
+      "creditnoteid": null,
+      "debitnoteid": null,
+      "allocatedamount": 262.5
+    },
+    {
+      "id": 79,
+      "journalvoucherid": 390,
+      "journalvoucherdetailid": 1159,
+      "allocatedjournalvoucherid": 388,
+      "allocatedjournalvoucherdetailid": 1158,
+      "receiptid": null,
+      "creditnoteid": null,
+      "debitnoteid": 38,
+      "allocatedamount": 52.5
+    }
+  ],
+  "ledger": [
+    {
+      "jv": 384,
+      "line": 1138,
+      "acct": 193,
+      "dr": 3255,
+      "cr": 0
+    },
+    {
+      "jv": 384,
+      "line": 1139,
+      "acct": 48,
+      "dr": 0,
+      "cr": 3100
+    },
+    {
+      "jv": 384,
+      "line": 1140,
+      "acct": 37,
+      "dr": 0,
+      "cr": 155
+    },
+    {
+      "jv": 385,
+      "line": 1141,
+      "acct": 193,
+      "dr": 3465,
+      "cr": 0
+    },
+    {
+      "jv": 385,
+      "line": 1142,
+      "acct": 48,
+      "dr": 0,
+      "cr": 3300
+    },
+    {
+      "jv": 385,
+      "line": 1143,
+      "acct": 37,
+      "dr": 0,
+      "cr": 165
+    },
+    {
+      "jv": 386,
+      "line": 1144,
+      "acct": 193,
+      "dr": 262.5,
+      "cr": 0
+    },
+    {
+      "jv": 386,
+      "line": 1145,
+      "acct": 137,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 386,
+      "line": 1146,
+      "acct": 241,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "jv": 386,
+      "line": 1147,
+      "acct": 37,
+      "dr": 0,
+      "cr": 12.5
+    },
+    {
+      "jv": 387,
+      "line": 1148,
+      "acct": 48,
+      "dr": 1650,
+      "cr": 0
+    },
+    {
+      "jv": 387,
+      "line": 1149,
+      "acct": 37,
+      "dr": 82.5,
+      "cr": 0
+    },
+    {
+      "jv": 387,
+      "line": 1150,
+      "acct": 193,
+      "dr": 0,
+      "cr": 1732.5
+    },
+    {
+      "jv": 389,
+      "line": 1154,
+      "acct": 193,
+      "dr": 0,
+      "cr": 5250
+    },
+    {
+      "jv": 389,
+      "line": 1155,
+      "acct": 81,
+      "dr": 5250,
+      "cr": 0
+    },
+    {
+      "jv": 388,
+      "line": 1156,
+      "acct": 137,
+      "dr": 0,
+      "cr": 50
+    },
+    {
+      "jv": 388,
+      "line": 1157,
+      "acct": 37,
+      "dr": 0,
+      "cr": 2.5
+    },
+    {
+      "jv": 388,
+      "line": 1158,
+      "acct": 193,
+      "dr": 52.5,
+      "cr": 0
+    },
+    {
+      "jv": 390,
+      "line": 1159,
+      "acct": 193,
+      "dr": 0,
+      "cr": 52.5
+    },
+    {
+      "jv": 390,
+      "line": 1160,
+      "acct": 81,
+      "dr": 52.5,
+      "cr": 0
+    }
+  ],
+  "before": {
+    "full": [
+      520268.58,
+      520268.58
+    ],
+    "branch": [
+      439217.29,
+      439217.29
+    ],
+    "profit": 16034.04
+  },
+  "after": {
+    "full": [
+      534338.58,
+      534338.58
+    ],
+    "branch": [
+      453287.29,
+      453287.29
+    ],
+    "profit": 21084.04,
+    "vehicle": [
+      [
+        1139,
+        331,
+        3100,
+        0
+      ],
+      [
+        1142,
+        331,
+        3300,
+        0
+      ],
+      [
+        1145,
+        331,
+        100,
+        0
+      ],
+      [
+        1146,
+        331,
+        150,
+        0
+      ],
+      [
+        1148,
+        331,
+        -1650,
+        0
+      ],
+      [
+        1156,
+        331,
+        50,
+        0
+      ]
+    ],
+    "cashFlow": [
+      4,
+      true,
+      0,
+      0,
+      0
+    ]
+  },
+  "openAfterDebit": [
+    [
+      1158,
+      52.5,
+      0,
+      52.5
+    ]
+  ],
+  "settlement": {
+    "before": 52.5,
+    "detailId": 1159,
+    "after": 0
+  },
+  "statementAndTax": {
+    "customer": [
+      [
+        1138,
+        3255,
+        0,
+        3255
+      ],
+      [
+        1141,
+        3465,
+        0,
+        3465
+      ],
+      [
+        1144,
+        262.5,
+        0,
+        262.5
+      ],
+      [
+        1150,
+        0,
+        1732.5,
+        -1732.5
+      ],
+      [
+        1154,
+        0,
+        5250,
+        -5250
+      ],
+      [
+        1158,
+        52.5,
+        0,
+        52.5
+      ],
+      [
+        1159,
+        0,
+        52.5,
+        -52.5
+      ]
+    ],
+    "outstanding": [],
+    "tax": [
+      [
+        "INV-80",
+        5,
+        155,
+        "Invoice",
+        null
+      ],
+      [
+        "INV-81",
+        5,
+        165,
+        "Invoice",
+        null
+      ],
+      [
+        "CREDITNOTE-639337755515851172",
+        5,
+        -82.5,
+        "CreditNote",
+        null
+      ],
+      [
+        "DEBITNOTE-639337755530972970",
+        5,
+        2.5,
+        "DebitNote",
+        null
+      ],
+      [
+        "INV-82",
+        5,
+        12.5,
+        "Invoice",
+        null
+      ]
+    ]
+  },
+  "collection": {
+    "summary": [
+      11454.69,
+      600,
+      10854.69
+    ],
+    "rows": [
+      [
+        "-0096",
+        "ContactReceipt",
+        5250,
+        5250,
+        4987.5,
+        0,
+        262.5
+      ],
+      [
+        "-0097",
+        "ContactReceipt",
+        52.5,
+        52.5,
+        0,
+        0,
+        52.5
+      ]
+    ]
+  }
+}

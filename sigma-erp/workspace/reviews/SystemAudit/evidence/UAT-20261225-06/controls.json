@@ -1,0 +1,668 @@
+{
+  "checks": [
+    {
+      "key": "docs",
+      "method": "GET",
+      "path": "LeaseAgreement/handover-documents",
+      "status": 200,
+      "elapsedMs": 504
+    },
+    {
+      "key": "tariff",
+      "method": "POST",
+      "path": "LeaseTariff",
+      "status": 200,
+      "id": 6,
+      "elapsedMs": 481
+    },
+    {
+      "key": "lease1",
+      "method": "POST",
+      "path": "LeaseAgreement/handover",
+      "status": 200,
+      "id": 132,
+      "elapsedMs": 1100
+    },
+    {
+      "key": "extend",
+      "method": "GET",
+      "path": "LeaseAgreement/132/extend-context",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 626
+    },
+    {
+      "key": "octList",
+      "method": "GET",
+      "path": "Invoice/LeaseCandidates",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 621
+    },
+    {
+      "key": "octPre",
+      "method": "POST",
+      "path": "Invoice/PreviewLease",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 462
+    },
+    {
+      "key": "octGen",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 200,
+      "id": [
+        269
+      ],
+      "elapsedMs": 1229
+    },
+    {
+      "key": "draft269",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 724
+    },
+    {
+      "key": "voidDraft",
+      "method": "POST",
+      "path": "Invoice/Void",
+      "status": 200,
+      "id": 269,
+      "elapsedMs": 1327
+    },
+    {
+      "key": "afterVoid",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 306
+    },
+    {
+      "key": "octAgainList",
+      "method": "GET",
+      "path": "Invoice/LeaseCandidates",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 712
+    },
+    {
+      "key": "octAgainPre",
+      "method": "POST",
+      "path": "Invoice/PreviewLease",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 406
+    },
+    {
+      "key": "octAgainGen",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 200,
+      "id": [
+        270
+      ],
+      "elapsedMs": 800
+    },
+    {
+      "key": "raced",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 829
+    },
+    {
+      "key": "draft270",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 332
+    },
+    {
+      "key": "afterRace",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 334
+    },
+    {
+      "key": "workflow270",
+      "method": "GET",
+      "path": "DocumentApproval/documents/Invoice/270",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 349
+    },
+    {
+      "key": "decision270",
+      "method": "POST",
+      "path": "DocumentApproval/documents/Invoice/270/decision",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 1026
+    },
+    {
+      "key": "posted270",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 774
+    },
+    {
+      "key": "extended",
+      "method": "POST",
+      "path": "LeaseAgreement/132/extend",
+      "status": 200,
+      "id": 132,
+      "elapsedMs": 931
+    },
+    {
+      "key": "extendedState",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 341
+    },
+    {
+      "key": "novList",
+      "method": "GET",
+      "path": "Invoice/LeaseCandidates",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 622
+    },
+    {
+      "key": "novPre",
+      "method": "POST",
+      "path": "Invoice/PreviewLease",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 368
+    },
+    {
+      "key": "cl",
+      "method": "GET",
+      "path": "LeaseAgreement/132/close-context",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 334
+    },
+    {
+      "key": "novGen",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 200,
+      "id": [
+        271
+      ],
+      "elapsedMs": 811
+    },
+    {
+      "key": "draft271",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 332
+    },
+    {
+      "key": "workflow271",
+      "method": "GET",
+      "path": "DocumentApproval/documents/Invoice/271",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 317
+    },
+    {
+      "key": "decision271",
+      "method": "POST",
+      "path": "DocumentApproval/documents/Invoice/271/decision",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 520
+    },
+    {
+      "key": "posted271",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 889
+    },
+    {
+      "key": "early",
+      "method": "POST",
+      "path": "LeaseAgreement/132/close",
+      "status": 200,
+      "id": 132,
+      "elapsedMs": 444
+    },
+    {
+      "key": "closed",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 403
+    },
+    {
+      "key": "supList",
+      "method": "GET",
+      "path": "Invoice/LeaseCandidates",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 586
+    },
+    {
+      "key": "supPre",
+      "method": "POST",
+      "path": "Invoice/PreviewLease",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 359
+    },
+    {
+      "key": "supGen",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 200,
+      "id": [
+        272
+      ],
+      "elapsedMs": 862
+    },
+    {
+      "key": "draft272",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 503
+    },
+    {
+      "key": "workflow272",
+      "method": "GET",
+      "path": "DocumentApproval/documents/Invoice/272",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 419
+    },
+    {
+      "key": "decision272",
+      "method": "POST",
+      "path": "DocumentApproval/documents/Invoice/272/decision",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 710
+    },
+    {
+      "key": "posted272",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 660
+    },
+    {
+      "key": "duplicateSupplement",
+      "method": "POST",
+      "path": "Invoice/GenerateLease",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 370
+    },
+    {
+      "key": "checkEmptyList",
+      "method": "GET",
+      "path": "Invoice/LeaseCandidates",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 638
+    },
+    {
+      "key": "lockedOriginal",
+      "method": "POST",
+      "path": "Invoice/Void",
+      "status": 400,
+      "id": null,
+      "elapsedMs": 699
+    },
+    {
+      "key": "pool",
+      "method": "GET",
+      "path": "CreditNote/GetInvoices/99",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 562
+    },
+    {
+      "key": "creditDraft",
+      "method": "POST",
+      "path": "CreditNote",
+      "status": 200,
+      "id": 80,
+      "elapsedMs": 2311
+    },
+    {
+      "key": "debitDraft",
+      "method": "POST",
+      "path": "DebitNote",
+      "status": 200,
+      "id": 38,
+      "elapsedMs": 1091
+    },
+    {
+      "key": "cancelDebit",
+      "method": "POST",
+      "path": "DebitNote/38/void",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 990
+    },
+    {
+      "key": "approveCredit",
+      "method": "POST",
+      "path": "CreditNote/80/approval",
+      "status": 200,
+      "id": 80,
+      "elapsedMs": 1184
+    },
+    {
+      "key": "afterCredit",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 468
+    },
+    {
+      "key": "debitState",
+      "method": "GET",
+      "path": "DebitNote/38/approval",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 765
+    },
+    {
+      "key": "dn",
+      "method": "GET",
+      "path": "DebitNote/GetByWithNavigationsId/38",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 1990
+    },
+    {
+      "key": "invoiceCash",
+      "method": "POST",
+      "path": "Receipt",
+      "status": 200,
+      "id": 144,
+      "elapsedMs": 2632
+    },
+    {
+      "key": "approve144",
+      "method": "POST",
+      "path": "Receipt/144/approval",
+      "status": 200,
+      "id": 144,
+      "elapsedMs": 5170
+    },
+    {
+      "key": "paidInvoices",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 557
+    },
+    {
+      "key": "dn",
+      "method": "GET",
+      "path": "DebitNote/GetByWithNavigationsId/38",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 571
+    },
+    {
+      "key": "preUpdate",
+      "method": "GET",
+      "path": "DebitNote/GetByWithNavigationsId/38",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 26426
+    },
+    {
+      "key": "dnSave",
+      "method": "PUT",
+      "path": "DebitNote",
+      "status": 200,
+      "id": 38,
+      "elapsedMs": 3662
+    },
+    {
+      "key": "afterSave",
+      "method": "GET",
+      "path": "DebitNote/GetByWithNavigationsId/38",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 421
+    },
+    {
+      "key": "approve38",
+      "method": "POST",
+      "path": "DebitNote/38/approval",
+      "status": 200,
+      "id": 38,
+      "elapsedMs": 1462
+    },
+    {
+      "key": "dnCash",
+      "method": "POST",
+      "path": "Receipt",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 1166
+    },
+    {
+      "key": "elig",
+      "method": "GET",
+      "path": "Receipt/receivables",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 863
+    },
+    {
+      "key": "pre",
+      "method": "GET",
+      "path": "DebitNote/38/allocation",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 928
+    },
+    {
+      "key": "cash38",
+      "method": "POST",
+      "path": "Receipt",
+      "status": 200,
+      "id": 145,
+      "elapsedMs": 2041
+    },
+    {
+      "key": "cash38Approve",
+      "method": "POST",
+      "path": "Receipt/145/approval",
+      "status": 200,
+      "id": 145,
+      "elapsedMs": 1135
+    },
+    {
+      "key": "matching",
+      "method": "GET",
+      "path": "DebitNote/38/allocation",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 328
+    },
+    {
+      "key": "matched38",
+      "method": "POST",
+      "path": "DebitNote/38/allocation",
+      "status": 400,
+      "elapsedMs": 597
+    },
+    {
+      "key": "settled",
+      "method": "GET",
+      "path": "DebitNote/38/allocation",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 343
+    },
+    {
+      "key": "matched38Text",
+      "method": "POST",
+      "path": "DebitNote/38/allocation",
+      "status": 200,
+      "id": 38,
+      "elapsedMs": 1076
+    },
+    {
+      "key": "settled",
+      "method": "GET",
+      "path": "DebitNote/38/allocation",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 319
+    },
+    {
+      "key": "repeatSettle",
+      "method": "POST",
+      "path": "DebitNote/38/allocation",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 319
+    },
+    {
+      "key": "end",
+      "method": "GET",
+      "path": "LeaseAgreement/132/billing-history",
+      "status": 200,
+      "id": null,
+      "elapsedMs": 618
+    },
+    {
+      "key": "left144",
+      "method": "GET",
+      "path": "Receipt/144/remaining-allocation",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 1077
+    },
+    {
+      "key": "left145",
+      "method": "GET",
+      "path": "Receipt/145/remaining-allocation",
+      "status": 409,
+      "id": null,
+      "elapsedMs": 480
+    }
+  ],
+  "concurrent": [
+    {
+      "key": "octAgainGen",
+      "start": 1798207475262,
+      "end": 1798207476062,
+      "status": 200
+    },
+    {
+      "key": "raced",
+      "start": 1798207475262,
+      "end": 1798207476091,
+      "status": 409
+    }
+  ],
+  "beforeRepair": [
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1151,
+      "branch": 2,
+      "acct": 137,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 50
+    },
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1152,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 2.5
+    },
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1153,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0
+    }
+  ],
+  "afterRepair": [
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1156,
+      "branch": 2,
+      "acct": 137,
+      "partner": null,
+      "vehicle": 331,
+      "dr": 0,
+      "cr": 50
+    },
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1157,
+      "branch": 2,
+      "acct": 37,
+      "partner": null,
+      "vehicle": null,
+      "dr": 0,
+      "cr": 2.5
+    },
+    {
+      "jv": 388,
+      "posted": 0,
+      "voided": 0,
+      "line": 1158,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "vehicle": null,
+      "dr": 52.5,
+      "cr": 0
+    }
+  ]
+}

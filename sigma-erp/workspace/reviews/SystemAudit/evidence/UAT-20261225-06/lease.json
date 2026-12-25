@@ -1,0 +1,267 @@
+{
+  "contract": [
+    {
+      "id": 132,
+      "customerid": 99,
+      "vehicleid": 331,
+      "branchid": 2,
+      "dateandtime": "2026-10-01T00:00:00",
+      "enddate": "2026-12-01T00:00:00",
+      "actualreturndateandtime": "2026-11-16T00:00:00",
+      "kms": "650",
+      "invoiced": true,
+      "isclosed": true,
+      "totalcharges": 7192.5,
+      "taxpercent": 5,
+      "isvoided": false
+    }
+  ],
+  "stages": [
+    {
+      "state": "afterVoid",
+      "totalCharges": 3255,
+      "totalInvoiced": 0,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 0
+    },
+    {
+      "state": "afterRace",
+      "totalCharges": 3255,
+      "totalInvoiced": 0,
+      "draftInvoiceTotal": 3255,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 0
+    },
+    {
+      "state": "posted270",
+      "totalCharges": 3255,
+      "totalInvoiced": 3255,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 3255
+    },
+    {
+      "state": "extendedState",
+      "totalCharges": 6930,
+      "totalInvoiced": 3255,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 3255
+    },
+    {
+      "state": "posted271",
+      "totalCharges": 6930,
+      "totalInvoiced": 6720,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 6720
+    },
+    {
+      "state": "closed",
+      "totalCharges": 7192.5,
+      "totalInvoiced": 6720,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 250,
+      "received": 0,
+      "due": 6720
+    },
+    {
+      "state": "draft272",
+      "totalCharges": 7192.5,
+      "totalInvoiced": 6720,
+      "draftInvoiceTotal": 262.5,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 6720
+    },
+    {
+      "state": "posted272",
+      "totalCharges": 7192.5,
+      "totalInvoiced": 6982.5,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 6982.5
+    },
+    {
+      "state": "afterCredit",
+      "totalCharges": 7192.5,
+      "totalInvoiced": 6982.5,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 0,
+      "due": 5250
+    },
+    {
+      "state": "paidInvoices",
+      "totalCharges": 7192.5,
+      "totalInvoiced": 6982.5,
+      "draftInvoiceTotal": 0,
+      "pendingSupplementalCharges": 0,
+      "received": 5250,
+      "due": 0
+    }
+  ],
+  "previews": [
+    [
+      {
+        "fromDate": "2026-10-01T00:00:00",
+        "toDate": "2026-11-01T00:00:00",
+        "amount": 3100,
+        "tax": 155,
+        "totalAmount": 3255,
+        "creditLimitExceeded": false
+      }
+    ],
+    [
+      {
+        "fromDate": "2026-10-01T00:00:00",
+        "toDate": "2026-11-01T00:00:00",
+        "amount": 3100,
+        "tax": 155,
+        "totalAmount": 3255,
+        "creditLimitExceeded": false
+      }
+    ],
+    [
+      {
+        "fromDate": "2026-11-01T00:00:00",
+        "toDate": "2026-12-01T00:00:00",
+        "amount": 3300,
+        "tax": 165,
+        "totalAmount": 3465,
+        "creditLimitExceeded": false
+      }
+    ],
+    [
+      {
+        "fromDate": "2026-11-01T00:00:00",
+        "toDate": "2026-12-01T00:00:00",
+        "amount": 250,
+        "tax": 12.5,
+        "totalAmount": 262.5,
+        "creditLimitExceeded": false
+      }
+    ]
+  ],
+  "items": [
+    {
+      "item": 12,
+      "invoiceid": 270,
+      "chargetype": 0,
+      "amount": 3100,
+      "tax": 155,
+      "additionalchargeid": null,
+      "originalinvoiceitemid": null,
+      "generatedatclose": null
+    },
+    {
+      "item": 13,
+      "invoiceid": 271,
+      "chargetype": 0,
+      "amount": 3300,
+      "tax": 165,
+      "additionalchargeid": null,
+      "originalinvoiceitemid": null,
+      "generatedatclose": null
+    },
+    {
+      "item": 14,
+      "invoiceid": 272,
+      "chargetype": 2,
+      "amount": 100,
+      "tax": 5,
+      "additionalchargeid": 7,
+      "originalinvoiceitemid": 13,
+      "generatedatclose": true
+    },
+    {
+      "item": 15,
+      "invoiceid": 272,
+      "chargetype": 10,
+      "amount": 150,
+      "tax": 7.5,
+      "additionalchargeid": 8,
+      "originalinvoiceitemid": 13,
+      "generatedatclose": true
+    }
+  ],
+  "final": {
+    "leaseAgreementId": 132,
+    "totalCharges": 7192.5,
+    "totalInvoiced": 6982.5,
+    "draftInvoiceTotal": 0,
+    "received": 5302.5,
+    "depositsHeld": 0,
+    "pendingAdditionalCharges": 0,
+    "due": 0,
+    "pendingSupplementalCharges": 0,
+    "isClosed": true,
+    "invoiced": true,
+    "invoices": [
+      {
+        "invoiceId": 270,
+        "invoiceNo": "INV-80",
+        "invoiceDate": "2026-11-01T00:00:00",
+        "fromDate": "2026-10-01T00:00:00",
+        "toDate": "2026-11-01T00:00:00",
+        "amount": 3100,
+        "tax": 155,
+        "totalAmount": 3255,
+        "isApproved": true,
+        "isSupplemental": false,
+        "originalInvoiceNo": null
+      },
+      {
+        "invoiceId": 271,
+        "invoiceNo": "INV-81",
+        "invoiceDate": "2026-12-01T00:00:00",
+        "fromDate": "2026-11-01T00:00:00",
+        "toDate": "2026-12-01T00:00:00",
+        "amount": 3300,
+        "tax": 165,
+        "totalAmount": 3465,
+        "isApproved": true,
+        "isSupplemental": false,
+        "originalInvoiceNo": null
+      },
+      {
+        "invoiceId": 272,
+        "invoiceNo": "INV-82",
+        "invoiceDate": "2026-12-25T00:00:00",
+        "fromDate": "2026-11-01T00:00:00",
+        "toDate": "2026-12-01T00:00:00",
+        "amount": 250,
+        "tax": 12.5,
+        "totalAmount": 262.5,
+        "isApproved": true,
+        "isSupplemental": true,
+        "originalInvoiceNo": "INV-81"
+      }
+    ],
+    "receipts": [
+      [
+        145,
+        "-0097",
+        52.5,
+        false
+      ],
+      [
+        144,
+        "-0096",
+        5250,
+        false
+      ]
+    ]
+  },
+  "candidates": {
+    "count": 34,
+    "contractCandidates": 0
+  }
+}
