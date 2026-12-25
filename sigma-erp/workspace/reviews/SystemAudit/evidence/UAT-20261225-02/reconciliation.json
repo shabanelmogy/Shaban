@@ -1,0 +1,382 @@
+{
+  "before": {
+    "trial": [
+      505484.2,
+      505484.2
+    ],
+    "b2": [
+      426077.91,
+      426077.91
+    ],
+    "b20": [
+      49241.29,
+      49241.29
+    ]
+  },
+  "after": {
+    "trial": [
+      505949.2,
+      505949.2
+    ],
+    "b2": [
+      426442.91,
+      426442.91
+    ],
+    "b20": [
+      49341.29,
+      49341.29
+    ]
+  },
+  "booking": {
+    "draft": {
+      "no": "DBN-0019",
+      "advance": 100,
+      "collected": 0,
+      "available": 0,
+      "canCollect": false,
+      "canCancel": false
+    },
+    "posted": {
+      "no": "DBN-0019",
+      "advance": 100,
+      "collected": 100,
+      "available": 0,
+      "canCollect": false,
+      "canCancel": false
+    }
+  },
+  "receipts": [
+    {
+      "Id": 130,
+      "ReceiptType": 6,
+      "Amount": 150,
+      "branchid": 2,
+      "agreementid": 50,
+      "AdvanceBookingId": null,
+      "ApprovalStatus": 0,
+      "JournalVoucherId": 361
+    },
+    {
+      "Id": 131,
+      "ReceiptType": 0,
+      "Amount": 200,
+      "branchid": 2,
+      "agreementid": 50,
+      "AdvanceBookingId": null,
+      "ApprovalStatus": 0,
+      "JournalVoucherId": 362
+    },
+    {
+      "Id": 132,
+      "ReceiptType": 6,
+      "Amount": 10,
+      "branchid": 2,
+      "agreementid": 35,
+      "AdvanceBookingId": null,
+      "ApprovalStatus": 0,
+      "JournalVoucherId": 363
+    },
+    {
+      "Id": 133,
+      "ReceiptType": 0,
+      "Amount": 5,
+      "branchid": 2,
+      "agreementid": 35,
+      "AdvanceBookingId": null,
+      "ApprovalStatus": 0,
+      "JournalVoucherId": 364
+    },
+    {
+      "Id": 134,
+      "ReceiptType": 3,
+      "Amount": 100,
+      "branchid": 20,
+      "agreementid": null,
+      "AdvanceBookingId": 26,
+      "ApprovalStatus": 0,
+      "JournalVoucherId": 365
+    }
+  ],
+  "links": [
+    {
+      "type": 1,
+      "value": 11,
+      "subtype": null,
+      "accountid": 39
+    },
+    {
+      "type": 1,
+      "value": 14,
+      "subtype": null,
+      "accountid": 90
+    },
+    {
+      "type": 3,
+      "value": 4,
+      "subtype": 2,
+      "accountid": 192
+    },
+    {
+      "type": 3,
+      "value": 9,
+      "subtype": 2,
+      "accountid": 193
+    },
+    {
+      "type": 4,
+      "value": 14,
+      "subtype": null,
+      "accountid": 81
+    }
+  ],
+  "journals": [
+    {
+      "jv": 361,
+      "posted": 1,
+      "voided": 0,
+      "line": 1086,
+      "branch": 2,
+      "acct": 81,
+      "partner": 99,
+      "dr": 150,
+      "cr": 0
+    },
+    {
+      "jv": 361,
+      "posted": 1,
+      "voided": 0,
+      "line": 1087,
+      "branch": 2,
+      "acct": 39,
+      "partner": 99,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "jv": 362,
+      "posted": 1,
+      "voided": 0,
+      "line": 1088,
+      "branch": 2,
+      "acct": 193,
+      "partner": 99,
+      "dr": 0,
+      "cr": 200
+    },
+    {
+      "jv": 362,
+      "posted": 1,
+      "voided": 0,
+      "line": 1089,
+      "branch": 2,
+      "acct": 81,
+      "partner": 99,
+      "dr": 200,
+      "cr": 0
+    },
+    {
+      "jv": 363,
+      "posted": 1,
+      "voided": 0,
+      "line": 1090,
+      "branch": 2,
+      "acct": 81,
+      "partner": 10,
+      "dr": 10,
+      "cr": 0
+    },
+    {
+      "jv": 363,
+      "posted": 1,
+      "voided": 0,
+      "line": 1091,
+      "branch": 2,
+      "acct": 39,
+      "partner": 10,
+      "dr": 0,
+      "cr": 10
+    },
+    {
+      "jv": 364,
+      "posted": 1,
+      "voided": 0,
+      "line": 1092,
+      "branch": 2,
+      "acct": 192,
+      "partner": 10,
+      "dr": 0,
+      "cr": 5
+    },
+    {
+      "jv": 364,
+      "posted": 1,
+      "voided": 0,
+      "line": 1093,
+      "branch": 2,
+      "acct": 81,
+      "partner": 10,
+      "dr": 5,
+      "cr": 0
+    },
+    {
+      "jv": 365,
+      "posted": 1,
+      "voided": 0,
+      "line": 1094,
+      "branch": 20,
+      "acct": 192,
+      "partner": 115,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 365,
+      "posted": 1,
+      "voided": 0,
+      "line": 1095,
+      "branch": 20,
+      "acct": 81,
+      "partner": 115,
+      "dr": 100,
+      "cr": 0
+    }
+  ],
+  "ledger": [
+    {
+      "jv": 361,
+      "line": 1086,
+      "acct": 81,
+      "dr": 150,
+      "cr": 0
+    },
+    {
+      "jv": 361,
+      "line": 1087,
+      "acct": 39,
+      "dr": 0,
+      "cr": 150
+    },
+    {
+      "jv": 362,
+      "line": 1088,
+      "acct": 193,
+      "dr": 0,
+      "cr": 200
+    },
+    {
+      "jv": 362,
+      "line": 1089,
+      "acct": 81,
+      "dr": 200,
+      "cr": 0
+    },
+    {
+      "jv": 363,
+      "line": 1090,
+      "acct": 81,
+      "dr": 10,
+      "cr": 0
+    },
+    {
+      "jv": 363,
+      "line": 1091,
+      "acct": 39,
+      "dr": 0,
+      "cr": 10
+    },
+    {
+      "jv": 364,
+      "line": 1092,
+      "acct": 192,
+      "dr": 0,
+      "cr": 5
+    },
+    {
+      "jv": 364,
+      "line": 1093,
+      "acct": 81,
+      "dr": 5,
+      "cr": 0
+    },
+    {
+      "jv": 365,
+      "line": 1094,
+      "acct": 192,
+      "dr": 0,
+      "cr": 100
+    },
+    {
+      "jv": 365,
+      "line": 1095,
+      "acct": 81,
+      "dr": 100,
+      "cr": 0
+    }
+  ],
+  "customerLines": [
+    [
+      [
+        1092,
+        0,
+        5
+      ]
+    ],
+    [
+      [
+        1088,
+        0,
+        200
+      ]
+    ],
+    [
+      [
+        1094,
+        0,
+        100
+      ]
+    ]
+  ],
+  "collectionDetails": [
+    [
+      "-0082",
+      "DepositReceipt",
+      150,
+      150,
+      150
+    ],
+    [
+      "-0083",
+      "ContactReceipt",
+      200,
+      0,
+      200
+    ],
+    [
+      "-0084",
+      "DepositReceipt",
+      10,
+      10,
+      10
+    ],
+    [
+      "-0085",
+      "ContactReceipt",
+      5,
+      0,
+      5
+    ],
+    [
+      "-0086",
+      "AdvanceReceipt",
+      100,
+      0,
+      100
+    ]
+  ],
+  "cashFlow": [
+    true,
+    0,
+    0,
+    0
+  ]
+}

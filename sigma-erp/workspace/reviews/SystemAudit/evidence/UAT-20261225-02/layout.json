@@ -1,0 +1,25 @@
+{
+  "desktop": {
+    "viewport": [
+      1366,
+      768
+    ],
+    "height": 676,
+    "width": 980,
+    "inputVisible": true,
+    "fits": true,
+    "overflow": false
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "height": 740,
+    "width": 366,
+    "inputVisible": true,
+    "fits": true,
+    "overflow": false
+  },
+  "errors": 0
+}
