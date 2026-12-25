@@ -1,0 +1,738 @@
+{
+  "agreement": 131,
+  "checks": [
+    {
+      "key": "old",
+      "path": "LeaseTariff/GetByWithNavigationsId/1",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206632849,
+      "end": 1798206633934
+    },
+    {
+      "key": "account",
+      "path": "Account/GetByWithNavigationsId/144",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206633936,
+      "end": 1798206634816
+    },
+    {
+      "key": "links",
+      "path": "LinkAccounts/by-type/2",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206634817,
+      "end": 1798206635522
+    },
+    {
+      "key": "repair",
+      "path": "LeaseTariff",
+      "method": "PUT",
+      "status": 200,
+      "ok": true,
+      "id": 1,
+      "start": 1798206675756,
+      "end": 1798206676787
+    },
+    {
+      "key": "repaired",
+      "path": "LeaseTariff/GetByWithNavigationsId/1",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206676788,
+      "end": 1798206677100
+    },
+    {
+      "key": "newAccount",
+      "path": "Account",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 241,
+      "start": 1798206687023,
+      "end": 1798206687872
+    },
+    {
+      "key": "accL",
+      "path": "Account/GetByWithNavigationsId/241",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206687873,
+      "end": 1798206688179
+    },
+    {
+      "key": "newRate",
+      "path": "LeaseTariff/GetBookingCharges",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206699978,
+      "end": 1798206700784
+    },
+    {
+      "key": "march",
+      "path": "LeaseTariff/GetBookingCharges",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206876182,
+      "end": 1798206877030
+    },
+    {
+      "key": "may",
+      "path": "LeaseTariff/GetBookingCharges",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206877031,
+      "end": 1798206877369
+    },
+    {
+      "key": "outside",
+      "path": "LeaseTariff/GetBookingCharges",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798206877370,
+      "end": 1798206877857
+    },
+    {
+      "key": "updated",
+      "path": "LinkAccounts/by-type/2",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207010535,
+      "end": 1798207039999
+    },
+    {
+      "key": "linkPenalty",
+      "path": "LinkAccounts/upsert",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207040003,
+      "end": 1798207041585
+    },
+    {
+      "key": "afterLinks",
+      "path": "LinkAccounts/by-type/2",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207041587,
+      "end": 1798207042028
+    },
+    {
+      "key": "afterRate",
+      "path": "LeaseTariff/GetBookingCharges",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207055999,
+      "end": 1798207056668
+    },
+    {
+      "key": "docs",
+      "path": "LeaseAgreement/handover-documents",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "start": 1798207056669,
+      "end": 1798207057026
+    },
+    {
+      "key": "open",
+      "path": "LeaseAgreement/handover",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 131,
+      "start": 1798207057338,
+      "end": 1798207059664
+    },
+    {
+      "key": "closeInfo",
+      "path": "LeaseAgreement/131/close-context",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207065950,
+      "end": 1798207067664
+    },
+    {
+      "key": "dep",
+      "path": "LeaseAgreement/131/deposit",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 53,
+      "start": 1798207067665,
+      "end": 1798207071078
+    },
+    {
+      "key": "pendingDeposit",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207071079,
+      "end": 1798207071900
+    },
+    {
+      "key": "approve141",
+      "path": "Receipt/141/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 141,
+      "start": 1798207080214,
+      "end": 1798207082968
+    },
+    {
+      "key": "held",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207082969,
+      "end": 1798207083284
+    },
+    {
+      "key": "early",
+      "path": "LeaseAgreement/131/close",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 131,
+      "start": 1798207083286,
+      "end": 1798207084826
+    },
+    {
+      "key": "closed",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207084827,
+      "end": 1798207085219
+    },
+    {
+      "key": "billList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207085221,
+      "end": 1798207086914
+    },
+    {
+      "key": "billPre",
+      "path": "Invoice/PreviewLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207086916,
+      "end": 1798207088103
+    },
+    {
+      "key": "gen",
+      "path": "Invoice/GenerateLease",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": [
+        268
+      ],
+      "start": 1798207093787,
+      "end": 1798207095633
+    },
+    {
+      "key": "billDraft",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207095634,
+      "end": 1798207096213
+    },
+    {
+      "key": "workflow268",
+      "path": "DocumentApproval/documents/Invoice/268",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207096215,
+      "end": 1798207097246
+    },
+    {
+      "key": "decision268",
+      "path": "DocumentApproval/documents/Invoice/268/decision",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207097250,
+      "end": 1798207099384
+    },
+    {
+      "key": "posted",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207099387,
+      "end": 1798207100238
+    },
+    {
+      "key": "first",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 142,
+      "start": 1798207108082,
+      "end": 1798207111055
+    },
+    {
+      "key": "firstDraft",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207111056,
+      "end": 1798207111435
+    },
+    {
+      "key": "approve142",
+      "path": "Receipt/142/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 142,
+      "start": 1798207111437,
+      "end": 1798207115260
+    },
+    {
+      "key": "firstPosted",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207115261,
+      "end": 1798207115638
+    },
+    {
+      "key": "second",
+      "path": "Receipt",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 143,
+      "start": 1798207128773,
+      "end": 1798207129622
+    },
+    {
+      "key": "secondDraft",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207129625,
+      "end": 1798207130008
+    },
+    {
+      "key": "approve143",
+      "path": "Receipt/143/approval",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 143,
+      "start": 1798207130010,
+      "end": 1798207130674
+    },
+    {
+      "key": "secondPosted",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207130675,
+      "end": 1798207131018
+    },
+    {
+      "key": "refund53",
+      "path": "CustomerDeposit/Refund/53",
+      "method": "POST",
+      "status": 200,
+      "ok": true,
+      "id": 53,
+      "start": 1798207131020,
+      "end": 1798207132148
+    },
+    {
+      "key": "refunded",
+      "path": "LeaseAgreement/131/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207132148,
+      "end": 1798207132509
+    },
+    {
+      "key": "rejectRepeat",
+      "path": "CustomerDeposit/Refund/53",
+      "method": "POST",
+      "status": 400,
+      "ok": false,
+      "id": null,
+      "start": 1798207132511,
+      "end": 1798207132820
+    },
+    {
+      "key": "noDuplicatesList",
+      "path": "Invoice/LeaseCandidates",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207132822,
+      "end": 1798207133458
+    },
+    {
+      "key": "priorState",
+      "path": "LeaseAgreement/130/billing-history",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207181173,
+      "end": 1798207182076
+    },
+    {
+      "key": "invoice",
+      "path": "Invoice/GetByWithNavigationsId/268",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207182078,
+      "end": 1798207183645
+    },
+    {
+      "key": "verified",
+      "path": "LeaseTariff/GetByWithNavigationsId/1",
+      "method": "GET",
+      "status": 200,
+      "ok": true,
+      "id": null,
+      "start": 1798207183646,
+      "end": 1798207184487
+    }
+  ],
+  "states": {
+    "pendingDeposit": {
+      "totalInvoiced": 0,
+      "draft": 0,
+      "received": 0,
+      "held": 0,
+      "due": 0,
+      "pending": 0,
+      "closed": false
+    },
+    "held": {
+      "totalInvoiced": 0,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": false
+    },
+    "closed": {
+      "totalInvoiced": 0,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 0,
+      "pending": 150,
+      "closed": true
+    },
+    "billDraft": {
+      "totalInvoiced": 0,
+      "draft": 945,
+      "received": 0,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": true
+    },
+    "posted": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 945,
+      "pending": 0,
+      "closed": true
+    },
+    "firstDraft": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 0,
+      "held": 300,
+      "due": 945,
+      "pending": 0,
+      "closed": true
+    },
+    "firstPosted": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 472.5,
+      "held": 300,
+      "due": 472.5,
+      "pending": 0,
+      "closed": true
+    },
+    "secondDraft": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 472.5,
+      "held": 300,
+      "due": 472.5,
+      "pending": 0,
+      "closed": true
+    },
+    "secondPosted": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 945,
+      "held": 300,
+      "due": 0,
+      "pending": 0,
+      "closed": true
+    },
+    "refunded": {
+      "totalInvoiced": 945,
+      "draft": 0,
+      "received": 945,
+      "held": 0,
+      "due": 0,
+      "pending": 0,
+      "closed": true
+    }
+  },
+  "tariffBefore": {
+    "rentalRates": [
+      {
+        "id": 1,
+        "fromMonth": "2024-05",
+        "toMonth": "2024-03",
+        "rate": 450,
+        "youngDriverRate": 500
+      }
+    ],
+    "protections": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-01",
+        "rate": 50
+      }
+    ],
+    "mileage": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-12",
+        "rate": 0,
+        "allowedPerDay": 100,
+        "excessRate": 0.25
+      }
+    ],
+    "extras": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-12",
+        "rate": 10,
+        "youngDriverRate": 12
+      }
+    ]
+  },
+  "tariffAfter": {
+    "rentalRates": [
+      {
+        "id": 1,
+        "fromMonth": "2024-03",
+        "toMonth": "2024-05",
+        "rate": 450,
+        "youngDriverRate": 500
+      }
+    ],
+    "protections": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-01",
+        "rate": 50
+      }
+    ],
+    "mileage": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-12",
+        "rate": 0,
+        "allowedPerDay": 100,
+        "excessRate": 0.25
+      }
+    ],
+    "extras": [
+      {
+        "id": 1,
+        "fromMonth": "2024-01",
+        "toMonth": "2024-12",
+        "rate": 10,
+        "youngDriverRate": 12
+      }
+    ]
+  },
+  "rates": {
+    "march": [
+      [
+        517.5,
+        517.5
+      ]
+    ],
+    "may": [
+      [
+        517.5,
+        517.5
+      ]
+    ],
+    "newRate": [
+      [
+        517.5,
+        1552.5
+      ]
+    ],
+    "outside": []
+  },
+  "validation": {
+    "equalExceptDates": true,
+    "afterRate": [
+      [
+        517.5,
+        1552.5
+      ]
+    ],
+    "remaining": 0
+  },
+  "invoices": [
+    {
+      "invoiceId": 268,
+      "invoiceNo": "INV-78",
+      "invoiceDate": "2026-12-25T00:00:00",
+      "fromDate": "2026-12-17T00:00:00",
+      "toDate": "2026-12-24T18:00:00",
+      "amount": 900,
+      "tax": 45,
+      "totalAmount": 945,
+      "isApproved": true,
+      "isSupplemental": false,
+      "originalInvoiceNo": null
+    }
+  ],
+  "items": [
+    {
+      "item": 6,
+      "invoiceid": 266,
+      "chargetype": 0,
+      "amount": 2961.61,
+      "tax": 148.08,
+      "additionalchargeid": null
+    },
+    {
+      "item": 7,
+      "invoiceid": 267,
+      "chargetype": 0,
+      "amount": 1500,
+      "tax": 75,
+      "additionalchargeid": null
+    },
+    {
+      "item": 8,
+      "invoiceid": 267,
+      "chargetype": 10,
+      "amount": 150,
+      "tax": 7.5,
+      "additionalchargeid": 5
+    },
+    {
+      "item": 9,
+      "invoiceid": 268,
+      "chargetype": 0,
+      "amount": 750,
+      "tax": 37.5,
+      "additionalchargeid": null
+    },
+    {
+      "item": 10,
+      "invoiceid": 268,
+      "chargetype": 10,
+      "amount": 150,
+      "tax": 7.5,
+      "additionalchargeid": 6
+    }
+  ],
+  "priorState": {
+    "gross": 4842.19,
+    "received": 4842.19,
+    "due": 0,
+    "held": 0,
+    "approved": [
+      [
+        266,
+        true
+      ],
+      [
+        267,
+        true
+      ]
+    ]
+  }
+}
